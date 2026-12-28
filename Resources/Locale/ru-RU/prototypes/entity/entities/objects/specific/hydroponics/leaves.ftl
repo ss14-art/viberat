@@ -1,14 +1,14 @@
-ent-LeavesCannabis = cannabis leaves
-    .desc = Recently legalized in most galaxies.
+ent-LeavesCannabis = листья каннабиса
+    .desc = Недавно легализована в большинстве галактик.
 
-ent-LeavesCannabisDried = dried cannabis leaves
-    .desc = Dried cannabis leaves, ready to be ground.
+ent-LeavesCannabisDried = Сухие листья каннабиса
+    .desc = Сушеные листья каннабиса, готовые к заземлению.
 
-ent-GroundCannabis = ground cannabis
-    .desc = Ground cannabis, ready to take you on a trip.
+ent-GroundCannabis = земляной каннабис
+    .desc = Наземный каннабис, готовый взять вас в путешествие.
 
-ent-LeavesCannabisRainbow = rainbow cannabis leaves
-    .desc = Is it supposed to be glowing like that...?
+ent-LeavesCannabisRainbow = Радужный каннабис уходит
+    .desc = Разве он должен быть таким светящимся?..
 
 ent-LeavesCannabisRainbowDried = сушёные листья радужной конопли
     .desc = Высушенные листья радужной конопли, готовые к измельчению.

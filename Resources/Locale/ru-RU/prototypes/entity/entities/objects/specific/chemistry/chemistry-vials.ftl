@@ -10,7 +10,7 @@ ent-ChemistryEmptyAmpoule = ампула
     .desc = Разломите, чтобы открыть.
     .suffix = { ent-DrinkBaseEmptyTrash.suffix }
 
-ent-VestineChemistryVial = { ent-ChemistryEmptyVial }
+ent-VestineChemistryVial = пробирка
     .desc = { ent-ChemistryEmptyVial.desc }
     .suffix = Вестин
 
@@ -26,6 +26,6 @@ ent-PlasmaChemistryVial = { ent-ChemistryEmptyVialSmall }
     .desc = { ent-ChemistryEmptyVialSmall.desc }
     .suffix = Плазма
 
-ent-XenoborgOilChemistryAmpoule = { ent-ChemistryEmptyAmpoule }
+ent-XenoborgOilChemistryAmpoule = ампула
     .desc = { ent-ChemistryEmptyAmpoule.desc }
-    .suffix = xenoborg oil
+    .suffix = масло ксеноборг

@@ -1,338 +1,338 @@
-ent-BaseChemistryEmptyBottle = bottle
-    .desc = A small bottle.
+ent-BaseChemistryEmptyBottle = бутылка
+    .desc = Маленькая бутылка.
 
-ent-ChemistryEmptyBottle01 = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryEmptyBottle01 = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
 
-ent-ChemistryEmptyBottle02 = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryEmptyBottle02 = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
 
-ent-ChemistryEmptyBottle03 = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryEmptyBottle03 = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
 
-ent-ChemistryEmptyBottle04 = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryEmptyBottle04 = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
 
-ent-ChemistryBottleAloxadone = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleAloxadone = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Алоксадон
 
-ent-ChemistryBottleAmbuzol = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleAmbuzol = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Амбузол
 
-ent-ChemistryBottleAmbuzolPlus = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleAmbuzolPlus = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
-    .suffix = ambuzol+
+    .suffix = Амбузол+
 
-ent-ChemistryBottleArithrazine = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleArithrazine = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Аритразин
 
-ent-ChemistryBottleBarozine = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleBarozine = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
-    .suffix = barozine
+    .suffix = барозин
 
-ent-ChemistryBottleBicaridine = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleBicaridine = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Бикаридин
 
-ent-ChemistryBottleBruizine = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleBruizine = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Бруизин
 
-ent-ChemistryBottleCognizine = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleCognizine = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Когнизин
 
-ent-ChemistryBottleCryoxadone = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleCryoxadone = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Криоксадон
 
-ent-ChemistryBottleCryptobiolin = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleCryptobiolin = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Криптобиолин
 
-ent-ChemistryBottleDermaline = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleDermaline = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Дермалин
 
-ent-ChemistryBottleDexalin = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleDexalin = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
-    .suffix = dex
+    .suffix = ловить
 
-ent-ChemistryBottleDexalinPlus = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleDexalinPlus = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
-    .suffix = dex+
+    .suffix = декс+
 
-ent-ChemistryBottleDiphenhydramine = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleDiphenhydramine = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Дифенгидрамин
 
-ent-ChemistryBottleDiphenylmethylamine = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleDiphenylmethylamine = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
-    .suffix = diphenylmethylamine
+    .suffix = дифенилметиламин
 
-ent-ChemistryBottleDoxarubixadone = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleDoxarubixadone = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Доксарубиксадон
 
-ent-ChemistryBottleDylovene = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleDylovene = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Диловен
 
-ent-ChemistryBottleEpinephrine = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleEpinephrine = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Эпинефрин
 
-ent-ChemistryBottleEthyloxyephedrine = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleEthyloxyephedrine = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
-    .suffix = ethyloxyephedrine
+    .suffix = этилоксифедрин
 
-ent-ChemistryBottleEthylredoxrazine = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleEthylredoxrazine = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Этилредоксразин
 
-ent-ChemistryBottleHaloperidol = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleHaloperidol = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Галоперидол
 
-ent-ChemistryBottleHolywater = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleHolywater = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
-    .suffix = holy water
+    .suffix = Святая вода
 
-ent-ChemistryBottleHyronalin = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleHyronalin = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Хироналин
 
-ent-ChemistryBottleInaprovaline = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleInaprovaline = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Инапровалин
 
-ent-ChemistryBottleInsuzine = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleInsuzine = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Инсузин
 
-ent-ChemistryBottleIpecac = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleIpecac = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Ипекак
 
-ent-ChemistryBottleKelotane = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleKelotane = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Келотан
 
-ent-ChemistryBottleLacerinol = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleLacerinol = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Лацеринол
 
-ent-ChemistryBottleLeporazine = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleLeporazine = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Лепоразин
 
-ent-ChemistryBottleLipozine = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleLipozine = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
-    .suffix = lipozine
+    .suffix = липозин
 
-ent-ChemistryBottleMannitol = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleMannitol = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Маннитол
 
-ent-ChemistryBottleOculine = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleOculine = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Окулин
 
-ent-ChemistryBottleOmnizine = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleOmnizine = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Омнизин
 
-ent-ChemistryBottleOpporozidone = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleOpporozidone = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Оппорозидон
 
-ent-ChemistryBottlePhalanximine = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottlePhalanximine = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Фалангимин
 
-ent-ChemistryBottlePolypyryliumOligomers = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottlePolypyryliumOligomers = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
-    .suffix = poly-oli
+    .suffix = полиоли
 
-ent-ChemistryBottlePotassiumIodide = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottlePotassiumIodide = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
-    .suffix = potassium iodide
+    .suffix = йодид калия
 
-ent-ChemistryBottlePsicodine = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottlePsicodine = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Псикодин
 
-ent-ChemistryBottlePulpedBananaPeel = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottlePulpedBananaPeel = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
-    .suffix = pulped banana peel
+    .suffix = мягкий банановый кожура
 
-ent-ChemistryBottlePuncturase = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottlePuncturase = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Пунктураз
 
-ent-ChemistryBottlePyrazine = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottlePyrazine = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Пиразин
 
-ent-ChemistryBottleSaline = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleSaline = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Физраствор
 
-ent-ChemistryBottleSiderlac = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleSiderlac = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Сидерлак
 
-ent-ChemistryBottleSigynate = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleSigynate = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Сигинат
 
-ent-ChemistryBottleStellibinin = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleStellibinin = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
-    .suffix = stellibinin
+    .suffix = стеллибинин
 
-ent-ChemistryBottleSynaptizine = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleSynaptizine = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Синаптизин
 
-ent-ChemistryBottleTranexamicAcid = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleTranexamicAcid = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Транексамовая кислота
 
-ent-ChemistryBottleTricordrazine = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleTricordrazine = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Трикордразин
 
-ent-ChemistryBottleUltravasculine = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleUltravasculine = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Ультраваскулин
 
-ent-ChemistryBottleCharcoal = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleCharcoal = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
-    .suffix = charcoal
+    .suffix = древесный уголь
 
-ent-ChemistryBottleRobustHarvest = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleRobustHarvest = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Робаст харвест
 
-ent-ChemistryBottleEZNutrient = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleEZNutrient = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = EZ-нутриенты
 
-ent-ChemistryBottleLeft4Zed = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleLeft4Zed = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
-    .suffix = left-4-zed
+    .suffix = левый 4-зуб
 
-ent-ChemistryBottleUnstableMutagen = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleUnstableMutagen = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Нестабильный мутаген
 
-ent-ChemistryBottleNocturine = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleNocturine = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Ноктюрин
 
-ent-ChemistryBottleEphedrine = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleEphedrine = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Эфедрин
 
-ent-ChemistryBottlePax = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottlePax = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Пакс
 
-ent-ChemistryBottleMuteToxin = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleMuteToxin = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Токсин немоты
 
-ent-ChemistryBottleLead = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleLead = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Свинец
 
-ent-ChemistryBottleToxin = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleToxin = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Токсин
 
-ent-ChemistryBottleLaughter = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleLaughter = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
-    .suffix = laughter
+    .suffix = смех
 
-ent-ChemistryBottleAluminium = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleAluminium = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Алюминий
 
-ent-ChemistryBottleCarbon = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleCarbon = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Углерод
 
-ent-ChemistryBottleChlorine = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleChlorine = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Хлор
 
-ent-ChemistryBottleCopper = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleCopper = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Медь
 
-ent-ChemistryBottleEthanol = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleEthanol = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Этанол
 
-ent-ChemistryBottleFluorine = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleFluorine = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Фтор
 
-ent-ChemistryBottleHydrogen = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleHydrogen = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Водород
 
-ent-ChemistryBottleIodine = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleIodine = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Йод
 
-ent-ChemistryBottleIron = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleIron = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Железо
 
-ent-ChemistryBottleLithium = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleLithium = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Литий
 
-ent-ChemistryBottleMercury = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleMercury = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Ртуть
 
-ent-ChemistryBottleNitrogen = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleNitrogen = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Азот
 
-ent-ChemistryBottleOxygen = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleOxygen = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Кислород
 
-ent-ChemistryBottlePhosphorus = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottlePhosphorus = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Фосфор
 
-ent-ChemistryBottlePotassium = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottlePotassium = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Калий
 
-ent-ChemistryBottleRadium = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleRadium = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Радий
 
-ent-ChemistryBottleSilicon = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleSilicon = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Кремний
 
-ent-ChemistryBottleSodium = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleSodium = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Натрий
 
-ent-ChemistryBottleSugar = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleSugar = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Сахар
 
-ent-ChemistryBottleSulfur = { ent-BaseChemistryEmptyBottle }
+ent-ChemistryBottleSulfur = бутылочка
     .desc = { ent-BaseChemistryEmptyBottle.desc }
     .suffix = Сера

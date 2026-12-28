@@ -1,42 +1,42 @@
-ent-Beaker = beaker
+ent-Beaker = клюв
     .desc = Used to contain a moderate amount of chemicals and solutions.
 
-ent-CryoxadoneBeakerSmall = { ent-Beaker }
+ent-CryoxadoneBeakerSmall = мензурка
     .desc = { ent-Beaker.desc }
     .suffix = Криоксадон
 
-ent-BeakerSmallArith = { ent-Beaker }
+ent-BeakerSmallArith = мензурка
     .desc = { ent-Beaker.desc }
     .suffix = Аритразин
 
-ent-BeakerSmallSigy = { ent-Beaker }
+ent-BeakerSmallSigy = мензурка
     .desc = { ent-Beaker.desc }
     .suffix = Сигинат
 
-ent-BeakerSmallPhal = { ent-Beaker }
+ent-BeakerSmallPhal = мензурка
     .desc = { ent-Beaker.desc }
     .suffix = Фалангимин
 
-ent-BeakerSmallDiph = { ent-Beaker }
+ent-BeakerSmallDiph = мензурка
     .desc = { ent-Beaker.desc }
     .suffix = Дифенгидрамин
 
-ent-BeakerSmallBruiz = { ent-Beaker }
+ent-BeakerSmallBruiz = мензурка
     .desc = { ent-Beaker.desc }
     .suffix = Бруизин
 
-ent-BeakerSmallLace = { ent-Beaker }
+ent-BeakerSmallLace = мензурка
     .desc = { ent-Beaker.desc }
     .suffix = Лацеринол
 
-ent-LargeBeaker = large beaker
+ent-LargeBeaker = большой клюв
     .desc = Used to contain a large amount of chemicals or solutions.
 
-ent-CryostasisBeaker = cryostasis beaker
+ent-CryostasisBeaker = клюв для криостаза
     .desc = Used to contain chemicals or solutions without reactions.
 
-ent-BluespaceBeaker = bluespace beaker
-    .desc = Powered by experimental bluespace technology.
+ent-BluespaceBeaker = Голубой космический клюв
+    .desc = Используется экспериментальная технология Bluespace.
 
 ent-BluespaceBeakerPunctTranex = { ent-BluespaceBeaker }
     .desc = { ent-BluespaceBeaker.desc }
@@ -44,15 +44,15 @@ ent-BluespaceBeakerPunctTranex = { ent-BluespaceBeaker }
 
 ent-BluespaceBeakerPyraDerma = { ent-BluespaceBeaker }
     .desc = { ent-BluespaceBeaker.desc }
-    .suffix = pyra & derma
+    .suffix = Пира и дерма
 
 ent-BluespaceBeakerDexPlusSaline = { ent-BluespaceBeaker }
     .desc = { ent-BluespaceBeaker.desc }
-    .suffix = dex+ & saline
+    .suffix = EX+ и солевой раствор
 
 ent-BluespaceBeakerTrico = { ent-BluespaceBeaker }
     .desc = { ent-BluespaceBeaker.desc }
-    .suffix = tricordrazine
+    .suffix = трикордазин
 
 ent-BluespaceBeakerBlood = { ent-BluespaceBeaker }
     .desc = { ent-BluespaceBeaker.desc }
@@ -68,23 +68,23 @@ ent-Dropper = пипетка
 ent-BorgDropper = борг-пипетка
     .desc = Современная гидравлическая пипетка для киборгов.
 
-ent-BaseSyringe = syringe
+ent-BaseSyringe = шприц
     .desc = Used to draw blood samples from mobs, or to inject them with reagents.
 
-ent-Syringe = { ent-BaseSyringe }
+ent-Syringe = шприц
     .desc = { ent-BaseSyringe.desc }
 
-ent-MiniSyringe = mini syringe
+ent-MiniSyringe = мини шприц
     .desc = A regular syringe, reshaped to fit inside of a gun.
 
 ent-SyringeBluespace = блюспейс-шприц
     .desc = Инъекции с использованием передовой блюспейс-технологии.
 
-ent-SyringeCryostasis = cryostasis syringe
+ent-SyringeCryostasis = шприц криостаза
     .desc = A syringe used to contain chemicals or solutions without reactions.
 
 ent-Pill = таблетка
     .desc = Это не свеча.
 
-ent-PillCanister = pill canister
-    .desc = Holds up to 10 pills.
+ent-PillCanister = таблетка для банок
+    .desc = Вмещает до 10 таблеток.
