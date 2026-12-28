@@ -1,104 +1,104 @@
-ent-BaseMindRole = Mind Role
-    .desc = Mind Role entity
+ent-BaseMindRole = Роль разума
+    .desc = Сущность роли разума
 
-ent-MindRoleObserver = Observer Role
+ent-MindRoleObserver = Роль наблюдателя
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleGhostRoleNeutral = Ghost Role
+ent-MindRoleGhostRoleNeutral = Роль призрака
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleGhostRoleFamiliar = Ghost Role (Familiar)
+ent-MindRoleGhostRoleFamiliar = Призрачная роль (Familiar)
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleGhostRoleFreeAgent = Ghost Role (Free Agent)
+ent-MindRoleGhostRoleFreeAgent = Призрачная роль (Free Agent)
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleGhostRoleFreeAgentHarmless = Ghost Role (Free Agent)
+ent-MindRoleGhostRoleFreeAgentHarmless = Призрачная роль (Free Agent)
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleGhostRoleSilicon = Ghost Role (Silicon)
+ent-MindRoleGhostRoleSilicon = Роль призрака (Силикон)
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleGhostRoleSiliconAntagonist = Ghost Role (Silicon Antagonist)
+ent-MindRoleGhostRoleSiliconAntagonist = Роль призрака (Силиконовый антагонист)
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleGhostRoleSoloAntagonist = Ghost Role (Solo Antagonist)
+ent-MindRoleGhostRoleSoloAntagonist = Роль призрака (соло-антагонист)
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleGhostRoleTeamAntagonist = Ghost Role (Team Antagonist)
+ent-MindRoleGhostRoleTeamAntagonist = Призрачная роль (командный антагонист)
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleGhostRoleTeamAntagonistFlock = Ghost Role (Team Antagonist)
+ent-MindRoleGhostRoleTeamAntagonistFlock = Призрачная роль (командный антагонист)
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleJob = Job Role
+ent-MindRoleJob = Роль работы
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleSiliconBrain = Borg Brain Role
+ent-MindRoleSiliconBrain = Роль мозга боргов
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleSubvertedSilicon = Subverted Silicon Role
-    .desc = Mind Role entity
+ent-MindRoleSubvertedSilicon = Силиконовая роль
+    .desc = Сущность роли разума
 
-ent-MindRoleDragon = Dragon Role
+ent-MindRoleDragon = Роль дракона
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleNinja = Space Ninja Role
+ent-MindRoleNinja = Космический ниндзя
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleParadoxClone = Paradox Clone Role
+ent-MindRoleParadoxClone = Парадоксальные клоны
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleNukeops = Nukeops Operative Role
+ent-MindRoleNukeops = Оперативная роль Nukeops
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleNukeopsMedic = Nukeops Medic Role
+ent-MindRoleNukeopsMedic = Роль нукеопов в медицине
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleNukeopsCommander = Nukeops Commander Role
+ent-MindRoleNukeopsCommander = Роль командира Nukeops
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleLoneops = Loneops Operative Role
+ent-MindRoleLoneops = Оперативная роль Loneops
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleNukeopsReinforcement = Nukeops Reinforcement Role
+ent-MindRoleNukeopsReinforcement = Роль ядерного оружия
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleHeadRevolutionary = Head Revolutionary Role
+ent-MindRoleHeadRevolutionary = Революционная роль главы
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleRevolutionary = Revolutionary Role
+ent-MindRoleRevolutionary = Революционная роль
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleSurvivor = Survivor Role
+ent-MindRoleSurvivor = Роль выжившего
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleThief = Thief Role
+ent-MindRoleThief = Роль вора
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleTraitor = Traitor Role
+ent-MindRoleTraitor = Роль предателя
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleTraitorSleeper = Sleeper Agent Role
+ent-MindRoleTraitorSleeper = Спящий агент Роль
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleTraitorReinforcement = Syndicate Reinforcement Role
+ent-MindRoleTraitorReinforcement = Роль синдиката в укреплении
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleWizard = Wizard Role
+ent-MindRoleWizard = Роль волшебника
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleMothershipCore = Mothership Core Role
+ent-MindRoleMothershipCore = Главная роль Mothership
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleXenoborg = Xenoborg Role
+ent-MindRoleXenoborg = Роль Ксеноборга
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleInitialInfected = Initial Infected Role
+ent-MindRoleInitialInfected = Первоначальная инфицированная роль
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleZombie = Zombie Role
+ent-MindRoleZombie = Роль зомби
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleChangeling = Changeling Role
+ent-MindRoleChangeling = Меняющаяся роль
     .desc = { ent-BaseMindRole.desc }

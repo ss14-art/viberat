@@ -1,1 +1,1 @@
-ent-VGRoidInteriorRoomMarker = VGRoid interior marker
+ent-VGRoidInteriorRoomMarker = VGRoid внутренняя маркировка

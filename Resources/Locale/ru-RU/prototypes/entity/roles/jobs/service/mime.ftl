@@ -1,2 +1,2 @@
-ent-ActionMimeInvisibleWall = Create Invisible Wall
+ent-ActionMimeInvisibleWall = Создайте невидимую стену
     .desc = Create an invisible wall in front of you, if placeable there.

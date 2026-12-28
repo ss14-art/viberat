@@ -1,4 +1,4 @@
-ent-MaintsRoomMarker = Maints interior marker
+ent-MaintsRoomMarker = Внутренняя метка
 
 ent-MaintsRoomMarkerClearing = { ent-MaintsRoomMarker }
-    .suffix = Clearing
+    .suffix = Прочистка
