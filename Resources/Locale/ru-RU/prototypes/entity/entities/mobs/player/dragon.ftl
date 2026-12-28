@@ -1,10 +1,10 @@
 ent-BaseMobDragon = Космический дракон
     .desc = Летающий левиафан, слабо связанный с космическими карпами.
 
-ent-MobDragon = { ent-BaseMobDragon }
+ent-MobDragon = космический дракон
     .desc = { ent-BaseMobDragon.desc }
 
-ent-MobDragonDungeon = { ent-BaseMobDragon }
+ent-MobDragonDungeon = космический дракон
     .desc = { ent-BaseMobDragon.desc }
     .suffix = Подземелье
 
@@ -17,4 +17,4 @@ ent-ActionDevour = [color=red]Поглотить[/color]
 ent-ActionDragonsBreath = [color=orange]Дыхание дракона[/color]
     .desc = Извергайте пламя на всех, кто поимеет глупость напасть на вас!
 
-ent-BloodSmoke = smoke
+ent-BloodSmoke = дым

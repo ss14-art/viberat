@@ -1,9 +1,9 @@
 ent-MobNarsieBase = Нарси
     .desc = Ваш ум начинает пузыриться и озноб, когда он пытается понять, что он видит.
 
-ent-MobNarsieSpawn = { ent-MobNarsieBase }
+ent-MobNarsieSpawn = Нар'Си
     .desc = { ent-MobNarsieBase.desc }
     .suffix = Спавн
 
-ent-MobNarsie = { ent-MobNarsieBase }
+ent-MobNarsie = Нар'Си
     .desc = { ent-MobNarsieBase.desc }

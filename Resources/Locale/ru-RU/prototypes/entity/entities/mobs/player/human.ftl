@@ -10,7 +10,7 @@ ent-MobHumanSyndicateAgentSpy = шпионский синдикат
 
 ent-MobHumanSyndicateAgentThief = Вор синдиката
 
-ent-MobHumanSyndicateAgentNukeops = { ent-MobHumanSyndicateAgentBase }
+ent-MobHumanSyndicateAgentNukeops = агент Синдиката
     .suffix = человек, Ядерные оси
 
 ent-MobHumanNukeOp = Ядерный оперативник
