@@ -1,0 +1,35 @@
+name: Rat PR check
+
+on:
+  pull_request_target:
+    types: [opened, edited, reopened, synchronize, ready_for_review]
+    branches: [main]
+
+concurrency:
+  group: rat-pr-check-${{ github.event.number }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  description:
+    name: Проверка описания PR
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout trusted workflow code
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          sparse-checkout: Tools/_Rat/changelog
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24.x
+          package-manager-cache: false
+
+      - name: Check PR description
+        run: node Tools/_Rat/changelog/check-pr.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}

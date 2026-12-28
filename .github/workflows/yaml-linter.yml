@@ -2,7 +2,9 @@ name: YAML Linter
 
 on:
   push:
-    branches: [ master, staging, stable ]
+    # // stopco-edit start
+    branches: [ main, staging, stable ]
+    # // stopco-edit end
   merge_group:
   pull_request:
     types: [ opened, reopened, synchronize, ready_for_review ]
@@ -14,7 +16,9 @@ concurrency:
 jobs:
   build:
     name: YAML Linter
-    if: github.event.pull_request.draft == false
+    # // stopco-edit start
+    if: github.event_name != 'pull_request' || github.event.pull_request.draft == false
+    # // stopco-edit end
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -24,9 +28,6 @@ jobs:
       - name: Setup submodule
         run: |
           git submodule update --init --recursive
-
-      - name: Pull engine updates
-        uses: space-wizards/submodule-dependency@v0.1.5
 
       - name: Update Engine Submodules
         run: |

@@ -62,3 +62,8 @@ Resources/Maps/**.yml merge=mapping-merge-driver
 #*.PDF   diff=astextplain
 #*.rtf   diff=astextplain
 #*.RTF   diff=astextplain
+
+# // stopco-edit start
+Scripts/Linux/*.sh text eol=lf
+Scripts/Windows/*.bat text eol=crlf
+# // stopco-edit end

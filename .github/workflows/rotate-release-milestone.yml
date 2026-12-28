@@ -1,3 +1,4 @@
+# // stopco-edit end
 name: Staging cutoff
 
 # Merges master into staging, and rotates the release milestones
@@ -35,7 +36,9 @@ jobs:
       NEW_MILESTONE_TITLE: ${{ inputs.new_milestone }}
       ROTATE_MILESTONES: ${{ inputs.rotate_milestones }}
       MERGE_MASTER_TO_STAGING: ${{ inputs.merge_master_to_staging }}
-      GH_TOKEN: ${{ secrets.CL_ACCESS_TOKEN || github.token }}
+      # // stopco-edit start
+      GH_TOKEN: ${{ github.token }}
+      # // stopco-edit end
     steps:
       - name: Checkout the release branch
         uses: actions/checkout@v7

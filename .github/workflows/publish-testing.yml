@@ -1,3 +1,4 @@
+# // stopco-edit end
 name: Publish Testing
 
 concurrency:
@@ -49,7 +50,9 @@ jobs:
           BRANCH: master
           CHANGELOG_REPO_PATH: Resources/Changelog
           EXTRA_CATEGORIES: Admin,Maps,Rules
-          GITHUB_TOKEN: ${{ secrets.CL_ACCESS_TOKEN }}
+          # // stopco-edit start
+          GITHUB_TOKEN: ${{ github.token }}
+          # // stopco-edit end
 
       - name: Build Packaging
         run: dotnet build Content.Packaging --configuration Release --no-restore /m

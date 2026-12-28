@@ -2,11 +2,15 @@ name: Build & Test Map Renderer
 
 on:
   push:
-    branches: [ master, staging, stable ]
+    # // stopco-edit start
+    branches: [ main, staging, stable ]
+    # // stopco-edit end
   merge_group:
   pull_request:
     types: [ opened, reopened, synchronize, ready_for_review ]
-    branches: [ master, staging, stable ]
+    # // stopco-edit start
+    branches: [ main, staging, stable ]
+    # // stopco-edit end
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.event_name == 'pull_request' && github.event.pull_request.number || github.ref }}
@@ -14,7 +18,9 @@ concurrency:
 
 jobs:
   build:
-    if: github.event.pull_request.draft == false
+    # // stopco-edit start
+    if: github.event_name != 'pull_request' || github.event.pull_request.draft == false
+    # // stopco-edit end
     strategy:
       matrix:
         os: [ubuntu-latest]
@@ -29,9 +35,6 @@ jobs:
       - name: Setup Submodule
         run: |
           git submodule update --init --recursive
-
-      - name: Pull engine updates
-        uses: space-wizards/submodule-dependency@v0.1.5
 
       - name: Update Engine Submodules
         run: |

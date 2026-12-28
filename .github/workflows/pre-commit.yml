@@ -17,7 +17,9 @@ concurrency:
 jobs:
   check:
     name: Run Pre-Commit
-    if: github.event.pull_request.draft == false
+    # // stopco-edit start
+    if: github.event_name != 'pull_request' || github.event.pull_request.draft == false
+    # // stopco-edit end
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -29,7 +31,9 @@ jobs:
 
       - uses: actions/setup-python@v7
         with:
-          python-version: '3.15'
+          # // stopco-edit start
+          python-version: '3.12'
+          # // stopco-edit end
 
       # Run pre-commit against all commits in this PR
       # Works by fetching head and base and operating over the range

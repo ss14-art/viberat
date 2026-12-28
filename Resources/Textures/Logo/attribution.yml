@@ -1,4 +1,6 @@
-files: ["icon.ico, logo.png, logo.svg"]
+# // stopco-edit start
+- files: ["logo.svg"]
   license: "CC-BY-SA-4.0"
   copyright: "By AftrLite"
   source: "https://github.com/space-wizards/space-station-14/pull/44473/"
+# // stopco-edit end
