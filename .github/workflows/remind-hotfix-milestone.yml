@@ -23,8 +23,9 @@ jobs:
         run: |
           set -euo pipefail
 
+          # // stopco-edit start
           gh pr comment "${PR_NUMBER}" --repo "${REPO}" --body "$(cat <<EOF
-          This PR was merged into \`${BASE_BRANCH}\` and was not automatically assigned to a release milestone.
+          🇺🇸: This PR was merged into \`${BASE_BRANCH}\` and was not automatically assigned to a release milestone.
 
           Please add it to the appropriate milestone manually:
 
@@ -36,5 +37,16 @@ jobs:
           - If hotfixing an already published release (creating a new release), create a new milestone, assign only this PR to it, and close the milestone. (look at release procedure for milestone naming)
 
           **Important:** Do not reopen closed milestones. You can assign PRs to closed milestones directly.
+
+          🇷🇺: PR объединён с \`${BASE_BRANCH}\` и не получил этап релиза автоматически.
+
+          Назначьте подходящий этап вручную:
+
+          **Для staging:** выберите последний закрытый этап по дате в названии.
+
+          **Для stable:** если релиз ещё не опубликован, выберите этап остальных PR релиза. Если релиз уже опубликован, создайте новый этап, назначьте ему только этот PR и закройте этап.
+
+          **Важно:** закрытые этапы можно назначать напрямую. Не открывайте их повторно.
           EOF
           )"
+          # // stopco-edit end

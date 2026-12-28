@@ -21,7 +21,7 @@ export async function requireSuccess(response, action) {
 export async function findBotComment(request, number, marker) {
     for (let page = 1; ; page++) {
         const path = "/issues/" + number + "/comments?per_page=100&page=" + page;
-        const comments = await requireSuccess(await request(path), "Не удалось прочитать комментарии PR");
+        const comments = await requireSuccess(await request(path), "Could not read PR comments");
         const existing = comments.find(({ user, body }) =>
             user?.login === "github-actions[bot]" && body?.startsWith(marker));
         if (existing || comments.length < 100)

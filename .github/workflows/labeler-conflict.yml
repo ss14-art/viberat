@@ -18,4 +18,8 @@ jobs:
         with:
           dirtyLabel: "S: Merge Conflict"
           repoToken: "${{ secrets.GITHUB_TOKEN }}"
-          commentOnDirty: "This pull request has conflicts, please resolve those before we can evaluate the pull request."
+          # // stopco-edit start
+          commentOnDirty: |-
+            🇺🇸: This pull request has conflicts. Please resolve them before review.
+            🇷🇺: В этом PR есть конфликты. Устраните их перед проверкой.
+          # // stopco-edit end

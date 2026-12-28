@@ -57,7 +57,10 @@ export function readDescription(body, login) {
     }
 
     const typeWarning = types.length === 1 ? "" : types.length === 0
+        ? "No change type is selected in the PR type section. Select one of Feature, Fix or Tweak."
+        : "Multiple PR types are selected. Keep exactly one of Feature, Fix or Tweak.";
+    const typeWarningRu = types.length === 1 ? "" : types.length === 0
         ? "В разделе «Тип PR» не выбран тип изменения. Отметьте один пункт из Feature, Fix и Tweak."
         : "В разделе «Тип PR» выбрано несколько пунктов из Feature, Fix и Tweak. Оставьте одну отметку.";
-    return { author, acceptsCla, typeWarning, entries, media: media.join("\n") };
+    return { author, acceptsCla, typeWarning, typeWarningRu, entries, media: media.join("\n") };
 }

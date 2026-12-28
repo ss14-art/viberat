@@ -23,7 +23,7 @@ function description(source) {
 test("the blank PR template has no changelog, selected type or accepted CLA", () => {
     const result = description(template);
     assert.deepEqual(result.entries, []);
-    assert.match(result.typeWarning, /Отметьте один пункт/);
+    assert.match(result.typeWarning, /Select one of Feature/);
     assert.match(feedback(result), /нет подтверждения CLA/);
     assert.equal(result.acceptsCla, false);
 });
@@ -188,8 +188,8 @@ test("Discord shortens long entries after the full game write and stops on uncer
 
     delivery = undefined;
     loseResponse = true;
-    await assert.rejects(publishChangelog(pr.number, runEnv), /подтверждение публикации/);
-    await assert.rejects(publishChangelog(pr.number, runEnv), /Результат предыдущей отправки.*неизвестен/);
+    await assert.rejects(publishChangelog(pr.number, runEnv), /confirm publication with Discord/);
+    await assert.rejects(publishChangelog(pr.number, runEnv), /previous Discord delivery.*unknown/);
     assert.deepEqual([gameWrites, discordPosts], [1, 2]);
 });
 
@@ -318,6 +318,7 @@ test("the PR CI reports missing CLA and edits the original PR comment without pu
         return Response.json(botComment);
     });
     assert.equal(await check(pr.number, env), false);
+    assert.match(botComment.body, /🇺🇸: Check the PR description\.[\s\S]*🇷🇺: Проверьте описание PR\./);
     assert.match(botComment.body, /выбрано несколько пунктов[^]*нет подтверждения CLA/);
     body = selectedTypes.replace("[ ] Я прочитал", "[x] Я прочитал");
     assert.equal(await check(pr.number, env), true);

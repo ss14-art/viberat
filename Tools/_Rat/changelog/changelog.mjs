@@ -3,6 +3,7 @@ import { setTimeout as delay } from "node:timers/promises";
 import yaml from "js-yaml";
 import { findBotComment, githubRequest, requireSuccess } from "./github-api.mjs";
 import { claCheckbox, readDescription } from "./pr-description.mjs";
+import { bilingual } from "./messages.mjs";
 
 const changelogPath = "Resources/Changelog/Ratlog.yml";
 const deliveryMarker = "<!-- rat-changelog:discord:";
@@ -101,7 +102,7 @@ export async function updateGameChangelog(pr, description, env) {
     if (await writeGameEntry(request, pr.base.ref, pr, description))
         return;
 
-    console.log("Прямая запись в " + pr.base.ref + " запрещена. Использую резервный PR с ченджлогом.");
+    console.log("Direct writes to " + pr.base.ref + " are blocked. Opening or updating a fallback changelog PR.");
     await openChangelogPr(request, env.GITHUB_REPOSITORY, pr, description);
 }
 
@@ -111,11 +112,11 @@ async function writeGameEntry(request, branch, pr, description) {
     for (let attempt = 0; attempt < 5; attempt++) {
         const response = await request(file + "?ref=" + encodeURIComponent(branch));
         if (!response.ok)
-            throw new Error("Не удалось прочитать " + changelogPath + " в ветке " + branch + " (HTTP " + response.status + ").");
+            throw new Error("Could not read " + changelogPath + " in branch " + branch + " (HTTP " + response.status + ").");
         const { content, sha } = await response.json();
         const updated = appendEntry(Buffer.from(content, "base64").toString("utf8"), pr, description);
         if (updated === null) {
-            console.log("PR #" + pr.number + " уже записан в ченджлог в ветке " + branch + ".");
+            console.log("PR #" + pr.number + " is already in the changelog on branch " + branch + ".");
             return true;
         }
         const result = await request(file, "PUT", {
@@ -125,7 +126,7 @@ async function writeGameEntry(request, branch, pr, description) {
             sha,
         });
         if (result.ok) {
-            console.log("Запись для PR #" + pr.number + " добавлена в ветку " + branch + ".");
+            console.log("The entry for PR #" + pr.number + " was added to branch " + branch + ".");
             return true;
         }
         if ([403, 409, 422].includes(result.status)) {
@@ -137,16 +138,16 @@ async function writeGameEntry(request, branch, pr, description) {
                 return false;
         }
         if (result.status !== 409)
-            throw new Error("GitHub отклонил обновление ченджлога в " + branch + " (HTTP " + result.status + ").");
+            throw new Error("GitHub rejected the changelog update on " + branch + " (HTTP " + result.status + ").");
         await delay((attempt + 1) * 500 + Math.random() * 500);
     }
-    throw new Error("Не удалось обновить игровой ченджлог из-за одновременных записей. Перезапустите задачу.");
+    throw new Error("Concurrent writes prevented the game changelog update. Retry the job.");
 }
 
 async function findChangelogPr(request, repository, base) {
     for (let page = 1; ; page++) {
         const query = new URLSearchParams({ state: "open", base, per_page: "100", page: String(page) });
-        const pulls = await requireSuccess(await request("/pulls?" + query), "Не удалось проверить открытые PR");
+        const pulls = await requireSuccess(await request("/pulls?" + query), "Could not check open PRs");
         const existing = pulls.find(({ head }) => /^rat-changelog-batch-\d+$/.test(head?.ref) &&
             head.repo?.full_name?.toLowerCase() === repository.toLowerCase());
         if (existing || pulls.length < 100)
@@ -164,18 +165,18 @@ async function openChangelogPr(request, repository, pr, description) {
         }
 
         if (!await writeGameEntry(request, existing.head.ref, pr, description))
-            throw new Error("GitHub запретил запись в резервную ветку " + existing.head.ref + ".");
+            throw new Error("GitHub blocked writes to fallback branch " + existing.head.ref + ".");
 
-        const current = await requireSuccess(await request("/pulls/" + existing.number), "Не удалось проверить резервный PR");
+        const current = await requireSuccess(await request("/pulls/" + existing.number), "Could not check the fallback PR");
         if (current.state === "open") {
-            console.log("Запись проверена в резервном PR и ожидает слияния. " + current.html_url);
+            console.log("The entry is in the fallback PR and awaits merge. " + current.html_url);
             return;
         }
         // A maintainer can merge the batch while a new entry is being added.
         if (await writeGameEntry(request, base, pr, description))
             return;
     }
-    throw new Error("Резервный PR закрылся во время обновления ченджлога. Перезапустите задачу.");
+    throw new Error("The fallback PR closed during the changelog update. Retry the job.");
 }
 
 async function createChangelogPr(request, pr, description) {
@@ -186,17 +187,17 @@ async function createChangelogPr(request, pr, description) {
     if (branch.status === 404) {
         const baseRef = await request("/git/ref/heads/" + base.split("/").map(encodeURIComponent).join("/"));
         if (!baseRef.ok)
-            throw new Error("Не удалось получить ссылку на ветку " + base + " (HTTP " + baseRef.status + ").");
+            throw new Error("Could not get the reference for branch " + base + " (HTTP " + baseRef.status + ").");
         const { object: { sha } } = await baseRef.json();
         const created = await request("/git/refs", "POST", { ref: "refs/heads/" + head, sha });
         if (!created.ok)
-            throw new Error("Не удалось создать ветку " + head + " (HTTP " + created.status + ").");
+            throw new Error("Could not create branch " + head + " (HTTP " + created.status + ").");
     } else if (!branch.ok) {
-        throw new Error("Не удалось проверить ветку " + head + " (HTTP " + branch.status + ").");
+        throw new Error("Could not check branch " + head + " (HTTP " + branch.status + ").");
     }
 
     if (!await writeGameEntry(request, head, pr, description))
-        throw new Error("GitHub запретил запись в резервную ветку " + head + ".");
+        throw new Error("GitHub blocked writes to fallback branch " + head + ".");
 
     const created = await request("/pulls", "POST", {
         base,
@@ -204,8 +205,8 @@ async function createChangelogPr(request, pr, description) {
         title: "[Tweak] Update Ratgore changelog",
         body: [
             "# Описание PR",
-            "Пополняет игровой ченджлог. Издатель добавляет сюда записи, пока GitHub запрещает прямую запись в целевую ветку.",
-            "Ссылки на исходные PR находятся в записях YAML.",
+            bilingual("Adds game changelog entries when direct writes to the target branch are blocked.", "Пополняет игровой ченджлог, когда прямая запись в целевую ветку запрещена."),
+            bilingual("Source PR links are in the YAML entries.", "Ссылки на исходные PR находятся в записях YAML."),
             "",
             "## Тип PR",
             "- [x] Tweak",
@@ -215,23 +216,24 @@ async function createChangelogPr(request, pr, description) {
         ].join("\n"),
     });
     if (created.status === 403)
-        throw new Error("GitHub запретил открывать PR. Проверьте право Pull requests: write и настройку Allow GitHub Actions to create and approve pull requests.");
+        throw new Error("GitHub blocked PR creation. Check Pull requests: write and Allow GitHub Actions to create and approve pull requests.");
     if (!created.ok)
-        throw new Error("Не удалось открыть PR с ченджлогом (HTTP " + created.status + ").");
+        throw new Error("Could not open the changelog PR (HTTP " + created.status + ").");
     const { html_url } = await created.json();
-    console.log("Открыт PR с ченджлогом. " + html_url);
+    console.log("Changelog PR opened. " + html_url);
 }
 
 async function postDiscord(request, number, previous, webhook, payload) {
     const url = URL.parse(webhook ?? "");
     if (url?.origin !== "https://discord.com" || !/^\/api\/(?:v\d+\/)?webhooks\/\d+\/[\w.-]+$/.test(url.pathname))
-        throw new Error("Укажите URL вебхука Discord в секрете RATGORE_CHANGELOG_DISCORD_WEBHOOK.");
+        throw new Error("Set the Discord webhook URL in RATGORE_CHANGELOG_DISCORD_WEBHOOK.");
     url.searchParams.set("with_components", "true");
     url.searchParams.set("wait", "true");
     const save = async (comment, state, text) => {
         const path = comment ? "/issues/comments/" + comment.id : "/issues/" + number + "/comments";
-        const body = deliveryMarker + state + " -->\n" + text;
-        return requireSuccess(await request(path, comment ? "PATCH" : "POST", { body }), "Не удалось сохранить статус доставки Discord");
+        const english = state === "pending" ? "Discord delivery started. If interrupted, check the channel for this PR before retrying." : state === "retry" ? "Discord rejected the post. The job can be retried." : "Changelog posted to Discord. Message ID: " + state.slice("sent:".length) + ".";
+        const body = deliveryMarker + state + " -->\n" + bilingual(english, text);
+        return requireSuccess(await request(path, comment ? "PATCH" : "POST", { body }), "Could not save the Discord delivery status");
     };
     const delivery = await save(previous, "pending",
         "Отправка ченджлога в Discord начата. Если запуск прервался, проверьте канал по номеру PR перед повторной отправкой.");
@@ -242,41 +244,41 @@ async function postDiscord(request, number, previous, webhook, payload) {
         redirect: "error",
         signal: AbortSignal.timeout(30_000),
     }).catch(() => {
-        throw new Error("Не удалось получить подтверждение публикации от Discord.");
+        throw new Error("Could not confirm publication with Discord.");
     });
     if (!result.ok) {
         if (result.status >= 400 && result.status < 500 && result.status !== 408)
             await save(delivery, "retry", "Discord отклонил публикацию. Запуск можно повторить.");
-        throw new Error("Discord отклонил публикацию (HTTP " + result.status + ").");
+        throw new Error("Discord rejected the post (HTTP " + result.status + ").");
     }
     const { id } = await result.json();
     if (typeof id !== "string" || !/^\d+$/.test(id))
-        throw new Error("Discord не вернул идентификатор сообщения.");
+        throw new Error("Discord did not return a message ID.");
     await save(delivery, "sent:" + id, "Ченджлог опубликован в Discord. ID сообщения: " + id + ".");
-    console.log("Discord подтвердил публикацию.");
+    console.log("Discord confirmed publication.");
 }
 
 export async function publishChangelog(number, env) {
     const request = githubRequest(env);
-    const pr = await requireSuccess(await request("/pulls/" + number), "Не удалось получить актуальные данные PR");
+    const pr = await requireSuccess(await request("/pulls/" + number), "Could not fetch the current PR");
     if (!pr?.merged)
         return;
     const description = readDescription(pr.body, pr.user.login);
     if (!description.entries.length) {
-        console.log("В PR #" + pr.number + " нет записей в блоке :cl:.");
+        console.log("PR #" + pr.number + " has no entries in the :cl: block.");
         return;
     }
     if (description.typeWarning) {
-        console.log("Ченджлог пропущен. " + description.typeWarning);
+        console.log("Changelog skipped. " + description.typeWarning);
         return;
     }
     const delivery = await findBotComment(request, number, deliveryMarker);
     if (delivery?.body.startsWith(deliveryMarker + "sent:")) {
-        console.log("Ченджлог уже опубликован в Discord. " + delivery.html_url);
+        console.log("The changelog was already posted to Discord. " + delivery.html_url);
         return;
     }
     if (delivery && !delivery.body.startsWith(deliveryMarker + "retry -->"))
-        throw new Error("Результат предыдущей отправки в Discord неизвестен. Сверьте публикацию с записью доставки в PR #" + number + ".");
+        throw new Error("The previous Discord delivery is unknown. Check the delivery record in PR #" + number + ".");
 
     await updateGameChangelog(pr, description, env);
     const payload = discordPayload(pr, description);

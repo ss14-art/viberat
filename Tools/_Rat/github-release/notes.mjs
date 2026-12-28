@@ -16,23 +16,23 @@ if (previous) {
     oldUrls = new Set(old.Entries.map((entry) => entry.url));
 }
 const entries = current.Entries.filter((entry) => !oldUrls.has(entry.url));
-const headings = { Add: "Добавлено", Fix: "Исправлено", Tweak: "Изменено", Remove: "Удалено" };
-const lines = [`Сборка **${version.slice(0, 12)}** · ${new Date().toISOString().slice(0, 10)}`, ""];
+const headings = { Add: "Added", Fix: "Fixed", Tweak: "Changed", Remove: "Removed" };
+const lines = [`Build **${version.slice(0, 12)}** · ${new Date().toISOString().slice(0, 10)}`, ""];
 for (const [type, heading] of Object.entries(headings)) {
     const changes = entries.flatMap((entry) => entry.changes.filter((change) => change.type === type)
         .map((change) => `- ${change.message} ([#${entry.url.split("/").at(-1)}](${entry.url}))`));
     if (changes.length)
         lines.push(`### ${heading}`, "", ...changes.slice(0, 8),
-            ...(changes.length > 8 ? [`- Ещё ${changes.length - 8} записей в игровом changelog.`] : []), "");
+            ...(changes.length > 8 ? [`- ${changes.length - 8} more entries in the game changelog.`] : []), "");
 }
 if (!entries.length)
-    lines.push("Обновление сборки. Новых записей в игровом changelog нет.", "");
-lines.push("### Запустить локалку", "",
-    "1. Установите .NET Runtime 10 x64 и распакуйте серверный ZIP своей ОС.",
-    "2. Запустите Robust.Server.exe в Windows или ./Robust.Server в Linux.",
-    "3. Подключитесь через SS14 Launcher к ss14://localhost:1212.", "",
-    "Клиент нужной версии лаунчер загрузит автоматически.", "",
-    "Для обновления сервера используйте manifest.json из этого релиза.");
+    lines.push("Build update. There are no new game changelog entries.", "");
+lines.push("### Run locally", "",
+    "1. Install .NET Runtime 10 x64 and extract the server ZIP for your OS.",
+    "2. Run Robust.Server.exe on Windows or ./Robust.Server on Linux.",
+    "3. Connect to ss14://localhost:1212 using SS14 Launcher.", "",
+    "The launcher downloads the matching client automatically.", "",
+    "Use manifest.json from this release to update the server.");
 if (previous)
-    lines.push("", `[Все коммиты сборки](https://github.com/${repository}/compare/${previous.tag_name}...build-${version})`);
+    lines.push("", `[All build commits](https://github.com/${repository}/compare/${previous.tag_name}...build-${version})`);
 await writeFile("release-notes.md", lines.join("\n") + "\n");

@@ -15,7 +15,7 @@ permissions:
 
 jobs:
   description:
-    name: Проверка описания PR
+    name: Check PR description
     runs-on: ubuntu-latest
     steps:
       - name: Checkout trusted workflow code
