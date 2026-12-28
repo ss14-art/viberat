@@ -1,5 +1,5 @@
 alert-level-announcement = Внимание! Уровень угрозы станции теперь { $name }! { $announcement }
-alert-level-unknown-announcement = This is a test of the alert broadcast system.
+alert-level-unknown-announcement = Это проверка системы оповещения.
 alert-level-unknown-instructions = Информация отсутствует.
 alert-level-green = Зелёный
 alert-level-green-announcement = Все особые положения на объекте были аннулированы. У командования нет сведений о наличии какой-либо угрозы. Все стандартные процедуры соблюдаются в полном объёме.
@@ -21,7 +21,7 @@ alert-level-gamma-announcement = Объявлено исполнение про�
 alert-level-gamma-instructions = Сотрудники СБ получают расширенные полномочия и доступ к дополнительному вооружению. Исполняйте их приказы. Экипаж обязан открыто носить ID-карту и поддерживать датчики в режиме координат.
 alert-level-delta = Дельта
 alert-level-delta-nuke-announcement = The station is currently under threat of imminent destruction. Crewmembers are advised to listen to heads of staff for more information.
-alert-level-delta-instructions = Crewmembers are advised to listen to heads of staff for more information.
+alert-level-delta-instructions = Членам экипажа рекомендуется выслушать руководителей персонала для получения дополнительной информации.
 alert-level-epsilon = Эпсилон
 alert-level-epsilon-announcement = Объявлено исполнение протокола Эпсилон. Центральное Командование НаноТрейзен устанавливает абсолютное верховенство военного права на объекте. Все сотрудники обязаны беспрекословно подчиняться старшим по иерархии. Нарушения караются в соответствии с военным правом.
 alert-level-epsilon-instructions = Все контракты расторгнуты. Спасибо, что выбрали корпорацию НаноТрейзен!

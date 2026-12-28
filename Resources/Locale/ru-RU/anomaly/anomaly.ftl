@@ -88,6 +88,6 @@ anomaly-behavior-invisibility = Обнаружено искажение свет
 anomaly-behavior-secret = Обнаружены помехи. Некоторые данные не могут быть считаны
 anomaly-behavior-inconstancy = [color=crimson]Обнаружено непостоянство. Со временем типы частиц могут поменяться.[/color]
 anomaly-behavior-fast = [color=crimson]Частота импульсов значительно повышена.[/color]
-anomaly-behavior-strength = [color=crimson]The pulsation power is significantly increased.[/color]
+anomaly-behavior-strength = Мощность пульсации значительно увеличена.
 anomaly-behavior-moving = [color=crimson]Обнаружена координатная нестабильность.[/color]
 anomaly-secret-admin = [color=red](ОШИБКА)[/color]

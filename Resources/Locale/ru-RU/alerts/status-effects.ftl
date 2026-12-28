@@ -9,7 +9,7 @@ alerts-stunned-desc = Вы [color=yellow]оглушены[/color]! Что-то �
 alerts-vow-silence-name = Обет молчания
 alerts-vow-silence-desc = Вы дали обет, запрещающий устное или письменное общение, в рамках инициации в Мистико Тагма Мимон. Щёлкните по иконке, чтобы нарушить свой обет.
 alerts-blind-name = слепой
-alerts-blind-desc = You can't quite make out what's happening around you.
+alerts-blind-desc = Ты не можешь понять, что происходит вокруг тебя.
 alerts-frail-name = [color=yellow]немощный[/color]
 alerts-mild-frail-desc = Ты [color=yellow]слабый[/color]! Вы получаете больше вреда от [color=white]{ damage-group-brute }[/color] и [color=white]{ damage-group-burn }[/color]
 alerts-rushed-metabolism-name = Разрушенный метаболизм
