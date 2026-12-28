@@ -1,5 +1,5 @@
 ent-BannerBase = Базовый баннер
-    .desc = It's the concept of a banner, you shouldn't be seeing this.
+    .desc = Это концепция баннера, вы не должны видеть это.
 
 ent-BannerNanotrasen = знамя НаноТрейзен
     .desc = Это знамя с логотипом НаноТрейзен. Оно выглядит довольно дёшево.

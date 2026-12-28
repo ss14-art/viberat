@@ -1,11 +1,11 @@
 ent-ConveyorBelt = конвейерная лента
-    .desc = A conveyor belt, commonly used to transport large numbers of items elsewhere quite quickly.
+    .desc = Конвейерная лента, обычно используемая для транспортировки большого количества предметов в другое место довольно быстро.
 
 ent-ConveyorBeltLeft = конвейерная лента слева
-    .desc = A conveyor belt, commonly used to transport large numbers of items elsewhere quite quickly. This segment turns 90 degrees to the left.
+    .desc = Конвейерная лента, обычно используемая для транспортировки большого количества предметов в другое место довольно быстро. Этот сегмент поворачивается на 90 градусов влево.
 
 ent-ConveyorBeltRight = конвейерная лента справа
-    .desc = A conveyor belt, commonly used to transport large numbers of items elsewhere quite quickly. This segment turns 90 degrees to the right.
+    .desc = Конвейерная лента, обычно используемая для транспортировки большого количества предметов в другое место довольно быстро. Этот сегмент поворачивается на 90 градусов вправо.
 
 ent-ConveyorBeltAssembly = заготовка конвейерной ленты
     .desc = Разобранная конвейерная лента. Служит для сборки, как ни странно, конвейерной ленты.

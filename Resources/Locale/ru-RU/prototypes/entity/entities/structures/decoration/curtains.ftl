@@ -2,90 +2,112 @@ ent-BaseCurtains =
     .desc = Скрывают то, что не должны видеть другие.
 
 
-ent-HospitalCurtains = шторы
+ent-HospitalCurtains = шторы
+
     .desc = Содержат менее 1% ртути.
     .suffix = Больничные
 
-ent-HospitalCurtainsOpen = шторы
+ent-HospitalCurtainsOpen = шторы
+
     .desc = { ent-HospitalCurtains.desc }
     .suffix = Открытые, Больничные
 
-ent-CurtainsBlack = шторы
+ent-CurtainsBlack = шторы
+
     .desc = { ent-BaseCurtains.desc }
     .suffix = Красивые чёрные
 
-ent-CurtainsBlackOpen = шторы
+ent-CurtainsBlackOpen = шторы
+
     .desc = { ent-BaseCurtains.desc }
     .suffix = Открытые, Красивые чёрные
 
-ent-CurtainsBlue = шторы
+ent-CurtainsBlue = шторы
+
     .desc = { ent-BaseCurtains.desc }
     .suffix = Красивые синие
 
-ent-CurtainsSkyBlue = шторы
+ent-CurtainsSkyBlue = шторы
+
     .desc = { ent-BaseCurtains.desc }
     .suffix = Небо голубое,
 
-ent-CurtainsBlueOpen = шторы
+ent-CurtainsBlueOpen = шторы
+
     .desc = { ent-BaseCurtains.desc }
     .suffix = Открытые, Красивые синие
 
-ent-CurtainsSkyBlueOpen = шторы
-    .desc = { ent-BaseCurtains.desc }
-    .suffix = Открыто, Fancy sky blue
+ent-CurtainsSkyBlueOpen = шторы
 
-ent-CurtainsCyan = шторы
+    .desc = { ent-BaseCurtains.desc }
+    .suffix = Открыто, фантазийно-голубое небо
+
+ent-CurtainsCyan = шторы
+
     .desc = { ent-BaseCurtains.desc }
     .suffix = Красивые голубые
 
-ent-CurtainsCyanOpen = шторы
+ent-CurtainsCyanOpen = шторы
+
     .desc = { ent-BaseCurtains.desc }
     .suffix = Открытые, Красивые голубые
 
-ent-CurtainsGreen = шторы
+ent-CurtainsGreen = шторы
+
     .desc = { ent-BaseCurtains.desc }
     .suffix = Красивые зелёные
 
-ent-CurtainsGreenOpen = шторы
+ent-CurtainsGreenOpen = шторы
+
     .desc = { ent-BaseCurtains.desc }
     .suffix = Открытые, Красивые зелёные
 
-ent-CurtainsOrange = шторы
+ent-CurtainsOrange = шторы
+
     .desc = { ent-BaseCurtains.desc }
     .suffix = Красивые оранжевые
 
-ent-CurtainsOrangeOpen = шторы
+ent-CurtainsOrangeOpen = шторы
+
     .desc = { ent-BaseCurtains.desc }
     .suffix = Открытые, Красивые оранжевые
 
-ent-CurtainsPink = шторы
+ent-CurtainsPink = шторы
+
     .desc = { ent-BaseCurtains.desc }
     .suffix = Красивые розовые
 
-ent-CurtainsPinkOpen = шторы
+ent-CurtainsPinkOpen = шторы
+
     .desc = { ent-BaseCurtains.desc }
     .suffix = Открытые, Красивые розовые
 
-ent-CurtainsPurple = шторы
+ent-CurtainsPurple = шторы
+
     .desc = { ent-BaseCurtains.desc }
     .suffix = Красивые фиолетовые
 
-ent-CurtainsPurpleOpen = шторы
+ent-CurtainsPurpleOpen = шторы
+
     .desc = { ent-BaseCurtains.desc }
     .suffix = Открытые, Красивые фиолетовые
 
-ent-CurtainsRed = шторы
+ent-CurtainsRed = шторы
+
     .desc = { ent-BaseCurtains.desc }
     .suffix = Красивые красные
 
-ent-CurtainsRedOpen = шторы
+ent-CurtainsRedOpen = шторы
+
     .desc = { ent-BaseCurtains.desc }
     .suffix = Открытые, Красивые красные
 
-ent-CurtainsWhite = шторы
+ent-CurtainsWhite = шторы
+
     .desc = { ent-BaseCurtains.desc }
     .suffix = Красивые белые
 
-ent-CurtainsWhiteOpen = шторы
+ent-CurtainsWhiteOpen = шторы
+
     .desc = { ent-BaseCurtains.desc }
     .suffix = Открытые, Красивые белые
