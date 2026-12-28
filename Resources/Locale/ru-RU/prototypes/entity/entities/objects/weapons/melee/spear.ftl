@@ -1,11 +1,11 @@
-ent-Spear = spear
+ent-Spear = копье
     .desc = Definition of a Classic. Keeping murder affordable since 200,000 BCE.
 
 ent-SpearReinforced = усиленное копьё
     .desc = Копьё с осколком бронестекла в качестве наконечника.
 
-ent-SpearPlasma = plasma spear
-    .desc = A spear with a plasma shard as a tip.
+ent-SpearPlasma = плазменное копьё
+    .desc = Копьё с осколком плазменного стекла в качестве наконечника.
 
 ent-SpearUranium = урановое копьё
     .desc = Копьё с осколком уранового стекла в качестве наконечника.

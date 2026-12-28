@@ -1,7 +1,7 @@
-ent-KitchenKnife = kitchen knife
+ent-KitchenKnife = кухонный нож
     .desc = A general purpose Chef's Knife made by Asters Merchant Guild. Guaranteed to stay sharp for years to come..
 
-ent-ButchCleaver = butcher's cleaver
+ent-ButchCleaver = мясник в клевере
     .desc = A huge blade used for chopping and chopping up meat. This includes clowns and clown-by-products.
 
 ent-CombatKnife = боевой нож
@@ -10,7 +10,7 @@ ent-CombatKnife = боевой нож
 ent-SurvivalKnife = нож для выживания
     .desc = Оружие первого и последнего шанса в схватке с космическим карпом.
 
-ent-KukriKnife = kukri knife
+ent-KukriKnife = нож кукри
     .desc = Professionals have standards. Be polite. Be efficient. Have a plan to kill everyone you meet.
 
 ent-XenoborgBioKnife = бионож
@@ -24,16 +24,16 @@ ent-BladedFlatcapBrown = коричневая плоская кепка
     .desc = Тупой клоун! Ты выставил меня в плохом свете! Острый козырёк скрывает битое стекло.
     .suffix = { ent-BladedFlatcapGrey.suffix }
 
-ent-Shiv = shiv
+ent-Shiv = рубить
     .desc = A crude weapon fashioned from a piece of cloth and a glass shard.
 
 ent-ReinforcedShiv = усиленная заточка
     .desc = Грубое оружие, сделанное из куска ткани и осколка бронестекла.
 
-ent-PlasmaShiv = plasma shiv
-    .desc = A crude weapon fashioned from a piece of cloth and a plasma glass shard.
+ent-PlasmaShiv = плазменная заточка
+    .desc = Грубое оружие, сделанное из куска ткани и осколка плазменного стекла.
 
-ent-UraniumShiv = uranium shiv
+ent-UraniumShiv = урановый стружок
     .desc = A crude weapon fashioned from a piece of cloth and a uranium glass shard. Violates the geneva convention!
 
 ent-ThrowingKnife = метательный нож

@@ -10,11 +10,11 @@ ent-CaptainSabre = капитанская сабля
 ent-Katana = катана
     .desc = Древняя работа, выполненная из не столь древней пластали.
 
-ent-EnergyKatana = energy katana
-    .desc = A katana infused with strong energy.
+ent-EnergyKatana = Энергетическая катана
+    .desc = Катана, наполненная сильной энергией.
 
 ent-Claymore = клеймор
     .desc = Древний воинский меч.
 
-ent-Throngler = throngler
+ent-Throngler = тронглер
     .desc = If Security dares take it from you, just remind them that they are indeed mortal.

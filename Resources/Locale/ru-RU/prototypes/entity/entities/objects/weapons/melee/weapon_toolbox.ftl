@@ -1,2 +1,2 @@
-ent-WeaponMeleeToolboxRobust = robust toolbox
-    .desc = A tider's weapon.
+ent-WeaponMeleeToolboxRobust = надежный инструментарий
+    .desc = Оружие привратника.
