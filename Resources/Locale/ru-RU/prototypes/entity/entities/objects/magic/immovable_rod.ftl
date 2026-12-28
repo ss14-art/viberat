@@ -1,54 +1,54 @@
 ent-ImmovableRod = неподвижный жезл
     .desc = Вы чувствуете, что он голоден. Как правило, это плохой знак.
 
-ent-ImmovableRodDespawn = { ent-ImmovableRod }
+ent-ImmovableRodDespawn = неподвижный жезл
     .desc = { ent-ImmovableRod.desc }
     .suffix = Деспавн
 
-ent-ImmovableRodSlow = { ent-ImmovableRod }
+ent-ImmovableRodSlow = неподвижный жезл
     .desc = { ent-ImmovableRod.desc }
     .suffix = Медленный
 
-ent-ImmovableRodKeepTiles = { ent-ImmovableRod }
+ent-ImmovableRodKeepTiles = неподвижный жезл
     .desc = { ent-ImmovableRod.desc }
     .suffix = Оставляет пол
 
-ent-ImmovableRodWizard = { ent-ImmovableRod }
+ent-ImmovableRodWizard = неподвижный жезл
     .desc = { ent-ImmovableRod.desc }
     .suffix = Волшебник
 
-ent-ImmovableRodKeepTilesStill = { ent-ImmovableRod }
+ent-ImmovableRodKeepTilesStill = неподвижный жезл
     .desc = { ent-ImmovableRod.desc }
     .suffix = Оставляет пол, Неподвижный
 
-ent-ImmovableRodMop = immovable mop
-    .desc = Hurled like a javelin, with the power of a thousand furious janitors.
+ent-ImmovableRodMop = неподвижный швабр
+    .desc = Свирепствовал, как джавелин, с силой тысячи разъяренных дворников.
     .suffix = { ent-ImmovableRodKeepTilesStill.suffix }
 
-ent-ImmovableRodShark = immovable shark
-    .desc = SHARK TORNADO!
+ent-ImmovableRodShark = Неподвижная акула
+    .desc = ШАРК ТОРНАДО!
     .suffix = { ent-ImmovableRodKeepTilesStill.suffix }
 
-ent-ImmovableRodClown = immovable clown
+ent-ImmovableRodClown = Неподвижный клоун
     .desc = Ejected from the neighbouring station one solar system over. Хок!
     .suffix = { ent-ImmovableRodKeepTilesStill.suffix }
 
-ent-ImmovableRodBanana = immovable banana
-    .desc = At least you won't slip on it.
+ent-ImmovableRodBanana = Неподвижный банан
+    .desc = По крайней мере, ты не будешь на него скользить.
     .suffix = { ent-ImmovableRodKeepTilesStill.suffix }
 
-ent-ImmovableRodHammer = immovable hammer
-    .desc = Bwoink.
+ent-ImmovableRodHammer = неподвижный молоток
+    .desc = Ублюдок.
     .suffix = { ent-ImmovableRodKeepTilesStill.suffix }
 
-ent-ImmovableRodThrongler = immovable throngler
-    .desc = If you catch it, you can keep it.
+ent-ImmovableRodThrongler = неподвижный пульсатор
+    .desc = Если вы его поймаете, вы можете его сохранить.
     .suffix = { ent-ImmovableRodKeepTilesStill.suffix }
 
-ent-ImmovableRodGibstick = immovable gibstick
-    .desc = What did you expect?
+ent-ImmovableRodGibstick = неподвижный палец
+    .desc = Чего ты ожидал?
     .suffix = { ent-ImmovableRodKeepTilesStill.suffix }
 
-ent-ImmovableRodWeh = immovable weh
-    .desc = WEH!
+ent-ImmovableRodWeh = Неподвижный Weh
+    .desc = Ух!
     .suffix = { ent-ImmovableRodKeepTilesStill.suffix }

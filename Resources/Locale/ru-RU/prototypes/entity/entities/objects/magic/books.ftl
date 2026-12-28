@@ -1,14 +1,14 @@
-ent-BaseSpellbook = spellbook
+ent-BaseSpellbook = заклинание
 
 ent-WizardsGrimoire = гримуар мага
     .desc = Тяжёлый том со сложными тайными формулами для подготовки заклинаний и призыва магического снаряжения. На сбор этих знаний ушли десятилетия. А теперь ступайте и испортите кому-нибудь день.
     .suffix = Волшебник
 
-ent-WizardsGrimoireNoRefund = { ent-WizardsGrimoire }
+ent-WizardsGrimoireNoRefund = гримуар мага
     .desc = { ent-WizardsGrimoire.desc }
     .suffix = Волшебник, no refunding
 
-ent-WizardsGrimoireDebug = { ent-WizardsGrimoire }
+ent-WizardsGrimoireDebug = гримуар мага
     .desc = Тяжёлый том со сложными тайными формулами для подготовки заклинаний и призыва магического снаряжения. Кто-то написал на внутренней стороне обложки: «ТОЛЬКО ДЛЯ ЭКСПЕРИМЕНТОВ».
     .suffix = Волшебник, Отладка
 
@@ -24,4 +24,4 @@ ent-KnockSpellbook = книга заклинания стук
 
 ent-FireballSpellbook = книга заклинания огненный шар
 
-ent-ScrollRunes = scroll of runes
+ent-ScrollRunes = Свиток рун

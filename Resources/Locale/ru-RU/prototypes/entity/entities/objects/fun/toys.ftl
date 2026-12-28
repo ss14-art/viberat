@@ -4,9 +4,9 @@ ent-SnapPop = петарда
 ent-SnapPopBox = коробка петард
     .desc = Содержит петарды на несколько минут веселья!
 
-ent-PlasticBanana = banana
-    .desc = A plastic banana.
-    .suffix = Plastic
+ent-PlasticBanana = банановый банан
+    .desc = Пластиковый банан.
+    .suffix = Пластик
 
 ent-CrazyGlue = тюбик сумасшедшего клея
     .desc = Бутылка сумасшедшего клея производства компании Honk! Co.
@@ -29,9 +29,9 @@ ent-SpectralLocatorUnpowered = спектральный локатор
     .desc = Похоже, это модифицированный локатор аномалий. Выглядит очень старым.
     .suffix = Не требует питания
 
-ent-SpectralLocator = { ent-SpectralLocatorUnpowered }
+ent-SpectralLocator = спектральный локатор
     .desc = { ent-SpectralLocatorUnpowered.desc }
 
-ent-SpectralLocatorEmpty = { ent-SpectralLocatorUnpowered }
+ent-SpectralLocatorEmpty = спектральный локатор
     .desc = { ent-SpectralLocatorUnpowered.desc }
     .suffix = Пустой

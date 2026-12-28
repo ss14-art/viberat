@@ -1,2 +1,2 @@
 ent-MaterialBase =
-    .desc = A raw material.
+    .desc = Сырье.

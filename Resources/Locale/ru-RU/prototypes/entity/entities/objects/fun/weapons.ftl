@@ -7,7 +7,7 @@ ent-WeaponRifleFoam = Астро-Ас Сила Пенопласта
 ent-RevolverCapGun = игрушечный пистолет
     .desc = Выглядит почти как настоящий! От 8 лет и старше.
 
-ent-RevolverCapGunFake = { ent-RevolverCapGun }
+ent-RevolverCapGunFake = игрушечный пистолет
     .desc = { ent-RevolverCapGun.desc }
     .suffix = Боевой
 
@@ -15,7 +15,7 @@ ent-WeaponStickyHand = липкая рука
     .desc = Они говорят, что вы перегибаете. Что это натяжка. Вот и покажите им, как далеко можете дотянуться.
 
 ent-FoamBlade = пеноклинок
-    .desc = It says "Sternside Changs number 1 fan" on it.
+    .desc = На ней написано "Веер номер 1 в Стернсайд Чангс".
 
 ent-FoamCutlass = игрушечная абордажная сабля
     .desc = Переоденьтесь в пирата и заставьте своих друзей пройти по доске.
