@@ -6,7 +6,7 @@ description: Maintain English prototype localization and requested Russian overr
 
 ## Когда применять
 
-Use for player-visible prototype text; not text resolved directly by code/UI.
+Use for player-visible prototype text, including prototype-driven UI labels; use localization-in-code as well when code/UI resolves the key.
 
 ## До изменения
 

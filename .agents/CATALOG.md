@@ -8,6 +8,8 @@ Adapted from [cryals/erppomoyka at 0fdc4001d1](https://github.com/cryals/erppomo
 
 ## Rules by situation
 
+- Skill selection and task preflight: [.agents/rules/skill-routing-and-preflight.md](rules/skill-routing-and-preflight.md).
+
 - Any task: root and nearest scoped `AGENTS.md`; use `README.md` for contributor-facing project conventions.
 - For a root project consult the [repository map](skills/module-architecture/references/repository-map.md) and its project file.
 - Ownership, project references, or module placement: `.agents/rules/architecture-and-ownership.md`; read `.agents/skills/module-architecture/SKILL.md` when assembly or ownership analysis is needed.
@@ -31,7 +33,7 @@ Adapted from [cryals/erppomoyka at 0fdc4001d1](https://github.com/cryals/erppomo
 - UI: `xaml-ui` for XAML controls/code-behind; `bound-user-interface` for entity-owned UI contracts and message/state flow (use both when both surfaces change); `eui` for session-oriented interfaces. Add `forms-and-input-validation` and localization skills only when those surfaces change.
 - Localization: `localization`; add `localization-in-code` when code resolves text, and `prototype-localization` when visible prototype text changes.
 - Prototypes and structured resources: `prototypes` for prototype authoring, `yaml-and-schema` for other schema/config YAML, `maps-and-mapping` for maps, and `resources-and-assets` for resource ownership/validation. Add `appearance-and-visualizers`, `sprite-overlays-and-shaders`, or `audio` for those presentation assets and behaviors.
-- Build, project, CI, or packaging: `build-and-packaging`; add `module-architecture` when project ownership or references change. For root `Content.*` module ownership, references, and build impact, consult `SpaceStation14.slnx` and read only the linked owner/layer guide for the affected project.
+- Build, project, CI, or packaging: `build-and-packaging`; add `module-architecture` when project ownership or references change. For root `Content.*` module ownership, references, and build impact, consult `SpaceStation14.slnx` and check the affected project’s `.csproj` and its direct references.
 - Tests: `tests-authoring` when writing tests; `testing` when choosing or running checks. Debugging a reproduced failure uses `debugging`.
 - Supplementary vendored .NET guidance: Ratgore rules and skills remain authoritative. Use [C# refactoring](vendor/dotnet-skills/plugins/dotnet/skills/csharp-refactoring/SKILL.md) only for an explicit behavior-preserving refactor; [MSBuild](vendor/dotnet-skills/plugins/dotnet/skills/msbuild/SKILL.md) or [binlog diagnostics](vendor/dotnet-skills/plugins/dotnet-msbuild/skills/binlog-failure-analysis/SKILL.md) only for an MSBuild failure, build-performance investigation, or existing `.binlog`; [EF Core query review](vendor/dotnet-skills/plugins/dotnet-data/skills/optimizing-ef-core-queries/SKILL.md) for EF Core query correctness or performance; and [performance analysis](vendor/dotnet-skills/plugins/dotnet-diag/skills/analyzing-dotnet-performance/SKILL.md) only for measured .NET performance work.
 - Vendored Git cleanup examples are not a preparation step or permission to delete work. For build/binlog diagnosis, follow [Git safety](rules/git-safety.md) and preserve unrelated untracked/ignored files; keep the upstream snapshot unchanged.

@@ -14,7 +14,7 @@ Repository baseline:
 - Check affected locale keys and references. See `validate_mapfiles.yml` for maps and `validate-rgas.yml` for attribution.
 - Packaging changes require `Content.Packaging`.
 
-The pinned engine is the `RobustToolbox` submodule. Read the pin with `git submodule status` from the superproject and treat that commit, not your memory of an earlier engine, as the API source of truth. Touching the engine beyond that read, including running commands inside the submodule, requires an explicit user request as defined in `.agents/rules/engine-boundaries.md`.
+The pinned engine is the `RobustToolbox` submodule. Read the pin with `git submodule status` from the superproject and treat that commit, not your memory of an earlier engine, as the API source of truth. Do not edit the engine or run commands inside it without explicit user request; targeted read-only source inspection and CI-equivalent validators remain allowed as described in `.agents/rules/engine-boundaries.md`.
 
 Use the smallest meaningful check first, then broaden only for a confirmed uncovered risk and within the user's requested scope. For documentation or agent-instruction changes, run `git diff --check`, `git diff --stat`, and inspect final diff; validate only the affected links and paths when routing, links, or paths changed. A documentation-only change does not require claiming a full game build. A networking change should not be considered verified by YAML parsing alone.
 

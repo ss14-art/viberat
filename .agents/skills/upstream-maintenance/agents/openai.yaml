@@ -1,4 +1,4 @@
 interface:
   display_name: "Upstream Maintenance"
-  short_description: "Keep inherited changes narrow, traceable, and easy to compare with upstream SS14."
+  short_description: "Keep inherited edits small and traceable"
   default_prompt: "Use $upstream-maintenance and the nearest scoped AGENTS.md for this task."

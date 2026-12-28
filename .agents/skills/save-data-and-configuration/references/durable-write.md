@@ -6,7 +6,8 @@ A robust file update generally follows:
 4. flush buffers when durability is required;
 5. close the temporary file;
 6. atomically replace or rename into place;
-7. remove the temporary file on failure;
-8. preserve or back up the previous valid file when recovery policy requires it.
+7. for crash durability, sync the parent directory where supported or use the platform equivalent.
+
+Back up the previous version before replacement if recovery requires it. Clean up any remaining temporary file on failure. If metadata sync fails after replacement, report that the new file may already be visible but durability is unconfirmed.
 
 Do not reuse a predictable shared temp name for concurrent writers.

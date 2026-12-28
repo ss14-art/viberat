@@ -18,7 +18,7 @@ Find the persistence owner, schema/version, consumers, compatibility/rollback co
 - Treat files as untrusted: validate schema, bounds, enums, paths, IDs, required/cross-field rules, missing/empty/truncated/malformed/future-version data.
 - Defaults satisfy whitelist/cross-field constraints; normalize legacy values before gameplay. Version incompatible formats and back up unreadable legacy data before reset when recovery matters.
 - Write a unique temporary file, flush when durability matters, replace atomically, and clean temporary files on every failure. Never overwrite valid data with partial/unvalidated output.
-- Player-visible setting text/fallbacks use `en-US`; Russian only on request. Validate saved culture names against available runtime cultures and restore/fallback invalid/removed values safely.
+- Player-visible setting text/fallbacks use `en-US`; Russian when requested or needed to fix a reported Russian-specific issue. Validate saved culture names against available runtime cultures and restore/fallback invalid/removed values safely.
 - Stop without a supported persistence API: do not reflect, alter engine, bypass atomic owner behavior, or create parallel persistence infrastructure.
 
 ### Minimal examples

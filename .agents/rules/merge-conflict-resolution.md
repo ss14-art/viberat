@@ -2,33 +2,15 @@
 
 A conflict is a decision about which future is real. Resolve it deliberately, never by picking a side.
 
-## The three versions
+## Inspect available versions
 
-Every conflicted hunk has three versions. Identify all three before touching the file.
+Run `git ls-files -u -- <path>` before staging. Inspect each listed stage with `git show :<stage>:<path>`. Stage 1 is the base, 2 is ours and 3 is theirs. In a merge, ours is the checked-out branch. During rebase, ours is the history built so far and theirs is the commit being replayed.
 
-| Version | Meaning | In a merge | In a rebase |
-|---|---|---|---|
-| base | common ancestor, the last agreement | `git merge-base HEAD <incoming>` | same commit, different side |
-| theirs | the incoming side, what you are pulling | `theirs` | `ours` |
-| ours | your current branch, the future being pushed | `ours` | `theirs` |
-
-The labels swap under rebase. Never reason from the words "ours" and "theirs" alone; read the ref names printed in the conflict markers.
-
-Read all three explicitly:
-
-```powershell
-git diff --ours -- <path>
-git diff --theirs -- <path>
-git show :1:<path>
-git show :2:<path>
-git show :3:<path>
-```
-
-Stages are `1` base, `2` ours, `3` theirs, during a merge.
+An add/add conflict has no base entry. A modify/delete conflict lacks the deleted side. Treat the absence as part of the change and check history for intent. For renames, inspect both paths.
 
 ## Decision process
 
-When the three versions disagree, establish the behavior and intent each version represents before choosing a result. A Ratgore marker is provenance evidence, not a mechanical winner: it identifies a deliberate divergence that must be understood and either preserved, superseded by a fully equivalent incoming implementation, or escalated.
+When versions disagree, establish the behavior and intent each version represents before choosing a result. A Ratgore marker is provenance evidence, not a mechanical winner: it identifies a deliberate divergence that must be understood and either preserved, superseded by a fully equivalent incoming implementation, or escalated.
 
 Choose [owner-local paths](architecture-and-ownership.md#owner-local-paths) before marking the resolution. For inherited files use the [canonical marker forms and contiguous-run boundaries](rat-edit-markers.md#marker-syntax-as-it-exists); do not enlarge a block merely because the conflict hunk is larger.
 

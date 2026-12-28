@@ -15,7 +15,7 @@ Find publisher, subscribers, assembly boundary, state owner, ordering/cancellati
 
 ## Правила и границы
 
-Directed events target entity components; broadcasts notify independent listeners; mutable/cancellable events require an explicit result owner. Network events are minimal intent, never client results.
+Directed events target entity components; broadcasts notify independent listeners; mutable/cancellable events require an explicit result owner. Client-originated network events carry minimal intent, never claimed results; server messages may carry authoritative transient responses.
 Define whether the event is notification-only, before/after mutation, mutable, handled or cancellable. The publisher owns the ordering contract and the cancellation/result semantics.
 
 ### Minimal examples

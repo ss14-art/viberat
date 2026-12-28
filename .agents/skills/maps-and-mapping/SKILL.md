@@ -11,7 +11,7 @@ Use for map files, map prototypes, templates or runtime spawners.
 ## До изменения
 
 Choose the correct representation; inspect grids, coordinates, parents, containers, anchoring, entity references, prototypes, tiles and runtime dependencies.
-Also verify component fields and map IDs. Follow `.agents/rules/content-and-localization.md` for player-visible map/entity text (`en-US` by default, `ru-RU` only on request).
+Also verify component fields and map IDs. Follow `.agents/rules/content-and-localization.md` for player-visible map/entity text (`en-US` by default, `ru-RU` when requested or needed to fix a reported Russian-specific issue).
 
 ## Правила и границы
 

@@ -1,4 +1,4 @@
 interface:
   display_name: "External Services"
-  short_description: "Integrate HTTP APIs, webhooks, retries, timeouts, caching, and secrets safely."
+  short_description: "Integrate external services and handle failures"
   default_prompt: "Use $external-services for networked or external process integrations."

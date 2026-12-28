@@ -21,7 +21,7 @@ Classify the sound and identify its audience separately from its audible spatial
 - `SharedContentAudioSystem` configures the engine occlusion ray mask as `CollisionGroup.Impassable`; the client raycasts against that mask when updating audio occlusion. A wall or physics entity blocks/attenuates sound only when its collider/layer participates in that mask. Check dynamic occluders, such as doors, in every affected collision state.
 - Prefer component fields, prototypes, `SoundSpecifier`, and existing sound collections over hardcoded paths. Keep client-only playback out of Shared dependencies.
 - A predicted action must not play the same sound again on authoritative confirmation. For every loop, define the stream owner and stop/clean it up on cancellation, deletion, source removal, and map transfer.
-- Preserve source attribution and asset metadata; do not edit SPDX. Add localization only for genuinely player-visible captions, UI, or settings, with `ru-RU` only on explicit request.
+- Preserve source attribution and asset metadata; do not edit SPDX. Add localization only for genuinely player-visible captions, UI, or settings, with `ru-RU` when requested or needed to fix a reported Russian-specific issue.
 
 ### Source ledger
 

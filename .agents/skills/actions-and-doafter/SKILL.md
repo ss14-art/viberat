@@ -22,7 +22,7 @@ Correct: start one owner DoAfter and revalidate on completion. Prohibited: commi
 
 ## Выбор подхода
 
-Define interruption for movement, damage, hand change, target movement/change, target deletion, range loss, incapacitation, and duplicate requests. Do not commit valuable state before completion without explicit rollback. Predict only correctable animation, popup, or sound and prevent duplicate feedback on server confirm/reject.
+Define interruption for movement, damage, hand change, target movement/change, target deletion, range loss, incapacitation, and duplicate requests. Do not commit valuable state before completion without explicit rollback. Keep privileged or irreversible outcomes authoritative; use supported, deterministic prediction for other action state and prevent duplicate feedback on server confirm/reject.
 
 ## Антипаттерны
 

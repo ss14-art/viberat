@@ -50,7 +50,7 @@ Keep work unstaged while investigating. Stage the smallest reviewed task slice o
 
 Use the [PR template](../../../.github/PULL_REQUEST_TEMPLATE.md). Describe the result in Russian, give the source revision for ports and include a changelog only for player-visible changes. Leave CLA acceptance to the author.
 
-Before delivery inspect `git status --short --branch`, `git diff --name-status`, `git diff --check`, and final diff. Confirm only requested paths changed, user work remains, no unauthorized SPDX change or duplicate infrastructure appeared, claimed checks ran, and the target remote ref points to the reported commit when publication was requested.
+Before delivery inspect `git status --short --branch`, `git diff --name-status`, `git diff --cached --name-status`, `git diff --check`, `git diff --cached --check`, and final diff. Confirm only requested paths changed, user work remains, no unauthorized SPDX change or duplicate infrastructure appeared, claimed checks ran, and the target remote ref points to the reported commit when publication was requested.
 
 ## References
 

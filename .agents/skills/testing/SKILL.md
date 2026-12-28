@@ -18,7 +18,7 @@ Determine the owner, failure mode, layer, and smallest observable contract. Sele
 - Test through a public API or real event, message, or lifecycle path; do not use reflection to reach private state.
 - Do not create a project, fixture, CI step, MSBuild target, or `module.yml` test entry without a separate task. Reuse existing infrastructure.
 - Choose the smallest build and focused test that covers the changed behavior. Do not restore or run full root/module suites automatically.
-- Reproduce CI shape only when checking an actual CI gate. The build-and-test workflow builds `DebugOpt` then tests produced binaries, while HeisenDetector runs `dotnet test --no-build --configuration DebugOpt` against `Content.IntegrationTests.csproj`; select the named workflow's actual entry point. Integration-test invocations in both use `DOTNET_gcServer=1`. `Debug` is only fast local iteration and must be reported as different from `DebugOpt`.
+- Reproduce CI shape only when checking an actual CI gate. Both build-test-debug and HeisenDetector build Content.IntegrationTests in DebugOpt and run both test projects with `dotnet test --no-build --configuration DebugOpt`. Integration-test invocations in both use `DOTNET_gcServer=1`. `Debug` is only fast local iteration and must be reported as different from `DebugOpt`.
 - For localization, check affected `en-US` keys/structure; check Russian contracts only when Russian is explicitly in scope.
 
 ### Source ledger

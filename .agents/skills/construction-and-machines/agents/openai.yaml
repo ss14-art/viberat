@@ -1,4 +1,4 @@
 interface:
   display_name: "Construction And Machines"
-  short_description: "Implement construction graphs, machine lifecycle, parts, upgrades, power, and UI."
+  short_description: "Build construction graphs and machine behavior"
   default_prompt: "Use $construction-and-machines for machine and construction work."

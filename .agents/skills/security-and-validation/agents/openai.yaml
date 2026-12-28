@@ -1,4 +1,4 @@
 interface:
   display_name: "Security And Validation"
-  short_description: "Review trust boundaries, validation, permissions, abuse resistance, and secrets."
+  short_description: "Validate permissions and untrusted input"
   default_prompt: "Use $security-and-validation for protected or externally influenced behavior."

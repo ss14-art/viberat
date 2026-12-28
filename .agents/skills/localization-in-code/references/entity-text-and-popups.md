@@ -6,4 +6,4 @@ Before composing a message, decide:
 - whether hidden server information is involved;
 - whether the same reason is reused in UI state.
 
-Use predicted popup helpers for predicted local interactions and authoritative popup helpers for server-only outcomes. Avoid sending both for the same successful action unless de-duplication is deliberate.
+Call the normal PopupCursor, PopupCoordinates, or PopupEntity methods; the popup system handles client prediction and de-duplicates matching server events. Emit server-only outcomes on the server, restricting recipients when needed.

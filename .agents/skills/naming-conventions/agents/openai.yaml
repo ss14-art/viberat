@@ -1,4 +1,4 @@
 interface:
   display_name: "Naming Conventions"
-  short_description: "Name symbols, prototypes, FTL keys, resources, and migrations consistently."
+  short_description: "Name symbols and preserve compatibility contracts"
   default_prompt: "Use $naming-conventions when introducing or reviewing identifiers."

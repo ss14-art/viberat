@@ -52,4 +52,4 @@ Engine APIs change between releases: helper signatures, preferred overloads, ECS
 
 Never run `git submodule update` to "fix" a mismatch, and never bump the engine pointer as part of an unrelated content change, even when it looks mechanical. A submodule pointer change requires its own explicit user request and is its own reviewed change.
 
-Never treat the submodule working tree as owner-local. Every edit inside `RobustToolbox/` is an inherited upstream change and needs the current repository edit marker, an upstreamable justification, and a note about rebase cost.
+Never treat the submodule working tree as owner-local. Justify authorized engine changes and explain their rebase cost. Follow [marker rules](rat-edit-markers.md) only for existing inherited files that support safe comments. Leave new files unmarked and report unsupported formats.

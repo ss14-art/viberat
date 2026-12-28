@@ -23,7 +23,7 @@ Correct: call the existing owner API for component/entity operation. Prohibited:
 
 ## Выбор подхода
 
-Choose an owner API before generic helper; choose a query only for a bounded read; use deferred removal when dispatch or enumeration requires it.
+Choose an owner API before generic helper; use component queries for bounded reads or to process all matching entities with `EntityQueryEnumerator`; use deferred removal when dispatch or enumeration requires it.
 Choose spawn helpers from attachment, container, grid or map placement intent rather than converting coordinates for convenience. Use the current owner API for delete, popup, audio and transform work instead of reconstructing its low-level logic.
 
 ## Антипаттерны

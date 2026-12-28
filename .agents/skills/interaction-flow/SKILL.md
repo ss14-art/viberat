@@ -14,7 +14,7 @@ Trace the entry point (verb, action, in-hand use, BUI, or event), state owner, s
 
 ## Правила и границы
 
-Route `On...` to `Try...` to `Can...` to one execution path. `Can...` never mutates state, spends resources, or spawns entities, and must support quiet probes without feedback spam. `Try...` repeats its own checks even after verb or UI feedback; the server revalidates actor, target, and current state before protected mutation.
+Route `On...` to `Try...` to `Can...` to one execution path. `Can...` may resolve a cached reference but never changes gameplay outcomes, spends resources, or spawns entities, and must support quiet probes without feedback spam. `Try...` repeats its own checks even after verb or UI feedback; the server revalidates actor, target, and current state before protected mutation.
 
 ### Minimal examples
 

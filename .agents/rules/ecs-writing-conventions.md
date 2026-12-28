@@ -71,11 +71,11 @@ Do not raise a new event merely to reach into another system's component.
 
 ## Events
 
-- Events are `record struct`, not class. This repository has over 600 `record struct` events.
-- Mark every event `[ByRefEvent]` and raise it with `ref`:
+- Prefer `record struct` for new events; use a class when the event must derive from a framework class such as `CancellableEntityEventArgs`.
+- For by-reference events, use `[ByRefEvent]` and raise with `ref`:
   ```csharp
   var ev = new AnchorAttemptEvent(target, user);
-  RaiseLocalEvent(ref ev, target);
+  RaiseLocalEvent(target, ref ev);
   ```
 - Use `readonly record struct` when the event carries no intent to mutate. 155 events in this repository do.
 - Handlers for `[ByRefEvent]` payloads take `ref <Event> args`, including `readonly record struct` events.

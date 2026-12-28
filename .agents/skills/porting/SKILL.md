@@ -20,7 +20,7 @@ Record source repository, base/head commit, root PR, follow-ups, reverts/restora
 - Keep direct upstream syncs in place. Isolate Ratgore restorations under `_Rat`.
 - Verify project references and adapt to the existing layer boundaries.
 - Use either `// stopco-edit` or `// rat-edit` for local edits to existing inherited files. Both spellings are valid. Follow nearby usage and keep the same spelling within a pair. Leave new files and local `_Rat` paths unmarked.
-- English localization is structurally required; add Russian on explicit request (`.agents/rules/content-and-localization.md`), preserving keys, attributes, variables, selectors, paths, and order. Do not create new build/test infrastructure without a separate reason.
+- English localization is structurally required; add Russian when requested or needed to fix a reported Russian-specific issue (`.agents/rules/content-and-localization.md`), preserving keys, attributes, variables, selectors, paths, and order. Do not create new build/test infrastructure without a separate reason.
 
 ### Source ledger
 

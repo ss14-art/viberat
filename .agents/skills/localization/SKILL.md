@@ -17,13 +17,13 @@ Confirm the owner path so a new file cannot shadow an existing locale file. Leav
 
 ### Source ledger
 
-Claim: `en-US` is the structural localization source; `ru-RU` changes require an explicit request.
+Claim: `en-US` is the structural localization source; `ru-RU` changes cover explicit requests and reported Russian-specific defects.
 Source: Root `AGENTS.md` and `.agents/rules/content-and-localization.md`.
 Source type: Ratgore
 Source snapshot reference (verify against the current checkout): `9ccc40e374`
 Volatility: branch-bound
 Recheck trigger: Changing repository localization policy or locale-root ownership.
-`en-US` is structural truth. Update `ru-RU` only on explicit request (`.agents/rules/content-and-localization.md`). Preserve attributes, variables, selectors, markup, placeholders and ordering.
+`en-US` is structural truth. Update `ru-RU` when requested or directly affected by a reported localization issue (`.agents/rules/content-and-localization.md`). Preserve attributes, variables, selectors, markup, placeholders and ordering.
 Preserve line breaks and control hints. When Russian is in scope use natural Russian; do not retain English placeholders or THE wrappers.
 
 ### Minimal examples

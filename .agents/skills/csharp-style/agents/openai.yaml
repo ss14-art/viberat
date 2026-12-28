@@ -1,4 +1,4 @@
 interface:
   display_name: "Csharp Style"
-  short_description: "Write repository-consistent C# with clear APIs, nullability, and ownership."
+  short_description: "Apply C# conventions and dependency injection"
   default_prompt: "Use $csharp-style when adding or reviewing C# APIs."

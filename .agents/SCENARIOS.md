@@ -24,7 +24,7 @@ Use this workflow only when a changed path is inherited or lies on the Space Sta
 
 ## Revert, restoration, port, or unexplained removal
 
-Read `.agents/rules/change-history-analysis.md` before deciding what behavior to restore, omit, or port. Trace the introduction, follow-up fixes, reverts, and current source/destination state by exact commit and affected paths; do not rely on commit titles alone. For a port, also read `port-destination.md`, `fork-trajectory-priority.md`, and `third-party-materials.md` when external material is involved, then route skills for the affected layers. Keep the history search path-scoped and report unavailable or conflicting evidence.
+Read `.agents/rules/change-history-analysis.md` before deciding what behavior to restore, omit, or port. Trace the introduction, follow-up fixes, reverts, and current source/destination state by exact commit and affected paths; do not rely on commit titles alone. For a port, also read `port-destination.md` and `fork-trajectory-priority.md`. Include `third-party-materials.md` only for external material, then route skills for the affected layers. Keep the history search path-scoped and report unavailable or conflicting evidence.
 
 ## Localization or player-visible text
 
@@ -44,7 +44,7 @@ Read `architecture-and-ownership.md` and route `module-architecture` and `build-
 
 ## Broad review or feature port
 
-For a user-requested broad review, read `code-review` plus rules and skills for changed surfaces. For a port, follow the history scenario above in addition to `port-destination.md`, `fork-trajectory-priority.md`, and `third-party-materials.md` when external material is involved; route the domain skills for the ported behavior. Do not turn a local task into a repository-wide audit.
+For a user-requested broad review, read `code-review` plus rules and skills for changed surfaces. For a port, follow the history scenario above in addition to `port-destination.md` and `fork-trajectory-priority.md`. Include `third-party-materials.md` only for external material; route the domain skills for the ported behavior. Do not turn a local task into a repository-wide audit.
 
 ## Unsupported access boundary
 

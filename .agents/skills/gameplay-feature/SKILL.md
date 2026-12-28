@@ -15,8 +15,8 @@ Map owner-local/inherited paths, marker boundary, assembly/authority, public ext
 
 ## Правила и границы
 
-- A feature is incomplete when changed behavior lacks required owner contracts: server validation, prototypes/assets/UI refresh where applicable, English localization, or verification matching `.agents/skills/tests-authoring/SKILL.md` when warranted.
-- Define data/contracts in the lowest valid layer, implement server authority before presentation, and keep client feedback prediction-safe. Update other Russian entries only on request.
+- A feature is incomplete when changed behavior lacks required owner contracts: server validation, prototypes/assets/UI refresh where applicable, English localization for new or changed player-visible text, or verification matching `.agents/skills/tests-authoring/SKILL.md` when warranted.
+- Define data/contracts in the lowest valid layer, implement server authority before presentation, and keep client feedback prediction-safe. Update other Russian entries when requested or needed to fix a reported Russian-specific issue.
 - Use owner roots and existing infrastructure. Mark inherited edits only with the current marker; do not mark owner-local module/underscore paths.
 - Do not invent API/prototype/resource IDs, bypass access, use reflection, alter engine, or create parallel test/build/UI infrastructure when no supported extension point exists; stop and report the boundary.
 

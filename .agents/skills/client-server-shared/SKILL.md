@@ -15,7 +15,7 @@ Choose the layer from authority and real dependencies, never from the easiest pr
 
 ## Правила и границы
 
-Server owns protected outcomes. Shared contracts are minimal and safe on both sides. Client presents intent/state; it never authorizes or commits outcomes.
+Server owns protected outcomes. Shared contracts are minimal and safe on both sides. Client presents intent/state and may apply deterministic, reversible prediction; it never authorizes or commits protected outcomes.
 Put serializable cross-boundary contracts in Shared, authoritative validation and mutation in Server, and windows, code-behind and presentation in Client. A Shared handler that also executes predictively must not perform irreversible or privileged work.
 
 ### Minimal examples

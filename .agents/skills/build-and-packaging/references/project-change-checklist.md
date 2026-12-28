@@ -3,6 +3,6 @@
 - references obey Shared/Server/Client direction;
 - module resources are loaded through the supported mechanism;
 - XAML or generated-code targets are configured when required;
-- Debug and Release both restore/build where relevant;
+- verify relevant configurations, including DebugOpt for the build-and-test workflow and Release for release gates;
 - packaging contains required files exactly once;
 - CI uses the same commands documented in guidance.

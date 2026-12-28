@@ -1,4 +1,4 @@
 interface:
   display_name: "Ecs Systems"
-  short_description: "Implement entity behavior, subscriptions, lifecycle handling, and reusable action APIs."
+  short_description: "Implement systems and register event handlers"
   default_prompt: "Use $ecs-systems and the nearest scoped AGENTS.md for this task."

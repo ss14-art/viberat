@@ -15,7 +15,7 @@ Identify untrusted input, authoritative owner, protected result, target/permissi
 
 ## Правила и границы
 
-- Treat input as untrusted until server/authoritative owner validates identity, ownership, permissions, target/range/state, quantity/bounds, resource availability, rate limits, and replay behavior. Recompute protected values; never trust client displays/state.
+- Treat input as untrusted until server/authoritative owner validates identity, ownership, permissions, target/range/state, quantity/bounds, and resource availability; assess rate-limit and replay risks and enforce controls where applicable. Recompute protected values; never trust client displays/state.
 - Reject malformed/unauthorized requests before partial mutation. Use safe domain failure for expected rejection and avoid hidden-state disclosure through distinct errors.
 - Never commit/log credentials, tokens, keys, webhook secrets, or production connection strings. Use repository secrets/environment configuration.
 - Normalize/constrain user paths; prevent traversal, arbitrary overwrite, shell interpolation, and unsafe temporary-file behavior. Use atomic replacement/explicit permissions where persistence needs them.
@@ -36,7 +36,7 @@ Place validation at the authoritative owner and reuse its public API. Add owner-
 
 ## Проверка
 
-When the boundary changes, cover unauthorized access, malformed/boundary payload, replay/concurrent request, stale target, partial failure, and absence of secrets in output with existing owner tests.
+When a boundary changes, cover applicable cases such as unauthorized access, malformed/boundary payload, replay/concurrent request, stale target, partial failure, and absence of secrets in output with existing owner tests.
 
 ## References
 

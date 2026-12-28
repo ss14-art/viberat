@@ -61,9 +61,9 @@ return $"Job{loadout}";
 return "Job" + loadout;
 ```
 
-### Prefer collection expressions for empty and inferred shapes
+### Use collection expressions with a target type
 
-`[]` for an empty collection, `[a, b]` for a literal list. This repository already uses collection expressions in over 200 files. `new List<T>()` with no initializer adds nothing.
+Provide a target type, for example `List<int> items = [];` or `int[] values = [1, 2];`. Collection expressions have no natural type, so `var items = [];` cannot compile.
 
 ### Use pattern matching for values already obtained
 

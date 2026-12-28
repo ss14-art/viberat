@@ -20,7 +20,7 @@ Find the owner system, gas/pressure/fire/pipe/device contract, update frequency,
 - Make author-configurable device tuning prototype-backed. Keep simulation decisions and protected device state on the server.
 - Avoid LINQ, allocations, repeated global scans, broad per-tile queries, and unnecessary work in hot update paths. Reuse existing buffers/batching and establish update frequency before adding work.
 - Keep BUI/XAML separate from simulation. Validate every UI request on the server and send minimal state; do not make UI an authority path.
-- When one feature changes prototype tuning, UI, player-visible text, overlays, or sprite states, trace and update each affected owner surface together; add Russian only when explicitly requested.
+- When one feature changes prototype tuning, UI, player-visible text, overlays, or sprite states, trace and update each affected owner surface together; add Russian when requested or needed to fix a reported Russian-specific issue.
 
 ### Minimal examples
 

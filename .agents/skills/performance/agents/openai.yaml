@@ -1,4 +1,4 @@
 interface:
   display_name: "Performance"
-  short_description: "Review hot paths, allocations, iteration, caching, event frequency, and correctness-preserving optimization."
+  short_description: "Investigate hot paths, allocations and update costs"
   default_prompt: "Use $performance and the nearest scoped AGENTS.md for this task."

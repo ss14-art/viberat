@@ -1,4 +1,4 @@
-For local actions, prefer the repository's predicted popup and audio helpers instead of a client-only call plus an authoritative call.
+For local actions, prefer standard `Popup*` methods with built-in prediction and the appropriate predicted audio helpers instead of a client-only call plus an authoritative call.
 
 Review every side effect:
 

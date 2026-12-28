@@ -12,11 +12,11 @@ Follow established repository vocabulary before inventing a new term.
 A type is prefixed `Shared`, `Client`, or `Server` if and only if a same-named counterpart exists in another assembly.
 
 - `FooComponent` in Shared only: no prefix.
-- `FooComponent` in Shared, Client, and Server: Shared keeps `SharedFooComponent`, the others take `ClientFooComponent` and `ServerFooComponent`.
+- `FooComponent` in Shared, Client, and Server: Shared keeps `SharedFooComponent`, the client and server counterparts can each use `FooComponent` in their own namespaces.
 
 ## Entity and event naming
 
-Entity handlers are `OnXEvent`. Events are `record struct` with `[ByRefEvent]` and a verb phrase: `AnchorAttemptEvent`, `DamageChangedEvent`, `BeforePolymorphedEvent`.
+Use `OnX` for handlers, such as `OnMapInit` for `MapInitEvent`. Name events with a verb phrase: `AnchorAttemptEvent`, `DamageChangedEvent`, `BeforePolymorphedEvent`.
 
 Methods that act on entities take `Entity<T?>` or `EntityUid` first. Methods that ask permission are `CanX` and do not mutate. Methods that validate fully are `TryX` and return success.
 

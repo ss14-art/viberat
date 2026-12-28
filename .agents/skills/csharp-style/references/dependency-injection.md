@@ -18,7 +18,7 @@ Fields are ordinarily `private` and must not be `readonly` when `[Dependency]` f
 
 Do not also initialize that injected query with `GetEntityQuery<T>()` in `Initialize`.
 
-Never resolve inside a method body:
+In entity systems, prefer [Dependency] fields over repeated resolution in methods. Other contexts may need local resolution. Avoid this pattern in a system:
 
 ```csharp
 // Forbidden

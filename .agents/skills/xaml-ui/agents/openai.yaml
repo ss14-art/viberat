@@ -1,4 +1,4 @@
 interface:
   display_name: "Xaml Ui"
-  short_description: "Build and maintain client XAML controls, windows, code-behind, styles, and resource references."
+  short_description: "Build XAML layouts and manage UI bindings"
   default_prompt: "Use $xaml-ui and the nearest scoped AGENTS.md for this task."

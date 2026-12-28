@@ -19,7 +19,7 @@ Find every non-local declaration and verify signature, modifier, namespace, proj
 - If access is unavailable, stop and propose the smallest public/internal owner extension point. Do not use reflection, copy private logic, widen visibility solely to compile, alter engine, or create parallel infrastructure.
 - Keep files focused, public APIs small/stable, data before methods, guard clauses, thin handlers, bounded nesting, and explicit domain names. Respect nullability; use `!` only beside a proven invariant.
 - Follow the current owner conventions for C#, entity/component patterns, allocation, comments, and compatibility. Public methods/events, serialized fields, prototype IDs, CVars, and network payloads require consumer discovery before broad rename/change.
-- Avoid LINQ/allocation in hot paths and mutable internal collections; preserve cleanup on early returns.
+- Avoid LINQ/allocation in hot paths; do not return mutable internal collections; preserve cleanup on early returns.
 
 ### Minimal examples
 

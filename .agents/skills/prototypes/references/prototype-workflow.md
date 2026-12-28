@@ -2,7 +2,7 @@ Trace from prototype type to component data fields and from every resource refer
 
 Review:
 
-- duplicate IDs (including new partial prototype overrides under `Partials/` or `!Remove`);
+- duplicate IDs and partial prototypes (edit the existing prototype in place);
 - incorrect parent chains;
 - abstract versus spawnable intent;
 - component replacement versus inheritance;

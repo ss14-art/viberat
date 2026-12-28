@@ -40,7 +40,7 @@ the YAML text into `en-US`. Name the Russian FTL after the source YAML and place
 
 Removing, renaming, moving, or reordering English localization does not require an automatic Russian edit. Search code, XAML, prototypes, maps, and the affected English file for stale references after renames or removals.
 
-A Russian-only wording fix is in scope only when the user explicitly requests Russian localization.
+A Russian-only wording fix is in scope when requested or when it addresses the reported Russian-specific defect.
 
 Do not treat missing or stale Russian entries as defects during English-only work unless they cause the reported issue.
 

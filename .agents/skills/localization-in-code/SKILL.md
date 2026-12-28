@@ -15,11 +15,11 @@ Search the exact FTL key, competing spellings, and neighboring keys. Find the ow
 
 ## Правила и границы
 
-Resolve localization only at the presentation boundary. Do not store resolved text in a component, persistence, network message, equality key, or long-lived cache. Carry the key and typed variables to display; pass entities, counts, and grammar through existing typed helpers rather than concatenated text. Variable names and selector input types must match the English contract. Use entity-name and grammar helpers instead of manually joining names, articles, or pronouns. Follow the owner key path and resolve only where the player sees the result. Subscribe once to culture changes and unsubscribe on disposal or shutdown. `en-US` is structural source; change `ru-RU` only when explicitly requested, and never use `THE(...)` in Russian text.
+Resolve localization only at the presentation boundary. Do not store resolved text in a component, persistence, network message, equality key, or long-lived cache. Carry the key and typed variables to display; pass entities, counts, and grammar through existing typed helpers rather than concatenated text. Variable names and selector input types must match the English contract. Use entity-name and grammar helpers instead of manually joining names, articles, or pronouns. Follow the owner key path and resolve only where the player sees the result. Subscribe once to culture changes and unsubscribe on disposal or shutdown. `en-US` is structural source; change `ru-RU` when requested or needed to fix a reported Russian-specific issue or directly affected by a reported localization issue, and never use `THE(...)` in Russian text.
 
 ### Source ledger
 
-Claim: English FTL structure is the repository contract, while Russian FTL changes are opt-in and preserve the English key/variable contract.
+Claim: English FTL structure is the repository contract, while requested translations and reported Russian fixes preserve the English key/variable contract.
 Source: Root `AGENTS.md` and `.agents/rules/content-and-localization.md`.
 Source type: Ratgore
 Source snapshot reference (verify against the current checkout): `66cf1fb0a7`

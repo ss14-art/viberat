@@ -18,7 +18,7 @@ Find owner conventions, exact declarations, consumers, compatibility surface, lo
 - Names communicate owner, timing, and intent. Use repository casing/suffixes and established vocabulary; events state attempt/pre-change/notification/completion semantics.
 - Prototype IDs are stable machine identifiers, FTL keys are lowercase kebab-case with clear owner/feature prefix, and variables describe meaning rather than UI position. File placement does not prevent duplicate keys.
 - Fork-suffixed partials follow current owner/file-family suffix and only extend an eligible same-assembly type; do not rename existing partials to foreign suffixes. Prefer a compatible partial only when supported.
-- Before renaming serialized fields, prototype IDs, map entities, database fields, CVars, locale keys, or network messages, search relevant consumers and provide migration/compatibility alias when required. Russian is in scope only on request.
+- Before renaming serialized fields, prototype IDs, map entities, database fields, CVars, locale keys, or network messages, search relevant consumers and provide migration/compatibility alias when required. Russian is in scope when requested or needed to fix a reported Russian-specific issue.
 - Stop without a supported extension point: do not bypass access, reflection, engine edits, or parallel identifiers to avoid a stable rename/migration.
 
 ### Minimal examples

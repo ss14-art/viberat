@@ -1,4 +1,4 @@
 interface:
   display_name: "Prototype Localization"
-  short_description: "Connect prototypes, names, descriptions, markings, datasets, and selectors to FTL."
+  short_description: "Maintain prototype names and translated descriptions"
   default_prompt: "Use $prototype-localization for prototype and FTL changes."
