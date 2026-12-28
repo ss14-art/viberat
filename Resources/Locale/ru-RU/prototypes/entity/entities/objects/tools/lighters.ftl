@@ -32,7 +32,7 @@ ent-CentCommFlippo = гравированная флиппо ЦК
     .suffix = НЕ МАППИТЬ
 
 ent-SpiderclanFlippo = Скриншоты Spider-Clan Lighter
-    .desc = A high tech jet lighter, engineered to function even in deep space. Runs on a tiny microfusion cell.
+    .desc = Высокотехнологичная реактивная зажигалка, разработанная для работы даже в глубоком космосе.
 
 ent-WaffleCoFlippo = зажигалка флиппо Ваффель Ко.
     .desc = Надёжная зажигалка. Логотип Ваффель Ко. вращает колесо для искры, минимизируя риск ожогов даже новичками.

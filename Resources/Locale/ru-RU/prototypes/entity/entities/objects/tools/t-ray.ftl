@@ -1,2 +1,2 @@
 ent-TRayScanner = сканер лучей
-    .desc = A high-tech scanning device that uses Terahertz Radiation to detect subfloor infrastructure.
+    .desc = Высокотехнологичное сканирующее устройство, которое использует излучение Терагерца для обнаружения инфраструктуры подповерхностей.

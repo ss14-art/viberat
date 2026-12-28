@@ -2,7 +2,7 @@ ent-Wirecutter = кусачки
     .desc = Это убивает провод.
 
 ent-Screwdriver = отвертка
-    .desc = Industrial grade torque in a small screwdriving package.
+    .desc = Промышленный крутящий момент в небольшой отверточной упаковке.
 
 ent-Wrench = гаечный ключ
     .desc = Главный инструмент для откручивания и крепления чего бы то ни было куда-нибудь.
@@ -19,7 +19,8 @@ ent-PowerDrill = электродрель
 ent-RCD = РСУ
     .desc = Новейшее ручное строительное устройство, которое может быстро размещать и демонтировать стены, полы и шлюзы.
 
-ent-RCDEmpty = РСУ
+ent-RCDEmpty = РСУ
+
     .desc = { ent-RCD.desc }
     .suffix = Пустой
 

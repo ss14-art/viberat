@@ -1,8 +1,8 @@
 ent-JawsOfLife = челюсти жизни
-    .desc = A set of jaws of life, compressed through the magic of science.
+    .desc = Колдовство, в котором пребывает человек, — это магия, в которой он пребывает.
 
 ent-SyndicateJawsOfLife = Синдикат челюсти смерти
-    .desc = Useful for breaking into secure areas and other nefarious activities.
+    .desc = Полезно для взлома безопасных зон и других гнусных действий.
 
 ent-XenoborgJawsOfLife = челюсти смерти ксеноборга
     .desc = Помогает вскрывать заблокированные двери, за которыми прячутся органики.
