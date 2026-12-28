@@ -14,13 +14,13 @@ ent-BibleCommunistManifesto = Коммунистический манифест
     .desc = Снимите с капитала маску человечества.
 
 ent-BibleNarsie = Том Нарси
-    .desc = What could possibly go wrong with a book covered in blood?
+    .desc = Что может пойти не так с книгой, покрытой кровью?
 
 ent-BibleNanoTrasen = кодекс nanotrasmus
-    .desc = A familiar book containing the Sacred Operating Procedures.
+    .desc = Книга, содержащая священные операционные процедуры.
 
-ent-BibleHonk = торрент The Honkmother
-    .desc = Oh great and glorious Mother, Mistress of Mirth, Matron of Mask and Merriments, Blessed is she amongst us jesters.
+ent-BibleHonk = Исполнитель: The Honkmother
+    .desc = О великая и славная Мать, Владычица Мирта, Матрона Маски и Счастливых, благословенна она среди нас шутников.
 
 ent-BibleRatvar = Таблетка Ратвара
-    .desc = A holy relic of the Clockwork Cult, blessed by the Clockwork Justice, Ratvar.
+    .desc = Святая реликвия культа замков, благословленная Правосудием замков, Ратваром.

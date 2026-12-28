@@ -1,39 +1,46 @@
 ent-Beaker = клюв
-    .desc = Used to contain a moderate amount of chemicals and solutions.
+    .desc = Используется для содержания умеренного количества химических веществ и растворов.
 
-ent-CryoxadoneBeakerSmall = мензурка
+ent-CryoxadoneBeakerSmall = мензурка
+
     .desc = { ent-Beaker.desc }
     .suffix = Криоксадон
 
-ent-BeakerSmallArith = мензурка
+ent-BeakerSmallArith = мензурка
+
     .desc = { ent-Beaker.desc }
     .suffix = Аритразин
 
-ent-BeakerSmallSigy = мензурка
+ent-BeakerSmallSigy = мензурка
+
     .desc = { ent-Beaker.desc }
     .suffix = Сигинат
 
-ent-BeakerSmallPhal = мензурка
+ent-BeakerSmallPhal = мензурка
+
     .desc = { ent-Beaker.desc }
     .suffix = Фалангимин
 
-ent-BeakerSmallDiph = мензурка
+ent-BeakerSmallDiph = мензурка
+
     .desc = { ent-Beaker.desc }
     .suffix = Дифенгидрамин
 
-ent-BeakerSmallBruiz = мензурка
+ent-BeakerSmallBruiz = мензурка
+
     .desc = { ent-Beaker.desc }
     .suffix = Бруизин
 
-ent-BeakerSmallLace = мензурка
+ent-BeakerSmallLace = мензурка
+
     .desc = { ent-Beaker.desc }
     .suffix = Лацеринол
 
 ent-LargeBeaker = большой клюв
-    .desc = Used to contain a large amount of chemicals or solutions.
+    .desc = Используется для содержания большого количества химических веществ или растворов.
 
 ent-CryostasisBeaker = клюв для криостаза
-    .desc = Used to contain chemicals or solutions without reactions.
+    .desc = Используется для содержания химических веществ или растворов без реакций.
 
 ent-BluespaceBeaker = Голубой космический клюв
     .desc = Используется экспериментальная технология Bluespace.
@@ -69,19 +76,20 @@ ent-BorgDropper = борг-пипетка
     .desc = Современная гидравлическая пипетка для киборгов.
 
 ent-BaseSyringe = шприц
-    .desc = Used to draw blood samples from mobs, or to inject them with reagents.
+    .desc = Используется для извлечения образцов крови из толпы или для инъекции им реагентов.
 
-ent-Syringe = шприц
+ent-Syringe = шприц
+
     .desc = { ent-BaseSyringe.desc }
 
 ent-MiniSyringe = мини шприц
-    .desc = A regular syringe, reshaped to fit inside of a gun.
+    .desc = Обычный шприц, переделанный, чтобы поместиться внутри пистолета.
 
 ent-SyringeBluespace = блюспейс-шприц
     .desc = Инъекции с использованием передовой блюспейс-технологии.
 
 ent-SyringeCryostasis = шприц криостаза
-    .desc = A syringe used to contain chemicals or solutions without reactions.
+    .desc = Шприц, используемый для содержания химических веществ или растворов без реакций.
 
 ent-Pill = таблетка
     .desc = Это не свеча.
