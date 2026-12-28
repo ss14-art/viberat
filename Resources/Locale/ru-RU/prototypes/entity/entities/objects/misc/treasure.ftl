@@ -16,20 +16,21 @@ ent-TreasureCPUSupercharged = супермощный процессор
 ent-TreasureSampleTube = пробирка для образцов
     .desc = Стеклянная трубка с какой-то жижей внутри. Похоже, может разбиться.
 
-ent-BaseCoin = coin
+ent-BaseCoin = 
     .desc = Плоский кусочек металла. Если бы он всё ещё находился в обращении, инфляция сделала бы его бесполезным. Но поскольку это не так, она достаточно ценна, чтобы хранить её в книге.
 
-ent-TreasureCoinIron = { ent-BaseCoin }
+
+ent-TreasureCoinIron = монета
     .desc = { ent-BaseCoin.desc }
 
-ent-TreasureCoinSilver = { ent-BaseCoin }
+ent-TreasureCoinSilver = монета
     .desc = { ent-BaseCoin.desc }
 
-ent-TreasureCoinGold = { ent-BaseCoin }
+ent-TreasureCoinGold = монета
     .desc = { ent-BaseCoin.desc }
 
-ent-TreasureCoinAdamantine = { ent-BaseCoin }
+ent-TreasureCoinAdamantine = монета
     .desc = { ent-BaseCoin.desc }
 
-ent-TreasureCoinDiamond = { ent-BaseCoin }
+ent-TreasureCoinDiamond = монета
     .desc = { ent-BaseCoin.desc }

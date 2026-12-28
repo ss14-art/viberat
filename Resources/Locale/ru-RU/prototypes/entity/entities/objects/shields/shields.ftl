@@ -1,8 +1,8 @@
-ent-BaseShield = base shield
-    .desc = A shield!
+ent-BaseShield = базовый щит
+    .desc = Щит!
 
-ent-BaseRepairableShield = base repairable shield
-    .desc = A repairable shield!
+ent-BaseRepairableShield = Базовый ремонтный щит
+    .desc = Ремонтируемый щит!
 
 ent-RiotShield = противоударный щит
     .desc = Большой башенный щит на случай беспорядков. Хорошо подходит для контроля толпы.
