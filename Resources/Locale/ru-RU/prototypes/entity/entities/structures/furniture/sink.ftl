@@ -1,8 +1,9 @@
 ent-SinkEmpty = раковина
-    .desc = The faucets have been tightened to the maximum possible torque but are still known to drip.
+    .desc = Краны были сжаты до максимально возможного крутящего момента, но все еще известны капельным.
     .suffix = Пустой
 
-ent-Sink = раковина
+ent-Sink = раковина
+
     .desc = { ent-SinkEmpty.desc }
     .suffix = Вода
 

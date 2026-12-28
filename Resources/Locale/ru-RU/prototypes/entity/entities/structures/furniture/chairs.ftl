@@ -1,5 +1,5 @@
 ent-SeatBase = стул
-    .desc = You sit in this. Either by will or force.
+    .desc = Ты сидишь в этом, или по воле, или силой.
 
 ent-UnanchoredChairBase = стул
 
@@ -53,20 +53,21 @@ ent-ChairWeb = веб-студия
     .desc = Настоящие веб-разработчики.
 
 ent-ChairFolding = складной стул
-    .desc = If you carry six of these you become the coolest kid at church.
+    .desc = Если вы носите шесть таких, вы становитесь самым крутым ребенком в церкви.
 
-ent-ChairFoldingSpawnFolded = раскладной стул
+ent-ChairFoldingSpawnFolded = раскладной стул
+
     .desc = { ent-ChairFolding.desc }
     .suffix = Сложенный
 
 ent-SteelBench = стальной скамейка
-    .desc = A long chair made for a metro. Really standard design.
+    .desc = Длинный стул, сделанный для метро.
 
 ent-CardStool = картонный стул
     .desc = Убедитесь, что вы сидите *действительно * мягко.
 
 ent-WoodenBench = деревянная скамейка
-    .desc = Did you get a splinter? Well, at least it’s eco friendly.
+    .desc = Ну, по крайней мере, это экологично.
 
 ent-ChairXeno = ксено-кресло
     .desc = { ent-SeatBase.desc }
