@@ -5,7 +5,7 @@ swap-teleporter-popup-link-destroyed = Квантовая связь разор�
 swap-teleporter-popup-teleport-cancel-time = Устройство перезаряжается!
 swap-teleporter-popup-teleport-cancel-link = Не связано с другим устройством!
 swap-teleporter-popup-teleport-other = { CAPITALIZE($entity) } активируется, и вы оказываетесь в другом месте.
-swap-teleporter-popup-teleport-fail = {CAPITALIZE($entity)} activates and fails to transport you anywhere.
+swap-teleporter-popup-teleport-fail = Он активируется и не может транспортировать вас куда угодно.
 swap-teleporter-verb-destroy-link = Разорвать квантовую связь
 swap-teleporter-examine-link-present = [color=forestgreen]Имеется квантовая связь с другим устройством.[/color] Alt-клик чтобы разорвать квантовую связь.
 swap-teleporter-examine-link-absent = [color=yellow]Квантовая связь отсутствует.[/color] Используйте на другом устройстве, чтобы установить квантовую связь.
