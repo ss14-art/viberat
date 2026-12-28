@@ -1,4 +1,4 @@
-ent-BorgChassisSelectable = { ent-BaseBorgChassisNotIonStormable }
+ent-BorgChassisSelectable = борг
     .desc = { ent-BaseBorgChassisNotIonStormable.desc }
 
 ent-BorgChassisGeneric = обычный борг

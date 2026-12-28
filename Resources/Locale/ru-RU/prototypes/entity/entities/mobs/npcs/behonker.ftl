@@ -1,18 +1,18 @@
 ent-BaseMobBehonker = попрошайка
     .desc = Плавающий демонический аспект хонкмотерши.
 
-ent-MobBehonkerPyro = { ent-BaseMobBehonker }
+ent-MobBehonkerPyro = бехонкер
     .desc = { ent-BaseMobBehonker.desc }
     .suffix = Пиро
 
-ent-MobBehonkerElectrical = { ent-BaseMobBehonker }
+ent-MobBehonkerElectrical = бехонкер
     .desc = { ent-BaseMobBehonker.desc }
     .suffix = электрический
 
-ent-MobBehonkerGrav = { ent-BaseMobBehonker }
+ent-MobBehonkerGrav = бехонкер
     .desc = { ent-BaseMobBehonker.desc }
     .suffix = Гравитация
 
-ent-MobBehonkerIce = { ent-BaseMobBehonker }
+ent-MobBehonkerIce = бехонкер
     .desc = { ent-BaseMobBehonker.desc }
     .suffix = Лёд

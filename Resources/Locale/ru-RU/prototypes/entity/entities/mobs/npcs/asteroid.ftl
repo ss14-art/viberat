@@ -10,7 +10,7 @@ ent-BaseEffectGoliathTentacleSpawn = щупальце
 
 ent-EffectGoliathTentacleSpawn = щупальце
 
-ent-EffectGoliathTentacleRetract = { ent-BaseEffectGoliathTentacleSpawn }
+ent-EffectGoliathTentacleRetract = щупальце
 
 ent-MobHivelord = улейорд
     .desc = По-настоящему инопланетное существо, это масса неизвестного органического материала, постоянно колеблющаяся. При нападении кусочки откалываются и атакуют в тандеме с оригиналом.
