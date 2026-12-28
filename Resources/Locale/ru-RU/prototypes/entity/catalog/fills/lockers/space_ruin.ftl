@@ -4,8 +4,8 @@ ent-LockerOldAISat = шкаф
 
 ent-LockerSyndicateShipGearBasic = { ent-LockerSyndicate }
     .desc = { ent-LockerSyndicate.desc }
-    .suffix = Basic ship gear, Random
+    .suffix = Основное корабельное снаряжение, Random
 
 ent-LockerSyndicateShipGearBasicChameleonKit = { ent-LockerSyndicate }
     .desc = { ent-LockerSyndicate.desc }
-    .suffix = Basic ship gear, Random, Chameleon Kit
+    .suffix = Основная корабельная передача, Random, Chameleon Kit

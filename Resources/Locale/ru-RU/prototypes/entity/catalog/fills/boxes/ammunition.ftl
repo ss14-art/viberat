@@ -1,7 +1,7 @@
 ent-BoxMagazine = Коробка журналов
     .desc = Коробка, полная журналов.
 
-ent-BoxMagazinePistolCaselessRifle = box of .25 caseless magazines
+ent-BoxMagazinePistolCaselessRifle = Коробка из 0,25 бесхитростных журналов
     .desc = Коробка, полная .25 бесхитростных журналов.
 
 ent-BoxMagazinePistolCaselessRiflePractice = Коробка из .25 бесхитростных (практических) журналов

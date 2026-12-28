@@ -4,6 +4,6 @@ ent-CrateCargoLuxuryHardsuit = люксовый карьерный кейт Hard
 ent-CrateCargoParcelWrap = ящик для упаковки посылок
     .desc = Вся ваша упаковка посылки нуждается в одном ящике, содержащем три рулона упаковки посылки.
 
-ent-CrateCargoGambling = the grand lottery $$$
+ent-CrateCargoGambling = Большая лотерея $$$
     .desc = Коробка, содержащая сокровища за пределами вашего величайшего воображения!
     .suffix = { ent-CrateBaseSecure.suffix }

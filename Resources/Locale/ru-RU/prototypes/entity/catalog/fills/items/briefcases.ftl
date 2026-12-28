@@ -12,7 +12,7 @@ ent-BriefcaseSyndieLobbyingBundleFilled = { ent-BriefcaseBrown }
 
 ent-BriefcaseThiefBribingBundleFilled = { ent-BriefcaseBrown }
     .desc = { ent-BriefcaseBase.desc }
-    .suffix = Thief, Spesos
+    .suffix = Вор, Спесос
 
 ent-BriefcaseWeaponHushpupFilled = Защищенный футляр для хешпапа
     .desc = { ent-BriefcaseWeapon.desc }
