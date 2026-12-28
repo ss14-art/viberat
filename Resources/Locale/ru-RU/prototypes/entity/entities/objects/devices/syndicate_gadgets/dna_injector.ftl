@@ -1,5 +1,5 @@
-ent-DnaInjectorUnlimited = DNA injector
-    .desc = Can be used to take a DNA sample from someone and inject it into another person, turning them into a clone of the original.
+ent-DnaInjectorUnlimited = ДНК-инжектор
+    .desc = Можно использовать для взятия образца ДНК у кого-то и впрыскивания его другому человеку, превращая его в клон оригинала.
     .suffix = Админ, unlimited
 
 ent-DnaInjector = { ent-DnaInjectorUnlimited }

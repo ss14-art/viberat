@@ -1,4 +1,4 @@
-ent-ReinforcementRadio = syndicate reinforcement radio
+ent-ReinforcementRadio = Радио синдикатное усиление
     .desc = Call in a syndicate agent of questionable quality, instantly! Only basic equipment provided.
 
 ent-ReinforcementRadioSyndicate = старое радио
@@ -11,7 +11,7 @@ ent-ReinforcementRadioSyndicateNukeops = старое радио
 ent-ReinforcementRadioSyndicateAncestor = старое радио
     .desc = Винтажное радио с незнакомыми частотами.
 
-ent-ReinforcementRadioSyndicateAncestorNukeops = { ent-ReinforcementRadioSyndicateAncestor }
+ent-ReinforcementRadioSyndicateAncestorNukeops = старое радио
     .desc = { ent-ReinforcementRadioSyndicateAncestor.desc }
     .suffix = радио подкрепления генетического предка Синдиката, Ядерные оперативники
 

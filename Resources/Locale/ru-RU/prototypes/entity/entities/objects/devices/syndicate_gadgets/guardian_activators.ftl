@@ -1,8 +1,8 @@
-ent-HoloparasiteInjector = holoparasite injector
-    .desc = A complex artwork of handheld machinery allowing the user to host a holoparasite guardian.
+ent-HoloparasiteInjector = инжектор голопаразитов
+    .desc = Сложная работа ручного оборудования, позволяющая пользователю разместить хранителя голопаразита.
 
-ent-HoloClownInjector = holoclown injector
-    .desc = A complex artwork of handheld machinery allowing the user to host a holoclown guardian.
+ent-HoloClownInjector = голоклоуновый инжектор
+    .desc = Сложная работа ручного оборудования, позволяющая пользователю разместить охранника холоклоуна.
 
 ent-GuardianDeck = колода хранителей
     .desc = Колода карт Таро, которая позволяет привязать личного стража к вашему телу.
