@@ -1,5 +1,5 @@
 ent-TeslaCoil = катушка тесла
-    .desc = A machine that converts lightning strikes into an electric current.
+    .desc = Машина, которая преобразует молнию, ударяет в электрический ток.
 
 ent-TeslaGroundingRod = заземляющий стержень
-    .desc = A machine that keeps lightning from striking too far away.
+    .desc = Машина, которая держит молнию от удара слишком далеко.

@@ -1,5 +1,5 @@
 ent-TeslaEnergyBall = шаровая молния
-    .desc = A giant ball of pure energy. The space around it is humming and melting.
+    .desc = Гигантский шар чистой энергии, пространство вокруг него гудит и тает.
 
 ent-TeslaMiniEnergyBall = Маленькая шаровая молния
-    .desc = The cub of a destructive energy cage. Not as dangerous, but still not worth touching with bare hands.
+    .desc = Детеныш клетки с разрушительной энергией. Не так опасен, но все равно не стоит трогать голыми руками.
