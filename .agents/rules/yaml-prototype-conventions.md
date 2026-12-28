@@ -61,7 +61,7 @@ This makes a prototype readable top-down: what every instance has, then what mak
 ```yaml
 - type: entity
   abstract: true # omit when not abstract
-  parent: BaseItem
+  parent: [BaseItem]
   id: ItemThing
   name: thing
   components:
