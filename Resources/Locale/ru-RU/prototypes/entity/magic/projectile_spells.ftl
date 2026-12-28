@@ -1,8 +1,8 @@
-ent-ActionFireball = Fireball
+ent-ActionFireball = Огненный шар
     .desc = Fires an explosive fireball towards the clicked location.
 
-ent-ActionFireballII = Fireball II
-    .desc = Fires a fireball, but faster!
+ent-ActionFireballII = Огненный шарик II
+    .desc = Огненный шар, но быстрее!
 
-ent-ActionFireballIII = Fireball III
-    .desc = The fastest fireball in the west!
+ent-ActionFireballIII = Огненный шарик III
+    .desc = Самый быстрый огненный шар на западе!

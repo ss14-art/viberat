@@ -1,2 +1,2 @@
-ent-ActionRepulse = Repulse
-    .desc = Pushes entities away from the user.
+ent-ActionRepulse = отвращение
+    .desc = Отталкивает сущности от пользователя.

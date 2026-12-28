@@ -1,11 +1,11 @@
 ent-ActionFlashRune = Flash Rune
-    .desc = Summons a rune that flashes if used.
+    .desc = Подводит руну, которая мигает, если используется.
 
-ent-ActionExplosionRune = Explosion Rune
-    .desc = Summons a rune that explodes if used.
+ent-ActionExplosionRune = Руна взрыва
+    .desc = Подводит руну, которая взрывается при использовании.
 
-ent-ActionIgniteRune = Ignite Rune
-    .desc = Summons a rune that ignites if used.
+ent-ActionIgniteRune = Игните Руна
+    .desc = Подводит руну, которая воспламеняется при использовании.
 
-ent-ActionStunRune = Stun Rune
-    .desc = Summons a rune that stuns if used.
+ent-ActionStunRune = Стун Рун
+    .desc = Подводит руну, которая оглушает, если используется.
