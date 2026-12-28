@@ -12,11 +12,11 @@ ent-DresserChiefMedicalOfficerFilled = { ent-Dresser }
 
 ent-DresserHeadOfPersonnelFilled = { ent-Dresser }
     .desc = { ent-Dresser.desc }
-    .suffix = Заполнено, Head Of Personnel
+    .suffix = Г-н Кун, начальник отдела кадров
 
 ent-DresserHeadOfSecurityFilled = { ent-Dresser }
     .desc = { ent-Dresser.desc }
-    .suffix = Заполнено, Head Of Security
+    .suffix =  ⁇  Гоуне, глава безопасности
 
 ent-DresserQuarterMasterFilled = { ent-Dresser }
     .desc = { ent-Dresser.desc }

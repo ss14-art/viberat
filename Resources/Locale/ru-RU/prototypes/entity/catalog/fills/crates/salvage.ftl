@@ -4,7 +4,7 @@ ent-CrateSalvageEquipment = спасательное оборудование я
 
 ent-CrateSalvageAssortedGoodies = { ent-CrateGenericSteel }
     .desc = { ent-BaseCrate.desc }
-    .suffix = Заполнено, Salvage Random
+    .suffix = Оригинальное название: Salvage Random
 
 ent-CrateCrusherDagger = дробилка кинжал ящик
     .desc = Содержит 4 дробилки кинжалы для использования при спасении.
