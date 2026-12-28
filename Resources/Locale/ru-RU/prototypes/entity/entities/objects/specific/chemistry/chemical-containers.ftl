@@ -1,154 +1,154 @@
 ent-Jug = кувшин
     .desc = Используется для хранения очень большого количества химических веществ или растворов. Пить из него крайне не рекомендуется.
 
-ent-JugPunctTranex = { ent-Jug }
+ent-JugPunctTranex = кувшин
     .desc = { ent-Jug.desc }
     .suffix = punct & tranex
 
-ent-JugPyraDerma = { ent-Jug }
+ent-JugPyraDerma = кувшин
     .desc = { ent-Jug.desc }
-    .suffix = pyra & derma
+    .suffix = Пира и дерма
 
-ent-JugDexPlusSaline = { ent-Jug }
+ent-JugDexPlusSaline = кувшин
     .desc = { ent-Jug.desc }
-    .suffix = dex+ & saline
+    .suffix = EX+ и солевой раствор
 
-ent-JugTrico = { ent-Jug }
+ent-JugTrico = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Трикордразин
 
-ent-JugBlood = { ent-Jug }
+ent-JugBlood = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Кровь
 
-ent-JugWater = { ent-Jug }
+ent-JugWater = кувшин
     .desc = { ent-Jug.desc }
     .suffix = вода
 
-ent-JugCarbon = { ent-Jug }
+ent-JugCarbon = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Углерод
 
-ent-JugIodine = { ent-Jug }
+ent-JugIodine = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Йод
 
-ent-JugFluorine = { ent-Jug }
+ent-JugFluorine = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Фтор
 
-ent-JugChlorine = { ent-Jug }
+ent-JugChlorine = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Хлор
 
-ent-JugAluminium = { ent-Jug }
+ent-JugAluminium = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Алюминий
 
-ent-JugPhosphorus = { ent-Jug }
+ent-JugPhosphorus = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Фосфор
 
-ent-JugSulfur = { ent-Jug }
+ent-JugSulfur = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Сера
 
-ent-JugSilicon = { ent-Jug }
+ent-JugSilicon = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Кремний
 
-ent-JugHydrogen = { ent-Jug }
+ent-JugHydrogen = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Водород
 
-ent-JugLithium = { ent-Jug }
+ent-JugLithium = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Литий
 
-ent-JugSodium = { ent-Jug }
+ent-JugSodium = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Натрий
 
-ent-JugPotassium = { ent-Jug }
+ent-JugPotassium = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Калий
 
-ent-JugRadium = { ent-Jug }
+ent-JugRadium = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Радий
 
-ent-JugIron = { ent-Jug }
+ent-JugIron = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Железо
 
-ent-JugCopper = { ent-Jug }
+ent-JugCopper = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Медь
 
-ent-JugGold = { ent-Jug }
+ent-JugGold = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Золото
 
-ent-JugMercury = { ent-Jug }
+ent-JugMercury = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Ртуть
 
-ent-JugSilver = { ent-Jug }
+ent-JugSilver = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Серебро
 
-ent-JugEthanol = { ent-Jug }
+ent-JugEthanol = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Этанол
 
-ent-JugSugar = { ent-Jug }
+ent-JugSugar = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Сахар
 
-ent-JugNitrogen = { ent-Jug }
+ent-JugNitrogen = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Азот
 
-ent-JugOxygen = { ent-Jug }
+ent-JugOxygen = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Кислород
 
-ent-JugPlantBGone = { ent-Jug }
+ent-JugPlantBGone = кувшин
     .desc = { ent-Jug.desc }
-    .suffix = Plant-B-Gone
+    .suffix = Завод-Б-Угон
 
-ent-JugWeldingFuel = { ent-Jug }
+ent-JugWeldingFuel = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Сварочное топливо
 
-ent-JugBicaridine = { ent-Jug }
+ent-JugBicaridine = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Бикаридин
 
-ent-JugPuncturase = { ent-Jug }
+ent-JugPuncturase = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Пунктураз
 
-ent-JugDermaline = { ent-Jug }
+ent-JugDermaline = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Дермалин
 
-ent-JugDylovene = { ent-Jug }
+ent-JugDylovene = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Диловен
 
-ent-JugTranexamicAcid = { ent-Jug }
+ent-JugTranexamicAcid = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Транексамовая кислота
 
-ent-JugHyronalin = { ent-Jug }
+ent-JugHyronalin = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Хироналин
 
-ent-JugSaline = { ent-Jug }
+ent-JugSaline = кувшин
     .desc = { ent-Jug.desc }
     .suffix = Физраствор
 
-ent-JugDexalinPlus = { ent-Jug }
+ent-JugDexalinPlus = кувшин
     .desc = { ent-Jug.desc }
-    .suffix = dexalin plus
+    .suffix = Дексалин плюс

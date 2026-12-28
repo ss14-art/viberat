@@ -7,20 +7,20 @@ ent-BibleNecronomicon = священный древний фолиант
 ent-ActionBibleSummon = Призвать фамильяра
     .desc = Призовите фамильяра, который станет помогать вам и обретёт человекоподобный интеллект после вселения в него души.
 
-ent-BibleDruid = druidic tablet
-    .desc = It's the mystery of the druids!
+ent-BibleDruid = друидная таблетка
+    .desc = Это тайна друидов!
 
-ent-BibleCommunistManifesto = communist manifesto
-    .desc = Remove the mask of humanity from Capital.
+ent-BibleCommunistManifesto = Коммунистический манифест
+    .desc = Снимите с капитала маску человечества.
 
-ent-BibleNarsie = tome of nar'sie
+ent-BibleNarsie = Том Нарси
     .desc = What could possibly go wrong with a book covered in blood?
 
-ent-BibleNanoTrasen = codex nanotrasimus
+ent-BibleNanoTrasen = кодекс nanotrasmus
     .desc = A familiar book containing the Sacred Operating Procedures.
 
-ent-BibleHonk = mirth of the honkmother
+ent-BibleHonk = торрент The Honkmother
     .desc = Oh great and glorious Mother, Mistress of Mirth, Matron of Mask and Merriments, Blessed is she amongst us jesters.
 
-ent-BibleRatvar = tablet of ratvar
+ent-BibleRatvar = Таблетка Ратвара
     .desc = A holy relic of the Clockwork Cult, blessed by the Clockwork Justice, Ratvar.
