@@ -1,24 +1,24 @@
-ent-SurveillanceWirelessCameraBase = wireless camera
+ent-SurveillanceWirelessCameraBase = беспроводная камера
     .desc = A camera. It's watching you. Kinda.
 
 ent-SurveillanceWirelessCameraAnchoredBase =
-    .suffix = Anchored
+    .suffix = заколдованный
 
 ent-SurveillanceWirelessCameraMovableBase =
-    .suffix = Movable
+    .suffix = подвижный
 
-ent-SurveillanceWirelessCameraAnchoredConstructed = { ent-SurveillanceWirelessCameraBase }
+ent-SurveillanceWirelessCameraAnchoredConstructed = беспроводная камера
     .desc = { ent-SurveillanceWirelessCameraBase.desc }
-    .suffix = Constructed, Anchored
+    .suffix = Построенный, закрепленный
 
-ent-SurveillanceWirelessCameraMovableConstructed = { ent-SurveillanceWirelessCameraBase }
+ent-SurveillanceWirelessCameraMovableConstructed = беспроводная камера
     .desc = { ent-SurveillanceWirelessCameraBase.desc }
-    .suffix = Constructed, Movable
+    .suffix = Построенный, подвижный
 
-ent-SurveillanceWirelessCameraAnchoredEntertainment = { ent-SurveillanceWirelessCameraBase }
+ent-SurveillanceWirelessCameraAnchoredEntertainment = беспроводная камера
     .desc = { ent-SurveillanceWirelessCameraBase.desc }
-    .suffix = Entertainment, Anchored
+    .suffix = Развлечения, Anchored
 
-ent-SurveillanceWirelessCameraMovableEntertainment = { ent-SurveillanceWirelessCameraBase }
+ent-SurveillanceWirelessCameraMovableEntertainment = беспроводная камера
     .desc = { ent-SurveillanceWirelessCameraBase.desc }
-    .suffix = Entertainment, Movable
+    .suffix = Развлечения, Moable

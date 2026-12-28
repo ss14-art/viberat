@@ -1,5 +1,6 @@
-ent-GasMinerBase = gas miner
+ent-GasMinerBase = 
     .desc = Газы, добытые из газового гиганта под (над?) вами, проходят через эту массивную вентиляционную трубу.
+
 
 ent-GasMinerOxygen = газодобытчик O2
     .desc = { ent-GasMinerBase.desc }
@@ -28,8 +29,8 @@ ent-GasMinerNitrogenStationLarge = газодобытчик N2
 ent-GasMinerCarbonDioxide = газодобытчик CO2
     .desc = { ent-GasMinerBase.desc }
 
-ent-GasMinerPlasma = plasma gas miner
-    .desc = { ent-GasMinerBase.desc }
+ent-GasMinerPlasma = газодобытчик плазмы
+    .desc = Газы, добытые из газового гиганта под (над?) вами, проходят через эту массивную вентиляционную трубу.
 
 ent-GasMinerTritium = газодобытчик трития
     .desc = { ent-GasMinerBase.desc }
@@ -40,8 +41,8 @@ ent-GasMinerFrezon = газодобытчик фрезона
 ent-GasMinerWaterVapor = газодобытчик водяного пара
     .desc = { ent-GasMinerBase.desc }
 
-ent-GasMinerAmmonia = ammonia gas miner
-    .desc = { ent-GasMinerBase.desc }
+ent-GasMinerAmmonia = газодобытчик аммиака
+    .desc = Через этот массивный вентиляционный канал выходят газы, добытые на газовом гиганте внизу (или вверху?).
 
-ent-GasMinerNitrousOxide = nitrous oxide gas miner
+ent-GasMinerNitrousOxide = газодобытчик оксида азота N2O
     .desc = { ent-GasMinerBase.desc }

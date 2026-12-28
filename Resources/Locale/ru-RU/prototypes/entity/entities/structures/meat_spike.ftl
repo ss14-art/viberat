@@ -1,2 +1,2 @@
-ent-KitchenSpike = meat spike
-    .desc = A spike for collecting meat from animals.
+ent-KitchenSpike = мясной шип
+    .desc = Скачок для сбора мяса у животных.

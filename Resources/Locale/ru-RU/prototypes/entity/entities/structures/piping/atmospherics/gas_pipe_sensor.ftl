@@ -9,60 +9,60 @@ ent-GasPipeSensorAlt2 = датчик газовой трубы
 
 ent-GasPipeSensorDistribution = датчик газовой трубы
     .desc = Показывает параметры газа в подключённой сети труб.
-    .suffix = Distribution
+    .suffix = Распределение
 
 ent-GasPipeSensorDistributionAlt1 = датчик газовой трубы
     .desc = Показывает параметры газа в подключённой сети труб.
-    .suffix = Distribution
+    .suffix = Распределение
 
 ent-GasPipeSensorDistributionAlt2 = датчик газовой трубы
     .desc = Показывает параметры газа в подключённой сети труб.
-    .suffix = Distribution
+    .suffix = Распределение
 
 ent-GasPipeSensorWaste = датчик газовой трубы
     .desc = Показывает параметры газа в подключённой сети труб.
-    .suffix = Waste
+    .suffix = отходы
 
 ent-GasPipeSensorWasteAlt1 = датчик газовой трубы
     .desc = Показывает параметры газа в подключённой сети труб.
-    .suffix = Waste
+    .suffix = отходы
 
 ent-GasPipeSensorWasteAlt2 = датчик газовой трубы
     .desc = Показывает параметры газа в подключённой сети труб.
-    .suffix = Waste
+    .suffix = отходы
 
 ent-GasPipeSensorMixedAir = датчик газовой трубы
     .desc = Показывает параметры газа в подключённой сети труб.
-    .suffix = Mixed air
+    .suffix = Смешанный воздух
 
 ent-GasPipeSensorMixedAirAlt1 = датчик газовой трубы
     .desc = Показывает параметры газа в подключённой сети труб.
-    .suffix = Mixed air
+    .suffix = Смешанный воздух
 
 ent-GasPipeSensorMixedAirAlt2 = датчик газовой трубы
     .desc = Показывает параметры газа в подключённой сети труб.
-    .suffix = Mixed air
+    .suffix = Смешанный воздух
 
 ent-GasPipeSensorTEGHot = датчик газовой трубы
     .desc = Показывает параметры газа в подключённой сети труб.
-    .suffix = TEG hot
+    .suffix = ТЕГ горячий
 
 ent-GasPipeSensorTEGHotAlt1 = датчик газовой трубы
     .desc = Показывает параметры газа в подключённой сети труб.
-    .suffix = TEG hot
+    .suffix = ТЕГ горячий
 
 ent-GasPipeSensorTEGHotAlt2 = датчик газовой трубы
     .desc = Показывает параметры газа в подключённой сети труб.
-    .suffix = TEG hot
+    .suffix = ТЕГ горячий
 
 ent-GasPipeSensorTEGCold = датчик газовой трубы
     .desc = Показывает параметры газа в подключённой сети труб.
-    .suffix = TEG cold
+    .suffix = Тег холодный
 
 ent-GasPipeSensorTEGColdAlt1 = датчик газовой трубы
     .desc = Показывает параметры газа в подключённой сети труб.
-    .suffix = TEG cold
+    .suffix = Тег холодный
 
 ent-GasPipeSensorTEGColdAlt2 = датчик газовой трубы
     .desc = Показывает параметры газа в подключённой сети труб.
-    .suffix = TEG cold
+    .suffix = Тег холодный
