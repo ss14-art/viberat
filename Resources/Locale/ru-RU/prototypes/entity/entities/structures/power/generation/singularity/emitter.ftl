@@ -1,2 +1,2 @@
 ent-Emitter = эмиттер
-    .desc = A heavy duty industrial laser. Shoots non-stop when turned on.
+    .desc = Тяжелый промышленный лазер стреляет без остановки при включении.

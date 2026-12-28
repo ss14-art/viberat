@@ -2,20 +2,23 @@ ent-BaseGenerator = генератор
     .desc = Высокоэффективный термоэлектрический генератор.
 
 ent-BaseGeneratorWallmount = генератор стеновых стен
-    .desc = A high efficiency thermoelectric generator stuffed in a wall cabinet.
+    .desc = Высокоэффективный термоэлектрический генератор, набитый в настенном шкафу.
 
 ent-BaseGeneratorWallmountFrame = рамка генератора стеновой крепления
-    .desc = A construction frame for a wallmount generator.
+    .desc = Строительная рама для генератора настенной установки.
 
-ent-GeneratorBasic = генератор
+ent-GeneratorBasic = генератор
+
     .desc = { ent-BaseGenerator.desc }
     .suffix = Базовый, 3кВт
 
-ent-GeneratorBasic15kW = генератор
+ent-GeneratorBasic15kW = генератор
+
     .desc = { ent-BaseGenerator.desc }
     .suffix = Базовый, 15кВт
 
-ent-GeneratorWallmountBasic = настенный генератор
+ent-GeneratorWallmountBasic = настенный генератор
+
     .desc = { ent-BaseGeneratorWallmount.desc }
     .suffix = Базовый, 3кВт
 
@@ -24,12 +27,12 @@ ent-GeneratorWallmountAPU = ВСУ шаттла
     .suffix = ВСУ, 6кВт
 
 ent-GeneratorWallmountAPULV = Шаттл LV APU
-    .desc = An advanced auxiliary power unit for a shuttle.
+    .desc = Передовой вспомогательный блок питания для шаттла.
 
 ent-GeneratorRTG = РТГ
-    .desc = A Radioisotope Thermoelectric Generator for long term power.
+    .desc = Радиоизотопный термоэлектрический генератор для долгосрочной мощности.
     .suffix = 10kW
 
 ent-GeneratorRTGDamaged = Поврежденный RTG
-    .desc = A Radioisotope Thermoelectric Generator for long term power. This one has damaged shielding.
+    .desc = Радиоизотопный термоэлектрический генератор для долгосрочной мощности.
     .suffix = 10kW
