@@ -1,6 +1,6 @@
-ent-BaseStockPart = stock part
+ent-BaseStockPart = запасная часть
     .desc = Что?
 
-ent-MicroManipulatorStockPart = modular machine part
+ent-MicroManipulatorStockPart = модульная часть машины
     .desc = A basic machine part used in the construction of a variety of devices.
-    .suffix = Rating 1
+    .suffix = Рейтинг 1
