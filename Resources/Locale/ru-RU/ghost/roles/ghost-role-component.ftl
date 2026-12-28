@@ -140,7 +140,7 @@ ghost-role-information-ert-security-description = Оказывайте соде�
 ghost-role-information-ert-medical-name = ОБР Медик
 ghost-role-information-ert-medical-description = Оказывайте содействие в медицинской помощи для решения проблем станции.
 ghost-role-information-cburn-agent-name = РХБЗЗ Оперативник
-ghost-role-information-cburn-agent-description = A highly trained CentComm agent, capable of dealing with various threats.
+ghost-role-information-cburn-agent-description = Высококвалифицированный агент CentComm, способный противостоять различным угрозам.
 ghost-role-information-centcom-official-name = Официальный сайт CentCom
 ghost-role-information-centcom-official-description = A member of Central Command that reports directly to Nanotrasen corporate. Perform official administrative duties such as inspecting the station, holding performance reviews, or monitoring communications.
 ghost-role-information-nukeop-rules = Вы [color={ role-type-team-antagonist-color }][bold]{ role-type-team-antagonist-name }[/bold][/color], в команде с другими Ядерными оперативниками. Помощь агентов на станции не гарантируется.
@@ -258,7 +258,7 @@ ghost-role-information-mothership-core-desc = Вы - ядро матринско
 ghost-role-information-xenoborg-name = Ксеноборг
 ghost-role-information-xenoborg-desc = Странный киборг, сделанный, чтобы воспроизводить себя и захватывать станцию, превращая любое разумное существо в ксеноборга.
 ghost-role-information-wizard-name = Волшебник
-ghost-role-information-wizard-desc = You're a member of the Space Wizards Federation, sent to make the station tremble before your arcane might.
+ghost-role-information-wizard-desc = Вы член Федерации космических волшебников, посланной, чтобы заставить станцию трепетать раньше, чем это сделает ваш тайный агент.
 ghost-role-information-emotional-support-scurret-name = Слизенёк эмоциональной поддержки
 ghost-role-information-emotional-support-scurret-description = Поддерживайте экипаж, будьте очаровательными, часто говорите "ва".
 ghost-role-information-space-changeling-name = Старший хедслег
