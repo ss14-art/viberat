@@ -1,7 +1,7 @@
-ent-BaseBarSign = bar sign
+ent-BaseBarSign = знаки знака
 
 ent-BarSign = вывеска бара
-    .suffix = Random
+    .suffix = Случайность
 
 ent-BarSignComboCafe = Комбо Кафе
     .desc = Известны по всей системе своими совершенно некреативными комбинациями напитков.
@@ -66,8 +66,9 @@ ent-BarSignWiggleRoom = Комната Виггль
 ent-BarSignZocalo = Сокало
     .desc = Ранее находилось в Космоамерике.
 
-ent-BarSignEmprah = 4 The Emprah
+ent-BarSignEmprah = За Империю
     .desc = Нравится и фанатикам, и еретикам, и завсегдатаям с дефектами мозга.
+
 
 ent-BarSignSpacebucks = Спейсбакс
     .desc = От них нельзя скрыться, даже в космосе, и даже после того, как некоторые стали называть их "срубли".

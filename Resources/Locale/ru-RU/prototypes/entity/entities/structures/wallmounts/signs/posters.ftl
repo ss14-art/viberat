@@ -1,4 +1,4 @@
-ent-PosterBroken = broken poster
+ent-PosterBroken = Разбитый плакат
     .desc = You can't make out anything from the poster's original print. It's ruined.
 
 ent-PosterContrabandFreeTonto = Свободный Тонто
@@ -61,8 +61,9 @@ ent-PosterContrabandLamarr = Ламарр
 ent-PosterContrabandBorgFancy = Модные борги
     .desc = Быть модным может любой борг, нужен только костюм.
 
-ent-PosterContrabandBorgFancyv2 = Borg Fancy v2
+ent-PosterContrabandBorgFancyv2 = Модные борги, версия 2.0
     .desc = Модные борги, Теперь только самые модные.
+
 
 ent-PosterContrabandKosmicheskayaStantsiya = Космической станции 13 не существует
     .desc = Плакат, высмеивающий отрицание Центральным Командованием существования какой-либо Космической станции 13.
@@ -277,7 +278,7 @@ ent-PosterLegitFruitBowl = Миска с фруктами
 ent-PosterLegitPDAAd = Реклама КПК
     .desc = Плакат, рекламирующий новейшие КПК от поставщиков НаноТрейзен.
 
-ent-PosterLegitEnlist = Enlist
+ent-PosterLegitEnlist = Записаться
     .desc = Enlist in the Nanotrasen Deathsquadron reserves today!
 
 ent-PosterLegitNanomichiAd = Реклама Наномичи
@@ -317,7 +318,7 @@ ent-PosterLegitMime = Мимский постмодерн
     .desc = Постмодернистское изображение мима, превосходно!
 
 ent-PosterLegitCarpMount = Настенный карп
-    .desc = Carpe diem!
+    .desc = Карпе Дим!
 
 ent-PosterLegitSafetyMothDelam = Моль-хранитель - Меры безопасности при расслаивании
     .desc = Этот информационный плакат использует Моль-хранителя™, чтобы рассказать читателям о необходимости прятаться в шкафах, если произошло расслоение кристалла суперматерии, чтобы избежать галлюцинаций. Эвакуация может быть лучшей стратегией.
@@ -349,7 +350,7 @@ ent-PosterLegitNTTGC = Тактическая карточная игра Нан
 ent-PosterLegitSafetyMothSSD = Моль-хранитель - Космическое расстройство сна
     .desc = Этот информационный плакат использует Моль-хранителя™, чтобы рассказать читателям о Космическом Расстройстве Сна (КРС) - состоянии, при котором член экипажа перестаёт реагировать на происходящее. "Бережно относитесь к членам экипажа с КРС! В любой момент они могут проснуться!"
 
-ent-PosterLegitOppenhopper = Oppenhopper
+ent-PosterLegitOppenhopper = Оппенхобот
     .desc = A poster for a long-forgotten movie. It follows a group of tenacious greenhorns from the Grasshopper Sector as they defend against the repeated onslaughts of the infamous nuclear operatives. The tagline reads: "Nukeops will continue until robustness improves."
 
 ent-PosterLegitTyrone = Путеводитель Тайрона по космосу

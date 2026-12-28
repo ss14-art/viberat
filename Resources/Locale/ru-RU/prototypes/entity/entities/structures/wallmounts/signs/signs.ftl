@@ -256,7 +256,7 @@ ent-SignServer = знак "серверная"
 ent-SignCans = знак "канистры"
     .desc = Знак, указывающий на удачное присутствие канистр газов.
 
-ent-SignCansScience = { ent-SignCans }
+ent-SignCansScience = знак "канистры"
     .desc = { ent-SignCans.desc }
     .suffix = научный
 
@@ -377,8 +377,9 @@ ent-SignVox = знак "зона воксов"
 ent-WarningAir = знак "внимание: Воздух"
     .desc = ВНИМАНИЕ! Труба для транспортировки воздуха. Перед работой убедитесь, что поток газа через неё отключён.
 
-ent-WarningCO2 = CO2 warning sign
+ent-WarningCO2 = знак "внимание: CO₂"
     .desc = ВНИМАНИЕ! Труба для транспортировки CO2. Перед работой убедитесь, что поток газа через неё отключён.
+
 
 ent-WarningN2 = знак "внимание: N2"
     .desc = WARNING! N2 flow tube. Ensure the flow is disengaged before working.
@@ -389,8 +390,9 @@ ent-WarningN2O = знак "внимание: N2O"
 ent-WarningO2 = знак "внимание: О2"
     .desc = WARNING! O2 flow tube. Ensure the flow is disengaged before working.
 
-ent-WarningPlasma = plasma waste sign
-    .desc = WARNING! Plasma flow tube. Ensure the flow is disengaged before working.
+ent-WarningPlasma = знак отходов плазмы
+    .desc = ВНИМАНИЕ! Труба для транспортировки плазмы. Перед работой убедитесь, что поток газа через неё отключён.
+
 
 ent-WarningTritium = знак отходов трития
     .desc = ВНИМАНИЕ! Труба для транспортировки трития. Перед работой убедитесь, что поток газа через неё отключён.
