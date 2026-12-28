@@ -1,6 +1,6 @@
-ent-HandheldCrewMonitor = handheld crew monitor
+ent-HandheldCrewMonitor = ручной монитор экипажа
     .desc = A hand-held crew monitor displaying the status of suit sensors.
 
-ent-HandheldCrewMonitorEmpty = { ent-HandheldCrewMonitor }
+ent-HandheldCrewMonitorEmpty = портативный монитор экипажа
     .desc = { ent-HandheldCrewMonitor.desc }
     .suffix = Пустой

@@ -1,27 +1,27 @@
 ent-MechRipley = Рипли АВП
     .desc = Универсальный и легкобронированный, Рипли пригодится практически для любого сценария тяжёлой работы. АВП означает АВтономный Погрузчик.
 
-ent-MechRipleyBattery = { ent-MechRipley }
+ent-MechRipleyBattery = Рипли АВП
     .desc = { ent-MechRipley.desc }
     .suffix = Батарея
 
 ent-MechHonker = Х.О.Н.К.
     .desc = Произведённый компанией "Тирания Хонка, инкорпорейтед", этот экзокостюм предназначен для тяжёлой поддержки клоунов. Используется, чтобы сеять радость жизни и веселье. ХОНК!
 
-ent-MechHonkerBattery = { ent-MechHonker }
+ent-MechHonkerBattery = Х.О.Н.К.
     .desc = { ent-MechHonker.desc }
     .suffix = Батарея
 
 ent-MechHamtr = ХАМЯК
     .desc = Экспериментальный мех, использующий нейрокомпьютерный интерфейс для подключения к мозгу хомяка.
 
-ent-MechHamtrBattery = { ent-MechHamtr }
+ent-MechHamtrBattery = ХАМЯК
     .desc = { ent-MechHamtr.desc }
     .suffix = Батарея
 
 ent-MechVim = ВИМ
     .desc = Миниатюрный экзокостюм компании НаноТрейзен, разработанный для того, чтобы позволить незаменимым питомцам станции прожить немного дольше.
 
-ent-MechVimBattery = { ent-MechVim }
+ent-MechVimBattery = ВИМ
     .desc = { ent-MechVim.desc }
     .suffix = Батарея

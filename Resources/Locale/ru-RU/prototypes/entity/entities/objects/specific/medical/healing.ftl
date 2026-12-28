@@ -2,7 +2,7 @@ ent-Ointment = мазь
     .desc = Используется для лечения этих неприятных ожогов. Менее эффективна при кислотных ожогах.
     .suffix = Полный
 
-ent-Ointment1 = { ent-Ointment }
+ent-Ointment1 = мазь
     .desc = { ent-Ointment.desc }
     .suffix = Одиночный
 
@@ -10,7 +10,7 @@ ent-RegenerativeMesh = регенеративная сеть
     .desc = Прямо с завода от НТ. Неплохо справляется с ожогами, но всё хуже и хуже, начиная с обморожения, заканчивая кислотными, но как никогда эффективнее мазей.
     .suffix = Полный
 
-ent-OintmentAdvanced1 = { ent-RegenerativeMesh }
+ent-OintmentAdvanced1 = улучшенная регенеративная сетка
     .desc = { ent-RegenerativeMesh.desc }
     .suffix = Одиночный
 
@@ -18,7 +18,7 @@ ent-Brutepack = набор для ушибов
     .desc = Терапевтический набор гелей и пластырей, предназначенных для лечения ушибов.
     .suffix = Полный
 
-ent-Brutepack1 = { ent-Brutepack }
+ent-Brutepack1 = набор для ушибов
     .desc = { ent-Brutepack.desc }
     .suffix = Одиночный
 
@@ -26,7 +26,7 @@ ent-MedicatedSuture = медицинская нить
     .desc = Нить, пропитанная лекарством, эффективно лечит механические травмы и закрывает раны.
     .suffix = Полный
 
-ent-BrutepackAdvanced1 = { ent-MedicatedSuture }
+ent-BrutepackAdvanced1 = медицинская нить
     .desc = { ent-MedicatedSuture.desc }
     .suffix = Одиночный
 
@@ -34,7 +34,7 @@ ent-Bloodpack = пакет крови
     .desc = Содержит новый инновационный универсальный кровезаменитель, разработанный передовыми учёными компании НаноТрейзен.
     .suffix = Полный
 
-ent-Bloodpack1 = { ent-Bloodpack }
+ent-Bloodpack1 = пакет крови
     .desc = { ent-Bloodpack.desc }
     .suffix = Одиночный
 
@@ -45,7 +45,7 @@ ent-Gauze = марлевый бинт
     .desc = Несколько стерильных марлевых полосок для оборачивания кровоточащих культей.
     .suffix = Полный
 
-ent-Gauze1 = { ent-Gauze }
+ent-Gauze1 = марлевый бинт
     .desc = { ent-Gauze.desc }
     .suffix = Одиночный
 
@@ -61,19 +61,19 @@ ent-HealingToolbox = лечащий тулбокс
 
 ent-PillDexalin = таблетка
     .desc = { ent-Pill.desc }
-    .suffix = Dexalin 20u
+    .suffix = Дексалин 20u
 
 ent-PillCanisterDexalin = баночка для таблеток
     .desc = { ent-PillCanister.desc }
-    .suffix = Dexalin 20u, 7
+    .suffix = Дексалин 20у, 7
 
 ent-PillDylovene = таблетка
     .desc = { ent-Pill.desc }
-    .suffix = Dylovene 20u
+    .suffix = Дыловенский 20u
 
 ent-PillCanisterDylovene = баночка для таблеток
     .desc = { ent-PillCanister.desc }
-    .suffix = Dylovene 20u, 5
+    .suffix = Дыловенский 20у, 5
 
 ent-PillHyronalin = таблетка
     .desc = { ent-Pill.desc }
@@ -85,74 +85,74 @@ ent-PillCanisterHyronalin = баночка для таблеток
 
 ent-PillPotassiumIodide = таблетка
     .desc = { ent-Pill.desc }
-    .suffix = Potassium iodide 20u
+    .suffix = Йодид калия 20u
 
 ent-PillCanisterPotassiumIodide = баночка для таблеток
     .desc = { ent-PillCanister.desc }
-    .suffix = Potassium iodide 20u, 5
+    .suffix = Йодид калия 20u, 5
 
 ent-PillIron = таблетка
     .desc = { ent-Pill.desc }
-    .suffix = Iron 20u
+    .suffix = Железный 20
 
 ent-PillCopper = таблетка
     .desc = { ent-Pill.desc }
-    .suffix = Copper 20u
+    .suffix = Медь 20u
 
 ent-PillCanisterIron = баночка для таблеток
     .desc = { ent-PillCanister.desc }
-    .suffix = Iron 20u, 5
+    .suffix = Железо 20u, 5
 
 ent-PillCanisterCopper = баночка для таблеток
     .desc = { ent-PillCanister.desc }
-    .suffix = Copper 20u, 5
+    .suffix = Медь 20u, 5
 
 ent-PillKelotane = таблетка
     .desc = { ent-Pill.desc }
-    .suffix = Kelotane 20u
+    .suffix = Келотан 20
 
 ent-PillCanisterKelotane = баночка для таблеток
     .desc = { ent-PillCanister.desc }
-    .suffix = Kelotane 20u, 5
+    .suffix = Келотан 20у, 5
 
 ent-PillDermaline = таблетка
     .desc = { ent-Pill.desc }
-    .suffix = Dermaline 20u
+    .suffix = Дермалин 20u
 
 ent-PillCanisterDermaline = баночка для таблеток
     .desc = { ent-PillCanister.desc }
-    .suffix = Dermaline 20u, 5
+    .suffix = Дермалин 20u, 5
 
 ent-PillSpaceDrugs = космические наркотики
     .desc = { ent-Pill.desc }
 
 ent-PillTricordrazine = таблетка
     .desc = { ent-Pill.desc }
-    .suffix = Tricordrazine 20u
+    .suffix = Трикордазин 20u
 
 ent-PillCanisterTricordrazine = баночка для таблеток
     .desc = { ent-PillCanister.desc }
-    .suffix = Tricordrazine 20u, 5
+    .suffix = Трикордазин 20u, 5
 
 ent-PillCanisterAmbuzol = баночка для таблеток
     .desc = { ent-PillCanister.desc }
-    .suffix = Ambuzol 15u, 2
+    .suffix = Амбузол 15у, 2
 
 ent-PillBicaridine = таблетка
     .desc = { ent-Pill.desc }
-    .suffix = Bicaridine 20u
+    .suffix = Бикаридин 20u
 
 ent-PillCanisterBicaridine = баночка для таблеток
     .desc = { ent-PillCanister.desc }
-    .suffix = Bicaridine 20u, 5
+    .suffix = Бикаридин 20u, 5
 
 ent-PillCharcoal = таблетка
     .desc = { ent-Pill.desc }
-    .suffix = Charcoal 20u
+    .suffix = Уголь 20u
 
 ent-PillCanisterCharcoal = баночка для таблеток
     .desc = { ent-PillCanister.desc }
-    .suffix = Charcoal 20u, 3
+    .suffix = Уголь 20u, 3
 
 ent-PillRomerol = таблетка ромерола
     .desc = { ent-Pill.desc }
@@ -163,66 +163,66 @@ ent-PillAmbuzol = таблетка амбузола
 ent-PillAmbuzolPlus = таблетка амбузола плюс
     .desc = { ent-Pill.desc }
 
-ent-PillCanisterRandom = { ent-PillCanister }
+ent-PillCanisterRandom = баночка для таблеток
     .desc = { ent-PillCanister.desc }
     .suffix = Случайный
 
-ent-SyringeEphedrine = { ent-BaseSyringe }
+ent-SyringeEphedrine = шприц
     .desc = { ent-BaseSyringe.desc }
     .suffix = Эфедрин
 
-ent-SyringeInaprovaline = { ent-BaseSyringe }
+ent-SyringeInaprovaline = шприц
     .desc = { ent-BaseSyringe.desc }
     .suffix = Инапровалин
 
-ent-SyringeTranexamicAcid = { ent-BaseSyringe }
+ent-SyringeTranexamicAcid = шприц
     .desc = { ent-BaseSyringe.desc }
     .suffix = Транексамовая кислота
 
-ent-SyringeBicaridine = { ent-BaseSyringe }
+ent-SyringeBicaridine = шприц
     .desc = { ent-BaseSyringe.desc }
     .suffix = Бикаридин
 
-ent-SyringeDermaline = { ent-BaseSyringe }
+ent-SyringeDermaline = шприц
     .desc = { ent-BaseSyringe.desc }
     .suffix = Дермалин
 
-ent-SyringeHyronalin = { ent-BaseSyringe }
+ent-SyringeHyronalin = шприц
     .desc = { ent-BaseSyringe.desc }
     .suffix = Хироналин
 
-ent-SyringeIpecac = { ent-BaseSyringe }
+ent-SyringeIpecac = шприц
     .desc = { ent-BaseSyringe.desc }
     .suffix = Ипекак
 
-ent-SyringeAmbuzol = { ent-BaseSyringe }
+ent-SyringeAmbuzol = шприц
     .desc = { ent-BaseSyringe.desc }
     .suffix = Амбузол
 
-ent-SyringeSigynate = { ent-BaseSyringe }
+ent-SyringeSigynate = шприц
     .desc = { ent-BaseSyringe.desc }
     .suffix = Сигинат
 
-ent-SyringeEthylredoxrazine = { ent-BaseSyringe }
+ent-SyringeEthylredoxrazine = шприц
     .desc = { ent-BaseSyringe.desc }
     .suffix = Этилредоксразин
 
-ent-SyringePhalanximine = { ent-BaseSyringe }
+ent-SyringePhalanximine = шприц
     .desc = { ent-BaseSyringe.desc }
     .suffix = Фалангимин
 
-ent-SyringeSaline = { ent-BaseSyringe }
+ent-SyringeSaline = шприц
     .desc = { ent-BaseSyringe.desc }
     .suffix = Физраствор
 
-ent-SyringeRomerol = { ent-BaseSyringe }
+ent-SyringeRomerol = шприц
     .desc = { ent-BaseSyringe.desc }
     .suffix = Ромерол
 
-ent-SyringeStimulants = { ent-BaseSyringe }
+ent-SyringeStimulants = шприц
     .desc = { ent-BaseSyringe.desc }
     .suffix = Стимулятор
 
 ent-SyringeHivarol = { ent-BaseSyringe }
     .desc = { ent-BaseSyringe.desc }
-    .suffix = hivarol
+    .suffix = хиварол
