@@ -5,7 +5,7 @@
 Without that explicit request, do not modify or operate the engine. This applies to:
 
 - editing, creating, deleting, moving, or renaming any file inside `RobustToolbox/`;
-- running any command whose path or working directory is inside the engine, including `git -C RobustToolbox ...`;
+- running commands with `RobustToolbox/` as the working directory, including `git -C RobustToolbox ...`; targeted read-only inspection from the superproject is permitted as described below;
 - running `git submodule update`, changing the submodule pointer, or staging engine paths;
 - treating engine internals as an implementation option to reach otherwise inaccessible state.
 
