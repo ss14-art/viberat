@@ -1,2 +1,2 @@
-ent-BulletAntiMateriel = bullet (.60 anti-materiel)
+ent-BulletAntiMateriel = Пуля (.60 анти-материальная)
     .desc = { ent-BaseBullet.desc }

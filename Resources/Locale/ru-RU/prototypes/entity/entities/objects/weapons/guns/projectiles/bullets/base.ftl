@@ -1,5 +1,6 @@
-ent-BaseBullet = BaseBullet
+ent-BaseBullet = 
     .desc = Если вы можете видеть это, вы, вероятно, мертвы!
+
 
 ent-BaseBulletTrigger = базовый триггер пули
     .desc = { ent-BaseBullet.desc }

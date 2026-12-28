@@ -1,5 +1,5 @@
-ent-BaseWeaponPistol = BasePistol
-    .desc = A rooty tooty point and shooty.
+ent-BaseWeaponPistol = Базовый пистолет
+    .desc = Корневая точка и стрельба.
 
 ent-WeaponPistolViper = Гадюка
     .desc = A common handgun illegally modified by the Syndicate. The Viper sports a selector switch between semi-auto and ‘rock and roll’. The standard sidearm for any soldier who fights under the three serpents. Feeds from .35 pistol magazines.
