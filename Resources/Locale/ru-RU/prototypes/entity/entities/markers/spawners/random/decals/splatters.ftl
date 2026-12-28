@@ -1,5 +1,5 @@
-ent-DecalSpawnerBloodSplatters = { ent-DecalSpawnerBase }
-    .suffix = Blood Splatters, Footprints
+ent-DecalSpawnerBloodSplatters = спавнер декаль
+    .suffix = Кровавые брызги, следы
 
-ent-DecalSpawnerGraffiti = { ent-DecalSpawnerBase }
+ent-DecalSpawnerGraffiti = спавнер декаль
     .suffix = граффити

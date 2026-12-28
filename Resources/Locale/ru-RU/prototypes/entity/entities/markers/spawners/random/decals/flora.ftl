@@ -1,20 +1,20 @@
-ent-DecalSpawnerGrassyRock = { ent-DecalSpawnerBase }
+ent-DecalSpawnerGrassyRock = спавнер декаль
     .suffix = Грасси Рок
 
-ent-DecalSpawnerBasaltRock = { ent-DecalSpawnerBase }
+ent-DecalSpawnerBasaltRock = спавнер декаль
     .suffix = Базальтовая скала
 
-ent-DecalSpawnerBushesAC = { ent-DecalSpawnerBase }
+ent-DecalSpawnerBushesAC = спавнер декаль
     .suffix = Буше (a-c)
 
-ent-DecalSpawnerFlowers = { ent-DecalSpawnerBase }
+ent-DecalSpawnerFlowers = спавнер декаль
     .suffix = Цветы
 
-ent-DecalSpawnerGrassAB = { ent-DecalSpawnerBase }
+ent-DecalSpawnerGrassAB = спавнер декаль
     .suffix = Трава (a-b)
 
-ent-DecalSpawnerGrassC = { ent-DecalSpawnerBase }
+ent-DecalSpawnerGrassC = спавнер декаль
     .suffix = Трава (с)
 
-ent-DecalSpawnerGrassDE = { ent-DecalSpawnerBase }
+ent-DecalSpawnerGrassDE = спавнер декаль
     .suffix = Трава (d-e)

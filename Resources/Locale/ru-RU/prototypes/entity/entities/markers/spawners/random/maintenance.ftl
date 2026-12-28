@@ -11,4 +11,4 @@ ent-MaintenancePlantSpawner = спавнер добыча тех туннели
     .suffix = Растения
 
 ent-MaintenanceInsulsSpawner = спавнер добыча тех туннели
-    .suffix = Insuls, safe
+    .suffix = Инсулы, безопасные

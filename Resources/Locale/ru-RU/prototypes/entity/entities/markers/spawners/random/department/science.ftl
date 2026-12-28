@@ -1,5 +1,5 @@
 ent-LootSpawnerScienceMinor = спавнер научных припасов
-    .suffix = Minor, 80%
+    .suffix = Несовершеннолетний, 80%
 
 ent-LootSpawnerScienceMajor = спавнер научных припасов
     .suffix = майор

@@ -1,8 +1,8 @@
 ent-LootSpawnerSecurityBasic = спавнер лут СБ
-    .suffix = Gear, Simple
+    .suffix = Гир, просто.
 
 ent-LootSpawnerSecurity = спавнер лут СБ
-    .suffix = Gear, Better
+    .suffix = Гир, лучше
 
 ent-LootSpawnerArmory = спавнер лут оружейная
     .suffix = Стволы, Броня
