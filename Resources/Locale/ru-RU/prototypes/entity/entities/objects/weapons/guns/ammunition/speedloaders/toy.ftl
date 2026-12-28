@@ -1,0 +1,4 @@
+ent-BaseSpeedLoaderCap = cap gun loader
+
+ent-SpeedLoaderCap = зарядник пистонов
+    .desc = Позволяет быстро зарядить до шести пистонов в пустой игрушечный пистолет.

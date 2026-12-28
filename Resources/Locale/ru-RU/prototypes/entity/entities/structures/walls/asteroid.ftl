@@ -1,0 +1,354 @@
+ent-BaseRockGibtonite =
+    .suffix = Gibtonite
+
+ent-BaseVeinCoal =
+    .desc = Жила, богатая углём.
+    .suffix = уголь
+
+ent-BaseVeinGold =
+    .desc = Рудная жила, богатая золотом.
+    .suffix = золото
+
+ent-BaseVeinDiamond =
+    .desc = Жила, богатая алмазами.
+    .suffix = алмаз
+
+ent-BaseVeinPlasma =
+    .desc = Жила, богатая плазмой.
+    .suffix = плазма
+
+ent-BaseVeinQuartz =
+    .desc = Рудная жила, богатая кварцем.
+    .suffix = Кварц
+
+ent-BaseVeinSilver =
+    .desc = Рудная жила, богатая серебром.
+    .suffix = Серебро
+
+ent-BaseVeinSteel =
+    .desc = Рудная жила, богатая железом.
+    .suffix = стальной
+
+ent-BaseVeinUranium =
+    .desc = Рудная жила, богатая ураном.
+    .suffix = Уран
+
+ent-BaseVeinSalt =
+    .desc = Жила, богатая солью.
+    .suffix = соль
+
+ent-BaseVeinArtifactFragment =
+    .desc = Жила, богатая странными артефактами.
+    .suffix = Artifact Fragment
+
+ent-BaseVeinRandom =
+    .desc = A vein rich with strange artifacts.
+    .suffix = 33% Random Ores
+
+ent-BaseAsteroidRockVisuals = asteroid rock
+    .desc = A rocky asteroid.
+
+ent-AsteroidRock = { ent-BaseAsteroidRockVisuals }
+    .desc = { ent-BaseAsteroidRockVisuals.desc }
+
+ent-AsteroidRockCoal = { ent-BaseAsteroidRockVisuals }
+    .desc = { ent-BaseVeinCoal.desc }
+    .suffix = { ent-BaseVeinCoal.suffix }
+
+ent-AsteroidRockCoalCrab = { ent-BaseAsteroidRockVisuals }
+    .desc = { ent-BaseVeinCoal.desc }
+    .suffix = Coal Crab
+
+ent-AsteroidRockGold = { ent-BaseAsteroidRockVisuals }
+    .desc = { ent-BaseVeinGold.desc }
+    .suffix = { ent-BaseVeinGold.suffix }
+
+ent-AsteroidRockGoldCrab = { ent-BaseAsteroidRockVisuals }
+    .desc = { ent-BaseVeinGold.desc }
+    .suffix = Gold Crab
+
+ent-AsteroidRockDiamond = { ent-BaseAsteroidRockVisuals }
+    .desc = { ent-BaseVeinDiamond.desc }
+    .suffix = { ent-BaseVeinDiamond.suffix }
+
+ent-AsteroidRockPlasma = { ent-BaseAsteroidRockVisuals }
+    .desc = { ent-BaseVeinPlasma.desc }
+    .suffix = { ent-BaseVeinPlasma.suffix }
+
+ent-AsteroidRockQuartz = { ent-BaseAsteroidRockVisuals }
+    .desc = { ent-BaseVeinQuartz.desc }
+    .suffix = { ent-BaseVeinQuartz.suffix }
+
+ent-AsteroidRockQuartzCrab = { ent-BaseAsteroidRockVisuals }
+    .desc = { ent-BaseVeinQuartz.desc }
+    .suffix = Quartz Crab
+
+ent-AsteroidRockSilver = { ent-BaseAsteroidRockVisuals }
+    .desc = { ent-BaseVeinSilver.desc }
+    .suffix = { ent-BaseVeinSilver.suffix }
+
+ent-AsteroidRockSilverCrab = { ent-BaseAsteroidRockVisuals }
+    .desc = { ent-BaseVeinSilver.desc }
+    .suffix = Silver Crab
+
+ent-AsteroidRockTin = { ent-BaseAsteroidRockVisuals }
+    .desc = { ent-BaseVeinSteel.desc }
+    .suffix = { ent-BaseVeinSteel.suffix }
+
+ent-AsteroidRockTinCrab = { ent-BaseAsteroidRockVisuals }
+    .desc = { ent-BaseVeinSteel.desc }
+    .suffix = Iron Crab
+
+ent-AsteroidRockUranium = { ent-BaseAsteroidRockVisuals }
+    .desc = { ent-BaseVeinUranium.desc }
+    .suffix = { ent-BaseVeinUranium.suffix }
+
+ent-AsteroidRockUraniumCrab = { ent-BaseAsteroidRockVisuals }
+    .desc = { ent-BaseVeinUranium.desc }
+    .suffix = Uranium Crab
+
+ent-AsteroidRockSalt = { ent-BaseAsteroidRockVisuals }
+    .desc = { ent-BaseVeinSalt.desc }
+    .suffix = { ent-BaseVeinSalt.suffix }
+
+ent-AsteroidRockArtifactFragment = { ent-BaseAsteroidRockVisuals }
+    .desc = { ent-BaseVeinArtifactFragment.desc }
+    .suffix = { ent-BaseVeinArtifactFragment.suffix }
+
+ent-AsteroidRockGibtonite = { ent-BaseAsteroidRockVisuals }
+    .desc = { ent-BaseAsteroidRockVisuals.desc }
+    .suffix = { ent-BaseRockGibtonite.suffix }
+
+ent-AsteroidRockMining = { ent-BaseAsteroidRockVisuals }
+    .desc = { ent-BaseVeinRandom.desc }
+    .suffix = { ent-BaseVeinRandom.suffix }
+
+ent-BaseIronRockVisuals = ironrock
+    .desc = A rocky asteroid.
+
+ent-IronRock = { ent-BaseIronRockVisuals }
+    .desc = { ent-BaseIronRockVisuals.desc }
+
+ent-IronRockMining = { ent-BaseIronRockVisuals }
+    .desc = { ent-BaseVeinRandom.desc }
+    .suffix = { ent-BaseVeinRandom.suffix }
+
+ent-IronRockCoal = { ent-BaseIronRockVisuals }
+    .desc = { ent-BaseVeinCoal.desc }
+    .suffix = { ent-BaseVeinCoal.suffix }
+
+ent-IronRockGold = { ent-BaseIronRockVisuals }
+    .desc = { ent-BaseVeinGold.desc }
+    .suffix = { ent-BaseVeinGold.suffix }
+
+ent-IronRockPlasma = { ent-BaseIronRockVisuals }
+    .desc = { ent-BaseVeinPlasma.desc }
+    .suffix = { ent-BaseVeinPlasma.suffix }
+
+ent-IronRockQuartz = { ent-BaseIronRockVisuals }
+    .desc = { ent-BaseVeinQuartz.desc }
+    .suffix = { ent-BaseVeinQuartz.suffix }
+
+ent-IronRockSilver = { ent-BaseIronRockVisuals }
+    .desc = { ent-BaseVeinSilver.desc }
+    .suffix = { ent-BaseVeinSilver.suffix }
+
+ent-IronRockIron = { ent-BaseIronRockVisuals }
+    .desc = { ent-BaseVeinSteel.desc }
+    .suffix = { ent-BaseVeinSteel.suffix }
+
+ent-IronRockUranium = { ent-BaseIronRockVisuals }
+    .desc = { ent-BaseVeinUranium.desc }
+    .suffix = { ent-BaseVeinUranium.suffix }
+
+ent-IronRockSalt = { ent-BaseIronRockVisuals }
+    .desc = { ent-BaseVeinSalt.desc }
+    .suffix = { ent-BaseVeinSalt.suffix }
+
+ent-IronRockArtifactFragment = { ent-BaseIronRockVisuals }
+    .desc = { ent-BaseVeinArtifactFragment.desc }
+    .suffix = { ent-BaseVeinArtifactFragment.suffix }
+
+ent-IronRockGibtonite = { ent-BaseIronRockVisuals }
+    .desc = { ent-BaseIronRockVisuals.desc }
+    .suffix = { ent-BaseRockGibtonite.suffix }
+
+ent-IronRockDiamond = { ent-BaseIronRockVisuals }
+    .desc = { ent-BaseVeinDiamond.desc }
+    .suffix = { ent-BaseVeinDiamond.suffix }
+
+ent-WallRock = камень
+    .desc = { ent-BaseStructureWall.desc }
+    .suffix = planetmap
+
+ent-WallRockCoal = { ent-WallRock }
+    .desc = { ent-BaseVeinCoal.desc }
+    .suffix = { ent-BaseVeinCoal.suffix }
+
+ent-WallRockGold = { ent-WallRock }
+    .desc = { ent-BaseVeinGold.desc }
+    .suffix = { ent-BaseVeinGold.suffix }
+
+ent-WallRockDiamond = { ent-WallRock }
+    .desc = { ent-BaseVeinDiamond.desc }
+    .suffix = { ent-BaseVeinDiamond.suffix }
+
+ent-WallRockPlasma = { ent-WallRock }
+    .desc = { ent-BaseVeinPlasma.desc }
+    .suffix = { ent-BaseVeinPlasma.suffix }
+
+ent-WallRockQuartz = { ent-WallRock }
+    .desc = { ent-BaseVeinQuartz.desc }
+    .suffix = { ent-BaseVeinQuartz.suffix }
+
+ent-WallRockSilver = { ent-WallRock }
+    .desc = { ent-BaseVeinSilver.desc }
+    .suffix = { ent-BaseVeinSilver.suffix }
+
+ent-WallRockTin = { ent-WallRock }
+    .desc = { ent-BaseVeinSteel.desc }
+    .suffix = { ent-BaseVeinSteel.suffix }
+
+ent-WallRockUranium = { ent-WallRock }
+    .desc = { ent-BaseVeinUranium.desc }
+    .suffix = { ent-BaseVeinUranium.suffix }
+
+ent-WallRockArtifactFragment = { ent-WallRock }
+    .desc = { ent-BaseVeinArtifactFragment.desc }
+    .suffix = { ent-BaseVeinArtifactFragment.suffix }
+
+ent-WallRockSalt = { ent-WallRock }
+    .desc = { ent-BaseVeinSalt.desc }
+    .suffix = { ent-BaseVeinSalt.suffix }
+
+ent-WallRockSnow = сугроб
+    .desc = { ent-BaseStructureWall.desc }
+    .suffix = { ent-WallRock.suffix }
+
+ent-WallRockSnowCoal = { ent-WallRockSnow }
+    .desc = { ent-BaseVeinCoal.desc }
+    .suffix = { ent-BaseVeinCoal.suffix }
+
+ent-WallRockSnowGold = { ent-WallRockSnow }
+    .desc = { ent-BaseVeinGold.desc }
+    .suffix = { ent-BaseVeinGold.suffix }
+
+ent-WallRockSnowDiamond = { ent-WallRockSnow }
+    .desc = { ent-BaseVeinDiamond.desc }
+    .suffix = { ent-BaseVeinDiamond.suffix }
+
+ent-WallRockSnowPlasma = { ent-WallRockSnow }
+    .desc = { ent-BaseVeinPlasma.desc }
+    .suffix = { ent-BaseVeinPlasma.suffix }
+
+ent-WallRockSnowQuartz = { ent-WallRockSnow }
+    .desc = { ent-BaseVeinQuartz.desc }
+    .suffix = { ent-BaseVeinQuartz.suffix }
+
+ent-WallRockSnowSilver = { ent-WallRockSnow }
+    .desc = { ent-BaseVeinSilver.desc }
+    .suffix = { ent-BaseVeinSilver.suffix }
+
+ent-WallRockSnowTin = { ent-WallRockSnow }
+    .desc = { ent-BaseVeinSteel.desc }
+    .suffix = { ent-BaseVeinSteel.suffix }
+
+ent-WallRockSnowUranium = { ent-WallRockSnow }
+    .desc = { ent-BaseVeinUranium.desc }
+    .suffix = { ent-BaseVeinUranium.suffix }
+
+ent-WallRockSnowArtifactFragment = { ent-WallRockSnow }
+    .desc = { ent-BaseVeinArtifactFragment.desc }
+    .suffix = { ent-BaseVeinArtifactFragment.suffix }
+
+ent-WallRockSnowSalt = { ent-WallRockSnow }
+    .desc = { ent-BaseVeinSalt.desc }
+    .suffix = { ent-BaseVeinSalt.suffix }
+
+ent-WallRockSand = песчаник
+    .desc = { ent-BaseStructureWall.desc }
+    .suffix = { ent-WallRock.suffix }
+
+ent-WallRockSandCoal = { ent-WallRockSand }
+    .desc = { ent-BaseVeinCoal.desc }
+    .suffix = { ent-BaseVeinCoal.suffix }
+
+ent-WallRockSandGold = { ent-WallRockSand }
+    .desc = { ent-BaseVeinGold.desc }
+    .suffix = { ent-BaseVeinGold.suffix }
+
+ent-WallRockSandDiamond = { ent-WallRockSand }
+    .desc = { ent-BaseVeinDiamond.desc }
+    .suffix = { ent-BaseVeinDiamond.suffix }
+
+ent-WallRockSandPlasma = { ent-WallRockSand }
+    .desc = { ent-BaseVeinPlasma.desc }
+    .suffix = { ent-BaseVeinPlasma.suffix }
+
+ent-WallRockSandQuartz = { ent-WallRockSand }
+    .desc = { ent-BaseVeinQuartz.desc }
+    .suffix = { ent-BaseVeinQuartz.suffix }
+
+ent-WallRockSandSilver = { ent-WallRockSand }
+    .desc = { ent-BaseVeinSilver.desc }
+    .suffix = { ent-BaseVeinSilver.suffix }
+
+ent-WallRockSandTin = { ent-WallRockSand }
+    .desc = { ent-BaseVeinSteel.desc }
+    .suffix = { ent-BaseVeinSteel.suffix }
+
+ent-WallRockSandUranium = { ent-WallRockSand }
+    .desc = { ent-BaseVeinUranium.desc }
+    .suffix = { ent-BaseVeinUranium.suffix }
+
+ent-WallRockSandArtifactFragment = { ent-WallRockSand }
+    .desc = { ent-BaseVeinArtifactFragment.desc }
+    .suffix = { ent-BaseVeinArtifactFragment.suffix }
+
+ent-WallRockSandSalt = { ent-WallRockSand }
+    .desc = { ent-BaseVeinSalt.desc }
+    .suffix = { ent-BaseVeinSalt.suffix }
+
+ent-WallRockChromite = хромит
+    .desc = { ent-BaseStructureWall.desc }
+    .suffix = { ent-WallRock.suffix }
+
+ent-WallRockChromiteCoal = { ent-WallRockChromite }
+    .desc = { ent-BaseVeinCoal.desc }
+    .suffix = { ent-BaseVeinCoal.suffix }
+
+ent-WallRockChromiteGold = { ent-WallRockChromite }
+    .desc = { ent-BaseVeinGold.desc }
+    .suffix = { ent-BaseVeinGold.suffix }
+
+ent-WallRockChromiteDiamond = { ent-WallRockChromite }
+    .desc = { ent-BaseVeinDiamond.desc }
+    .suffix = { ent-BaseVeinDiamond.suffix }
+
+ent-WallRockChromitePlasma = { ent-WallRockChromite }
+    .desc = { ent-BaseVeinPlasma.desc }
+    .suffix = { ent-BaseVeinPlasma.suffix }
+
+ent-WallRockChromiteQuartz = { ent-WallRockChromite }
+    .desc = { ent-BaseVeinQuartz.desc }
+    .suffix = { ent-BaseVeinQuartz.suffix }
+
+ent-WallRockChromiteSilver = { ent-WallRockChromite }
+    .desc = { ent-BaseVeinSilver.desc }
+    .suffix = { ent-BaseVeinSilver.suffix }
+
+ent-WallRockChromiteTin = { ent-WallRockChromite }
+    .desc = { ent-BaseVeinSteel.desc }
+    .suffix = { ent-BaseVeinSteel.suffix }
+
+ent-WallRockChromiteUranium = { ent-WallRockChromite }
+    .desc = { ent-BaseVeinUranium.desc }
+    .suffix = { ent-BaseVeinUranium.suffix }
+
+ent-WallRockChromiteArtifactFragment = { ent-WallRockChromite }
+    .desc = { ent-BaseVeinArtifactFragment.desc }
+    .suffix = { ent-BaseVeinArtifactFragment.suffix }
+
+ent-WallRockChromiteSalt = { ent-WallRockChromite }
+    .desc = { ent-BaseVeinSalt.desc }
+    .suffix = { ent-BaseVeinSalt.suffix }

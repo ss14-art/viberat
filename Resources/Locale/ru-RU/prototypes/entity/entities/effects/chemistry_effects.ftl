@@ -1,0 +1,23 @@
+ent-Smoke = дым
+
+ent-TearGasSmoke = слезоточивый газ
+
+ent-TearGasSmokeWhite = { ent-TearGasSmoke }
+
+ent-WizardSmoke = дым
+
+ent-Foam = пена
+
+ent-MetalFoam = металлическая пена
+
+ent-IronMetalFoam = железная пена
+
+ent-AluminiumMetalFoam = алюминиевая пена
+
+ent-BaseFoamedMetal = основание пенометалл
+
+ent-FoamedIronMetal = вспененное железо
+    .desc = Для заделывания пробоин в корпусе.
+
+ent-FoamedAluminiumMetal = вспененный алюминий
+    .desc = Для заделывания пробоин в корпусе.

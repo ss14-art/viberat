@@ -1,0 +1,15 @@
+action-speech-spell-forcewall = Тарколь Минти Жери!!!
+action-speech-spell-knock = Оли Оксин Фиера!!!
+action-speech-spell-smite = Эй Нэт!!
+action-speech-spell-summon-magicarp = Аи Хюс ЕС!!!
+action-speech-spell-summon-guns = Йорни Вес-Корфа!!!
+action-speech-spell-summon-magic = RYGOIN FEMA-VERECO!!!
+action-speech-spell-mind-swap = Джинью Капан!!
+action-speech-spell-cluwne = Знай!
+action-speech-spell-slip = СПАСИТЕ ПАРРИ!!!
+action-speech-spell-charge = Дири Кел!!
+action-speech-spell-fireball-1 = ОНИ'СОМА!!!
+action-speech-spell-fireball-2 = ФИР-БХАЛ!!!
+action-speech-spell-fireball-3 = TEU A'SHIES!!!
+action-speech-spell-fireball-4 = Б'КЕМ ТОАСТ!!!
+action-speech-spell-fireball-5 = КА'Е БЕМЕ!!!

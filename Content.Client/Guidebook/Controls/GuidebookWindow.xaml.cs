@@ -63,6 +63,36 @@ public sealed partial class GuidebookWindow : FancyWindow, ILinkClickHandler, IA
         ForwardButton.OnPressed += _ => NavigateHistory(_historyIndex + 1);
     }
 
+    // rat-edit start
+    [Dependency] private Content.Client.Localizations.DynamicLocalizationManager _languages = default!;
+    private List<ProtoId<GuideEntryPrototype>>? _roots;
+    private ProtoId<GuideEntryPrototype>? _forcedRoot;
+
+    protected override void EnteredTree()
+    {
+        base.EnteredTree();
+        _languages.CultureChanged += RefreshLanguage;
+    }
+
+    protected override void ExitedTree()
+    {
+        _languages.CultureChanged -= RefreshLanguage;
+        base.ExitedTree();
+    }
+
+    private void RefreshLanguage(System.Globalization.CultureInfo previous, System.Globalization.CultureInfo current)
+    {
+        Title = Loc.GetString("guidebook-window-title");
+        BackButton.ToolTip = Loc.GetString("guidebook-history-back-tooltip");
+        ForwardButton.ToolTip = Loc.GetString("guidebook-history-forward-tooltip");
+        HomeButton.Text = Loc.GetString("ui-rules-button-home");
+        SearchBar.PlaceHolder = Loc.GetString("guidebook-filter-placeholder-text");
+        RepopulateTree(_roots, _forcedRoot);
+        if (Selected is { } id && _entries.TryGetValue(id, out var entry))
+            ShowGuide(entry);
+    }
+    // rat-edit end
+
     public void HandleClick(string link)
     {
         if (!_entries.TryGetValue(link, out var entry))
@@ -164,7 +194,7 @@ public sealed partial class GuidebookWindow : FancyWindow, ILinkClickHandler, IA
         EntryContainer.Visible = true;
         SearchBar.Text = "";
         EntryContainer.RemoveAllChildren();
-        using var file = _resourceManager.ContentFileReadText(entry.Text);
+        using var file = _resourceManager.ContentFileReadText(DocumentParsingManager.LocalizedPath(_resourceManager, entry.Text)); // rat-edit
 
         SearchContainer.Visible = entry.FilterEnabled;
         ReturnContainer.Visible = entry.RuleEntry && entry.Id != CoreRuleEntry.Id;
@@ -316,6 +346,8 @@ public sealed partial class GuidebookWindow : FancyWindow, ILinkClickHandler, IA
         var changed = entries.Count != _entries.Count || !entries.All(_entries.Contains);
         if (changed)
         {
+            _roots = rootEntries; // rat-edit
+            _forcedRoot = forceRoot; // rat-edit
             _entries = entries;
             RepopulateTree(rootEntries, forceRoot);
 

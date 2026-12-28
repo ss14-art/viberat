@@ -51,18 +51,29 @@ public sealed partial class DocumentParsingManager
         _sawmill = Logger.GetSawmill("Guidebook");
     }
 
+    // rat-edit start
+    internal static ResPath LocalizedPath(IResourceManager resources, ResPath original)
+    {
+        if (System.Globalization.CultureInfo.CurrentUICulture.Name != "ru-RU")
+            return original;
+
+        var translated = new ResPath(original.ToString().Replace("/ServerInfo/Guidebook/", "/ServerInfo/_Rat/ru-RU/Guidebook/"));
+        return resources.ContentFileExists(translated) ? translated : original;
+    }
+    // rat-edit end
+
     public bool TryAddMarkup(Control control, ProtoId<GuideEntryPrototype> entryId)
     {
         if (!_prototype.Resolve(entryId, out var entry))
             return false;
 
-        using var file = _resourceManager.ContentFileReadText(entry.Text);
+        using var file = _resourceManager.ContentFileReadText(DocumentParsingManager.LocalizedPath(_resourceManager, entry.Text)); // rat-edit
         return TryAddMarkup(control, file.ReadToEnd());
     }
 
     public bool TryAddMarkup(Control control, GuideEntry entry)
     {
-        using var file = _resourceManager.ContentFileReadText(entry.Text);
+        using var file = _resourceManager.ContentFileReadText(DocumentParsingManager.LocalizedPath(_resourceManager, entry.Text)); // rat-edit
         return TryAddMarkup(control, file.ReadToEnd());
     }
 

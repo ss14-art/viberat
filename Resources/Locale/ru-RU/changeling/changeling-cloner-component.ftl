@@ -1,0 +1,9 @@
+changeling-cloner-component-empty = Он пуст.
+changeling-cloner-component-filled = В нем есть образец ДНК.
+changeling-cloner-component-spent = Он был использован.
+changeling-cloner-component-reset-verb = Сброс ДНК
+changeling-cloner-component-reset-popup = You purge the injector's DNA storage.
+changeling-cloner-component-draw-user = Вы начинаете рисовать ДНК из {$target}.
+changeling-cloner-component-draw-target = {CAPITALIZE($user)} Начинает отбирать у вас ДНК.
+changeling-cloner-component-inject-user = Вы начинаете вводить ДНК в {$target}.
+changeling-cloner-component-inject-target = {CAPITALIZE($user)} Начинает вводить в вас ДНК.

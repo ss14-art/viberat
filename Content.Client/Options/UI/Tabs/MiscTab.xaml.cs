@@ -17,6 +17,8 @@ public sealed partial class MiscTab : Control
     [Dependency] private IPlayerManager _playerManager = default!;
     [Dependency] private IPrototypeManager _prototypeManager = default!;
 
+    [Dependency] private Content.Client.Localizations.DynamicLocalizationManager _languages = default!; // rat-edit
+
     public MiscTab()
     {
         RobustXamlLoader.Load(this);
@@ -27,19 +29,26 @@ public sealed partial class MiscTab : Control
         var themeEntries = new List<OptionDropDownCVar<string>.ValueOption>();
         foreach (var gear in themes)
         {
-            themeEntries.Add(new OptionDropDownCVar<string>.ValueOption(gear.ID, Loc.GetString(gear.Name)));
+            themeEntries.Add(new OptionDropDownCVar<string>.ValueOption(gear.ID, () => Loc.GetString(gear.Name))); // rat-edit
         }
 
         var layoutEntries = new List<OptionDropDownCVar<string>.ValueOption>();
         foreach (var layout in Enum.GetValues(typeof(ScreenType)))
         {
-            layoutEntries.Add(new OptionDropDownCVar<string>.ValueOption(layout.ToString()!, Loc.GetString($"ui-options-hud-layout-{layout.ToString()!.ToLower()}")));
+            layoutEntries.Add(new OptionDropDownCVar<string>.ValueOption(layout.ToString()!, () => Loc.GetString($"ui-options-hud-layout-{layout.ToString()!.ToLower()}"))); // rat-edit
         }
 
         // Channel can be null in replays so.
         // ReSharper disable once ConditionalAccessQualifierIsNonNullableAccordingToAPIContract
         ShowOocPatronColor.Visible = _playerManager.LocalSession?.Channel?.UserData.PatronTier is { };
 
+        // rat-edit start
+        var languages = _languages.GetAvailableCultures().Select(culture =>
+            new OptionDropDownCVar<string>.ValueOption(culture.Name,
+                Content.Client.Localizations.DynamicLocalizationManager.GetCultureLabel(culture))).ToList();
+        Control.AddOptionDropDown(CVars.LocCultureName, DropDownLanguage, languages,
+            StringComparer.OrdinalIgnoreCase, static () => Content.Shared.Localizations.ContentLocalizationManager.DefaultCulture);
+        // rat-edit end
         Control.AddOptionDropDown(CVars.InterfaceTheme, DropDownHudTheme, themeEntries);
         Control.AddOptionDropDown(CCVars.UILayout, DropDownHudLayout, layoutEntries);
 
@@ -55,4 +64,28 @@ public sealed partial class MiscTab : Control
 
         Control.Initialize();
     }
+
+    // rat-edit start
+    public void ReloadLocalization()
+    {
+        GeneralUiStyleLabel.Text = Loc.GetString("ui-options-general-ui-style");
+        DropDownLanguage.Title = Loc.GetString("ui-options-language");
+        DropDownHudTheme.Title = Loc.GetString("ui-options-hud-theme");
+        DropDownHudLayout.Title = Loc.GetString("ui-options-hud-layout");
+        GeneralDiscordLabel.Text = Loc.GetString("ui-options-general-discord");
+        DiscordRich.Text = Loc.GetString("ui-options-discordrich");
+        GeneralSpeechLabel.Text = Loc.GetString("ui-options-general-speech");
+        ShowOocPatronColor.Text = Loc.GetString("ui-options-show-ooc-patron-color");
+        ShowLoocAboveHeadCheckBox.Text = Loc.GetString("ui-options-show-looc-on-head");
+        FancySpeechBubblesCheckBox.Text = Loc.GetString("ui-options-fancy-speech");
+        FancyNameBackgroundsCheckBox.Text = Loc.GetString("ui-options-fancy-name-background");
+        GeneralCursorLabel.Text = Loc.GetString("ui-options-general-cursor");
+        ShowHeldItemCheckBox.Text = Loc.GetString("ui-options-show-held-item");
+        ShowCombatModeIndicatorsCheckBox.Text = Loc.GetString("ui-options-show-combat-mode-indicators");
+        GeneralStorageLabel.Text = Loc.GetString("ui-options-general-storage");
+        OpaqueStorageWindowCheckBox.Text = Loc.GetString("ui-options-opaque-storage-window");
+        StaticStorageUI.Text = Loc.GetString("ui-options-static-storage-ui");
+        Control.ReloadLocalization();
+    }
+    // rat-edit end
 }

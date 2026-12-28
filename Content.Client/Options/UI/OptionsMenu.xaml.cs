@@ -15,6 +15,15 @@ namespace Content.Client.Options.UI
             RobustXamlLoader.Load(this);
             IoCManager.InjectDependencies(this);
 
+            // rat-edit start
+            ReloadLocalization();
+            UpdateTabs();
+        }
+
+        public void ReloadLocalization()
+        {
+            Title = Loc.GetString("ui-options-title");
+            // rat-edit end
             Tabs.SetTabTitle(0, Loc.GetString("ui-options-tab-misc"));
             Tabs.SetTabTitle(1, Loc.GetString("ui-options-tab-graphics"));
             Tabs.SetTabTitle(2, Loc.GetString("ui-options-tab-controls"));
@@ -22,7 +31,14 @@ namespace Content.Client.Options.UI
             Tabs.SetTabTitle(4, Loc.GetString("ui-options-tab-accessibility"));
             Tabs.SetTabTitle(5, Loc.GetString("ui-options-tab-admin"));
 
-            UpdateTabs();
+            // rat-edit start
+            MiscTab.ReloadLocalization();
+            GraphicsTab.ReloadLocalization();
+            AdminOptionsTab.ReloadLocalization();
+            AudioTab.ReloadLocalization();
+            AccessibilityTab.ReloadLocalization();
+            KeyRebindTab.ReloadLocalization();
+            // rat-edit end
         }
 
         public void UpdateTabs()

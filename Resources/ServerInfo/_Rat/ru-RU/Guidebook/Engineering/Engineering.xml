@@ -1,0 +1,31 @@
+<Document>
+  # Инженерный отдел
+  [color=#f39f27]Инженерный отдел[/color] является сочетанием [textlink="строительство" link="Construction"] работа, [textlink="ремонт" link="ExpandingRepairingStation"] Работа, поддержание машины смерти, которая производит [textlink="питание" link="Power"]Убедитесь, что станция содержит [textlink="воздухопроницаемый" link="Atmospherics"].
+
+  ## Персонал
+  [color=#f39f27]Инженерный отдел[/color]Персонал состоит из технических помощников, инженеров станций и атмосферных техников.
+  Инженерией управляет главный инженер.
+
+  <Box>
+    <GuideEntityEmbed Entity="ToyFigurineEngineer" Caption="инженер"/>
+    <GuideEntityEmbed Entity="ToyFigurineAtmosTech" Caption="атмосийский"/>
+    <GuideEntityEmbed Entity="ToyFigurineChiefEngineer" Caption="СЕ"/>
+  </Box>
+
+  ## Инструменты
+  <Box>
+    <GuideEntityEmbed Entity="Wrench"/>
+    <GuideEntityEmbed Entity="Crowbar"/>
+    <GuideEntityEmbed Entity="Screwdriver"/>
+    <GuideEntityEmbed Entity="Wirecutter"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="Welder"/>
+    <GuideEntityEmbed Entity="Multitool"/>
+    <GuideEntityEmbed Entity="NetworkConfigurator"/>
+  </Box>
+  Ваш основной набор инструментов - это небольшое разнообразие инструментов.
+  Если вы инженер, то у вас должен быть пояс на талии, содержащий один из них; если нет, вы, вероятно, можете найти их в валах технического обслуживания и в хранилище инструментов в различных ящиках инструментов и торговых автоматах.
+
+  Большинство задач будут иметь объяснители, как их выполнять на экзамене; например, если вы не можете найти ответы на вопросы. [textlink="строительство" link="Construction"] Стена, она подскажет вам следующий шаг, если вы посмотрите на нее немного ближе.
+</Document>

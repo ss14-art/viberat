@@ -1,0 +1,58 @@
+﻿<Document>
+  # Атмосферные системы
+  Atmos имеет широкий спектр устройств, предназначенных для перемещения, управления и иного манипулирования газом.
+  Эти устройства часто работают вместе, чтобы поддерживать безопасную, дышащую атмосферу для экипажа или для достижения общей задачи.
+
+  В этом разделе рассматриваются различные системы, которые есть в распоряжении Atmos, как они соединяются и как они идеально используются.
+
+
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeHalf" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeBend" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeFourway" Caption=""/>
+    <GuideEntityEmbed Entity="GasPressurePump" Caption=""/>
+    <GuideEntityEmbed Entity="GasVolumePump" Caption=""/>
+  </Box>
+  <Box>
+    ## Трубопроводные сети
+  </Box>
+  <Box>
+    [color=#999999][italic]Взаимосвязанные трубы с общей задачей - обычно называемой Пипенец[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ComputerAlert" Caption=""/>
+    <GuideEntityEmbed Entity="AirAlarm" Caption=""/>
+  </Box>
+  <Box>
+    ## Контроль и управление устройствами
+  </Box>
+  <Box>
+    [color=#999999][italic]Мониторинг и контроль устройств, которые управляют локальной атмосферой[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="Firelock" Caption=""/>
+    <GuideEntityEmbed Entity="FireAlarm" Caption=""/>
+  </Box>
+  <Box>
+    ## Контроль пожаров и состава воздуха
+  </Box>
+  <Box>
+    [color=#999999][italic]Устройства для контроля и предотвращения утечек газа и пожаров[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="GasMinerOxygenStation" Caption=""/>
+    <GuideEntityEmbed Entity="AirCanister" Caption=""/>
+  </Box>
+  <Box>
+    ## Добыча и хранение газов
+  </Box>
+  <Box>
+    [color=#999999][italic] Устройства для добычи нового газа для станции, чтобы использовать, и хранить его для дальнейшего использования.[italic][/color]
+  </Box>
+
+</Document>

@@ -1,0 +1,54 @@
+<Document>
+# Наука
+[color=#c96dbf]Наука[/color], которую часто называют исследовательским отделом, занимается накоплением исследовательских очков для открытия новых технологий и использованием этих технологий для производства новых предметов на станках, помогающих станции.
+
+## Персонал
+В [color=#c96dbf]науке[/color] работают научные ассистенты и учёные. Руководит ею [color=#c96dbf]директор исследований[/color].
+
+  <Box>
+   <GuideEntityEmbed Entity="ToyFigurineScientist" Caption="Учёный"/>
+   <GuideEntityEmbed Entity="ToyFigurineResearchDirector" Caption="Директор исследований"/>
+  </Box>
+
+## Технологии
+  <Box>
+    <GuideEntityEmbed Entity="ComputerResearchAndDevelopment"/>
+    <GuideEntityEmbed Entity="ResearchAndDevelopmentServer"/>
+  </Box>
+Самое важное в вашем отделе - сервер НИОКР, хранящий открытые технологии, и консоль НИОКР, позволяющая открывать [color=#a4885c]технологии[/color].
+
+Каждая технология стоит [color=#a4885c]исследовательских очков[/color] и открывает рецепты на станках. У некоторых технологий есть предварительные условия, которые нужно открыть перед изучением.
+
+[textlink="Нажмите здесь, чтобы увидеть список технологий." link="Technologies"].
+
+## Дисциплины
+Технологии распределены по 4 разным дисциплинам:
+  <Box>
+    <GuideEntityEmbed Entity="Wrench" Caption="Промышленность"/>
+    <GuideEntityEmbed Entity="WeaponTetherGun" Caption="Эксперименты"/>
+    <GuideEntityEmbed Entity="ComputerTelevision" Caption="Гражданские услуги"/>
+    <GuideEntityEmbed Entity="WeaponXrayCannon" Caption="Арсенал"/>
+  </Box>
+
+<GuideEntityEmbed Entity="ComputerResearchAndDevelopment"/> Проверьте ближайшую консоль НИОКР, чтобы понять, какие исследования скрываются за каждым древом дисциплины.
+
+## Уровни
+В каждом древе дисциплины до 3 уровней технологий. Изначально вам доступен только уровень 1.
+
+Чтобы двигаться дальше, нужно исследовать до [color=brown]75%[/color] текущего уровня. Так, для открытия исследований T2 нужно изучить 75% T1.
+
+А вот на [color=green]уровне 3[/color] начинается самое интересное. Если вы исследуете технологию T3, вы [color=brown]закрываете[/color] T3 в других дисциплинах. Если только не найдёте обходной путь... лучше спросите [color=purple]директора исследований[/color].
+
+## Станки
+  <Box>
+    <GuideEntityEmbed Entity="Protolathe"/>
+    <GuideEntityEmbed Entity="CircuitImprinter"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="ExosuitFabricator"/>
+    <GuideEntityEmbed Entity="MedicalTechFab"/>
+    <GuideEntityEmbed Entity="SecurityTechFab"/>
+  </Box>
+На станке можно выбрать сервер, чтобы печатать открытые вами рецепты. Для них нужны разные материалы (сталь, стекло, пластик, золото, плазма), которые можно получить в снабжении или утилизации.
+
+</Document>

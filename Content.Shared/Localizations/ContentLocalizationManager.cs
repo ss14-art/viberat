@@ -10,7 +10,11 @@ namespace Content.Shared.Localizations
         [Dependency] private ILocalizationManager _loc = default!;
 
         // If you want to change your codebase's language, do it here.
-        private const string Culture = "en-US";
+        public const string DefaultCulture = "ru-RU"; // rat-edit
+        // rat-edit start
+        private const string EnglishCulture = "en-US";
+        private readonly HashSet<string> _initializedCultures = new(StringComparer.OrdinalIgnoreCase);
+        // rat-edit end
 
         /// <summary>
         /// Custom format strings used for parsing and displaying minutes:seconds timespans.
@@ -23,11 +27,28 @@ namespace Content.Shared.Localizations
             @"mm"
         };
 
+        // rat-edit start
         public void Initialize()
         {
-            var culture = new CultureInfo(Culture);
+            var culture = CultureInfo.GetCultureInfo(DefaultCulture);
+            var english = CultureInfo.GetCultureInfo(EnglishCulture);
+            LoadCulture(culture);
+            LoadCulture(english);
+            _loc.SetFallbackCulture(english);
+            _loc.SetCulture(culture);
+            // Gameplay and persistence parse machine-readable numbers using invariant formatting.
+            CultureInfo.CurrentCulture = CultureInfo.InvariantCulture;
+        }
 
-            _loc.LoadCulture(culture);
+        /// <summary>Loads a locale and registers its content-specific Fluent functions once.</summary>
+        public void LoadCulture(CultureInfo culture)
+        {
+            if (!_loc.HasCulture(culture))
+                _loc.LoadCulture(culture);
+
+            if (!_initializedCultures.Add(culture.Name))
+                return;
+
             _loc.AddFunction(culture, "PRESSURE", FormatPressure);
             _loc.AddFunction(culture, "POWERWATTS", FormatPowerWatts);
             _loc.AddFunction(culture, "POWERJOULES", FormatPowerJoules);
@@ -46,11 +67,13 @@ namespace Content.Shared.Localizations
              * localization you should NOT modify these, instead add new functions specific to your language/culture.
              * This ensures the english translations continue to work as expected when fallbacks are needed.
              */
-            var cultureEn = new CultureInfo("en-US");
-
-            _loc.AddFunction(cultureEn, "MAKEPLURAL", FormatMakePlural);
-            _loc.AddFunction(cultureEn, "MANY", FormatMany);
+            if (culture.Name.Equals(EnglishCulture, StringComparison.OrdinalIgnoreCase))
+            {
+                _loc.AddFunction(culture, "MAKEPLURAL", FormatMakePlural);
+                _loc.AddFunction(culture, "MANY", FormatMany);
+            }
         }
+        // rat-edit end
 
         private ILocValue FormatMany(LocArgs args)
         {
@@ -70,7 +93,7 @@ namespace Content.Shared.Localizations
         {
             var number = ((LocValueNumber) args.Args[0]).Value * 100;
             var maxDecimals = (int)Math.Floor(((LocValueNumber) args.Args[1]).Value);
-            var formatter = (NumberFormatInfo)NumberFormatInfo.GetInstance(CultureInfo.GetCultureInfo(Culture)).Clone();
+            var formatter = (NumberFormatInfo)NumberFormatInfo.GetInstance(CultureInfo.GetCultureInfo(DefaultCulture)).Clone();
             formatter.NumberDecimalDigits = maxDecimals;
             return new LocValueString(string.Format(formatter, "{0:N}", number).TrimEnd('0').TrimEnd(char.Parse(formatter.NumberDecimalSeparator)) + "%");
         }
@@ -79,7 +102,7 @@ namespace Content.Shared.Localizations
         {
             var number = ((LocValueNumber) args.Args[0]).Value;
             var maxDecimals = (int)Math.Floor(((LocValueNumber) args.Args[1]).Value);
-            var formatter = (NumberFormatInfo)NumberFormatInfo.GetInstance(CultureInfo.GetCultureInfo(Culture)).Clone();
+            var formatter = (NumberFormatInfo)NumberFormatInfo.GetInstance(CultureInfo.GetCultureInfo(DefaultCulture)).Clone();
             formatter.NumberDecimalDigits = maxDecimals;
             return new LocValueString(string.Format(formatter, "{0:N}", number).TrimEnd('0').TrimEnd(char.Parse(formatter.NumberDecimalSeparator)));
         }

@@ -1,0 +1,7 @@
+cmd-merge_grids-desc = Объединяет 2 грида в 1 грид
+cmd-merge_grids-help = Использование: merge_grids <gridUid1> <gridUid2> <offsetX> <offsetY> [angle]
+cmd-merge_grids-hintA = Грид A
+cmd-merge_grids-hintB = Грид B
+cmd-merge_grids-xOffset = Смещение по X
+cmd-merge_grids-yOffset = Смещение по Y
+cmd-merge_grids-angle = [угол]

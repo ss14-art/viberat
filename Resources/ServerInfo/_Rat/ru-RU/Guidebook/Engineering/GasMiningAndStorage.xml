@@ -1,0 +1,66 @@
+﻿<Document>
+  # Добыча и хранение газов
+  Часто используются газы постоянно. Если они потеряны для [textlink="пространство" link="Spacing"] Используемая в камере сгорания, станция должна быть в состоянии производить больше газа, чтобы заменить потерянное.
+  Также необходимо хранить газ безопасным и эффективным способом.
+
+  ## Газодобывающие компании
+  Газодобывающие предприятия используются для пополнения газоснабжения станции. Они находятся в резервуарах для хранения газа в атмосфере.
+
+  <Box>
+    <GuideEntityEmbed Entity="GasMinerOxygenStation"/>
+    <GuideEntityEmbed Entity="GasMinerNitrogenStation"/>
+  </Box>
+
+  Газодобывающие компании постоянно производят газ комнатной температуры и выталкивают его в открытую атмосферу. Они не требуют никакой власти для функционирования и никогда не перестают работать, если они не достигли определенного уровня. [bold]давление отключения[/bold].
+
+  Вы можете увидеть больше информации о газовых шахтерах, проверив их с помощью [color=yellow][bold][keybind="ExamineEntity"][/bold][/color].
+  Попробуйте проверить газовые шахтеры, представленные выше.
+
+  Газовые шахтеры бывают ярусами, причем более крупные версии имеют более высокое давление, чем более мелкие.
+
+  <Box>
+    <GuideEntityEmbed Entity="GasMinerNitrogen" Caption="300 кПа"/>
+    <GuideEntityEmbed Entity="GasMinerNitrogenStation" Caption="1000 кПа"/>
+    <GuideEntityEmbed Entity="GasMinerNitrogenStationLarge" Caption="4500 кПа"/>
+  </Box>
+
+  Если газовики когда-либо не будут закрепляться на станции, их можно будет закрепить с помощью обычного гаечного ключа.
+
+  ## Хранение газа
+  Газохранилища используются для хранения газа, добываемого шахтерами, и для обеспечения его доступности для других процессов. Они встречаются в атмосфере.
+
+  <Box>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="ReinforcedPlasmaWindow" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasOutletInjector" Rotation="270" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasMinerOxygenStation" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="GasPassiveVent" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="WallReinforced" Rotation="0" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    [color=#999999][italic]Пример небольшого газохранилища[italic][/color]
+  </Box>
+
+  Различные процессы атмос вставляют и удаляют газы из резервуаров для хранения газа.
+  Например:
+  - Газодобывающая компания обеспечивает свежие газы в резервуары для хранения газа, если есть место.
+  - Рециркулирующая сеть впрыскивает восстановленные газы в резервуары для хранения газа для повторного использования.
+  - Такие установки, как дистронет и камера сгорания, удаляют газы из резервуаров для хранения газа.
+
+  Газохранилища предназначены для измерения с помощью [textlink="Газовый анализатор" link="AtmosTools"].
+  Потому что отток вентиляции - это [textlink="пассивный вентилятор" link="PassiveVent"]Вы можете использовать a [textlink="газоанализатор" link="AtmosTools"] для измерения содержания газа в [textlink="насос" link="Pumps"] вход, который извлекается из резервуара для хранения газа.
+</Document>

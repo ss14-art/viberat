@@ -1,0 +1,25 @@
+﻿<Document>
+  #Ввод и выпуск атмосферы
+  Вставка и извлечение газов из существующей (или неприсутствующей) атмосферы является неотъемлемой частью работы Atmos.
+  <Box>
+    <GuideEntityEmbed Entity="GasVentPump"/>
+    <GuideEntityEmbed Entity="GasPassiveVent"/>
+    <GuideEntityEmbed Entity="GasOutletInjector"/>
+    <GuideEntityEmbed Entity="GasVentScrubber"/>
+    <GuideEntityEmbed Entity="PortableScrubber"/>
+  </Box>
+
+  С помощью этих устройств Atmos может вставлять, извлекать или очищать нежелательные газы из любой атмосферы, которую они хотели бы.
+  Это позволяет поддерживать безопасную, дышащую атмосферу.
+
+  Некоторые из этих устройств требуют [textlink="питание" link="Power"] может функционировать и может быть связан с [textlink="Воздушная тревога." link="AirAlarms"]
+
+  [textlink="Связывание" link="Networking"] Совместимые устройства с воздушной сигнализацией открывают больше возможностей конфигурации и функциональности. В противном случае эти устройства следуют своему по умолчанию поведению, как определено в подручных руководствах.
+
+  <Box>
+    <GuideEntityEmbed Entity="AirAlarm"/>
+    <GuideEntityEmbed Entity="Multitool"/>
+    <GuideEntityEmbed Entity="NetworkConfigurator"/>
+  </Box>
+
+</Document>

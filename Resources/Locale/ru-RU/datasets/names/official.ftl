@@ -1,0 +1,15 @@
+names-official-dataset-1 = В любое время
+names-official-dataset-2 = Бозон
+names-official-dataset-3 = Калорий
+names-official-dataset-4 = электрон
+names-official-dataset-5 = Фермион
+names-official-dataset-6 = Глуон
+names-official-dataset-7 = Адрон
+names-official-dataset-8 = Каон
+names-official-dataset-9 = Лептон
+names-official-dataset-10 = Мун Мун
+names-official-dataset-11 = нейтрино
+names-official-dataset-12 = Оддерон
+names-official-dataset-13 = фотон
+names-official-dataset-14 = Кварк
+names-official-dataset-15 = Спирион

@@ -1,0 +1,47 @@
+ent-CarpetBase = carpet
+    .desc = Fancy walking surface.
+
+ent-Carpet = { ent-CarpetBase }
+    .desc = { ent-CarpetBase.desc }
+    .suffix = Красный
+
+ent-CarpetBlack = { ent-CarpetBase }
+    .desc = { ent-CarpetBase.desc }
+    .suffix = Чёрный
+
+ent-CarpetPink = { ent-CarpetBase }
+    .desc = { ent-CarpetBase.desc }
+    .suffix = Розовый
+
+ent-CarpetBlue = { ent-CarpetBase }
+    .desc = { ent-CarpetBase.desc }
+    .suffix = Синий
+
+ent-CarpetGreen = { ent-CarpetBase }
+    .desc = { ent-CarpetBase.desc }
+    .suffix = Зелёный
+
+ent-CarpetOrange = { ent-CarpetBase }
+    .desc = { ent-CarpetBase.desc }
+    .suffix = Оранжевый
+
+ent-CarpetSBlue = { ent-CarpetBase }
+    .desc = { ent-CarpetBase.desc }
+    .suffix = Небесно-голубой
+
+ent-CarpetPurple = { ent-CarpetBase }
+    .desc = { ent-CarpetBase.desc }
+    .suffix = Фиолетовый
+
+ent-CarpetCyan = { ent-CarpetBase }
+    .desc = { ent-CarpetBase.desc }
+    .suffix = Голубой
+
+ent-CarpetWhite = { ent-CarpetBase }
+    .desc = { ent-CarpetBase.desc }
+    .suffix = Белый
+
+ent-CarpetChapel = ковёр церкви
+
+ent-CarpetCard = cardboard "carpet"
+    .desc = Even lino is better.

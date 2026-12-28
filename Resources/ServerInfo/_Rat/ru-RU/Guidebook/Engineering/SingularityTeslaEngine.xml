@@ -1,0 +1,97 @@
+<Document>
+  # Сингулярность и Тесла
+
+  Двигатель сингулярности / Tesla Engine может выйти [color=#a4885c]Бесконечная сила[/color] Это делает его ценным активом для станции.
+
+  Также может [color=red]Уничтожить всю станцию[/color] с одинаковой легкостью и требует тщательной подготовки и мониторинга для предотвращения [bold]свободно[/bold].
+
+  # Настройка
+  Оба двигателя выполняют одни и те же основные этапы установки, но имеют разные подсистемы и требования.
+
+  ## Поле сдерживания
+  Поле сдерживания - многослойное поле луча, которое отталкивает сингулярность или тесла, удерживая его от побега.
+
+  Излучающие лазеры и поля сдерживания также могут нанести ущерб и/или привести к отправке вас в глубокий космос. [color=#a4885c]Избегайте прикасаться к ним[/color] когда активны.
+
+  <Box>
+    <GuideEntityEmbed Entity="Emitter"/>
+    <GuideEntityEmbed Entity="ContainmentFieldGenerator"/>
+    <GuideEntityEmbed Entity="ContainmentField"/>
+  </Box>
+
+  Поле сдерживания генерируется между активными генераторами сдерживания, которые питаются от излучателей.
+
+  Генератор поля сдерживания может генерировать поле сдерживания, если:
+  - Генератор был включен,
+  - другой генератор поля находится в пределах 8 плиток,
+  - Полевые генераторы находятся на одной и той же оси.
+
+  Это означает, что максимальная длина поля удержания составляет 7 плиток.
+
+  Вы можете включить генератор поля сдерживания, взаимодействуя с ним с помощью [color=yellow][bold][keybind="Use"][/bold][/color].
+  Генераторы поля сдерживания не будут работать, если они не включены, даже когда они поражены излучателем. Не забудьте включить генератор поля!
+
+  Генератор поля сдерживания имеет внутренний энергетический уровень, который заполняется ударом по нему излучателем. Когда генератор поля сдерживания имеет достаточно накопленной энергии, он будет генерировать поле сдерживания.
+
+  Этот уровень энергии естественным образом будет разрушаться с течением времени, и поле исчезнет, когда уровень энергии достигнет нуля после задержки.
+
+  Когда поле сдерживания активно, вы не можете отключить генератор поля или отключить его. Вы должны дождаться, пока поле разложится, прежде чем вы сможете выключить генератор.
+
+  <Box>
+    <GuideEntityEmbed Entity="ContainmentFieldGenerator" Caption=""/>
+    <GuideEntityEmbed Entity="ContainmentField" Caption="" Rotation="90" Margin="0"/>
+    <GuideEntityEmbed Entity="ContainmentField" Caption="" Rotation="90" Margin="0"/>
+    <GuideEntityEmbed Entity="ContainmentField" Caption="" Rotation="90" Margin="0"/>
+    <GuideEntityEmbed Entity="ContainmentFieldGenerator" Caption=""/>
+  </Box>
+
+  ## Эмиттеры
+  Эмиттеры - это устройства, которые питают генераторы поля сдерживания.
+
+  <Box>
+    <GuideEntityEmbed Entity="Emitter"/>
+  </Box>
+
+  Излучатели подключаются к кабелям MV и запускают лазеры, если они имеют мощность и включены.
+
+  Рекомендуется для [color=#a4885c]блокировать излучатели[/color] с [color=yellow][bold][keybind="AltActivateItemInWorld"][/bold][/color]Чтобы предотвратить взлом неблагоприятных людей, чтобы потерять сингулярность или тесла, просто выключив поле.
+
+  ## Ускоритель частиц
+  Ускоритель частиц (PA) представляет собой многоклеточную структуру, которая запускает ускоренные частицы из своих излучателей.
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEndCap" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorControlBox" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ParticleAcceleratorFuelChamber" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="CableMV" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorPowerBox" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEmitterStarboard" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEmitterFore" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEmitterPort" Caption="" Margin="0"/>
+  </Box>
+
+  Некоторые станции уже имеют незавершенный ПА.
+  Чтобы завершить его, сначала убедитесь, что под коробкой питания PA есть кабель MV, закрепите все детали, а затем добавьте кабель LV к каждой части.
+
+  <Box>
+    <GuideEntityEmbed Entity="CableApcStack"/>
+  </Box>
+
+  Затем используйте отвертку, чтобы отвернуть панели.
+  [color=#a4885c]Сканировать части[/color] - с помощью компьютера управления PA проверить, работает ли он (PA не будет работать, если вы не сканируете его!).
+  Если он окажется неполным, проверьте, чего не хватает.
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorControlBox"/>
+  </Box>
+
+</Document>

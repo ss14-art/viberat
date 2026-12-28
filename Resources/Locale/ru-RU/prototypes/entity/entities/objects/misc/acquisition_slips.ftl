@@ -1,0 +1,26 @@
+ent-PaperAcquisitionSlip = acquisition slip
+    .desc = Квитанция с деталями заказа. Её можно отдать в отдел снабжения, чтобы завершить заказ.
+
+ent-PaperAcquisitionSlipMedical = { ent-PaperAcquisitionSlip }
+    .desc = { ent-PaperAcquisitionSlip.desc }
+    .suffix = Медицинский отдел
+
+ent-PaperAcquisitionSlipScience = { ent-PaperAcquisitionSlip }
+    .desc = { ent-PaperAcquisitionSlip.desc }
+    .suffix = Научный отдел
+
+ent-PaperAcquisitionSlipSecurity = { ent-PaperAcquisitionSlip }
+    .desc = { ent-PaperAcquisitionSlip.desc }
+    .suffix = СБ
+
+ent-PaperAcquisitionSlipService = { ent-PaperAcquisitionSlip }
+    .desc = { ent-PaperAcquisitionSlip.desc }
+    .suffix = Сервис
+
+ent-PaperAcquisitionSlipCargo = { ent-PaperAcquisitionSlip }
+    .desc = { ent-PaperAcquisitionSlip.desc }
+    .suffix = Снабжение
+
+ent-PaperAcquisitionSlipEngineering = { ent-PaperAcquisitionSlip }
+    .desc = { ent-PaperAcquisitionSlip.desc }
+    .suffix = Инженерный отдел

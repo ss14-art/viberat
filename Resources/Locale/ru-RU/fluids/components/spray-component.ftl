@@ -1,0 +1,2 @@
+spray-component-is-empty-message = Внутри ничего нет: { $entity }!
+pin-spray-popup-empty = { CAPITALIZE($entity) } увядает, его нужно полить!

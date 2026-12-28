@@ -4,7 +4,8 @@
     <BoxContainer Orientation="Vertical">
         <ScrollContainer VerticalExpand="True" HScrollEnabled="False">
             <BoxContainer Orientation="Vertical" Margin="8">
-                <Label Text="{Loc 'ui-options-accessibility-header-reduced-motion'}"
+                <!-- // rat-edit -->
+<Label Name="AccessibilityHeaderReducedMotionLabel" Text="{Loc 'ui-options-accessibility-header-reduced-motion'}"
                        StyleClasses="LabelKeyText"/>
                 <CheckBox Name="ReducedMotionCheckBox"
                     Text="{Loc 'ui-options-reduced-motion'}"
@@ -35,7 +36,8 @@
                         Text="{Loc 'ui-options-disable-singulo-warp'}"
                         ToolTip="{Loc 'ui-options-disable-singulo-warp-tooltip'}" />
                 </GridContainer>
-                <Label Text="{Loc 'ui-options-accessibility-header-visuals'}"
+                <!-- // rat-edit -->
+<Label Name="AccessibilityHeaderVisualsLabel" Text="{Loc 'ui-options-accessibility-header-visuals'}"
                        StyleClasses="LabelKeyText"/>
                 <CheckBox Name="EnableColorNameCheckBox" Text="{Loc 'ui-options-enable-color-name'}" />
                 <CheckBox Name="ColorblindFriendlyCheckBox" Text="{Loc 'ui-options-colorblind-friendly'}" />
@@ -51,7 +53,8 @@
                 <ui:OptionColorSlider Name="HighlightsColorSlider"
                     Title="{Loc 'ui-options-highlights-color'}"
                     Example="{Loc 'ui-options-highlights-color-example'}"/>
-                <Label Text="{Loc 'ui-options-accessibility-header-content'}"
+                <!-- // rat-edit -->
+<Label Name="AccessibilityHeaderContentLabel" Text="{Loc 'ui-options-accessibility-header-content'}"
                        StyleClasses="LabelKeyText"/>
                 <CheckBox Name="CensorNudityCheckBox" Text="{Loc 'ui-options-censor-nudity'}" />
             </BoxContainer>

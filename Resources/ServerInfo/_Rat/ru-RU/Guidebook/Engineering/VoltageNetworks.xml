@@ -1,0 +1,95 @@
+﻿<Document>
+  # Сети разного напряжения
+  На 14-й космической станции распределение энергии разделено на три отдельные сети напряжения.
+  Эти сети являются [color=green]Низкое напряжение[/color] Сеть, [color=Yellow]Среднее напряжение[/color] Сеть и тот [color=orange]Высокое напряжение[/color] Сеть.
+
+  Эти сети питают различные типы машин на станции.
+
+  <Box>
+    <GuideEntityEmbed Entity="CableHVStack"/>
+    <GuideEntityEmbed Entity="CableMVStack"/>
+    <GuideEntityEmbed Entity="CableApcStack"/>
+  </Box>
+
+  ## Сеть низкого напряжения
+   [color=green]Низкое напряжение[/color] Сеть используется для питания практически всех небольших машин на станции. Это включает в себя такие вещи, как свет, компьютеры и другие небольшие устройства.
+
+  <Box>
+    <GuideEntityEmbed Entity="PoweredSmallLight" Caption=""/>
+    <GuideEntityEmbed Entity="ComputerShuttleCargo" Caption=""/>
+    <GuideEntityEmbed Entity="ComputerComms" Caption=""/>
+    <GuideEntityEmbed Entity="Autolathe" Caption=""/>
+    <GuideEntityEmbed Entity="VendingMachineEngivend" Caption=""/>
+    <GuideEntityEmbed Entity="VendingMachineMedical" Caption=""/>
+    <GuideEntityEmbed Entity="AlwaysPoweredWallLight" Caption=""/>
+  </Box>
+
+  [color=green]Низкое напряжение[/color] Мощность обеспечивается APC, которые являются настенными устройствами, которые преобразуют мощность от [color=Yellow]Среднее напряжение[/color] Сеть для [color=green]Низкое напряжение[/color].
+
+  <Box>
+    <GuideEntityEmbed Entity="APCBasic"/>
+  </Box>
+
+  [color=green]Низкое напряжение[/color] Провод не должен быть запущен непосредственно на каждую машину, так как он может питать несколько машин, пока провод достаточно близок к машине.
+  Он может питать машины в пределах 2 плиток радиально и 3 плитки в каждом кардинальном направлении.
+
+  ## Сеть среднего напряжения
+   [color=Yellow]Среднее напряжение[/color] Сеть используется для питания БТР и других энергоемких машин, которые могут только принимать [color=Yellow]Среднее напряжение[/color] власть.
+  Ускоритель частиц является примером, поскольку он работает на [color=Yellow]Среднее напряжение[/color] власть.
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEndCap" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorControlBox" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ParticleAcceleratorFuelChamber" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="CableMV" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorPowerBox" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEmitterStarboard" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEmitterFore" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEmitterPort" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    [color=#999999][italic]Ускоритель частиц[italic][/color]
+  </Box>
+
+  [color=Yellow]Среднее напряжение[/color] Мощность обеспечивается подстанциями, которые представляют собой большие машины, которые преобразуют мощность от [color=Orange]Высокое напряжение[/color] Сеть для [color=Yellow]Среднее напряжение[/color].
+
+  Существуют также варианты стеновых подстанций для компактных помещений, таких как шаттлы.
+  <Box HorizontalAlignment="Stretch">
+    <Box>
+      <GuideEntityEmbed Entity="SubstationBasic"/>
+    </Box>
+    <Box>
+      <GuideEntityEmbed Entity="SubstationWallBasic"/>
+    </Box>
+  </Box>
+
+  ## Высоковольтная сеть
+   [color=Orange]Высокое напряжение[/color] Сеть используется для перемещения большого количества энергии по станции. Он используется для питания большинства оборудования для обработки электроэнергии, таких как блоки SMES и подстанции.
+
+  Большинство генераторов высокой производительности выдают мощность на [color=Orange]Высокое напряжение[/color] Сеть.
+
+  <Box>
+    <GuideEntityEmbed Entity="SMESBasic"/>
+    <GuideEntityEmbed Entity="RadiationCollector"/>
+    <GuideEntityEmbed Entity="TeslaCoil"/>
+    <GuideEntityEmbed Entity="SubstationBasic"/>
+  </Box>
+
+  ## Шоковый ущерб
+  Если вы шокированы кабелем, несущим мощность, вы понесете ущерб. Количество повреждений, которое вы получаете, зависит от напряжения кабеля, который вас шокировал.
+
+  [color=green]Низкое напряжение[/color] Кабель будет наносить меньше вреда, чем [color=Yellow]Среднее напряжение[/color] кабели, которые будут наносить меньше вреда, чем [color=Orange]Высокое напряжение[/color] Кабель.
+
+  энергичный [color=Orange]Высокое напряжение[/color] и [color=Yellow]Среднее напряжение[/color] Кабель болит, поэтому обязательно надевайте изолированные перчатки при работе с ним.
+
+</Document>

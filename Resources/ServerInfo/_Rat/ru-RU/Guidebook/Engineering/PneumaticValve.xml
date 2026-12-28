@@ -1,0 +1,43 @@
+﻿<Document>
+  # Пневматический клапан
+  Пневматический клапан представляет собой двунаправленный клапан, управляемый через входное давление.
+  <Box>
+    <GuideEntityEmbed Entity="PressureControlledValve"/>
+  </Box>
+
+  Пневматический клапан имеет 3 соединения: входное, выходное и контрольное.
+  Сбоку «входа» будет соединение ввода/вывода с наибольшим давлением, и может переключаться стороны, делая клапан двунаправленным.
+
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Ввод/вывод"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Контроль" Rotation="90"/>
+    <GuideEntityEmbed Entity="PressureControlledValve" Caption=""/>
+    <GuideEntityEmbed Entity="FloorTileItemSteel" Caption=""/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Ввод/вывод"/>
+  </Box>
+
+  Клапан будет [color=green]открытый[/color] когда давление на стороне вывода ниже, чем давление на стороне управления [color=orange][protodata="PressureControlledValve" comp="PressureControlledValve" member="Threshold"/] каша[/color].
+
+  Клапан будет [color=red]близко[/color] когда давление стороны выхода достигает давления стороны управления внутри [color=orange][protodata="PressureControlledValve" comp="PressureControlledValve" member="Threshold"/] каша[/color].
+
+  Например, пневматический клапан с управляющим давлением 500 кПа откроется, когда выходное давление составляет 500 кПа - [color=orange][protodata="PressureControlledValve" comp="PressureControlledValve" member="Threshold"/] каша[/color] или ниже, и он будет закрываться, когда выходное давление составляет 500 кПа - [color=orange][protodata="PressureControlledValve" comp="PressureControlledValve" member="Threshold"/] каша[/color] или выше.
+
+  Давление управления клапаном определяется соединением трубы, и как таковое может регулироваться на лету посредством [textlink="насос" link="Pumps"] или иным источником контроля давления.
+
+  ## Отличия от насосов
+
+  Пневматический клапан отличается от [textlink="насос" link="Pumps"] Газы передвигаются через работу.
+  Пневматический клапан представляет собой пассивное устройство, которое перемещает газ на основе более высокого давления входного газа, и поэтому он иногда может заполнять объемы быстрее, чем газ. [textlink="насос" link="Pumps"] Можно.
+
+  Например, пневматический клапан с управляющим давлением 500 кПа будет заполнять объем быстрее, чем давление. [textlink="насос" link="Pumps"] установлена на 500 кПа.
+  Однако, [textlink="насос" link="Pumps"] Он сможет более точно поддерживать давление в объеме.
+
+  Пневматический клапан может использоваться в различных приложениях, например:
+  - Автоматически выпускать газы в ожоговой камере на основе управляющего входа
+  - Быстрое наполнение объема, основанное на настраиваемом контрольном давлении
+
+</Document>

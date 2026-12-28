@@ -1,0 +1,20 @@
+<Document>
+# Технологии
+
+У всех технологий есть стоимость и требование по уровню для исследования. Их открытие добавляет различные рецепты, которые можно печатать на станках.
+
+Разные технологии и их дисциплины перечислены ниже.
+
+## Промышленность
+<GuideTechDisciplineEmbed Discipline="Industrial"/>
+
+## Арсенал
+<GuideTechDisciplineEmbed Discipline="Arsenal"/>
+
+## Эксперименты
+<GuideTechDisciplineEmbed Discipline="Experimental"/>
+
+## Гражданские услуги
+<GuideTechDisciplineEmbed Discipline="CivilianServices"/>
+
+</Document>

@@ -1,0 +1,6 @@
+ent-WallmountTelevision = television
+    .desc = Finally, some decent reception around here...
+    .suffix = entertainment
+
+ent-WallmountTelevisionFrame = television frame
+    .desc = Ooh, flatscreen. Still, just a frame...

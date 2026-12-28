@@ -1,0 +1,16 @@
+﻿<Document>
+  # Клапаны
+  Вентиляторы - это быстрый способ остановить или разрешить поток газа через [textlink="трубочист" link="PipeNetworks"].
+  <Box>
+    <GuideEntityEmbed Entity="GasValve"/>
+    <GuideEntityEmbed Entity="SignalControlledValve"/>
+    <GuideEntityEmbed Entity="PressureControlledValve"/>
+    <GuideEntityEmbed Entity="GasPassiveGate"/>
+    <GuideEntityEmbed Entity="GasPressureRegulator"/>
+  </Box>
+  Все клапаны не требуют [textlink="питание" link="Power"] - оперировать.
+
+  Клапаны могут выглядеть просто, но они могут обеспечить широкий спектр сложных трубных систем, в том числе:
+  - Сигнальные клапаны, реагирующие на сигналы воздушной тревоги или логические выходы затвора
+  - Пневматические клапаны, управляющие переменным вентиляцией отработанных газов из камеры сгорания
+</Document>

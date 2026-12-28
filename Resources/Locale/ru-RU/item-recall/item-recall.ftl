@@ -1,0 +1,9 @@
+item-recall-marked-name = напоминать {CAPITALIZE($item)}
+item-recall-marked-description = напоминать {$item} Вернись в свою руку.
+item-recall-item-marked = Ты нарисовал волшебную сигилу на {$item}.
+item-recall-item-already-marked = {CAPITALIZE($item)} Уже отмечен!
+item-recall-item-mark-empty = Вы должны держать предмет!
+item-recall-item-summon-self = {CAPITALIZE($item)} Появляется в руке!
+item-recall-item-summon-others = {CAPITALIZE($item)} появляется в {$name}Рука!
+item-recall-item-disappear = {CAPITALIZE($item)} Исчезнет!
+item-recall-item-unmark = Вы чувствуете свою связь с {$item} разорвать.

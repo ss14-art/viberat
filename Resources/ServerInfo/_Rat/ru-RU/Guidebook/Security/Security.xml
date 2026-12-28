@@ -1,0 +1,43 @@
+<Document>
+# Охрана
+Обеспечение безопасности станции и экипажа - главная задача [color=#cb0000]охраны[/color]. Сотрудники [color=#cb0000]службы безопасности[/color] всегда готовы вмешаться, чтобы навести порядок и сдержать толпу.
+
+Она противостоит [textlink="агентам Синдиката" link="Traitors"], [textlink="ядерным оперативникам" link="NuclearOperatives"], [textlink="зомби" link="Zombies"] и буйным сотрудникам.
+
+## Персонал
+В [color=#cb0000]охране[/color] служат курсанты, офицеры и детектив. Руководят ею [color=#cb0000]надзиратель[/color] и глава охраны.
+
+  <Box>
+    <GuideEntityEmbed Entity="ToyFigurineSecurity" Caption="Офицер"/>
+    <GuideEntityEmbed Entity="ToyFigurineDetective" Caption="Детектив"/>
+    <GuideEntityEmbed Entity="ToyFigurineWarden" Caption="Надзиратель"/>
+    <GuideEntityEmbed Entity="ToyFigurineHeadOfSecurity" Caption="Глава охраны"/>
+  </Box>
+
+## Снаряжение
+Начнём с нелетального: это шаг выше простой просьбы подчиниться. И дубинка-электрошокер, и парализатор ограничивают движение нападающего, а наручники лишают преступника свободы передвижения и доступа к рукам. Если при снятии наручников у вас включён [color=red]боевой режим[/color], они также собьют человека с ног.
+  <Box>
+    <GuideEntityEmbed Entity="Stunbaton"/>
+    <GuideEntityEmbed Entity="Handcuffs"/>
+   <GuideEntityEmbed Entity="WeaponDisabler"/>
+  </Box>
+
+## Вспышки
+[color=#a4885c]Вспышки[/color] - эффективный инструмент для разгона толпы и задержания особо увертливых целей: большая область действия ослепляет всех без защиты.
+Стоит отметить, что вспышкой можно пользоваться как по площади ([color=yellow]Z[/color]), так и при атаке в [color=red]боевом режиме[/color]. Важно: точечная вспышка действует в [color=yellow]2,5[/color] раза дольше площадной.
+У [color=#cb0000]охраны[/color] и [color=#a4885c]некоторых[/color] других сотрудников есть защита глаз от светошумовых гранат и вспышек.
+  <Box>
+    <GuideEntityEmbed Entity="Flash"/>
+    <GuideEntityEmbed Entity="ClothingEyesGlassesSecurity"/>
+    <GuideEntityEmbed Entity="GrenadeFlashBang"/>
+  </Box>
+
+## Летальное оружие
+Если ситуация требует, [color=#cb0000]охране[/color] доступны лазерные карабины, дробовики, пистолеты и автоматические винтовки, способные обрушить мощный огонь на любого, кто выступит против станции.
+  <Box>
+    <GuideEntityEmbed Entity="WeaponLaserCarbine"/>
+    <GuideEntityEmbed Entity="WeaponShotgunKammerer"/>
+    <GuideEntityEmbed Entity="WeaponPistolMk58"/>
+    <GuideEntityEmbed Entity="WeaponRifleLecter"/>
+  </Box>
+</Document>

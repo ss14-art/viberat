@@ -1,0 +1,39 @@
+﻿<Document>
+  # Контроль и управление устройствами
+  Учитывая характер сети атмосферных станций, важно иметь возможность контролировать и управлять устройствами из центрального местоположения.
+
+  Используя эти системы, атмосфера может контролировать и контролировать атмосферу на всей станции.
+
+  <Box>
+    <GuideEntityEmbed Entity="AirAlarm" Caption=""/>
+    <GuideEntityEmbed Entity="AirSensor" Caption=""/>
+  </Box>
+  <Box>
+    ## Воздушные сигнализации
+  </Box>
+  <Box>
+    [color=#999999][italic]Широкий мониторинг и контроль над устройствами АТМОС[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ComputerAlert" Caption=""/>
+  </Box>
+  <Box>
+    ## Консоль атмосферных оповещений
+  </Box>
+  <Box>
+    [color=#999999][italic]Общестанционный мониторинг авиационной сигнализации[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ComputerAtmosMonitoring" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeSensor" Caption=""/>
+  </Box>
+  <Box>
+    ## Монитор атмосферной сети
+  </Box>
+  <Box>
+    [color=#999999][italic]Мониторинг целых трубопроводных сетей[italic][/color]
+  </Box>
+
+</Document>

@@ -1,0 +1,20 @@
+<Document>
+  # Расы
+
+  Нанотрасен использует различные разумные виды.
+
+  <Box>
+    <GuideEntityEmbed Entity="AppearanceArachnid" Caption="Арахнид"/>
+    <GuideEntityEmbed Entity="AppearanceDiona" Caption="Дионы"/>
+    <GuideEntityEmbed Entity="AppearanceDwarf" Caption="карлик"/>
+    <GuideEntityEmbed Entity="AppearanceHuman" Caption="человек"/>
+    <GuideEntityEmbed Entity="AppearanceMoth" Caption="человек-моль"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="AppearanceReptilian" Caption="рептилий"/>
+    <GuideEntityEmbed Entity="AppearanceSlimePerson" Caption="Слизь человека"/>
+    <GuideEntityEmbed Entity="AppearanceVox" Caption="Воксы"/>
+    <GuideEntityEmbed Entity="AppearanceVulpkanin" Caption="Вульпканины"/>
+  </Box>
+
+</Document>

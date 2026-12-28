@@ -1,0 +1,32 @@
+<Document>
+  # Арахниды
+
+  <Box>
+    <GuideEntityEmbed Entity="MobArachnid" Caption=""/>
+  </Box>
+
+  ## Общая информация
+
+  Арахниды могут использовать петли для перевозки мелких предметов, эффективно давая им [color=lightgreen]Два дополнительных кармана[/color] для хранения предметов.
+
+  Их сильные клыки делают их невооруженные атаки наносят пирсинговый ущерб.
+
+  Животноподобная пищеварительная система может [color=lightgreen]переваривать сырое мясо и кровь[/color] без вредных последствий.
+  Они являются [color=palevioletred]отравленный[/color] аллицин (в чесноке и луке) и теобромин (в напитках с кофеином и шоколаде).
+
+  Их голубая кровь основана на меди и пополняется путем метаболизма меди, а не железа.
+
+  Они [color=palevioletred]Удушить на 50% быстрее[/color] и [color=palevioletred]Восстановление после удушья на 100% медленнее[/color].
+
+  ## Серикультура
+
+  <Box>
+    <GuideEntityEmbed Entity="MaterialWebSilk" Caption=""/>
+    <GuideEntityEmbed Entity="ClothingUniformJumpskirtWeb" Caption=""/>
+    <GuideEntityEmbed Entity="WebShield" Caption=""/>
+    <GuideEntityEmbed Entity="WallWeb" Caption=""/>
+  </Box>
+
+  Арахниды могут создавать шелк по требованию, ценой чего они становятся голодными. Они могут превращать шелк в такие предметы, как одежда, мебель и даже целые стены.
+
+</Document>

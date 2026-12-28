@@ -40,6 +40,10 @@ using Robust.Shared.Prototypes;
 using Robust.Shared.Replays;
 using Robust.Shared.Timing;
 
+// rat-edit start
+using Content.Client.Localizations;
+// rat-edit end
+
 namespace Content.Client.Entry
 {
     public sealed partial class EntryPoint : GameClient
@@ -78,6 +82,7 @@ namespace Content.Client.Entry
         [Dependency] private IEntitySystemManager _entitySystemManager = default!;
         [Dependency] private ClientsidePlaytimeTrackingManager _clientsidePlaytimeManager = default!;
         [Dependency] private ClientFeedbackManager _feedbackManager = null!;
+        [Dependency] private DynamicLocalizationManager _dynamicLocalization = default!; // rat-edit
 
         public override void PreInit()
         {
@@ -96,6 +101,7 @@ namespace Content.Client.Entry
             Dependencies.InjectDependencies(this);
 
             _contentLoc.Initialize();
+            _dynamicLocalization.Initialize(); // rat-edit
             _componentFactory.DoAutoRegistrations();
             _componentFactory.IgnoreMissingComponents();
 

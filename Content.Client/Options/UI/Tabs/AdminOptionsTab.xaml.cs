@@ -17,6 +17,32 @@ public sealed partial class AdminOptionsTab : Control
     private const int OverlayGhostHideMin = 0;
     private const int OverlayGhostHideMax = 5;
 
+    // rat-edit start
+    /// <summary>
+    /// Updates admin settings labels and drop-down entries for the current language.
+    /// Unapplied settings are preserved.
+    /// </summary>
+    public void ReloadLocalization()
+    {
+        AdminPlayerPanelLabel.Text = Loc.GetString("ui-options-admin-player-panel");
+        DropDownPlayerTabSymbolSetting.Title = Loc.GetString("ui-options-admin-player-tab-symbol-setting");
+        DropDownPlayerTabRoleSetting.Title = Loc.GetString("ui-options-admin-player-tab-role-setting");
+        DropDownPlayerTabColorSetting.Title = Loc.GetString("ui-options-admin-player-tab-color-setting");
+        AdminOverlayTitleLabel.Text = Loc.GetString("ui-options-admin-overlay-title");
+        DropDownOverlayAntagFormat.Title = Loc.GetString("ui-options-admin-overlay-antag-format");
+        DropDownOverlayAntagSymbol.Title = Loc.GetString("ui-options-admin-overlay-antag-symbol");
+        EnableOverlayPlaytimeCheckBox.Text = Loc.GetString("ui-options-admin-enable-overlay-playtime");
+        EnableOverlayStartingJobCheckBox.Text = Loc.GetString("ui-options-admin-enable-overlay-starting-job");
+        OverlayMergeDistanceSlider.Title = Loc.GetString("ui-options-admin-overlay-merge-distance");
+        OverlayGhostFadeSlider.Title = Loc.GetString("ui-options-admin-overlay-ghost-fade-distance");
+        OverlayGhostHideSlider.Title = Loc.GetString("ui-options-admin-overlay-ghost-hide-distance");
+        AdminStripOverlayTitleLabel.Text = Loc.GetString("ui-options-admin-strip-overlay-title");
+        EnableAdminStripOverlayDefault.Text = Loc.GetString("ui-options-admin-strip-overlay-setting");
+        Control.ReloadLocalization();
+    }
+
+    // rat-edit end
+
     public AdminOptionsTab()
     {
         RobustXamlLoader.Load(this);
@@ -24,31 +50,31 @@ public sealed partial class AdminOptionsTab : Control
         var antagFormats = new List<OptionDropDownCVar<string>.ValueOption>();
         foreach (var format in Enum.GetValues(typeof(AdminOverlayAntagFormat)))
         {
-            antagFormats.Add(new OptionDropDownCVar<string>.ValueOption(format.ToString()!, Loc.GetString($"ui-options-admin-overlay-antag-format-{format.ToString()!.ToLower()}")));
+            antagFormats.Add(new OptionDropDownCVar<string>.ValueOption(format.ToString()!, () => Loc.GetString($"ui-options-admin-overlay-antag-format-{format.ToString()!.ToLower()}"))); // rat-edit
         }
 
         var antagSymbolStyles = new List<OptionDropDownCVar<string>.ValueOption>();
         foreach (var symbol in Enum.GetValues(typeof(AdminOverlayAntagSymbolStyle)))
         {
-            antagSymbolStyles.Add(new OptionDropDownCVar<string>.ValueOption(symbol.ToString()!, Loc.GetString($"ui-options-admin-overlay-antag-symbol-{symbol.ToString()!.ToLower()}")));
+            antagSymbolStyles.Add(new OptionDropDownCVar<string>.ValueOption(symbol.ToString()!, () => Loc.GetString($"ui-options-admin-overlay-antag-symbol-{symbol.ToString()!.ToLower()}"))); // rat-edit
         }
 
         var playerTabColorSettings = new List<OptionDropDownCVar<string>.ValueOption>();
         foreach (var setting in Enum.GetValues(typeof(AdminPlayerTabColorOption)))
         {
-            playerTabColorSettings.Add(new OptionDropDownCVar<string>.ValueOption(setting.ToString()!, Loc.GetString($"ui-options-admin-player-tab-color-setting-{setting.ToString()!.ToLower()}")));
+            playerTabColorSettings.Add(new OptionDropDownCVar<string>.ValueOption(setting.ToString()!, () => Loc.GetString($"ui-options-admin-player-tab-color-setting-{setting.ToString()!.ToLower()}"))); // rat-edit
         }
 
         var playerTabRoleSettings = new List<OptionDropDownCVar<string>.ValueOption>();
         foreach (var setting in Enum.GetValues(typeof(AdminPlayerTabRoleTypeOption)))
         {
-            playerTabRoleSettings.Add(new OptionDropDownCVar<string>.ValueOption(setting.ToString()!, Loc.GetString($"ui-options-admin-player-tab-role-setting-{setting.ToString()!.ToLower()}")));
+            playerTabRoleSettings.Add(new OptionDropDownCVar<string>.ValueOption(setting.ToString()!, () => Loc.GetString($"ui-options-admin-player-tab-role-setting-{setting.ToString()!.ToLower()}"))); // rat-edit
         }
 
         var playerTabSymbolSettings = new List<OptionDropDownCVar<string>.ValueOption>();
         foreach (var setting in Enum.GetValues(typeof(AdminPlayerTabSymbolOption)))
         {
-            playerTabSymbolSettings.Add(new OptionDropDownCVar<string>.ValueOption(setting.ToString()!, Loc.GetString($"ui-options-admin-player-tab-symbol-setting-{setting.ToString()!.ToLower()}")));
+            playerTabSymbolSettings.Add(new OptionDropDownCVar<string>.ValueOption(setting.ToString()!, () => Loc.GetString($"ui-options-admin-player-tab-symbol-setting-{setting.ToString()!.ToLower()}"))); // rat-edit
         }
 
         Control.AddOptionDropDown(CCVars.AdminPlayerTabSymbolSetting, DropDownPlayerTabSymbolSetting, playerTabSymbolSettings);

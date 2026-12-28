@@ -1,0 +1,75 @@
+﻿<Document>
+  # Генераторы
+  Генераторы - это устройства, которые вырабатывают энергию для станции. Они различаются по размеру и мощности, и каждый имеет свои уникальные причуды и требования.
+
+  Инженеры предназначены для установки низкоуровневых генераторов, таких как солнечные батареи и AME в начале смены, чтобы дать достаточно времени для установки генераторов более высокого уровня, таких как двигатель сингулярности, для устойчивой мощности для остальной части смены.
+
+  <Box>
+    <GuideEntityEmbed Entity="SingularityGenerator" Caption=""/>
+    <GuideEntityEmbed Entity="TeslaGenerator" Caption=""/>
+  </Box>
+  <Box>
+    ## Сингулярность и двигатель Tesla
+  </Box>
+  <Box>
+    [color=#999999][italic]Устройства, способные к бесконечной энергии и разрушительному потенциалу[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="AmeController" Caption=""/>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+  </Box>
+  <Box>
+    ## Двигатель антивещества
+  </Box>
+  <Box>
+    [color=#999999][italic]Краткосрочный генератор поддержки станции[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="TegCirculator" Rotation="180" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="TegCenter" Rotation="90" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="TegCirculator" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    ## Термоэлектрический генератор
+  </Box>
+  <Box>
+    [color=#999999][italic]Расширенный генератор атмосферы, который использует энергию газов[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="SolarPanel" Caption=""/>
+    <GuideEntityEmbed Entity="SolarPanel" Caption=""/>
+    <GuideEntityEmbed Entity="SolarPanel" Caption=""/>
+  </Box>
+  <Box>
+    ## Солнечные панели
+  </Box>
+  <Box>
+    [color=#999999][italic]Пассивный источник питания с низким уровнем обслуживания[italic][/color]
+  </Box>
+
+
+  <Box>
+    <GuideEntityEmbed Entity="PortableGeneratorJrPacman" Caption="" />
+    <GuideEntityEmbed Entity="PortableGeneratorPacman" Caption="" />
+    <GuideEntityEmbed Entity="PortableGeneratorSuperPacman" Caption="" />
+  </Box>
+  <Box>
+    ## Переносные генераторы
+  </Box>
+  <Box>
+    [color=#999999][italic]Портативные генераторы для использования экипажем и аварийной мощности[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="GeneratorRTG" Caption="" />
+  </Box>
+  <Box>
+    ## Радиоизотопный термоэлектрический генератор
+  </Box>
+  <Box>
+    [color=#999999][italic]Пассивный источник энергии нулевого обслуживания[italic][/color]
+  </Box>
+</Document>

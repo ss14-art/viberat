@@ -1,0 +1,49 @@
+ent-Paper = бумага
+    .desc = Лист белой бумаги.
+
+ent-PaperScrap = обрывки бумаги
+    .desc = Скомканный лист белой бумаги.
+
+ent-PaperOffice = офисная бумага
+    .desc = Лист белой офисной бумаги.
+
+ent-PaperArtifactAnalyzer = распечатка анализатора артефактов
+    .desc = Показания устройства, забытого во времени.
+
+ent-PaperCaptainsThoughts = размышления капитана
+    .desc = Страница из дневника капитана. В роскошном лавандовом цвете.
+
+ent-PaperCargoInvoice = грузовая накладная
+    .desc = Одна единица бюрократии.
+
+ent-PaperNanoTaskItem = распечатка НаноДела
+    .desc = Распечатка НаноДела. Можно вставить в КПК, чтобы добавить в свои дела.
+
+ent-PaperCargoBountyManifest = этикетка запроса
+    .desc = Бумажная этикетка, обозначающая, что ящик содержит нужный товар. Продав ящик с такой этикеткой, вы получите награду.
+
+ent-PaperSalvageJobLabel = этикетка заказа утилизаторов
+    .desc = Наклейте на ящик с грузом для заказа утилизаторов. Продажа ящика с такой этикеткой завершит заказ.
+
+ent-PaperCNCSheet = лист персонажа
+    .desc = Лист для вашего персонажа игры Карпы и Крипты.
+
+ent-PaperWritten = { ent-Paper }
+    .desc = { ent-Paper.desc }
+
+ent-NukeCodePaper = коды ядерной аутентификации
+    .desc = { ent-Paper.desc }
+
+ent-NukeCodePaperStation = { ent-NukeCodePaper }
+    .desc = { ent-Paper.desc }
+    .suffix = Только станция
+
+ent-TraitorCodePaper = кодовое слово Синдиката
+    .desc = Раскрытое кодовое слово, с помощью которого можно связаться с Синдикатом.
+
+ent-AllTraitorCodesPaper = реестр кодовых слов Синдиката
+    .desc = Реестр всех активных кодовых слов Синдиката.
+    .suffix = Админ
+
+ent-Envelope = envelope
+    .desc = A small envelope for keeping prying eyes off of your sensitive documents.

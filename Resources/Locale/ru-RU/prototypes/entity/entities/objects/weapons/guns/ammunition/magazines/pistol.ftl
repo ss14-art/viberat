@@ -1,0 +1,54 @@
+ent-BaseMagazinePistol = pistol magazine (.35 auto)
+
+ent-BaseMagazinePistolHighCapacity = machine pistol magazine (.35 auto)
+
+ent-BaseMagazinePistolSubMachineGun = Журнал SMG (.35)
+
+ent-MagazinePistolSubMachineGunTopMounted = надствольный магазин WT550 (.35 Auto)
+    .desc = Необычный верхний магазин на 30 патронов для пистолета-пулемёта WT550. Предназначен для стандартных боеприпасов.
+
+ent-MagazinePistolSubMachineGunTopMountedEmpty = надствольный магазин WT550 (.35 Auto любые)
+    .desc = Необычный верхний магазин на 30 патронов для пистолета-пулемёта WT550.
+    .suffix = Пустой
+
+ent-MagazinePistol = pistol magazine (.35 auto)
+    .desc = 10-round single-stack magazine for pistols. Intended to hold general-purpose kinetic ammunition.
+
+ent-MagazinePistolEmpty = pistol magazine (.35 auto any)
+    .desc = 10-round single-stack magazine for pistols.
+    .suffix = Пустой
+
+ent-MagazinePistolIncendiary = pistol magazine (.35 auto incendiary)
+    .desc = 10-round single-stack magazine for pistols. Intended to hold self-igniting incendiary ammunition.
+
+ent-MagazinePistolPractice = pistol magazine (.35 auto practice)
+    .desc = 10-round single-stack magazine for pistols. Intended to hold harmless practice ammunition.
+
+ent-MagazinePistolUranium = pistol magazine (.35 auto uranium)
+    .desc = 10-round single-stack magazine for pistols. Intended to hold exotic uranium-core ammunition.
+
+ent-MagazinePistolSubMachineGun = магазин пистолета-пулемёта (.35 Auto)
+    .desc = Двухрядный магазин на 30 патронов для пистолета-пулемёта. Предназначен для стандартных боеприпасов.
+
+ent-MagazinePistolSubMachineGunEmpty = магазин пистолета-пулемёта (.35 любые)
+    .desc = Двухрядный магазин на 30 патронов для пистолета-пулемёта.
+    .suffix = Пустой
+
+ent-MagazinePistolSubMachineGunPractice = магазин пистолета-пулемёта (.35 Auto учебные)
+    .desc = Двухрядный магазин на 30 патронов для пистолета-пулемёта. Предназначен для безвредных учебных боеприпасов.
+
+ent-MagazinePistolSubMachineGunUranium = магазин пистолета-пулемёта (.35 Auto урановые)
+    .desc = Двухрядный магазин на 30 патронов для пистолета-пулемёта. Предназначен для боеприпасов с урановым сердечником.
+
+ent-MagazinePistolSubMachineGunIncendiary = магазин пистолета-пулемёта (.35 Auto зажигательные)
+    .desc = Двухрядный магазин на 30 патронов для пистолета-пулемёта. Предназначен для самовоспламеняющихся зажигательных боеприпасов.
+
+ent-MagazinePistolHighCapacityEmpty = магазин автоматического пистолета (.35 любые)
+    .desc = Custom 15-round double-stack magazine for the Viper pistol.
+    .suffix = Пустой
+
+ent-MagazinePistolHighCapacity = магазин автоматического пистолета (.35 Auto)
+    .desc = Custom 15-round double-stack magazine for the Viper pistol. Intended to hold general-purpose kinetic ammunition.
+
+ent-MagazinePistolHighCapacityPractice = магазин автоматического пистолета (.35 Auto учебные)
+    .desc = Custom 15-round double-stack magazine for the Viper pistol. Intended to hold harmless practice ammunition.

@@ -1,0 +1,53 @@
+<Document>
+  # Революционеры
+
+  <Box>
+    [color=#999999][italic]"Viva la revolución!!"[/italic][/color]
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="PosterContrabandRevolt" Caption=""/>
+  </Box>
+
+  Революционеры - антагонисты-обращатели, поддерживаемые [color=#ff0000]Синдикатом[/color] и поставленные задачей захватить контроль над станцией. У них нет особых уловок или дешёвых трюков - только идея и сила в числе.
+
+  ## Цели
+  Вы должны обратить, заковать в наручники или убить всё [textlink="командование" link="Command"] на станции, в любом порядке.
+
+  Ваша цель - [bold]не уничтожить станцию[/bold], а [italic]захватить её[/italic], поэтому старайтесь свести ущерб к минимуму.
+
+  [bold]Революция провалится[/bold], если погибнут все [bold][color=#5e9cff]главы революции[/color][/bold]; в этом случае все [color=red]революционеры[/color] перестанут ими быть.
+
+  ## Главы революции и обращение
+  [bold][color=#5e9cff]Главы революции[/color][/bold] выбираются в начале смены и получают [color=cyan]вспышку[/color] и пару [color=cyan]солнцезащитных очков[/color].
+
+  <Box>
+    <GuideEntityEmbed Entity="Flash"/>
+    <GuideEntityEmbed Entity="ClothingEyesGlassesSunglasses"/>
+  </Box>
+
+  Вы можете обращать членов экипажа на свою сторону, взяв любую [bold]вспышку[/bold] и атаковав цель [color=#ff0000]в боевом режиме[/color].
+  Однако [bold]обратить цель нельзя, если на ней есть [color=cyan]защита от вспышек[/color][/bold], например солнцезащитные очки или сварочная маска.
+
+  <Box>
+    <GuideEntityEmbed Entity="ClothingEyesGlassesSunglasses"/>
+    <GuideEntityEmbed Entity="ClothingEyesGlassesSecurity"/>
+    <GuideEntityEmbed Entity="ClothingHeadHatWelding"/>
+  </Box>
+
+  Ещё одна помеха - те самые надоедливые [color=cyan]имплантеры щитов разума[/color]. Они:
+  - не дают имплантированному стать [color=red]революционером[/color];
+  - заставляют революционеров перестать быть ими, и они теряют верность вашему делу;
+  - [bold]видимо разрушаются при имплантации [color=#5e9cff]главе революции[/color][/bold], выдавая вас;
+  - НЕ защищают от дезориентации вспышкой.
+
+  Считайте, что вся [color=#cb0000]охрана[/color] и всё [color=#1b67a5]командование[/color] уже имеют импланты щита разума, [bold]но их можно извлечь экстрактором имплантов, который делают в медицинском фабрикаторе.[/bold]
+
+  <Box>
+    <GuideEntityEmbed Entity="MindShieldImplanter"/>
+  </Box>
+
+  ## Революционер
+  [color=red]Революционер[/color] - член экипажа, обращённый [bold][color=#5e9cff]главой революции[/color][/bold].
+
+  [bold][color=red]Революционеры[/color] не могут обращать других,[/bold] но вполне способны выполнять грязную работу и приказы.
+</Document>

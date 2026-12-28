@@ -17,6 +17,34 @@ public sealed partial class AudioTab : Control
     [Dependency] private IClientAdminManager _admin = default!;
     [Dependency] private IConfigurationManager _cfg = default!;
 
+    // rat-edit start
+    /// <summary>
+    /// Updates audio controls and volume labels for the current language.
+    /// Unapplied settings are preserved.
+    /// </summary>
+    public void ReloadLocalization()
+    {
+        VolumeLabel.Text = Loc.GetString("ui-options-volume-label");
+        DropDownAudioDevice.Title = Loc.GetString("ui-options-audio-device");
+        SliderVolumeMaster.Title = Loc.GetString("ui-options-master-volume");
+        SliderVolumeMidi.Title = Loc.GetString("ui-options-midi-volume");
+        SliderVolumeAmbientMusic.Title = Loc.GetString("ui-options-ambient-music-volume");
+        SliderVolumeAmbience.Title = Loc.GetString("ui-options-ambience-volume");
+        SliderVolumeLobby.Title = Loc.GetString("ui-options-lobby-volume");
+        SliderVolumeInterface.Title = Loc.GetString("ui-options-interface-volume");
+        SliderMaxAmbienceSounds.Title = Loc.GetString("ui-options-ambience-max-sounds");
+        LobbyMusicCheckBox.Text = Loc.GetString("ui-options-lobby-music");
+        RestartSoundsCheckBox.Text = Loc.GetString("ui-options-restart-sounds");
+        EventMusicCheckBox.Text = Loc.GetString("ui-options-event-music");
+        AdminSoundsCheckBox.Text = Loc.GetString("ui-options-admin-sounds");
+        BwoinkSoundCheckBox.Text = Loc.GetString("ui-options-bwoink-sound");
+        AudioHrtfCheckBox.Text = Loc.GetString("ui-options-audio-hrtf");
+        MuteUnfocusedCheckBox.Text = Loc.GetString("ui-options-mute-unfocused");
+        Control.ReloadLocalization();
+    }
+
+    // rat-edit end
+
     public AudioTab()
     {
         RobustXamlLoader.Load(this);
@@ -104,7 +132,7 @@ public sealed partial class AudioTab : Control
 
         options.Add(new OptionDropDownCVar<string>.ValueOption(
             string.Empty,
-            Loc.GetString("ui-options-audio-device-default")));
+            () => Loc.GetString("ui-options-audio-device-default"))); // rat-edit
 
         foreach (var device in _audio.GetAudioDevices())
         {

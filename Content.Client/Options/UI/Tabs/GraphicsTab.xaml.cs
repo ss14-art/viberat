@@ -39,21 +39,21 @@ public sealed partial class GraphicsTab : Control
             [
                 new OptionDropDownCVar<float>.ValueOption(
                     0f,
-                    Loc.GetString("ui-options-scale-auto", ("scale", UserInterfaceManager.DefaultUIScale))),
-                new OptionDropDownCVar<float>.ValueOption(0.75f, Loc.GetString("ui-options-scale-75")),
-                new OptionDropDownCVar<float>.ValueOption(1.00f, Loc.GetString("ui-options-scale-100")),
-                new OptionDropDownCVar<float>.ValueOption(1.25f, Loc.GetString("ui-options-scale-125")),
-                new OptionDropDownCVar<float>.ValueOption(1.50f, Loc.GetString("ui-options-scale-150")),
-                new OptionDropDownCVar<float>.ValueOption(1.75f, Loc.GetString("ui-options-scale-175")),
-                new OptionDropDownCVar<float>.ValueOption(2.00f, Loc.GetString("ui-options-scale-200")),
+                    () => Loc.GetString("ui-options-scale-auto", ("scale", UserInterfaceManager.DefaultUIScale))), // rat-edit
+                new OptionDropDownCVar<float>.ValueOption(0.75f, () => Loc.GetString("ui-options-scale-75")), // rat-edit
+                new OptionDropDownCVar<float>.ValueOption(1.00f, () => Loc.GetString("ui-options-scale-100")), // rat-edit
+                new OptionDropDownCVar<float>.ValueOption(1.25f, () => Loc.GetString("ui-options-scale-125")), // rat-edit
+                new OptionDropDownCVar<float>.ValueOption(1.50f, () => Loc.GetString("ui-options-scale-150")), // rat-edit
+                new OptionDropDownCVar<float>.ValueOption(1.75f, () => Loc.GetString("ui-options-scale-175")), // rat-edit
+                new OptionDropDownCVar<float>.ValueOption(2.00f, () => Loc.GetString("ui-options-scale-200")), // rat-edit
             ]);
 
         Control.AddOptionDropDown(
             CCVars.ViewportScalingFilterMode,
             DropDownFilterMode,
             [
-                new OptionDropDownCVar<string>.ValueOption("nearest", Loc.GetString("ui-options-filter-nearest")),
-                new OptionDropDownCVar<string>.ValueOption("bilinear", Loc.GetString("ui-options-filter-bilinear")),
+                new OptionDropDownCVar<string>.ValueOption("nearest", () => Loc.GetString("ui-options-filter-nearest")), // rat-edit
+                new OptionDropDownCVar<string>.ValueOption("bilinear", () => Loc.GetString("ui-options-filter-bilinear")), // rat-edit
             ]);
 
         var vpStretch = Control.AddOptionCheckBox(CCVars.ViewportStretch, ViewportStretchCheckBox);
@@ -150,6 +150,17 @@ public sealed partial class GraphicsTab : Control
             button.AddItem(Loc.GetString("ui-options-lighting-high"), QualityHigh);
             button.OnItemSelected += OnOptionSelected;
         }
+
+        // rat-edit start
+        public override void ReloadLocalization()
+        {
+            var button = _dropDown.Button;
+            button.SetItemText(0, Loc.GetString("ui-options-lighting-very-low"));
+            button.SetItemText(1, Loc.GetString("ui-options-lighting-low"));
+            button.SetItemText(2, Loc.GetString("ui-options-lighting-medium"));
+            button.SetItemText(3, Loc.GetString("ui-options-lighting-high"));
+        }
+        // rat-edit end
 
         private void OnOptionSelected(OptionButton.ItemSelectedEventArgs obj)
         {
@@ -294,4 +305,33 @@ public sealed partial class GraphicsTab : Control
             };
         }
     }
+
+    // rat-edit start
+    public void ReloadLocalization()
+    {
+        DisplayLabelLabel.Text = Loc.GetString("ui-options-display-label");
+        FullscreenCheckBox.Text = Loc.GetString("ui-options-fullscreen");
+        VSyncCheckBox.Text = Loc.GetString("ui-options-vsync");
+        MaxFpsContainer.ToolTip = Loc.GetString("ui-options-max-fps-tooltip");
+        MaxFpsLabel.Text = Loc.GetString("ui-options-max-fps");
+        MaxFpsDisplayRateButton.Text = Loc.GetString("ui-options-max-fps-display-rate");
+        QualityLabelLabel.Text = Loc.GetString("ui-options-quality-label");
+        DropDownLightingQuality.Title = Loc.GetString("ui-options-lighting-label");
+        ViewportLowResCheckBox.Text = Loc.GetString("ui-options-vp-low-res");
+        ParallaxLowQualityCheckBox.Text = Loc.GetString("ui-options-parallax-low-quality");
+        AmbientOcclusionCheckBox.Text = Loc.GetString("ui-options-ambient-occlusion");
+        SharpnessSlider.Title = Loc.GetString("ui-options-sharpness");
+        InterfaceLabelLabel.Text = Loc.GetString("ui-options-interface-label");
+        DropDownUIScale.Title = Loc.GetString("ui-options-scale-label");
+        ViewportStretchCheckBox.Text = Loc.GetString("ui-options-vp-stretch");
+        IntegerScalingCheckBox.Text = Loc.GetString("ui-options-vp-integer-scaling");
+        IntegerScalingCheckBox.ToolTip = Loc.GetString("ui-options-vp-integer-scaling-tooltip");
+        DropDownFilterMode.Title = Loc.GetString("ui-options-filter-label");
+        ViewportVerticalFitCheckBox.Text = Loc.GetString("ui-options-vp-vertical-fit");
+        ViewportVerticalFitCheckBox.ToolTip = Loc.GetString("ui-options-vp-vertical-fit-tooltip");
+        MiscLabelLabel.Text = Loc.GetString("ui-options-misc-label");
+        FpsCounterCheckBox.Text = Loc.GetString("ui-options-fps-counter");
+        Control.ReloadLocalization();
+    }
+    // rat-edit end
 }

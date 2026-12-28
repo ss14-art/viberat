@@ -1,0 +1,47 @@
+<Document>
+  # Переносные генераторы
+
+  Линейка портативных генераторов P.A.C.M.A.N. используется для обеспечения аварийной или дополнительной мощности в ключевых комнатах, помещениях или даже отделах.
+  Они просты в настройке и обслуживании и могут использоваться для питания критических систем и областей в случае отключения электроэнергии.
+
+  <Box>
+    <GuideEntityEmbed Entity="PortableGeneratorJrPacman" Caption="J.R.P.A.C.M.A.N." />
+    <GuideEntityEmbed Entity="PortableGeneratorPacman" Caption="P.A.C.M.A.N." />
+    <GuideEntityEmbed Entity="PortableGeneratorSuperPacman" Caption="С.У.П.Э.Р.П.А.К.М.А.Н." />
+  </Box>
+
+  # Младший
+
+  <Box>
+    <GuideEntityEmbed Entity="PortableGeneratorJrPacman" Caption="J.R.P.A.C.M.A.N." />
+    <GuideEntityEmbed Entity="WeldingFuelTank" />
+  </Box>
+
+  В J.R.P.A.C.M.A.N. Он может быть найден по всей станции в шахтах технического обслуживания и идеально подходит для того, чтобы экипаж мог самостоятельно настроиться, когда возникают проблемы с питанием.
+  Его выход до [color=orange][protodata="PortableGeneratorJrPacman" comp="FuelGenerator" member="MaxTargetPower" format="N0"/] Вау[/color] Этого достаточно, чтобы обеспечить питанием одну или две комнаты, что может оказаться бесценным в таких местах, как Медбей или Химия в медицинском отделении.
+
+  Настройка невероятно проста: сломать ее выше [color=green]LV[/color] - Кабель питания, дай ему сварочного топлива и запусти его.
+
+  Сварочное топливо является единственным источником топлива J.R.P.A.C.M.A.N. Он может использоваться и может быть найден в сварке топливных баков по всей станции, обычно в зонах технического обслуживания.
+
+  # Большая группа
+
+  <Box>
+    <GuideEntityEmbed Entity="PortableGeneratorPacman" Caption="P.A.C.M.A.N." />
+    <GuideEntityEmbed Entity="SheetPlasma" />
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="PortableGeneratorSuperPacman" Caption="С.У.П.Э.Р.П.А.К.М.А.Н." />
+    <GuideEntityEmbed Entity="SheetUranium" />
+  </Box>
+
+  В P.A.C.M.A.N. и S.U.P.E.R.P.A.C.M.A.N. Предназначен для использования инженерами для более крупных отключений электроэнергии и дополнительного питания в случае дефицита.
+  Ботинки больше [textlink="двигатели" link="SingularityTeslaEngine"], силовых ведомств и так далее.
+
+  В С.У.П.Э.Р.П.А.К.М.А.Н. имеет большую мощность (до [color=orange][protodata="PortableGeneratorSuperPacman" comp="FuelGenerator" member="MaxTargetPower" format="N0"/] Вау[/color]) и более длительный период выполнения при максимальной производительности, но масштабируется до более низких выходов менее эффективно.
+
+  Они подключаются непосредственно к [color=yellow]MV[/color] или [color=orange]HV[/color] [textlink="кабели питания" link="VoltageNetworks"] Они могут переключаться между собой для обеспечения гибкости.
+
+  S.U.P.E.R.P.A.C.M.A.N и P.A.C.M.A.N требуют в качестве топлива урановые листы и плазменные листы соответственно.
+</Document>

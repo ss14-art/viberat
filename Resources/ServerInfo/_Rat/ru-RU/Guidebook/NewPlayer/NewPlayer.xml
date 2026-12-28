@@ -1,0 +1,42 @@
+<Document>
+# Добро пожаловать в Space Station 14!
+
+Вы только что начали свою смену на космической станции Nanotrasen.
+Вместе с товарищами по экипажу вам предстоит работать сообща, выживать и развлекаться!
+
+[bold]Обязательно соблюдайте все правила сервера.[/bold] Задавать вопросы и сообщать о нарушениях правил можно [color=#EB2D3A][bold]команде администраторов[/bold][/color] через [bold]меню помощи администрации[/bold]. ([italic]Открывается нажатием [/italic][color=yellow][bold][keybind="OpenAHelp"/][/bold][/color])
+
+Более подробные руководства по [italic]отдельным профессиям[/italic] и [italic]механикам[/italic] можно найти [textlink="здесь." link="SS14"/]
+
+Это руководство можно снова открыть в любой момент с помощью [color=yellow][bold][keybind="OpenGuidebook"][/bold][/color].
+
+## Основное управление
+Вот элементы управления, которые понадобятся вам в обычной игре:
+
+- Бег - [color=yellow][bold][keybind="MoveUp"][keybind="MoveLeft"][keybind="MoveDown"][keybind="MoveRight"][/bold][/color]. Удерживайте [color=yellow][bold][keybind="Walk"][/bold][/color] для ходьбы
+
+- Осматривайте окружение с помощью [color=yellow][bold][keybind="ExamineEntity"][/bold][/color]
+
+- Взаимодействуйте с миром с помощью [color=yellow][bold][keybind="Use"][/bold][/color]
+
+- Наведите курсор на сущность и нажмите [color=yellow][bold][keybind="UseSecondary"][/bold][/color], чтобы открыть [italic]контекстное меню[/italic] с дополнительными действиями
+
+- Меняйте руки с помощью [color=yellow][bold][keybind="SwapHands"][/bold][/color] и активируйте предмет в текущей руке с помощью [color=yellow][bold][keybind="ActivateItemInHand"][/bold][/color]
+
+- Бросайте предметы из рук с помощью [color=yellow][bold][keybind="Drop"][/bold][/color] или метайте их с помощью [color=yellow][bold][keybind="ThrowItemInHand"][/bold][/color]
+
+- Тяните и отпускайте объекты с помощью [color=yellow][bold][keybind="TryPullObject"][/bold][/color] и [color=yellow][bold][keybind="ReleasePulledObject"][/bold][/color]
+
+Более полный список можно найти на странице [textlink="управления" link="Controls"].
+
+## Что такое SS14?
+Space Station 14 - многопользовательская игра о паранойе и хаосе на космической станции и ремейк культовой классики Space Station 13.
+
+Присоединяйтесь к десяткам других игроков на детально продуманной и смоделированной космической станции, погружайтесь в ролевую игру и разбирайтесь с угрозами на своём пути.
+
+SS14 - [italic]игра с открытым исходным кодом[/italic], которую разрабатывают люди [bold]точно такие же, как вы![/bold]
+Она получает [color=lime]ежедневные обновления[/color] и иногда может быть [color=#EB2D3A][bold]нестабильной.[/bold][/color]
+
+[italic]Если вы хотите сообщить об ошибках или помочь с разработкой, присоединяйтесь к Discord и узнайте, с чего начать.[/italic]
+
+</Document>

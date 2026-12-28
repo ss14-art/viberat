@@ -1,0 +1,27 @@
+<Document>
+  # Строительство
+
+  <Box>
+    <GuideEntityEmbed Entity="Bed" Caption=""/>
+    <GuideEntityEmbed Entity="TableReinforced" Caption=""/>
+    <GuideEntityEmbed Entity="WeaponImprovisedPneumaticCannon" Caption=""/>
+    <GuideEntityEmbed Entity="Chair" Caption=""/>
+  </Box>
+
+
+  Меню строительства - это то, как вы строите и создаете объекты в игре.
+  Доступ к нему можно получить, нажав [color=yellow][bold][keybind="OpenCraftingMenu"][/bold][/color].
+
+  При размещении объектов, которые «зацепились» за сетку, можно держать [color=yellow][bold][keybind="EditorLinePlace"][/bold][/color] Поместить всю линию за один раз и [color=yellow][bold][keybind="EditorGridPlace"][/bold][/color] Поместить всю сеть за один раз.
+
+  При изготовлении предметов с большим количеством ингредиентов имейте в виду, что вам не нужно держать все сразу; вы можете просто положить ингредиенты на пол, в рюкзак или на стол рядом с вами, и они будут использованы во время изготовления, как обычно.
+
+  При размещении «строительного призрака» где-то в мире, пресса [color=yellow][bold][keybind="EditorRotateObject"][/bold][/color] Повернуть призрака по часовой стрелке.
+  Если вы создаете зеркальный компонент (например, газовые смесители / фильтры), вы можете нажать на кнопку. [color=yellow][bold][keybind="EditorFlipObject"][/bold][/color] Чтобы перевернуть призрака.
+
+  Вы также можете использовать [color=yellow][bold][keybind="RotateObjectClockwise"][/bold][/color] и [color=yellow][bold][keybind="RotateObjectCounterclockwise"][/bold][/color] вращать объект по часовой стрелке или против часовой стрелки, если он уже построен, до тех пор, пока он не закреплен (непоколебим).
+
+
+
+
+</Document>
