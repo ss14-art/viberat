@@ -1,2 +1,2 @@
 ent-PotatoAIChip = самодельный микроконтроллер
-    .desc = A soldered together stripboard hosting enough computing power to run basic processes and primitive AI's. Requires exactly 1.1V to function correctly.
+    .desc = Спаянный вместе стрипборд, на котором размещено достаточно вычислительной мощности для запуска основных процессов и примитивного ИИ. Требуется ровно 1,1 В для правильной работы.

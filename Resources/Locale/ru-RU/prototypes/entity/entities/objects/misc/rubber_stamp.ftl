@@ -1,5 +1,5 @@
 ent-RubberStampBase = универсальный резиновый штамп
-    .desc = A rubber stamp for stamping important documents.
+    .desc = Резиновая печать для штамповки важных документов.
 
 ent-RubberStampBaseAlt = альтернативный резиновый штамп
 

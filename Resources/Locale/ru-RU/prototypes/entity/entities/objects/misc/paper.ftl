@@ -28,13 +28,15 @@ ent-PaperSalvageJobLabel = этикетка заказа утилизаторо�
 ent-PaperCNCSheet = лист персонажа
     .desc = Лист для вашего персонажа игры Карпы и Крипты.
 
-ent-PaperWritten = бумага
+ent-PaperWritten = бумага
+
     .desc = { ent-Paper.desc }
 
 ent-NukeCodePaper = коды ядерной аутентификации
     .desc = { ent-Paper.desc }
 
-ent-NukeCodePaperStation = коды ядерной аутентификации
+ent-NukeCodePaperStation = коды ядерной аутентификации
+
     .desc = { ent-Paper.desc }
     .suffix = Только станция
 
@@ -46,4 +48,4 @@ ent-AllTraitorCodesPaper = реестр кодовых слов Синдикат
     .suffix = Админ
 
 ent-Envelope = конверт
-    .desc = A small envelope for keeping prying eyes off of your sensitive documents.
+    .desc = Небольшой конверт, чтобы не замечать ваши конфиденциальные документы.

@@ -31,4 +31,4 @@ ent-SlimeCubeWrapped = кубик слизи
     .suffix = { ent-BaseWrappedCube.suffix }
 
 ent-SlimeCubeBox = коробка из кубика слизи
-    .desc = Condensed slimes in a cube. Just add water! Drymate® is not responsible for undue hostility from inappropriate fluid application.
+    .desc = Сгущенные слизи в кубе. Просто добавьте воду! Drymate® не несет ответственности за неоправданную враждебность от ненадлежащего применения жидкости.
