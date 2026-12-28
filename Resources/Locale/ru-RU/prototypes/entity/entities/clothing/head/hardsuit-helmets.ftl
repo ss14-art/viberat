@@ -43,8 +43,8 @@ ent-ClothingHeadHelmetHardsuitSecurityRed = шлем скафандра глав
 ent-ClothingHeadHelmetHardsuitLuxury = шлем элитного шахтёрского скафандра
     .desc = Отремонтированный шлем шахтёрского скафандра, оснащённый атласной подкладкой и дополнительной (нерабочей) антенной.
 
-ent-ClothingHeadHelmetHardsuitSyndie = blood-red hardsuit helmet
-    .desc = Тяжело бронированный шлем, предназначенный для работы в спецоперациях. Имущество Gorlex Marauders.
+ent-ClothingHeadHelmetHardsuitSyndie = шлем кроваво-красного скафандра
+    .desc = Тяжелобронированный шлем, предназначенный для специальных операций. Собственность Мародёров Горлекса.
 
 ent-ClothingHeadHelmetHardsuitSyndieMedic = Кроваво-красный медицинский шлем в костюме
     .desc = Передовой красный шлем в жестком костюме, специально разработанный для полевых медицинских операций.

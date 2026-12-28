@@ -4,6 +4,6 @@ ent-ClothingEyesBlindfold = завязка
 ent-ClothingEyesEyepatch = глазная повязка
     .desc = Яррр.
 
-ent-ClothingEyesEyepatchFlipped = { ent-ClothingEyesEyepatch }
+ent-ClothingEyesEyepatchFlipped = глазная повязка
     .desc = { ent-ClothingEyesEyepatch.desc }
     .suffix = Перевёрнутый

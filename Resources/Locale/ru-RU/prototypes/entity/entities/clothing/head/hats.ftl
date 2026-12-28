@@ -175,7 +175,7 @@ ent-ClothingHeadSafari = шляпа для сафари
 ent-ClothingHeadHatJester = шутовской колпак
     .desc = Колпак с бубенцами, чтобы придать костюму веселья.
 
-ent-ClothingHeadHatJesterAlt = { ent-ClothingHeadHatJester }
+ent-ClothingHeadHatJesterAlt = шутовской колпак
     .desc = { ent-ClothingHeadHatJester.desc }
 
 ent-ClothingHeadHatBeretCmo = Берет главного врача

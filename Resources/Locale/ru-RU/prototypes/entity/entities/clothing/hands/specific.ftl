@@ -2,6 +2,6 @@ ent-ClothingHandsChameleon = чёрные перчатки
     .desc = Обычные чёрные перчатки, которые не спасут вас от поджаривания.
     .suffix = Хамелеон
 
-ent-ClothingHandsChameleonThief = { ent-ClothingHandsChameleon }
+ent-ClothingHandsChameleonThief = чёрные перчатки
     .desc = { ent-ClothingHandsChameleon.desc }
     .suffix = Хамелеон, Воровские
