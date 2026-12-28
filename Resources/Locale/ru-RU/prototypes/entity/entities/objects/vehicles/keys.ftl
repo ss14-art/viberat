@@ -1,2 +1,2 @@
-ent-VehicleKeyJanicart = janicart keys
-    .desc = Interesting design.
+ent-VehicleKeyJanicart = ключи от Джаникарта
+    .desc = Интересный дизайн.

@@ -1,4 +1,4 @@
-ent-PenExploding = { ent-Pen }
+ent-PenExploding = ручка
     .desc = { ent-Pen.desc }
     .suffix = Взрывчатка
 
