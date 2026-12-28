@@ -1,5 +1,6 @@
-ent-GlowstickBase = glowstick
+ent-GlowstickBase = 
     .desc = Полезен для неразберихи и экстренных случаев.
+
 
 ent-GlowstickRed = красный химсвет
     .desc = { ent-GlowstickBase.desc }

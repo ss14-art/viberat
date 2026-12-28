@@ -1,10 +1,10 @@
 ent-HandHeldMassScanner = ручной сканер массы
     .desc = Портативный сканер массы.
 
-ent-HandHeldMassScannerEmpty = { ent-HandHeldMassScanner }
+ent-HandHeldMassScannerEmpty = ручной сканер массы
     .desc = { ent-HandHeldMassScanner.desc }
     .suffix = Пустой
 
-ent-HandHeldMassScannerBorg = { ent-HandHeldMassScanner }
+ent-HandHeldMassScannerBorg = ручной сканер массы
     .desc = { ent-HandHeldMassScanner.desc }
     .suffix = Борг

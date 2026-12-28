@@ -1,7 +1,7 @@
-ent-JawsOfLife = jaws of life
+ent-JawsOfLife = челюсти жизни
     .desc = A set of jaws of life, compressed through the magic of science.
 
-ent-SyndicateJawsOfLife = syndicate jaws of death
+ent-SyndicateJawsOfLife = Синдикат челюсти смерти
     .desc = Useful for breaking into secure areas and other nefarious activities.
 
 ent-XenoborgJawsOfLife = челюсти смерти ксеноборга
