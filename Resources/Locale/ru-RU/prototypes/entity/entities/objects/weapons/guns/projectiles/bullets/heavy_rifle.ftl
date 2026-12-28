@@ -1,4 +1,4 @@
-ent-BulletHeavyRifle = bullet (.10 rifle)
+ent-BulletHeavyRifle = Пуля (.10 винтовка)
     .desc = { ent-BaseBullet.desc }
 
 ent-BulletMinigun = пуля минигана (.10 винтовочная)

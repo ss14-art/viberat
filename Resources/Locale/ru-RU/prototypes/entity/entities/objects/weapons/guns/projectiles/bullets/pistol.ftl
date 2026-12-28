@@ -1,11 +1,11 @@
-ent-BulletPistol = bullet (.35 auto)
+ent-BulletPistol = Пуля (.35 авто)
     .desc = { ent-BaseBullet.desc }
 
 ent-BulletPistolPractice = пуля (.35 Auto учебная)
     .desc = { ent-BaseBullet.desc }
 
-ent-BulletPistolIncendiary = bullet (.35 auto incendiary)
+ent-BulletPistolIncendiary = Пуля (.35 автозажигательное)
     .desc = { ent-BaseBullet.desc }
 
-ent-BulletPistolUranium = bullet (.35 auto uranium)
+ent-BulletPistolUranium = Пуля (.35 автоуран)
     .desc = { ent-BaseBullet.desc }

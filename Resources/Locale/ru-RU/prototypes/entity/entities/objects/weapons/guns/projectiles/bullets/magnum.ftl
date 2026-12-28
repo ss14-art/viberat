@@ -1,14 +1,14 @@
-ent-BulletMagnum = bullet (.45 magnum)
+ent-BulletMagnum = Пуля (.45 магнум)
     .desc = { ent-BaseBullet.desc }
 
 ent-BulletMagnumPractice = пуля (.45 магнум учебная)
     .desc = { ent-BaseBullet.desc }
 
-ent-BulletMagnumIncendiary = bullet (.45 magnum incendiary)
+ent-BulletMagnumIncendiary = Пуля (зажигательная 45-го калибра)
     .desc = { ent-BaseBullet.desc }
 
-ent-BulletMagnumAP = bullet (.45 magnum armor-piercing)
+ent-BulletMagnumAP = пуля (45-магнумный бронебойный)
     .desc = { ent-BaseBullet.desc }
 
-ent-BulletMagnumUranium = bullet (.45 magnum uranium)
+ent-BulletMagnumUranium = Пуля (.45 магнум уран)
     .desc = { ent-BaseBullet.desc }
