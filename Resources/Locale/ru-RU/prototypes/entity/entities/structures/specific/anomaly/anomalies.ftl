@@ -1,58 +1,58 @@
 ent-BaseAnomaly = аномалия
     .desc = An impossible object. Should you be standing this close to it?
 
-ent-AnomalyPyroclastic = { ent-BaseAnomaly }
+ent-AnomalyPyroclastic = аномалия
     .desc = { ent-BaseAnomaly.desc }
     .suffix = Пирокластика
 
-ent-AnomalyGravity = { ent-BaseAnomaly }
+ent-AnomalyGravity = аномалия
     .desc = { ent-BaseAnomaly.desc }
     .suffix = Гравитация
 
-ent-AnomalyElectricity = { ent-BaseAnomaly }
+ent-AnomalyElectricity = аномалия
     .desc = { ent-BaseAnomaly.desc }
     .suffix = Электричество
 
-ent-AnomalyFlesh = { ent-BaseAnomaly }
+ent-AnomalyFlesh = аномалия
     .desc = { ent-BaseAnomaly.desc }
     .suffix = Плоть
 
-ent-AnomalyBluespace = { ent-BaseAnomaly }
+ent-AnomalyBluespace = аномалия
     .desc = { ent-BaseAnomaly.desc }
     .suffix = Блюспейс
 
-ent-AnomalyIce = { ent-BaseAnomaly }
+ent-AnomalyIce = аномалия
     .desc = { ent-BaseAnomaly.desc }
     .suffix = Лёд
 
 ent-AnomalyRockBase =
-    .suffix = Rock
+    .suffix = рок
 
-ent-AnomalyRockUranium = { ent-BaseAnomaly }
+ent-AnomalyRockUranium = аномалия
     .desc = { ent-BaseAnomaly.desc }
     .suffix = Камень, Уран
 
-ent-AnomalyRockQuartz = { ent-BaseAnomaly }
+ent-AnomalyRockQuartz = аномалия
     .desc = { ent-BaseAnomaly.desc }
     .suffix = Камень, Кварц
 
-ent-AnomalyRockSilver = { ent-BaseAnomaly }
+ent-AnomalyRockSilver = аномалия
     .desc = { ent-BaseAnomaly.desc }
     .suffix = Камень, Серебро
 
-ent-AnomalyRockGold = { ent-BaseAnomaly }
+ent-AnomalyRockGold = аномалия
     .desc = { ent-BaseAnomaly.desc }
     .suffix = Камень, Золото
 
-ent-AnomalyRockIron = { ent-BaseAnomaly }
+ent-AnomalyRockIron = аномалия
     .desc = { ent-BaseAnomaly.desc }
     .suffix = Камень, Железо
 
-ent-AnomalyRockCoal = { ent-BaseAnomaly }
+ent-AnomalyRockCoal = аномалия
     .desc = { ent-BaseAnomaly.desc }
     .suffix = Камень, Уголь
 
-ent-AnomalyFlora = { ent-BaseAnomaly }
+ent-AnomalyFlora = аномалия
     .desc = { ent-BaseAnomaly.desc }
     .suffix = Флора
 
@@ -60,18 +60,18 @@ ent-AnomalyFloraBulb = странная светящаяся ягода
     .desc = Это красивая странно светящаяся ягода. Кажется, что внутри неё что-то растёт...
     .suffix = Аномалия Флора
 
-ent-AnomalyLiquid = { ent-BaseAnomaly }
+ent-AnomalyLiquid = аномалия
     .desc = { ent-BaseAnomaly.desc }
     .suffix = Жидкость
 
-ent-AnomalyShadow = { ent-BaseAnomaly }
+ent-AnomalyShadow = аномалия
     .desc = { ent-BaseAnomaly.desc }
     .suffix = Тень
 
-ent-AnomalyTech = { ent-BaseAnomaly }
+ent-AnomalyTech = аномалия
     .desc = { ent-BaseAnomaly.desc }
     .suffix = Технологическая
 
-ent-AnomalySanta = { ent-BaseAnomaly }
+ent-AnomalySanta = аномалия
     .desc = { ent-BaseAnomaly.desc }
     .suffix = Санта

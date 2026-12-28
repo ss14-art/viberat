@@ -1,34 +1,34 @@
-ent-BaseAnomalyInjector = anomaly injector
+ent-BaseAnomalyInjector = инжектор аномалии
 
-ent-AnomalyTrapPyroclastic = { ent-BaseAnomalyInjector }
-    .suffix = Pyroclastic
+ent-AnomalyTrapPyroclastic = инъектор аномалии
+    .suffix = пирокластический
 
-ent-AnomalyTrapElectricity = { ent-BaseAnomalyInjector }
-    .suffix = Electricity
+ent-AnomalyTrapElectricity = инъектор аномалии
+    .suffix = Электричество
 
-ent-AnomalyTrapShadow = { ent-BaseAnomalyInjector }
-    .suffix = Shadow
+ent-AnomalyTrapShadow = инъектор аномалии
+    .suffix = Тень
 
-ent-AnomalyTrapIce = { ent-BaseAnomalyInjector }
+ent-AnomalyTrapIce = инъектор аномалии
     .suffix = лед
 
-ent-AnomalyTrapFlora = { ent-BaseAnomalyInjector }
-    .suffix = Flora
+ent-AnomalyTrapFlora = инъектор аномалии
+    .suffix = Флора
 
-ent-AnomalyTrapBluespace = { ent-BaseAnomalyInjector }
-    .suffix = Bluespace
+ent-AnomalyTrapBluespace = инъектор аномалии
+    .suffix = Голубой космос
 
-ent-AnomalyTrapFlesh = { ent-BaseAnomalyInjector }
-    .suffix = Flesh
+ent-AnomalyTrapFlesh = инъектор аномалии
+    .suffix = плоть
 
-ent-AnomalyTrapGravity = { ent-BaseAnomalyInjector }
-    .suffix = Gravity
+ent-AnomalyTrapGravity = инъектор аномалии
+    .suffix = гравитация
 
-ent-AnomalyTrapTech = { ent-BaseAnomalyInjector }
-    .suffix = Tech
+ent-AnomalyTrapTech = инъектор аномалии
+    .suffix = Техника
 
-ent-AnomalyTrapRock = { ent-BaseAnomalyInjector }
-    .suffix = Rock
+ent-AnomalyTrapRock = инъектор аномалии
+    .suffix = рок
 
-ent-AnomalyTrapSanta = { ent-BaseAnomalyInjector }
-    .suffix = Santa
+ent-AnomalyTrapSanta = инъектор аномалии
+    .suffix = Санта-Клаус

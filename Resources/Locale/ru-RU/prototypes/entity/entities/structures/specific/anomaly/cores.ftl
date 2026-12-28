@@ -1,98 +1,98 @@
-ent-BaseAnomalyCore = anomaly core
+ent-BaseAnomalyCore = аномалия ядра
     .desc = The core of a destroyed incomprehensible object.
 
-ent-AnomalyCorePyroclastic = { ent-BaseAnomalyCore }
+ent-AnomalyCorePyroclastic = ядро аномалии
     .desc = { ent-BaseAnomalyCore.desc }
     .suffix = Пирокластика
 
-ent-AnomalyCoreGravity = { ent-BaseAnomalyCore }
+ent-AnomalyCoreGravity = ядро аномалии
     .desc = { ent-BaseAnomalyCore.desc }
     .suffix = Гравитация
 
-ent-AnomalyCoreIce = { ent-BaseAnomalyCore }
+ent-AnomalyCoreIce = ядро аномалии
     .desc = { ent-BaseAnomalyCore.desc }
     .suffix = Лёд
 
-ent-AnomalyCoreFlesh = { ent-BaseAnomalyCore }
+ent-AnomalyCoreFlesh = ядро аномалии
     .desc = Ядро разрушенной аномалии плоти. Тошнотворно пульсирует, но может стать сытным блюдом, если его приготовить.
     .suffix = Плоть
 
-ent-AnomalyCoreRock = { ent-BaseAnomalyCore }
+ent-AnomalyCoreRock = ядро аномалии
     .desc = { ent-BaseAnomalyCore.desc }
     .suffix = Камень
 
-ent-AnomalyCoreLiquid = { ent-BaseAnomalyCore }
+ent-AnomalyCoreLiquid = ядро аномалии
     .desc = { ent-BaseAnomalyCore.desc }
     .suffix = Жидкость
 
-ent-AnomalyCoreBluespace = { ent-BaseAnomalyCore }
+ent-AnomalyCoreBluespace = ядро аномалии
     .desc = { ent-BaseAnomalyCore.desc }
     .suffix = Блюспейс
 
-ent-AnomalyCoreElectricity = { ent-BaseAnomalyCore }
+ent-AnomalyCoreElectricity = ядро аномалии
     .desc = { ent-BaseAnomalyCore.desc }
     .suffix = Электричество
 
-ent-AnomalyCoreFlora = { ent-BaseAnomalyCore }
+ent-AnomalyCoreFlora = ядро аномалии
     .desc = { ent-BaseAnomalyCore.desc }
     .suffix = Флора
 
-ent-AnomalyCoreShadow = { ent-BaseAnomalyCore }
+ent-AnomalyCoreShadow = ядро аномалии
     .desc = { ent-BaseAnomalyCore.desc }
     .suffix = Тень
 
-ent-AnomalyCoreTech = { ent-BaseAnomalyCore }
+ent-AnomalyCoreTech = ядро аномалии
     .desc = { ent-BaseAnomalyCore.desc }
     .suffix = Технологическая
 
-ent-AnomalyCoreSanta = { ent-BaseAnomalyCore }
+ent-AnomalyCoreSanta = ядро аномалии
     .desc = { ent-BaseAnomalyCore.desc }
     .suffix = Санта
 
-ent-AnomalyCorePyroclasticInert = { ent-BaseAnomalyCore }
+ent-AnomalyCorePyroclasticInert = ядро аномалии
     .desc = { ent-BaseAnomalyCore.desc }
     .suffix = Пирокластика, Инертный
 
-ent-AnomalyCoreGravityInert = { ent-BaseAnomalyCore }
+ent-AnomalyCoreGravityInert = ядро аномалии
     .desc = { ent-BaseAnomalyCore.desc }
     .suffix = Гравитация, Инертный
 
-ent-AnomalyCoreIceInert = { ent-BaseAnomalyCore }
+ent-AnomalyCoreIceInert = ядро аномалии
     .desc = { ent-BaseAnomalyCore.desc }
     .suffix = Лёд, Инертный
 
-ent-AnomalyCoreFleshInert = { ent-BaseAnomalyCore }
+ent-AnomalyCoreFleshInert = ядро аномалии
     .desc = Инертное ядро разрушенной аномалии плоти. Тошнотворно пульсирует, но, возможно, в умелых руках станет сытным блюдом?
     .suffix = Плоть, Инертный
 
-ent-AnomalyCoreRockInert = { ent-BaseAnomalyCore }
+ent-AnomalyCoreRockInert = ядро аномалии
     .desc = { ent-BaseAnomalyCore.desc }
     .suffix = Камень, Инертный
 
-ent-AnomalyCoreLiquidInert = { ent-BaseAnomalyCore }
+ent-AnomalyCoreLiquidInert = ядро аномалии
     .desc = { ent-BaseAnomalyCore.desc }
     .suffix = Жидкость, Инертный
 
-ent-AnomalyCoreBluespaceInert = { ent-BaseAnomalyCore }
+ent-AnomalyCoreBluespaceInert = ядро аномалии
     .desc = { ent-BaseAnomalyCore.desc }
     .suffix = Блюспейс, Инертный
 
-ent-AnomalyCoreElectricityInert = { ent-BaseAnomalyCore }
+ent-AnomalyCoreElectricityInert = ядро аномалии
     .desc = { ent-BaseAnomalyCore.desc }
     .suffix = Электричество, Инертный
 
-ent-AnomalyCoreFloraInert = { ent-BaseAnomalyCore }
+ent-AnomalyCoreFloraInert = ядро аномалии
     .desc = { ent-BaseAnomalyCore.desc }
     .suffix = Флора, Инертный
 
-ent-AnomalyCoreShadowInert = { ent-BaseAnomalyCore }
+ent-AnomalyCoreShadowInert = ядро аномалии
     .desc = { ent-BaseAnomalyCore.desc }
     .suffix = Тень, Инертный
 
-ent-AnomalyCoreTechInert = { ent-BaseAnomalyCore }
+ent-AnomalyCoreTechInert = ядро аномалии
     .desc = { ent-BaseAnomalyCore.desc }
     .suffix = Технологическая, Инертный
 
 ent-AnomalyCoreSantaInert = { ent-BaseAnomalyCore }
     .desc = { ent-BaseAnomalyCore.desc }
-    .suffix = Santa, Inert
+    .suffix = Санта, инертный
