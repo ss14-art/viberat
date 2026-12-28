@@ -1,4 +1,4 @@
-ent-SignalTimer = signal timer
+ent-SignalTimer = сигнальное время
     .desc = It's a timer for sending timed signals to things.
 
 ent-ScreenTimer = таймер сигнала с экраном

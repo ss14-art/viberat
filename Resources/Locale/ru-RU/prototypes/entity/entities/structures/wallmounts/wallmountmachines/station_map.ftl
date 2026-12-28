@@ -1,14 +1,14 @@
 ent-BaseStationMap =
-    .suffix = Wall
+    .suffix = Стена
 
-ent-StationMapBroken = station map
-    .desc = A former map of the surrounding station.
-    .suffix = Wall broken
+ent-StationMapBroken = карта станции
+    .desc = Бывший план окрестной станции.
+    .suffix = Стена сломана
 
-ent-StationMap = station map
-    .desc = A virtual map of the surrounding station.
+ent-StationMap = карта станции
+    .desc = Виртуальная карта окрестных станций.
     .suffix = { ent-BaseStationMap.suffix }
 
-ent-StationMapAssembly = station map assembly
-    .desc = A station map assembly.
+ent-StationMapAssembly = сборка карт станции
+    .desc = Сборка карт станции.
     .suffix = { ent-BaseStationMap.suffix }

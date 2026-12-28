@@ -1,4 +1,4 @@
-ent-SurveillanceCameraBase = camera
+ent-SurveillanceCameraBase = камера
     .desc = A surveillance camera. It's watching you. Kinda.
 
 ent-SurveillanceCameraConstructed = камера

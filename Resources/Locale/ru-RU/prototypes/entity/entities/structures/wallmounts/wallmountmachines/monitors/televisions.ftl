@@ -1,6 +1,6 @@
-ent-WallmountTelevision = television
+ent-WallmountTelevision = телевидение
     .desc = Finally, some decent reception around here...
-    .suffix = entertainment
+    .suffix = развлечения
 
-ent-WallmountTelevisionFrame = television frame
+ent-WallmountTelevisionFrame = телевизионный кадр
     .desc = Ooh, flatscreen. Still, just a frame...
