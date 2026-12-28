@@ -1,24 +1,24 @@
 ent-PinpointerBase = точечный
-    .desc = A handheld tracking device. While typically far more capable, this one has been configured to lock onto certain signals. Keep upright to retain accuracy.
+    .desc = В то время как обычно это устройство гораздо более способно, оно было настроено на блокировку определенных сигналов.
 
 ent-PinpointerNuclear = пинпоинтер
     .desc = { ent-PinpointerBase.desc }
 
 ent-PinpointerSyndicateNuclear = Синдикативный точечный
-    .desc = A handheld tracking device produced by the Syndicate for their nuclear operatives. Keep upright to retain accuracy.
+    .desc = Ручное устройство слежения, произведенное Синдикатом для их ядерных агентов.
 
 ent-PinpointerUniversal = универсальный пинпоинтер
     .desc = Портативное устройство слежения, способное отслеживать любой физический объект в выключенном состоянии. Держите вертикально для сохранения точности.
 
 ent-PinpointerStation = точечный сигнал станции
-    .desc = A handheld tracking device that leads to the direction of any nearby station. Keep upright to retain accuracy.
+    .desc = Ручное устройство слежения, которое ведет к направлению любой ближайшей станции. Держитесь прямо, чтобы сохранить точность.
     .suffix = Станция
 
 ent-PinpointerMothership = точечный указатель
-    .desc = A handheld tracking device that leads to the direction of the Mothership core. Keep upright to retain accuracy.
+    .desc = Ручное устройство слежения, которое ведет к направлению ядра корабля-матери. Держите его в вертикальном положении, чтобы сохранить точность.
 
 ent-PinpointerMothershipPiece = пинпоинтер осколка ядра
     .desc = Деталь указателя ядра. Для сборки нужны четыре такие детали.
 
 ent-PinpointerMothershipRepaired = Ремонтный точечный кран
-    .desc = A handheld tracking device that leads to the direction of the Mothership core. This one has seen better days. Keep upright to retain accuracy.
+    .desc = Это портативное устройство слежения, которое ведет к направлению ядра корабля-матери. Это устройство видело лучшие дни. Держитесь прямо, чтобы сохранить точность.

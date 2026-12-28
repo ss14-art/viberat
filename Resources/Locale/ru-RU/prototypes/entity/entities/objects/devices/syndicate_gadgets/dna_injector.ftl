@@ -4,4 +4,4 @@ ent-DnaInjectorUnlimited = ДНК-инжектор
 
 ent-DnaInjector = { ent-DnaInjectorUnlimited }
     .desc = { ent-DnaInjectorUnlimited.desc }
-    .suffix = Админ, single use
+    .suffix = Админ, одноразовое использование

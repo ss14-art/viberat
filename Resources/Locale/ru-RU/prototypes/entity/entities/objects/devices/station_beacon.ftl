@@ -1,5 +1,5 @@
 ent-BaseStationBeacon = маяк станции
-    .desc = A small device that transmits information to station maps. Can be configured.
+    .desc = Небольшое устройство, передающее информацию на карты станций. Можно настроить.
     .suffix = Ниндзя бомбит чёрный список, а не телепорт.
 
 ent-TeleportStationBeacon = { ent-BaseStationBeacon }
@@ -17,55 +17,68 @@ ent-DefaultStationBeaconUnanchored = { ent-BaseStationBeacon }
 ent-StationBeaconPart = упаковка станционного маяка
     .desc = Сборная конструкция, используемая для создания станционного маяка.
 
-ent-DefaultStationBeaconCommand = станционный маяк
+ent-DefaultStationBeaconCommand = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Командование
 
-ent-DefaultStationBeaconBridge = станционный маяк
+ent-DefaultStationBeaconBridge = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Мостик
 
-ent-DefaultStationBeaconVault = станционный маяк
+ent-DefaultStationBeaconVault = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Хранилище
 
-ent-DefaultStationBeaconGateway = станционный маяк
+ent-DefaultStationBeaconGateway = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Врата
 
-ent-DefaultStationBeaconCaptainsQuarters = станционный маяк
+ent-DefaultStationBeaconCaptainsQuarters = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Каюта капитана
 
-ent-DefaultStationBeaconHOPOffice = станционный маяк
+ent-DefaultStationBeaconHOPOffice = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Офис ГП
 
-ent-DefaultStationBeaconSecurity = станционный маяк
+ent-DefaultStationBeaconSecurity = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = СБ
 
-ent-DefaultStationBeaconBrig = станционный маяк
+ent-DefaultStationBeaconBrig = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Бриг
 
-ent-DefaultStationBeaconBrigMed = станционный маяк
+ent-DefaultStationBeaconBrigMed = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Бригмед
 
-ent-DefaultStationBeaconWardensOffice = станционный маяк
+ent-DefaultStationBeaconWardensOffice = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Офис смотрителя
 
-ent-DefaultStationBeaconHOSRoom = станционный маяк
+ent-DefaultStationBeaconHOSRoom = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Комната ГСБ
 
-ent-DefaultStationBeaconArmory = станционный маяк
+ent-DefaultStationBeaconArmory = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Оружейная
 
-ent-DefaultStationBeaconPermaBrig = станционный маяк
+ent-DefaultStationBeaconPermaBrig = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Пермабриг
 
@@ -73,55 +86,68 @@ ent-DefaultStationBeaconGenpop = { ent-BaseStationBeacon }
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Поп-поп-поп-поп-поп-
 
-ent-DefaultStationBeaconDetectiveRoom = станционный маяк
+ent-DefaultStationBeaconDetectiveRoom = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Комната детектива
 
-ent-DefaultStationBeaconCourtroom = станционный маяк
+ent-DefaultStationBeaconCourtroom = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Зал суда
 
-ent-DefaultStationBeaconLawOffice = станционный маяк
+ent-DefaultStationBeaconLawOffice = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Офис адвоката
 
-ent-DefaultStationBeaconSecurityCheckpoint = станционный маяк
+ent-DefaultStationBeaconSecurityCheckpoint = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = КПП СБ
 
-ent-DefaultStationBeaconMedical = станционный маяк
+ent-DefaultStationBeaconMedical = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Медицинский отдел
 
-ent-DefaultStationBeaconMedbay = станционный маяк
+ent-DefaultStationBeaconMedbay = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Медбей
 
-ent-DefaultStationBeaconChemistry = станционный маяк
+ent-DefaultStationBeaconChemistry = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Химия
 
-ent-DefaultStationBeaconCryonics = станционный маяк
+ent-DefaultStationBeaconCryonics = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Крионика
 
-ent-DefaultStationBeaconCMORoom = станционный маяк
+ent-DefaultStationBeaconCMORoom = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Комната ГВ
 
-ent-DefaultStationBeaconMorgue = станционный маяк
+ent-DefaultStationBeaconMorgue = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Морг
 
-ent-DefaultStationBeaconSurgery = станционный маяк
+ent-DefaultStationBeaconSurgery = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Операционная
 
-ent-DefaultStationBeaconPsychology = станционный маяк
+ent-DefaultStationBeaconPsychology = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Психолог
 
-ent-DefaultStationBeaconClinic = станционный маяк
+ent-DefaultStationBeaconClinic = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Клиника
 
@@ -133,63 +159,78 @@ ent-DefaultStationBeaconVirology = { ent-BaseStationBeacon }
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Вирусология
 
-ent-DefaultStationBeaconScience = станционный маяк
+ent-DefaultStationBeaconScience = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Научный отдел
 
-ent-DefaultStationBeaconRND = станционный маяк
+ent-DefaultStationBeaconRND = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = РНД
 
-ent-DefaultStationBeaconServerRoom = станционный маяк
+ent-DefaultStationBeaconServerRoom = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Сервер исследований
 
-ent-DefaultStationBeaconRDRoom = станционный маяк
+ent-DefaultStationBeaconRDRoom = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Комната НР
 
-ent-DefaultStationBeaconRobotics = станционный маяк
+ent-DefaultStationBeaconRobotics = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Робототехника
 
-ent-DefaultStationBeaconArtifactLab = станционный маяк
+ent-DefaultStationBeaconArtifactLab = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Ксеноархеология
 
-ent-DefaultStationBeaconAnomalyGenerator = станционный маяк
+ent-DefaultStationBeaconAnomalyGenerator = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Генератор аномалий
 
-ent-DefaultStationBeaconSupply = станционный маяк
+ent-DefaultStationBeaconSupply = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Снабжение
 
-ent-DefaultStationBeaconCargoReception = станционный маяк
+ent-DefaultStationBeaconCargoReception = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Снабжение, приёмная
 
-ent-DefaultStationBeaconCargoBay = станционный маяк
+ent-DefaultStationBeaconCargoBay = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Снабжение, док
 
-ent-DefaultStationBeaconQMRoom = станционный маяк
+ent-DefaultStationBeaconQMRoom = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Комната КМ
 
-ent-DefaultStationBeaconSalvage = станционный маяк
+ent-DefaultStationBeaconSalvage = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Утилизаторская
 
-ent-DefaultStationBeaconEngineering = станционный маяк
+ent-DefaultStationBeaconEngineering = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Инженерный отдел
 
-ent-DefaultStationBeaconCERoom = станционный маяк
+ent-DefaultStationBeaconCERoom = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Комната СИ
 
-ent-DefaultStationBeaconAME = станционный маяк
+ent-DefaultStationBeaconAME = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = ДАМ
 
@@ -233,71 +274,88 @@ ent-DefaultStationBeaconGravGen = { ent-BaseStationBeacon }
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Генератор гравитации
 
-ent-DefaultStationBeaconAnchor = станционный маяк
+ent-DefaultStationBeaconAnchor = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Якорь
 
-ent-DefaultStationBeaconSingularity = станционный маяк
+ent-DefaultStationBeaconSingularity = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Контроль УЧ
 
-ent-DefaultStationBeaconPowerBank = станционный маяк
+ent-DefaultStationBeaconPowerBank = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Энергетический резерв СМЭС
 
-ent-DefaultStationBeaconTelecoms = станционный маяк
+ent-DefaultStationBeaconTelecoms = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Телекоммуникации
 
-ent-DefaultStationBeaconAtmospherics = станционный маяк
+ent-DefaultStationBeaconAtmospherics = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Атмосферный отсек
 
-ent-DefaultStationBeaconTEG = станционный маяк
+ent-DefaultStationBeaconTEG = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = ТЭГ
 
-ent-DefaultStationBeaconTechVault = станционный маяк
+ent-DefaultStationBeaconTechVault = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Технологическое хранилище
 
-ent-DefaultStationBeaconService = станционный маяк
+ent-DefaultStationBeaconService = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Сервис
 
-ent-DefaultStationBeaconKitchen = станционный маяк
+ent-DefaultStationBeaconKitchen = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Кухня
 
-ent-DefaultStationBeaconBar = станционный маяк
+ent-DefaultStationBeaconBar = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Бар
 
-ent-DefaultStationBeaconBotany = станционный маяк
+ent-DefaultStationBeaconBotany = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Гидропоника
 
-ent-DefaultStationBeaconJanitorsCloset = станционный маяк
+ent-DefaultStationBeaconJanitorsCloset = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Коморка уборщика
 
-ent-DefaultStationBeaconAI = станционный маяк
+ent-DefaultStationBeaconAI = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = ИИ
 
-ent-DefaultStationBeaconAISatellite = станционный маяк
+ent-DefaultStationBeaconAISatellite = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = ИИ Спутник
 
-ent-DefaultStationBeaconAICore = станционный маяк
+ent-DefaultStationBeaconAICore = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = ИИ Ядро
 
-ent-DefaultStationBeaconAIUpload = станционный маяк
+ent-DefaultStationBeaconAIUpload = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = ИИ Загрузка
 
-ent-DefaultStationBeaconAIPower = станционный маяк
+ent-DefaultStationBeaconAIPower = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = ИИ Энергопитание
 
@@ -305,87 +363,108 @@ ent-DefaultStationBeaconArrivals = { ent-BaseStationBeacon }
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Прибытие
 
-ent-DefaultStationBeaconEvac = станционный маяк
+ent-DefaultStationBeaconEvac = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Эвакуация
 
-ent-DefaultStationBeaconDockingArm = станционный маяк
+ent-DefaultStationBeaconDockingArm = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Стыковочная зона
 
-ent-DefaultStationBeaconEVAStorage = станционный маяк
+ent-DefaultStationBeaconEVAStorage = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Хранилище ЕВА
 
-ent-DefaultStationBeaconChapel = станционный маяк
+ent-DefaultStationBeaconChapel = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Церковь
 
-ent-DefaultStationBeaconLibrary = станционный маяк
+ent-DefaultStationBeaconLibrary = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Библиотека
 
-ent-DefaultStationBeaconReporter = станционный маяк
+ent-DefaultStationBeaconReporter = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Репортёр
 
-ent-DefaultStationBeaconTheater = станционный маяк
+ent-DefaultStationBeaconTheater = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Театр
 
-ent-DefaultStationBeaconDorms = станционный маяк
+ent-DefaultStationBeaconDorms = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Жилые помещения
 
-ent-DefaultStationBeaconToolRoom = станционный маяк
+ent-DefaultStationBeaconToolRoom = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Хранилище инструментов
 
-ent-DefaultStationBeaconDisposals = станционный маяк
+ent-DefaultStationBeaconDisposals = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Мусоросброс
 
-ent-DefaultStationBeaconCryosleep = станционный маяк
+ent-DefaultStationBeaconCryosleep = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Криосон
 
-ent-DefaultStationBeaconEscapePod = станционный маяк
+ent-DefaultStationBeaconEscapePod = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Спасательная капсула
 
-ent-DefaultStationBeaconEscapePodN = станционный маяк
+ent-DefaultStationBeaconEscapePodN = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Спасательная капсула, Север
 
-ent-DefaultStationBeaconEscapePodNE = станционный маяк
+ent-DefaultStationBeaconEscapePodNE = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Спасательная капсула, Северо-восток
 
-ent-DefaultStationBeaconEscapePodE = станционный маяк
+ent-DefaultStationBeaconEscapePodE = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Спасательная капсула, Восток
 
-ent-DefaultStationBeaconEscapePodSE = станционный маяк
+ent-DefaultStationBeaconEscapePodSE = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Спасательная капсула, Юго-восток
 
-ent-DefaultStationBeaconEscapePodS = станционный маяк
+ent-DefaultStationBeaconEscapePodS = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Спасательная капсула, Юг
 
-ent-DefaultStationBeaconEscapePodSW = станционный маяк
+ent-DefaultStationBeaconEscapePodSW = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Спасательная капсула, Юго-запад
 
-ent-DefaultStationBeaconEscapePodW = станционный маяк
+ent-DefaultStationBeaconEscapePodW = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Спасательная капсула, Запад
 
-ent-DefaultStationBeaconEscapePodNW = станционный маяк
+ent-DefaultStationBeaconEscapePodNW = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Спасательная капсула, Северо-запад
 
-ent-DefaultStationBeaconVox = станционный маяк
+ent-DefaultStationBeaconVox = станционный маяк
+
     .desc = { ent-BaseStationBeacon.desc }
     .suffix = Вокс
 
