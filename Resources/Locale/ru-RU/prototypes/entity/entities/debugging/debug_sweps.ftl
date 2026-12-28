@@ -13,6 +13,7 @@ ent-WeaponPistolDebug = отладочный пистолет
 ent-MagazinePistolDebug = отладочный пистолетный магазин
     .suffix = Отладка
 
+    .desc = Служебная сущность «MagazinePistolDebug».
 ent-BulletDebug = отладочная пуля
     .desc = { ent-BaseBullet.desc }
     .suffix = Отладка
@@ -20,6 +21,7 @@ ent-BulletDebug = отладочная пуля
 ent-CartridgeDebug = отладочный патрон
     .suffix = Отладка
 
+    .desc = Служебная сущность «CartridgeDebug».
 ent-MeleeDebugGib = Щелчок палкой Щелчок
     .desc = ударить сильно
     .suffix = Отладка
