@@ -4,19 +4,19 @@ ent-LockerBooze = шкафчик со спиртным
 ent-LockerSteel = защищённый шкаф
     .desc = { ent-ClosetBase.desc }
 
-ent-LockerQuarterMaster = quartermaster's locker
+ent-LockerQuarterMaster = шкафчик квартмастера
     .desc = { ent-ClosetBase.desc }
 
-ent-LockerSalvageSpecialist = salvage specialist's equipment
-    .desc = Nevermind the pickaxe.
+ent-LockerSalvageSpecialist = оборудование специалиста по спасению
+    .desc = Не обращай внимания на кирку.
 
-ent-LockerCaptain = captain's locker
+ent-LockerCaptain = шкафчик капитана
     .desc = { ent-ClosetBase.desc }
 
-ent-LockerHeadOfPersonnel = head of personnel's locker
+ent-LockerHeadOfPersonnel = начальник шкафчика для персонала
     .desc = { ent-ClosetBase.desc }
 
-ent-LockerChiefEngineer = chief engineer's locker
+ent-LockerChiefEngineer = шкафчик главного инженера
     .desc = { ent-ClosetBase.desc }
 
 ent-LockerElectricalSupplies = шкаф электромонтажного оборудования
@@ -25,10 +25,10 @@ ent-LockerElectricalSupplies = шкаф электромонтажного об�
 ent-LockerWeldingSupplies = шкаф сварочного оборудования
     .desc = { ent-ClosetBase.desc }
 
-ent-LockerAtmospherics = atmospheric technician's locker
+ent-LockerAtmospherics = шкафчик атмосферного техника
     .desc = { ent-ClosetBase.desc }
 
-ent-LockerEngineer = engineer's locker
+ent-LockerEngineer = шкафчик инженера
     .desc = { ent-ClosetBase.desc }
 
 ent-LockerEvacRepair = экстренный шкаф эвакуационного шаттла
@@ -42,46 +42,46 @@ ent-LockerFreezer = охладитель
     .desc = { ent-ClosetBase.desc }
     .suffix = Кухня, Закрыт
 
-ent-LockerBotanist = botanist's locker
+ent-LockerBotanist = шкафчик ботаника
     .desc = { ent-ClosetBase.desc }
 
 ent-LockerMedicine = шкаф для медикаментов
     .desc = Битком набит медицинскими штуками.
 
-ent-LockerMedical = medical doctor's locker
+ent-LockerMedical = шкафчик врача
     .desc = { ent-ClosetBase.desc }
 
-ent-LockerParamedic = paramedic's locker
+ent-LockerParamedic = шкафчик фельдшера
     .desc = { ent-ClosetBase.desc }
 
-ent-LockerChemistry = chemical locker
+ent-LockerChemistry = химический шкафчик
     .desc = { ent-ClosetBase.desc }
 
-ent-LockerChiefMedicalOfficer = chief medical officer's locker
+ent-LockerChiefMedicalOfficer = шкафчик главного врача
     .desc = { ent-ClosetBase.desc }
 
-ent-LockerResearchDirector = research director's locker
+ent-LockerResearchDirector = шкафчик директора по исследованиям
     .desc = { ent-ClosetBase.desc }
 
-ent-LockerScientist = scientist's locker
+ent-LockerScientist = шкафчик ученого
     .desc = { ent-ClosetBase.desc }
 
-ent-LockerHeadOfSecurity = head of security's locker
+ent-LockerHeadOfSecurity = Начальник шкафчика охраны
     .desc = { ent-ClosetBase.desc }
 
-ent-LockerWarden = warden's locker
+ent-LockerWarden = шкафчик начальника тюрьмы
     .desc = { ent-ClosetBase.desc }
 
 ent-LockerBrigmedic = шкаф бригмедика
     .desc = { ent-ClosetBase.desc }
 
-ent-LockerSecurity = security officer's locker
+ent-LockerSecurity = шкафчик офицера безопасности
     .desc = { ent-ClosetBase.desc }
 
-ent-GunSafe = gun safe
+ent-GunSafe = пистолет
     .desc = { ent-ClosetBase.desc }
 
-ent-GunSafeBaseSecure = { ent-GunSafe }
+ent-GunSafeBaseSecure = оружейный сейф
     .desc = { ent-ClosetBase.desc }
     .suffix = Оружейный, Закрыт
 
@@ -89,41 +89,41 @@ ent-LockerPrisoner = шкаф заключённого
     .desc = Это защищённый шкафчик для персональных вещей заключённого во время его пребывания в тюрьме.
     .suffix = 1
 
-ent-LockerPrisoner2 = { ent-LockerPrisoner }
+ent-LockerPrisoner2 = шкаф заключённого
     .desc = { ent-LockerPrisoner.desc }
     .suffix = 2
 
-ent-LockerPrisoner3 = { ent-LockerPrisoner }
+ent-LockerPrisoner3 = шкаф заключённого
     .desc = { ent-LockerPrisoner.desc }
     .suffix = 3
 
-ent-LockerPrisoner4 = { ent-LockerPrisoner }
+ent-LockerPrisoner4 = шкаф заключённого
     .desc = { ent-LockerPrisoner.desc }
     .suffix = 4
 
-ent-LockerPrisoner5 = { ent-LockerPrisoner }
+ent-LockerPrisoner5 = шкаф заключённого
     .desc = { ent-LockerPrisoner.desc }
     .suffix = 5
 
-ent-LockerPrisoner6 = { ent-LockerPrisoner }
+ent-LockerPrisoner6 = шкаф заключённого
     .desc = { ent-LockerPrisoner.desc }
     .suffix = 6
 
-ent-LockerPrisoner7 = { ent-LockerPrisoner }
+ent-LockerPrisoner7 = шкаф заключённого
     .desc = { ent-LockerPrisoner.desc }
     .suffix = 7
 
-ent-LockerPrisoner8 = { ent-LockerPrisoner }
+ent-LockerPrisoner8 = шкаф заключённого
     .desc = { ent-LockerPrisoner.desc }
     .suffix = 8
 
-ent-LockerDetective = detective's cabinet
+ent-LockerDetective = Кабинет детектива
     .desc = Usually cold and empty... like your heart.
 
 ent-LockerEvidence = шкаф для улик
     .desc = Для хранения пакетиков с гильзами и вещей задержанных.
 
-ent-LockerSyndicatePersonal = blood-red locker
+ent-LockerSyndicatePersonal = кроваво-красный шкафчик
     .desc = It's a personal storage unit with a blood-red design.
     .suffix = Заперто
 
@@ -131,11 +131,11 @@ ent-LockerBluespaceStation = блюспейс шкаф
     .desc = Передовая технология шкафчикостроения.
     .suffix = Один на станцию
 
-ent-LockerClown = clown locker
+ent-LockerClown = шкафчик для клоунов
     .desc = { ent-ClosetBase.desc }
 
-ent-LockerMime = mime locker
+ent-LockerMime = раздевалка для мими
     .desc = { ent-ClosetBase.desc }
 
-ent-LockerRepresentative = representative locker
+ent-LockerRepresentative = представительский замок
     .desc = { ent-ClosetBase.desc }

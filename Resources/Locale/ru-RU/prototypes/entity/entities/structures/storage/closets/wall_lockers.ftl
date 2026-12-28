@@ -50,31 +50,31 @@ ent-LockerWallBasePrisoner = настенный шкаф заключённог�
     .desc = Это защищённый шкафчик для персональных вещей заключённого во время его пребывания в тюрьме.
     .suffix = 1
 
-ent-LockerWallPrisoner2 = { ent-LockerWallBasePrisoner }
+ent-LockerWallPrisoner2 = настенный шкаф заключённого
     .desc = { ent-LockerWallBasePrisoner.desc }
     .suffix = 2
 
-ent-LockerWallPrisoner3 = { ent-LockerWallBasePrisoner }
+ent-LockerWallPrisoner3 = настенный шкаф заключённого
     .desc = { ent-LockerWallBasePrisoner.desc }
     .suffix = 3
 
-ent-LockerWallPrisoner4 = { ent-LockerWallBasePrisoner }
+ent-LockerWallPrisoner4 = настенный шкаф заключённого
     .desc = { ent-LockerWallBasePrisoner.desc }
     .suffix = 4
 
-ent-LockerWallPrisoner5 = { ent-LockerWallBasePrisoner }
+ent-LockerWallPrisoner5 = настенный шкаф заключённого
     .desc = { ent-LockerWallBasePrisoner.desc }
     .suffix = 5
 
-ent-LockerWallPrisoner6 = { ent-LockerWallBasePrisoner }
+ent-LockerWallPrisoner6 = настенный шкаф заключённого
     .desc = { ent-LockerWallBasePrisoner.desc }
     .suffix = 6
 
-ent-LockerWallPrisoner7 = { ent-LockerWallBasePrisoner }
+ent-LockerWallPrisoner7 = настенный шкаф заключённого
     .desc = { ent-LockerWallBasePrisoner.desc }
     .suffix = 7
 
-ent-LockerWallPrisoner8 = { ent-LockerWallBasePrisoner }
+ent-LockerWallPrisoner8 = настенный шкаф заключённого
     .desc = { ent-LockerWallBasePrisoner.desc }
     .suffix = 8
 

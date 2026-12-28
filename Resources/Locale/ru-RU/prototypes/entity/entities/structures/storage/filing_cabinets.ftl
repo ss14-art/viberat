@@ -1,16 +1,16 @@
 ent-BaseFilingCabinet =
-    .desc = A cabinet for all your filing needs.
+    .desc = Кабинет для всех ваших потребностей в подаче заявок.
     .suffix = Пустой
 
-ent-FilingCabinet = filing cabinet
+ent-FilingCabinet = карточный кабинет
     .desc = { ent-BaseFilingCabinet.desc }
     .suffix = { ent-BaseFilingCabinet.suffix }
 
-ent-FilingCabinetTall = tall cabinet
+ent-FilingCabinetTall = высокий кабинет
     .desc = { ent-BaseFilingCabinet.desc }
     .suffix = { ent-BaseFilingCabinet.suffix }
 
-ent-FilingCabinetDrawer = chest drawer
+ent-FilingCabinetDrawer = ящик для груди
     .desc = A small drawer for all your filing needs, Now with wheels!
     .suffix = { ent-BaseFilingCabinet.suffix }
 

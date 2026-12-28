@@ -31,7 +31,7 @@ ent-CrateScience = научный ящик
 ent-CrateSurgery = хирургический ящик
     .desc = { ent-BaseCrate.desc }
 
-ent-CrateWeb = web crate
+ent-CrateWeb = веб-ката
     .desc = { ent-BaseCrate.desc }
 
 ent-CrateSecgear = ящик оборудования службы безопасности
@@ -58,8 +58,8 @@ ent-CrateScienceSecure = защищённый научный ящик
     .desc = { ent-BaseCrate.desc }
     .suffix = { ent-CrateBaseSecure.suffix }
 
-ent-CratePlasma = plasma crate
-    .desc = { ent-BaseCrate.desc }
+ent-CratePlasma = плазменный ящик
+    .desc = Большой контейнер для предметов.
     .suffix = { ent-CrateBaseSecure.suffix }
 
 ent-CrateSecure = защищённый ящик
@@ -82,7 +82,7 @@ ent-CrateCommandSecure = ящик командования
     .desc = { ent-BaseCrate.desc }
     .suffix = { ent-CrateBaseSecure.suffix }
 
-ent-CrateEVASecure = EVA crate
+ent-CrateEVASecure = ящик EVA
     .desc = { ent-BaseCrate.desc }
     .suffix = { ent-CrateBaseSecure.suffix }
 
@@ -90,13 +90,13 @@ ent-CrateSyndicateSecure = защищённый ящик Синдиката
     .desc = Стальной ящик тёмного цвета с красными полосами и выдавленной на передней панели литерой S.
     .suffix = { ent-CrateBaseSecure.suffix }
 
-ent-CrateLivestock = livestock crate
+ent-CrateLivestock = скотный ящик
     .desc = { ent-BaseCrate.desc }
 
 ent-CrateRodentCage = хомячья клетка
     .desc = { ent-BaseCrate.desc }
 
-ent-CrateBaseLockBox = lock box
+ent-CrateBaseLockBox = замок
     .desc = A secure lock box. Funds from its sale will be distributed back to the department. Just remember: Cargo always takes a cut.
 
 ent-CrateLockBoxEngineering = инженерный ящик с замком
@@ -126,12 +126,12 @@ ent-CrateToyBox = коробка игрушек
     .desc = Коробка, переполненная весельем.
     .suffix = Пустой
 
-ent-CrateCoffin = coffin
+ent-CrateCoffin = гроб
     .desc = A comfy coffin, excellent place for the vampires and corpses.
 
-ent-CrateWoodenGrave = grave
-    .desc = Someone died here...
-    .suffix = wooden
+ent-CrateWoodenGrave = могила
+    .desc = Здесь кто-то умер...
+    .suffix = деревянный
 
 ent-CrateStoneGrave = могила
     .desc = Здесь кто-то умер...
@@ -147,6 +147,6 @@ ent-CrateTrashCartJani = мусорная тележка уборщика
     .desc = { ent-BaseCrate.desc }
     .suffix = { ent-CrateBaseSecure.suffix }
 
-ent-InvisibleCrate = { ent-BaseCrate }
+ent-InvisibleCrate = ящик
     .desc = { ent-BaseCrate.desc }
     .suffix = Стелс
