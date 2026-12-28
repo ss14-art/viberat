@@ -1,4 +1,4 @@
-ent-BaseCartridgeMagnum = cartridge (.45 magnum)
+ent-BaseCartridgeMagnum = Картридж (.45 магнум)
 
 ent-CartridgeMagnum = патрон (.45 магнум)
     .desc = Тяжёлый патрон «магнум», чаще всего используемый в револьверах. Обычный кинетический боеприпас на большинство случаев.

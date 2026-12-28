@@ -1,4 +1,4 @@
-ent-BaseCartridgePistol = cartridge (.35 auto)
+ent-BaseCartridgePistol = Картридж (.35 авто)
 
 ent-CartridgePistol = патрон (.35 Auto)
     .desc = Один из самых распространённых патронов для пистолетов и пистолетов-пулемётов. Обычный кинетический боеприпас на большинство случаев.

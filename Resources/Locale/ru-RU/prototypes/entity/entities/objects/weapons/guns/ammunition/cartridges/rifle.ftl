@@ -1,4 +1,4 @@
-ent-BaseCartridgeRifle = cartridge (.20 rifle)
+ent-BaseCartridgeRifle = Картридж (.20 винтовка)
 
 ent-CartridgeRifle = патрон (.20 винтовочный)
     .desc = Современный промежуточный патрон для боевых винтовок. Обычный кинетический боеприпас на большинство случаев.

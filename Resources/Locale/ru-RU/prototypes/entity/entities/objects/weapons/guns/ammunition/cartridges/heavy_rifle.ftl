@@ -1,3 +1,3 @@
-ent-BaseCartridgeHeavyRifle = cartridge (.10 rifle)
+ent-BaseCartridgeHeavyRifle = патрон (.10 винтовка)
 
 ent-CartridgeMinigun = патрон (.10 винтовочный)

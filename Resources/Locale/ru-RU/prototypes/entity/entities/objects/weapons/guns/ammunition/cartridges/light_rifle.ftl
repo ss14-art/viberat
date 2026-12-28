@@ -1,4 +1,4 @@
-ent-BaseCartridgeLightRifle = cartridge (.30 rifle)
+ent-BaseCartridgeLightRifle = Картридж (.30 винтовка)
 
 ent-CartridgeLightRifle = патрон (.30 винтовочный)
     .desc = Классический промежуточный патрон для боевых винтовок и лёгких пулемётов. Обычный кинетический боеприпас на большинство случаев.
