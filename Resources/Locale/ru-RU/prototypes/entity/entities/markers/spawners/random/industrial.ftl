@@ -2,3 +2,4 @@ ent-LootSpawnerIndustrialFluff = спавнер промышленные шту�
 
 ent-LootSpawnerIndustrial = спавнер промышленный лут
     .suffix = Инструменты + материалы
+    .desc = Служебная сущность «LootSpawnerIndustrial».
