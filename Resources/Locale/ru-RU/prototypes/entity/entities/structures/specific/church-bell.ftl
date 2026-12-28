@@ -1,2 +1,2 @@
-ent-ChurchBell = church bell
+ent-ChurchBell = церковный колокол
     .desc = You feel your soul grow ever closer to the realms beyond for every chime this bell tolls...

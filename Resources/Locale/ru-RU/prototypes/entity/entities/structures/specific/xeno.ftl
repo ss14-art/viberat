@@ -1,12 +1,12 @@
-ent-XenoWardingTower = xeno warding tower
+ent-XenoWardingTower = ксенона башня
 
 ent-CarpStatue = статуя карпа
     .desc = Статуя одного из храбрых карпов, благодаря которому мы находимся там, где находимся. С настоящими зубами!
 
-ent-CarpStatueEmpty = { ent-CarpStatue }
+ent-CarpStatueEmpty = статуя карпа
     .desc = Глыба драгоценного металла, которая вскоре превратится в блестящую статую карпа.
     .suffix = Пустой
 
-ent-CarpStatueEyes = { ent-CarpStatue }
+ent-CarpStatueEyes = статуя карпа
     .desc = Статуя одного из храбрых карпов, из-за которых мы оказались в том положении, в котором находимся сейчас. Ему нужен стоматолог...
     .suffix = Глаза
