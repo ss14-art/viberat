@@ -27,4 +27,4 @@ reagent-desc-capsaicin-oil = Капсаициновое масло - это ин
 reagent-name-frost-oil = морозное масло
 reagent-desc-frost-oil = Морозное масло - это вещество, содержащееся в перце чилли, редкой мутации перца.
 reagent-name-solar-oil = Солнечная нефть
-reagent-desc-solar-oil = A viscous natural oil with luminescent properties found in solarflowers. Its exothermic byproduct can warm the body and even forcibly acclimatise plants to hotter environments.
+reagent-desc-solar-oil = Вязкое натуральное масло с люминесцентными свойствами, найденное в подсолнечниках. Его экзотермический побочный продукт может согревать организм и даже насильно акклиматизировать растения в более жарких условиях.

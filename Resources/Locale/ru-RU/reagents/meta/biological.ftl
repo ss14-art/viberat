@@ -23,4 +23,4 @@ reagent-desc-vomit = Вы можете увидеть в ней нескольк
 reagent-name-grey-matter = серое вещество
 reagent-desc-grey-matter = Сок мыслей, вытекающий из ушей.
 reagent-name-living-tissue = живая ткань
-reagent-desc-living-tissue = A mix of visceral matter from an alien species. Вы можете почувствовать, как он смотрит на вас.
+reagent-desc-living-tissue = Смесь висцеральной материи чужеродного вида. Вы обнаружите, из пленки.
