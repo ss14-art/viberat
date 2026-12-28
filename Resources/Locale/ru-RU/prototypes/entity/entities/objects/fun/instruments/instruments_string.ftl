@@ -1,30 +1,31 @@
-ent-ElectricGuitarInstrument = electric guitar
-    .desc = Now this makes you feel like a rock star!
+ent-ElectricGuitarInstrument = электрогитара
+    .desc = Почувствуйте себя рок-звездой!
 
-ent-BassGuitarInstrument = bass guitar
-    .desc = You feel really cool holding this. Shame you're the only one that thinks that.
+ent-BassGuitarInstrument = бас-гитара
+    .desc = Вы чувствуете себя очень крутым, держа её в руках. Досадно, что вы одни так думаете.
 
-ent-FretlessBassGuitarInstrument = fretless bass guitar
-    .desc = You feel really cool holding this. Shame only fretted bass players think that.
+ent-FretlessBassGuitarInstrument = безладовая бас-гитара
+    .desc = С ней в руках чувствуешь себя круто. Жаль, так считают только те, кто сам играет на басу с ладами.
 
-ent-RockGuitarInstrument = rock guitar
-    .desc = What an axe!
+ent-RockGuitarInstrument = рок-гитара
+    .desc = Вот это топор!
 
-ent-AcousticGuitarInstrument = acoustic guitar
-    .desc = Anyway, here's Wonderwall.
+ent-AcousticGuitarInstrument = акустическая гитара
+    .desc = Короче, сыграем "Wonderwall".
 
-ent-GuitarlessFretsInstrument = guitarless frets
-    .desc = Who even needs a body?
-    .suffix = Админ
+ent-GuitarlessFretsInstrument = гитарные лады без гитары
+    .desc = Кому вообще нужен корпус?
+    .suffix = Адмемы
 
-ent-BanjoInstrument = banjo
-    .desc = { ent-BaseHandheldInstrument.desc }
+ent-BanjoInstrument = банджо
+    .desc = Это музыкальный инструмент.
 
-ent-ViolinInstrument = violin
-    .desc = The favorite of musical virtuosos and bluegrass bands.
+ent-ViolinInstrument = скрипка
+    .desc = Любимица музыкантов-виртуозов и блюграсс-групп.
 
-ent-ViolaInstrument = viola
-    .desc = Like a violin, but worse.
+ent-ViolaInstrument = альт
+    .desc = Как скрипка, только хуже.
 
-ent-CelloInstrument = cello
-    .desc = The nerds call these violoncellos.
+ent-CelloInstrument = виолончель
+    .desc = Пижоны называют такие chell'ями.
+

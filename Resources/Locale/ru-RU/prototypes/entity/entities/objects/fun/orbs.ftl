@@ -7,7 +7,7 @@ ent-TeslaToy = Тедди Теслы
 ent-PonderingOrb = шар размышлений
     .desc = Задумайся чувак... реально.
 
-ent-PonderingOrbWizard = pondering orb
+ent-PonderingOrbWizard = размышляющий о шаре
     .desc = Ponderous, man... Really ponderous. Magically shows the station's camera network.
     .suffix = Волшебник
 

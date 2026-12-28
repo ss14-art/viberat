@@ -1,17 +1,18 @@
-ent-GlockenspielInstrument = glockenspiel
-    .desc = { ent-BaseHandheldInstrument.desc }
+ent-GlockenspielInstrument = глокеншпиль
+    .desc = Это музыкальный инструмент.
 
-ent-MusicBoxInstrument = music box
-    .desc = Playing this makes you feel safe from scary animatronics.
+ent-MusicBoxInstrument = музыкальная шкатулка
+    .desc = Её мелодия заставляет вас не бояться страшных аниматроников.
 
-ent-XylophoneInstrument = xylophone
-    .desc = Rainbow colored glockenspiel.
+ent-XylophoneInstrument = ксилофон
+    .desc = Радужный глокеншпиль.
 
-ent-MicrophoneInstrument = microphone
-    .desc = Perfect for singing your heart out.
+ent-MicrophoneInstrument = микрофон
+    .desc = Идеален чтобы петь во весь голос.
 
-ent-WoodblockInstrument = woodblock
-    .desc = If you listen to this enough it'll start driving itself into your mind.
+ent-WoodblockInstrument = деревянная коробочка
+    .desc = Достаточно долгое прослушивание заставляет её звучание въедаться в вашу голову.
 
-ent-ReverseCymbalsInstrument = reverse cymbals
-    .desc = I think you have it the wrong way around?
+ent-ReverseCymbalsInstrument = реверс-цимбалы
+    .desc = Вы уверены, что держите их правильно?
+

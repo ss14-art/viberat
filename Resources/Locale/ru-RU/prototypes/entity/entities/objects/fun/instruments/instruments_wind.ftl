@@ -1,23 +1,24 @@
-ent-SaxophoneInstrument = saxophone
-    .desc = An instrument. You could probably grind this into raw jazz.
+ent-SaxophoneInstrument = саксофон
+    .desc = Инструмент. Вероятно, вы можете перемолоть его в сырой джаз.
 
-ent-HarmonicaInstrument = harmonica
-    .desc = { ent-BaseHandheldInstrument.desc }
+ent-HarmonicaInstrument = губная гармоника
+    .desc = Это музыкальный инструмент.
 
-ent-ClarinetInstrument = clarinet
-    .desc = Skweedward tintacklays.
+ent-ClarinetInstrument = кларнет
+    .desc = Фаворит осьминога со дна океана.
 
-ent-FluteInstrument = flute
-    .desc = Reaching new heights of being horrifyingly shrill.
+ent-FluteInstrument = флейта
+    .desc = Достигая новых высот ужасающей пронзительности.
 
-ent-RecorderInstrument = recorder
-    .desc = Comes in various colors of fashionable plastic!
+ent-RecorderInstrument = блокфлейта
+    .desc = Доступна в различных цветах модного пластика!
 
-ent-PanFluteInstrument = pan flute
-    .desc = Perfect for luring ancient mythical beings to dance with you.
+ent-PanFluteInstrument = флейта Пана
+    .desc = Она же многоствольная флейта. Идеально подходит для заманивания древних мифических существ на танец с вами.
 
-ent-OcarinaInstrument = ocarina
-    .desc = Good for playing lullabies.
+ent-OcarinaInstrument = окарина
+    .desc = Хороша для исполнения колыбельных.
 
-ent-BagpipeInstrument = bagpipe
-    .desc = Pairs nicely with a kilt.
+ent-BagpipeInstrument = волынка
+    .desc = Прекрасно сочетается с килтом.
+
