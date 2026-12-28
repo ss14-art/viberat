@@ -1,2 +1,2 @@
-ent-MailCart = mail cart
-    .desc = Deliver packages with style and efficiency.
+ent-MailCart = почтовый ящик
+    .desc = Доставка пакетов со стилем и эффективностью.

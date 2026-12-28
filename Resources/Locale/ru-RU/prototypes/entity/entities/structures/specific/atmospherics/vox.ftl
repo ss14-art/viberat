@@ -1,7 +1,7 @@
 ent-AirSensorVoxBase =
     .suffix = Атмосфера Vox
 
-ent-AirSensorVox = { ent-AirSensor }
+ent-AirSensorVox = сенсор воздуха
     .desc = { ent-AirSensor.desc }
     .suffix = { ent-AirSensorVoxBase.suffix }
 
@@ -29,6 +29,6 @@ ent-GasVentScrubberVoxAlt2 = скруббер
     .desc = Оснащён клапаном и насосом.
     .suffix = Атмосфера Vox
 
-ent-AirAlarmVox = { ent-AirAlarm }
+ent-AirAlarmVox = воздушная сигнализация
     .desc = { ent-AirAlarm.desc }
     .suffix = Атмосфера воксов, авторежим выключен
