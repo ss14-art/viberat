@@ -21,7 +21,7 @@ survivor-round-end-alive-on-shuttle-count =
     }
 objective-issuer-swf = [color=turquoise]Федерация космических волшебников[/color]
 wizard-title = Волшебник
-wizard-description = На станции есть волшебник! You never know what they might do.
+wizard-description = Ты никогда не знаешь, что они могут сделать.
 roles-antag-wizard-name = Волшебник
 roles-antag-wizard-objective = Используйте свое мастерство в тайне, чтобы посеять хаос и раздор.
 wizard-role-greeting =

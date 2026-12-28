@@ -38,7 +38,7 @@ delivery-spam-1 = Ящик для инструментов «Робаст»: с�
         -ДЁШЕВО! ВСЕГО ЛИШЬ ОДИН ОРГАН! ЭТО МЕНЬШЕ, ЧЕМ ДВА ОРГАНА!
         -НЕВАЖНО, ЕСЛИ ОРГАН НЕ ВАШ! НАМ НАСРАТЬ!
 delivery-spam-2 = Причины выбрать Нанотрейлер!
-    .desc =         An advertisement for Nanotrasen.
+    .desc = Реклама для Nanotrasen.
     .content =      {-delivery-header-nanotrasen}
                     {"[head=2]TOP THREE REASONS WHY THE SYNDICATE IS INCOMPETENT[/head]"}
                     {"[bold]NUMBER ONE[/bold]"}
@@ -48,7 +48,7 @@ delivery-spam-2 = Причины выбрать Нанотрейлер!
                     {"[bold]NUMBER THREE[/bold]"}
                     THEIR LOGO IS HORRIBLE! THEY THINK THEY'RE COOL WITH THEIR LOGO! OOH, LOOK AT ME, I'M SO COOL! OOH, SNAKE THAT'S ALSO AN S! HOW CREATIVE! MY THREE YEAR OLD SON COULD DRAW A BETTER LOGO!
 delivery-spam-3 = Причины выбрать Синдикат!
-    .desc =         An advertisement for The Syndicate.
+    .desc = Реклама для Синдиката.
     .content =      {-delivery-header-syndicate}
                     {"[head=2]TOP THREE REASONS WHY NANOTRASEN IS INCOMPETENT[/head]"}
                     {"[bold]NUMBER ONE[/bold]"}
@@ -58,7 +58,7 @@ delivery-spam-3 = Причины выбрать Синдикат!
                     {"[bold]NUMBER THREE[/bold]"}
                     THEIR MURDER METHODS ARE UNINSPIRED! IT'S JUST GUN! THERE'S NO THROWING PEOPLE INTO DEEP SPACE, NO FEEDING PEOPLE INTO RECYCLERS WITH SAFETY MODE DISENGAGED, NO SLIPPING BOMBS INTO POCKETS! SO BORING!
 delivery-spam-4 = Надоело, что наука взрывается?
-    .desc =         Follow these simple steps to ensure it never happens again!
+    .desc = Следуйте этим простым шагам, чтобы это никогда не повторилось!
     .content = Наука будет любить тебя за это!!!
                     are [bold]YOU[/bold] Tired of your Station's Science Department blowing up withoutdoing any actual science?
                     Well Your in luck![/head]
@@ -70,8 +70,8 @@ delivery-spam-4 = Надоело, что наука взрывается?
                     - Step Four: Wait appproximately 3-5 Business Shifts
                     - Step Five: Our Workers at Spid-ex Inc will provide your station with one (1) techdisk per week.
                     {"[color=lightgray]Note: Spider Clan is not responsible for any punishment issued by your supervisors.[/color]"}
-delivery-spam-5 = FREE ALL AXCESS!!
-    .desc =         Did you ever want free all access?!
+delivery-spam-5 = БЕСПЛАТНЫЙ ВСЕ АКССЕСС!!!
+    .desc = Вы когда-нибудь хотели получить свободный доступ?
     .content =      [head=3]Have You ever wanted to have [italic][color=green]Free [bold]All Axcess!?!?[/bold][/color][/italic][/head]
                     {"[head=2]Well NOW YOU CAN!![/head]!"}
                     All you need to do is call [color=blue]555-GOUR-LECKSSS[/color] and state your Staton ID# !!!
@@ -83,7 +83,7 @@ delivery-spam-5 = FREE ALL AXCESS!!
                     {"[bullet/]Note: We at Gour-Lecksss LMT. are not responsible if your station's HoP forces you to fill out an ACTUAL Free AA form if they find out about this letter"}
                     {"[/color]"}
 delivery-spam-6 = Отзывы о Nanotrasn!!!
-    .desc =         An official notice from the CEO of Nanotrasn?!
+    .desc = Официальное уведомление от генерального директора Nanotrasn?!
     .content =      [color=red] THIS IS AN OFICAL NOTICE FROM THE HEAD OF [color=blue]NANOTRASN[/color][/color]
                     Dear Sir, Madam, or Other Insignificat station personell
                     If you do not wish for this station to be declared Unprofitable in the eyes of
@@ -157,7 +157,7 @@ delivery-spam-10 = НЕ ОТКРЫВАЙ ЭТО ПИСЬМО
         ░░░░░░[color=#6EC543]████[/color]░░░░░░░░[color=#6EC543]████████[/color]░░░░░░░░
         ░░░░░░░░░░░░░░░░░░░░[color=#6EC543]████[/color]░░░░░░░░░░
 delivery-spam-11 = Помогите маме и папе!
-    .desc =         Parents in need of financial support.
+    .desc = Родители нуждаются в финансовой поддержке.
     .content =      [bold]Привет, дитя,[/bold]
                     This is your Parents writing to you: we are in need of money! Our taxes have been audited and we owe $100,000 in spesos to governnment! Пожалуйста, помогите! they only want gift cards so you will need to send us 100 $1000 spesos Bisa gift cards.
                     please mail to:
@@ -169,7 +169,7 @@ delivery-spam-11 = Помогите маме и папе!
                     {"[bold]thank you and we love you,[/bold]"}
                     {"[italic]parents[/italic]"}
 delivery-spam-12 = Присоединяйтесь к нам в первом путешествии!
-    .desc =         Advertisement for a relaxing voyage.
+    .desc = Реклама для расслабляющего путешествия.
     .content = Присоединяйтесь к нам в первом путешествии по...
                         ░█▀▀░█▀▀░░░█▀▄░█▀▀░█░░░█▀█░█░█░█▀█░█▀▄
                         ░▀▀█░▀▀█░░░█▀▄░█▀▀░█░░░█▀█░▄▀▄░█░█░█▀▄
@@ -184,8 +184,8 @@ delivery-spam-12 = Присоединяйтесь к нам в первом пу
                     {"[italic]**Eye of the Cosmos must not be looked at for longer than five seconds at a time. You do not hear the call of the Eye.[/italic]"}
                     {"[italic]***Must sign safety waiver before landing, Relaxination Destinations does not guarantee the safety of the Agatharian ruins. Disappearances of tour groups are down to an acceptable margin of 0.23% of all tour groups that visit the ruins.[/italic]"}
 delivery-spam-13 = бумага
-    .desc =         A letter to the editor.
-    .content =      To whom it may concern,
+    .desc = Письмо к редактору.
+    .content = Кому это может быть интересно,
                     The famous Adventures of Ian and Renault book series is one that is enjoyed by young children and at least one severely dyslexic lizard (don't worry, I got better). However, there was an error in the publication, as Ian and Renault would never make a mistake writing. It appears that in The Adventures of Ian and Renault: An Arctic Journey of Courage and Friendship, two lines from The Adventures of Ian and Renault: Exploring the City were used.
                     This made no sense. How did Ian and Renault find a little kitten in the Arctic? What was the little kitten doing there? Why were Ian and Renault doing more than average today? And the worst offender is the second misplaced line, which is "As the day turned to night, they were exhausted abut happy from their adventure in the city" (Ian and Renault, 1). OH, SORRY!!! I'M NOT AWARE THAT THERE'S A CITY IN THE ARCTIC!!! THAT THEY JUST STOPPED AT. YOU KNOW. FOR A COFFEE. OH WAIT!! COFFEE KILLS DOGS AND FOXES!!!!!!!!! WHO WOULD PUBLISH THIS!!!!! YOU'VE JUST KILLED IAN AND RENAULT!!!!!!!!!!!!!!!!!!! HOW COULD YOU!!!!!!!!!!!!!!!!!!! YOU MONSTER!!!!!!!!!!!!!!!!!
                     And what did you get for killing Ian and Renault. Hmm? A slightly longer book? You need that longer book, don't you? Longer books sell for more, do they? You wanted to make more money?

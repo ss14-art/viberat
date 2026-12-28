@@ -1,7 +1,7 @@
 reagent-name-miniozine = миниозин
 reagent-name-ragorium = рагорий
 reagent-desc-miniozine = Экспериментальная модификация познания, которая приносит в жертву многие высшие способности в обмен на неугасающую преданность.
-reagent-desc-ragorium = An experimental chemical which drives nonsentient life into a killing frenzy.
+reagent-desc-ragorium = Экспериментальное химическое вещество, которое вгоняет бесчувственную жизнь в убийственное безумие.
 entity-effect-guidebook-dna-imprint = { $chance ->
     [1] Imprints
     *[other] imprint
