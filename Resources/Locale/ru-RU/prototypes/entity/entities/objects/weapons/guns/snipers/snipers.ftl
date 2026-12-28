@@ -1,10 +1,10 @@
-ent-BaseWeaponSniper = BaseWeaponSniper
-    .desc = A rooty tooty point and shooty.
+ent-BaseWeaponSniper = Снайперское оружие BaseWeaponSniper
+    .desc = Корневая точка и стрельба.
 
 ent-WeaponSniperMosin = Кардашёв-Мосин
     .desc = A true relic, the Kardashev-Mosin has served in nearly every armed conflict since its creation 670 years ago. The bolt-action design of the rifle remains virtually identical to its original design, whether used for hunting, sniping, or endless trench warfare. Loads 10 rounds of .30 rifle.
 
-ent-WeaponSniperHristov = Hristov
+ent-WeaponSniperHristov = Христов
     .desc = For when you absolutely, positively need to make someone regret their life choices from a safe distance. Uses .60 anti-materiel ammo.
 
 ent-Musket = мушкет
@@ -13,6 +13,6 @@ ent-Musket = мушкет
 ent-WeaponPistolFlintlock = кремнёвый пистолет
     .desc = A pirate's companion. Yarrr! Uses .45 magnum ammo.
 
-ent-WeaponPistolFlintlockEmpty = { ent-WeaponPistolFlintlock }
+ent-WeaponPistolFlintlockEmpty = кремнёвый пистолет
     .desc = { ent-WeaponPistolFlintlock.desc }
     .suffix = Пустой

@@ -2,22 +2,22 @@ ent-WeaponTurretSyndicate = { ent-BaseWeaponBallisticTurretIndestructible }
     .desc = { ent-BaseWeaponBallisticTurretIndestructible.desc }
     .suffix = Синдикат
 
-ent-WeaponTurretSyndicateDisposable = disposable ballistic turret
+ent-WeaponTurretSyndicateDisposable = одноразовая баллистическая башня
     .desc = { ent-BaseWeaponBallisticTurretIndestructible.desc }
     .suffix = Синдикат, Disposable
 
-ent-WeaponTurretNanoTrasen = { ent-BaseWeaponBallisticTurretIndestructible }
+ent-WeaponTurretNanoTrasen = баллистическая турель
     .desc = { ent-BaseWeaponBallisticTurretIndestructible.desc }
     .suffix = НаноТрейзен
 
-ent-WeaponTurretHostile = { ent-BaseWeaponBallisticTurretIndestructible }
+ent-WeaponTurretHostile = баллистическая турель
     .desc = { ent-BaseWeaponBallisticTurretIndestructible.desc }
     .suffix = Враждебная
 
-ent-WeaponTurretAllHostile = { ent-BaseWeaponBallisticTurretIndestructible }
+ent-WeaponTurretAllHostile = баллистическая турель
     .desc = { ent-BaseWeaponBallisticTurretIndestructible.desc }
     .suffix = Враждебная всем
 
-ent-WeaponTurretXeno = xeno turret
-    .desc = Shoots 9mm acid projectiles.
-    .suffix = Xeno
+ent-WeaponTurretXeno = ксенобашня
+    .desc = Стреляет 9-мм кислотными снарядами.
+    .suffix = Ксено
