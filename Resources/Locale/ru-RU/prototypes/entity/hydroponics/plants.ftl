@@ -1,86 +1,86 @@
-ent-WheatPlants = wheat stalk
+ent-WheatPlants = пшеничный стебель
 
-ent-MeatWheatPlants = meatwheat stalk
+ent-MeatWheatPlants = стебель из мяса пшеницы
 
-ent-OatPlants = oat stalk
+ent-OatPlants = овсяной стебель
 
-ent-BananaPlants = banana plant
+ent-BananaPlants = банановый сорт
 
-ent-MimanaPlants = mimana plant
+ent-MimanaPlants = растение мимана
 
-ent-CarrotPlants = carrot
+ent-CarrotPlants = морковь
 
-ent-LaughinPeaPlants = laughin' pea
+ent-LaughinPeaPlants = смех горох
 
-ent-LemonPlants = lemon tree
+ent-LemonPlants = лимонное дерево
 
-ent-LemoonPlants = lemoon tree
+ent-LemoonPlants = лимонное дерево
 
-ent-LimePlants = lime tree
+ent-LimePlants = дерево лайма
 
-ent-OrangePlants = orange tree
+ent-OrangePlants = апельсиновое дерево
 
-ent-ExtradimensionalOrangePlants = extradimensional orange tree
+ent-ExtradimensionalOrangePlants = экстрамерное апельсиновое дерево
 
-ent-PineapplePlants = pineapple plant
+ent-PineapplePlants = ананасовое растение
 
-ent-PotatoPlants = potato
+ent-PotatoPlants = картофель
 
-ent-SugarcanePlants = sugarcane
+ent-SugarcanePlants = сахарный тростник
 
-ent-TeaPlantPlants = tea plant
+ent-TeaPlantPlants = чайный завод
 
-ent-PapercanePlants = papercane
+ent-PapercanePlants = бумажный тростник
 
-ent-TowercapPlants = tower cap
+ent-TowercapPlants = крышка башни
 
-ent-SteelcapPlants = steel cap
+ent-SteelcapPlants = стальной колпачок
 
-ent-TomatoPlants = tomato plant
+ent-TomatoPlants = томатное растение
 
-ent-BlueTomatoPlants = blue tomato plant
+ent-BlueTomatoPlants = Синий томатный завод
 
-ent-BloodTomatoPlants = blood tomato plant
+ent-BloodTomatoPlants = Растение томатов крови
 
-ent-KillerTomatoPlants = tomato killer plant
+ent-KillerTomatoPlants = Растение-убийца томатов
 
-ent-EggplantPlants = eggplant
+ent-EggplantPlants = баклажаны
 
-ent-CabbagePlants = cabbage
+ent-CabbagePlants = капуста
 
-ent-GarlicPlants = garlic head
+ent-GarlicPlants = голова чеснока
 
-ent-ApplePlants = apple tree
+ent-ApplePlants = яблоня
 
-ent-GoldenApplePlants = golden apple tree
+ent-GoldenApplePlants = Золотое яблоневое дерево
 
-ent-CornPlants = ear of corn
+ent-CornPlants = ухо кукурузы
 
-ent-OnionPlants = onion
+ent-OnionPlants = лук
 
-ent-OnionRedPlants = red onion
+ent-OnionRedPlants = красный лук
 
-ent-ChanterellePlants = chanterelle mushroom
+ent-ChanterellePlants = гриб скатерель
 
-ent-EggyPlants = egg-plant
+ent-EggyPlants = яичный плантатор
 
-ent-CannabisPlants = cannabis
+ent-CannabisPlants = каннабис
 
-ent-RainbowCannabisPlants = rainbow cannabis
+ent-RainbowCannabisPlants = радужный каннабис
 
-ent-TobaccoPlants = tobacco plant
+ent-TobaccoPlants = табачный завод
 
-ent-NettlePlants = nettle
+ent-NettlePlants = крапива
 
-ent-DeathNettlePlants = death nettle
+ent-DeathNettlePlants = крапива
 
-ent-ChiliPlants = chili pepper
+ent-ChiliPlants = перец чили
 
-ent-ChillyPlants = chilly pepper
+ent-ChillyPlants = холодный перец
 
-ent-PoppyPlants = poppy
+ent-PoppyPlants = мак
 
-ent-LilyPlants = lily
+ent-LilyPlants = Лили
 
 ent-AloePlants = алоэ
 
@@ -88,61 +88,61 @@ ent-AloeIgnisPlants = алоэ иньис
 
 ent-DragonTailPlants = Драконий хвост
 
-ent-LingzhiPlants = lingzhi
+ent-LingzhiPlants = лингжи
 
-ent-AmbrosiaVulgarisPlants = ambrosia vulgaris
+ent-AmbrosiaVulgarisPlants = Амброзия вульгарная
 
-ent-AmbrosiaDeusPlants = ambrosia deus
+ent-AmbrosiaDeusPlants = Амброзия deus
 
-ent-GalaxythistlePlants = galaxythistle
+ent-GalaxythistlePlants = галактический
 
-ent-GlasstlePlants = glasstle
+ent-GlasstlePlants = стекло
 
-ent-FlyAmanitaPlants = fly amanita
+ent-FlyAmanitaPlants = летать на аманите
 
-ent-GatfruitPlants = gatfruit tree
+ent-GatfruitPlants = дерево гетфрута
 
-ent-FakeCapfruitPlants = capfruit tree
+ent-FakeCapfruitPlants = дерево кафрута
 
-ent-RealCapfruitPlants = capfruit tree
+ent-RealCapfruitPlants = дерево кафрута
 
-ent-RicePlants = rice stalk
+ent-RicePlants = рисовый стебель
 
-ent-SoybeanPlants = soy plant
+ent-SoybeanPlants = соевое растение
 
-ent-SpacemansTrumpetPlants = spaceman's trumpet plant
+ent-SpacemansTrumpetPlants = трубный завод космонавта
 
-ent-KoibeanPlants = koibean plant
+ent-KoibeanPlants = койбский завод
 
-ent-GrapePlants = grape plant
+ent-GrapePlants = виноградный завод
 
-ent-WatermelonPlants = watermelon vine
+ent-WatermelonPlants = арбузная лоза
 
-ent-HolymelonPlants = holymelon vine
+ent-HolymelonPlants = виноградная лоза
 
-ent-CocoaPlants = cocoa plant
+ent-CocoaPlants = растение какао
 
-ent-BerryPlants = berry bush
+ent-BerryPlants = ягодный куст
 
-ent-BungoPlants = bungo plant
+ent-BungoPlants = бунго-растение
 
-ent-PeaPlants = pea vine
+ent-PeaPlants = гороховая лоза
 
-ent-WorldPeaPlants = world pea vine
+ent-WorldPeaPlants = Мировая гороховая лоза
 
-ent-PumpkinPlants = pumpkin
+ent-PumpkinPlants = тыквенный
 
-ent-BluePumpkinPlants = blue pumpkin
+ent-BluePumpkinPlants = голубая тыква
 
-ent-CottonPlants = cotton plant
+ent-CottonPlants = хлопковый завод
 
-ent-PyrottonPlants = pyrotton plant
+ent-PyrottonPlants = растение пироттон
 
-ent-CherryPlants = cherry tree
+ent-CherryPlants = вишневое дерево
 
-ent-AnomalyBerryPlants = anomaly berry
+ent-AnomalyBerryPlants = аномалия ягод
 
-ent-BloonionPlants = bloonion bulb
+ent-BloonionPlants = лампа для лупения
 
 ent-SunflowerPlants = подсолнечник
 

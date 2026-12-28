@@ -1,17 +1,17 @@
-ent-CollideFloorTrapSpawn = floor trap spawn
+ent-CollideFloorTrapSpawn = напольная ловушка
 
-ent-FloorTrapExplosion = explosion floor trap
+ent-FloorTrapExplosion = взрывоопасная площадка
 
-ent-FloorTrapEMP = EMP floor trap
+ent-FloorTrapEMP = Ловушка для пола
 
 ent-SpawnFloorTrapCarp = { ent-CollideFloorTrapSpawn }
-    .suffix = Carp
+    .suffix = Карп
 
 ent-SpawnFloorTrapBear = { ent-CollideFloorTrapSpawn }
-    .suffix = Bear
+    .suffix = Медведь
 
 ent-SpawnFloorTrapKangaroo = { ent-CollideFloorTrapSpawn }
-    .suffix = Kangaroo
+    .suffix = Кенгуру
 
 ent-SpawnFloorTrapXenoDrone = { ent-CollideFloorTrapSpawn }
     .suffix = Xeno. Drone

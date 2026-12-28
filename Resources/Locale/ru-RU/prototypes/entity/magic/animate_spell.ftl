@@ -1,2 +1,2 @@
-ent-ActionAnimateSpell = Animate
-    .desc = Bring an inanimate object to life!
+ent-ActionAnimateSpell = анимированный
+    .desc = Принесите неодушевленный предмет в жизнь!
