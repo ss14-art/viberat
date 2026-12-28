@@ -22,16 +22,16 @@ ent-ClosetJanitorBomb = шкаф сапёро-уборочного костюм�
 ent-ClosetL3 = шкаф снаряжения 3-го уровня биологической опасности
     .desc = Это хранилище для снаряжения 3-го уровня биологической опасности.
 
-ent-ClosetL3Science = { ent-ClosetL3 }
+ent-ClosetL3Science = шкаф снаряжения 3-го уровня биологической опасности
     .desc = { ent-ClosetL3.desc }
 
-ent-ClosetL3Virology = { ent-ClosetL3 }
+ent-ClosetL3Virology = шкаф снаряжения 3-го уровня биологической опасности
     .desc = { ent-ClosetL3.desc }
 
-ent-ClosetL3Security = { ent-ClosetL3 }
+ent-ClosetL3Security = шкаф снаряжения 3-го уровня биологической опасности
     .desc = { ent-ClosetL3.desc }
 
-ent-ClosetL3Janitor = { ent-ClosetL3 }
+ent-ClosetL3Janitor = шкаф снаряжения 3-го уровня биологической опасности
     .desc = { ent-ClosetL3.desc }
 
 ent-ClosetMaintenance = технический шкаф
@@ -39,7 +39,7 @@ ent-ClosetMaintenance = технический шкаф
 
 ent-ClosetMaintenanceWelded = { ent-ClosetMaintenance }
     .desc = { ent-ClosetMaintenance.desc }
-    .suffix = Welded
+    .suffix = сварной
 
 ent-LockerSyndicate = кроваво-красный шкаф
     .desc = Хранилище кроваво-красного цвета.

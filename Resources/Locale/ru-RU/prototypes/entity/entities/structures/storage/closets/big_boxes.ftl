@@ -1,7 +1,7 @@
 ent-BigBox = картонная коробка
     .desc = А? Просто коробка...
 
-ent-StealthBox = { ent-BigBox }
+ent-StealthBox = картонная коробка
     .desc = Долго ждал, да?
     .suffix = Невидимость
 
