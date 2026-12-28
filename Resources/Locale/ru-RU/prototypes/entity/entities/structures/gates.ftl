@@ -5,23 +5,28 @@ ent-LogicGateOr = логический элемент
     .desc = Логический элемент с двумя портами на вход и одним на выход. Можно изменить логическую операцию с помощью отвёртки.
     .suffix = Or, ИЛИ
 
-ent-LogicGateAnd = логический элемент
-    .desc = { ent-LogicGateOr.desc }
-    .suffix = And, И
+ent-LogicGateAnd = логический элемент
 
-ent-LogicGateXor = логический элемент
+    .desc = { ent-LogicGateOr.desc }
+    .suffix = И, и
+
+ent-LogicGateXor = логический элемент
+
     .desc = { ent-LogicGateOr.desc }
     .suffix = Xor, Исключающее ИЛИ
 
-ent-LogicGateNor = логический элемент
+ent-LogicGateNor = логический элемент
+
     .desc = { ent-LogicGateOr.desc }
     .suffix = Nor, ИЛИ-НЕ
 
-ent-LogicGateNand = логический элемент
+ent-LogicGateNand = логический элемент
+
     .desc = { ent-LogicGateOr.desc }
     .suffix = Nand, И-НЕ
 
-ent-LogicGateXnor = логический элемент
+ent-LogicGateXnor = логический элемент
+
     .desc = { ent-LogicGateOr.desc }
     .suffix = Xnor, Исключающее ИЛИ-НЕ
 
