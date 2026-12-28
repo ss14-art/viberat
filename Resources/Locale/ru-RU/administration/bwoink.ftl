@@ -19,10 +19,10 @@ admin-ahelp-admin-only-tooltip =
     Если отмечено, сообщение не будет видно игроку,
     но будет видно админам и будет отправлено в Дискорд.
 admin-ahelp-anonymize = анонимизировать
-admin-ahelp-anonymize-tooltip = Replace usernames with placeholders.
+admin-ahelp-anonymize-tooltip = Замените имена пользователей на заполнители.
 admin-ahelp-anonymous-admin-decorator = (админ)
 admin-ahelp-anonymous-player-name = Участник
-admin-ahelp-copy-buffer = Copy the message log into your clipboard.
+admin-ahelp-copy-buffer = Скопируйте сообщение в вашем буфере обмена.
 admin-bwoink-play-sound = Бвоинк?
 bwoink-title-none-selected = Ничего не выбрано
 bwoink-system-rate-limited = Система: вы отправляете сообщения слишком быстро.

@@ -1,6 +1,6 @@
 advertisement-medibot-1 = И что это за медотсек? Все валятся как мёртвые мухи.
 advertisement-medibot-2 = Я ведь знал, что мне следовало стать пластическим хирургом.
-advertisement-medibot-3 = There's always a catch, and I'm the best there is.
+advertisement-medibot-3 = Всегда есть улов, и я лучший, кто есть.
 advertisement-medibot-4 = Яблоко на ужин - и я не нужен.
 advertisement-medibot-5 = Я не такой, как все!
 advertisement-medibot-6 = Пошёл ты.
