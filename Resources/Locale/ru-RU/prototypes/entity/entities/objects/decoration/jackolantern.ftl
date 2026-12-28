@@ -4,18 +4,18 @@ ent-CarvedPumpkin = вырезанная тыква
 ent-PumpkinLantern = тыквенный фонарик
     .desc = Вырезанная тыква, излучающая жутковатое свечение.
 
-ent-CarvedPumpkinSmall = { ent-CarvedPumpkin }
+ent-CarvedPumpkinSmall = вырезанная тыква
     .desc = { ent-CarvedPumpkin.desc }
     .suffix = Маленький
 
-ent-CarvedPumpkinLarge = { ent-CarvedPumpkin }
+ent-CarvedPumpkinLarge = вырезанная тыква
     .desc = { ent-CarvedPumpkin.desc }
     .suffix = Большой
 
-ent-PumpkinLanternSmall = { ent-PumpkinLantern }
+ent-PumpkinLanternSmall = тыквенный фонарик
     .desc = { ent-PumpkinLantern.desc }
     .suffix = Маленький
 
-ent-PumpkinLanternLarge = { ent-PumpkinLantern }
+ent-PumpkinLanternLarge = тыквенный фонарик
     .desc = { ent-PumpkinLantern.desc }
     .suffix = Большой

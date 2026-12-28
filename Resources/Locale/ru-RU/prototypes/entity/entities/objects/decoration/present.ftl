@@ -1,27 +1,28 @@
-ent-PresentBase = present
+ent-PresentBase = 
     .desc = Маленькая коробочка с невероятными сюрпризами внутри.
 
-ent-Present = { ent-PresentBase }
+
+ent-Present = подарок
     .desc = { ent-PresentBase.desc }
     .suffix = Пустой
 
-ent-PresentRandomUnsafe = { ent-PresentBase }
+ent-PresentRandomUnsafe = подарок
     .desc = { ent-PresentBase.desc }
     .suffix = Заполненный, Небезопасный
 
-ent-PresentRandomInsane = { ent-PresentBase }
+ent-PresentRandomInsane = подарок
     .desc = { ent-PresentBase.desc }
     .suffix = Заполненный, Любая сущность
 
-ent-PresentRandom = { ent-PresentBase }
+ent-PresentRandom = подарок
     .desc = { ent-PresentBase.desc }
     .suffix = Заполненный, Безопасный
 
-ent-PresentRandomCoal = { ent-PresentBase }
+ent-PresentRandomCoal = подарок
     .desc = { ent-PresentBase.desc }
     .suffix = Заполненный, уголь
 
-ent-PresentRandomCash = { ent-PresentBase }
+ent-PresentRandomCash = подарок
     .desc = { ent-PresentBase.desc }
     .suffix = Заполненный, Деньги
 

@@ -1,7 +1,7 @@
 ent-WoodenSign = Деревянный знак
     .desc = Он куда-то указывает.
 
-ent-WoodenSignRight = { ent-WoodenSign }
+ent-WoodenSignRight = деревянный знак
     .desc = { ent-WoodenSign.desc }
 
 ent-WoodenSupport = деревянная опора
