@@ -1,39 +1,39 @@
 ent-FloorCarpetItemRed = ковёр
     .desc = { ent-FloorTileItemBase.desc }
-    .suffix = Red
+    .suffix = красный
 
-ent-FloorCarpetItemBlack = { ent-FloorCarpetItemRed }
+ent-FloorCarpetItemBlack = ковёр
     .desc = { ent-FloorTileItemBase.desc }
-    .suffix = Black
+    .suffix = черный
 
-ent-FloorCarpetItemBlue = { ent-FloorCarpetItemRed }
+ent-FloorCarpetItemBlue = ковёр
     .desc = { ent-FloorTileItemBase.desc }
-    .suffix = Blue
+    .suffix = голубой
 
-ent-FloorCarpetItemGreen = { ent-FloorCarpetItemRed }
+ent-FloorCarpetItemGreen = ковёр
     .desc = { ent-FloorTileItemBase.desc }
     .suffix = Зеленый
 
-ent-FloorCarpetItemOrange = { ent-FloorCarpetItemRed }
+ent-FloorCarpetItemOrange = ковёр
     .desc = { ent-FloorTileItemBase.desc }
-    .suffix = Orange
+    .suffix = апельсиновый
 
-ent-FloorCarpetItemSkyBlue = { ent-FloorCarpetItemRed }
+ent-FloorCarpetItemSkyBlue = ковёр
     .desc = { ent-FloorTileItemBase.desc }
-    .suffix = Sky Blue
+    .suffix = Снежный небосвод
 
-ent-FloorCarpetItemPurple = { ent-FloorCarpetItemRed }
+ent-FloorCarpetItemPurple = ковёр
     .desc = { ent-FloorTileItemBase.desc }
-    .suffix = Purple
+    .suffix = фиолетовый
 
-ent-FloorCarpetItemPink = { ent-FloorCarpetItemRed }
+ent-FloorCarpetItemPink = ковёр
     .desc = { ent-FloorTileItemBase.desc }
-    .suffix = Pink
+    .suffix = розовый
 
-ent-FloorCarpetItemCyan = { ent-FloorCarpetItemRed }
+ent-FloorCarpetItemCyan = ковёр
     .desc = { ent-FloorTileItemBase.desc }
-    .suffix = Cyan
+    .suffix = Щан
 
-ent-FloorCarpetItemWhite = { ent-FloorCarpetItemRed }
+ent-FloorCarpetItemWhite = ковёр
     .desc = { ent-FloorTileItemBase.desc }
-    .suffix = White
+    .suffix = белый

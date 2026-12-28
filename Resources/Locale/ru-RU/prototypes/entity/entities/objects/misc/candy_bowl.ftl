@@ -1,2 +1,2 @@
-ent-CandyBowl = candy bowl
-    .desc = Grab as much as you can fit in your pockets!
+ent-CandyBowl = конфетная чаша
+    .desc = Хватай столько, сколько сможешь поместить в карманы!
