@@ -2,7 +2,7 @@ ent-ActionSummonGhosts = Призраки Summon
     .desc = Все призраки становятся видимыми навсегда
 
 ent-ActionSummonGuns = Оружие Summon
-    .desc = AK47s for everyone! Places a random gun in front of everybody.
+    .desc = АК47 для всех! Поместите случайный пистолет перед всеми.
 
 ent-ActionSummonMagic = Магия суммонов
-    .desc = Places a random magical item in front of everybody. Nothing could go wrong!
+    .desc = Помещает случайный магический предмет перед всеми.

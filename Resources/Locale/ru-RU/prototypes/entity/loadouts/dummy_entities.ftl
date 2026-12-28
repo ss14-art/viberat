@@ -1,2 +1,2 @@
 ent-LoadoutDummyCandles = Три свечи
-    .desc = A set of three colorful candles for secret rituals!
+    .desc = Набор из трех красочных свечей для тайных ритуалов!

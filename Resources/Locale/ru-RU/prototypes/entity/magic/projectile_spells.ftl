@@ -1,5 +1,5 @@
 ent-ActionFireball = Огненный шар
-    .desc = Fires an explosive fireball towards the clicked location.
+    .desc = Пожарный шар, направленный к щелкающему месту.
 
 ent-ActionFireballII = Огненный шарик II
     .desc = Огненный шар, но быстрее!
