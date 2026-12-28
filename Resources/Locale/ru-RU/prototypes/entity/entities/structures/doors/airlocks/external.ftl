@@ -1,5 +1,5 @@
 ent-AirlockExternal = внешний воздушный шлюз
-    .desc = It opens, it closes, it might crush you, and there might be only space behind it.
+    .desc = Он открывается, закрывается, может раздавить вас, и за ним может быть только пространство.
 
 ent-AirlockExternalGlass = внешний стеклянный воздушный шлюз
     .desc = { ent-AirlockExternal.desc }

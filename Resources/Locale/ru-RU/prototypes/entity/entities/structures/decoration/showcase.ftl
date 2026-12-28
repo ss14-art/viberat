@@ -1,5 +1,5 @@
 ent-BaseShowcaseRobot = Робот безопасности
-    .desc = A non-functional replica of an old security robot.
+    .desc = Нефункциональная копия старого робота-охранника.
 
 ent-ShowcaseRobot = макет охранного робота
     .desc = Это массо-габаритный макет старого робота-охранника.

@@ -1,11 +1,11 @@
 ent-AirlockShuttle = стыковочный шлюз
-    .desc = Necessary for connecting two space craft together.
+    .desc = Это необходимо для соединения двух космических аппаратов.
 
 ent-AirlockGlassShuttle = стыковочный стеклянный шлюз
     .desc = { ent-AirlockShuttle.desc }
 
 ent-AirlockShuttleAssembly = Стыковка шлюзового узла
-    .desc = An incomplete structure necessary for connecting two space craft together.
+    .desc = Неполная конструкция, необходимая для соединения двух космических аппаратов вместе.
 
 ent-AirlockGlassShuttleSyndicate = { ent-AirlockGlassShuttle }
     .desc = { ent-AirlockShuttle.desc }
