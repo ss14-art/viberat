@@ -1,20 +1,34 @@
-ent-DecalSpawnerGrassyRock = спавнер декаль
+ent-DecalSpawnerGrassyRock = спавнер декаль
+
     .suffix = Грасси Рок
 
-ent-DecalSpawnerBasaltRock = спавнер декаль
+    .desc = Служебная сущность «DecalSpawnerGrassyRock».
+ent-DecalSpawnerBasaltRock = спавнер декаль
+
     .suffix = Базальтовая скала
 
-ent-DecalSpawnerBushesAC = спавнер декаль
+    .desc = Служебная сущность «DecalSpawnerBasaltRock».
+ent-DecalSpawnerBushesAC = спавнер декаль
+
     .suffix = Буше (a-c)
 
-ent-DecalSpawnerFlowers = спавнер декаль
+    .desc = Служебная сущность «DecalSpawnerBushesAC».
+ent-DecalSpawnerFlowers = спавнер декаль
+
     .suffix = Цветы
 
-ent-DecalSpawnerGrassAB = спавнер декаль
+    .desc = Служебная сущность «DecalSpawnerFlowers».
+ent-DecalSpawnerGrassAB = спавнер декаль
+
     .suffix = Трава (a-b)
 
-ent-DecalSpawnerGrassC = спавнер декаль
+    .desc = Служебная сущность «DecalSpawnerGrassAB».
+ent-DecalSpawnerGrassC = спавнер декаль
+
     .suffix = Трава (с)
 
-ent-DecalSpawnerGrassDE = спавнер декаль
+    .desc = Служебная сущность «DecalSpawnerGrassC».
+ent-DecalSpawnerGrassDE = спавнер декаль
+
     .suffix = Трава (d-e)
+    .desc = Служебная сущность «DecalSpawnerGrassDE».

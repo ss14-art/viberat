@@ -1,14 +1,24 @@
-ent-DecalSpawnerDirtSingle = спавнер декаль
+ent-DecalSpawnerDirtSingle = спавнер декаль
+
     .suffix = Грязь, 0 Радиус
 
-ent-DecalSpawnerDirtNear = спавнер декаль
+    .desc = Служебная сущность «DecalSpawnerDirtSingle».
+ent-DecalSpawnerDirtNear = спавнер декаль
+
     .suffix = Грязь, 1,5 Радиус
 
-ent-DecalSpawnerDirtWide = спавнер декаль
+    .desc = Служебная сущность «DecalSpawnerDirtNear».
+ent-DecalSpawnerDirtWide = спавнер декаль
+
     .suffix = Грязь, 3 Радиус
 
-ent-DecalSpawnerDirtMonospace = спавнер декаль
+    .desc = Служебная сущность «DecalSpawnerDirtWide».
+ent-DecalSpawnerDirtMonospace = спавнер декаль
+
     .suffix = Грязь, Monospace, 1 Радиус
 
-ent-DecalSpawnerBurns = спавнер декаль
+    .desc = Служебная сущность «DecalSpawnerDirtMonospace».
+ent-DecalSpawnerBurns = спавнер декаль
+
     .suffix = Бёрнс, 1 Радиус
+    .desc = Служебная сущность «DecalSpawnerBurns».
