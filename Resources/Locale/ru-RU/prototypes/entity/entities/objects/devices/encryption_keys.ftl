@@ -1,5 +1,5 @@
-ent-EncryptionKey = encryption key
-    .desc = A small cypher chip for headsets.
+ent-EncryptionKey = ключ шифрования
+    .desc = Небольшой чип для гарнитур.
 
 ent-EncryptionKeyCommon = ключ шифрования общего канала
     .desc = Ключ шифрования, используемый кем угодно.

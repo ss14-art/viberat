@@ -1,5 +1,5 @@
-ent-RemoteSignaller = remote signaller
-    .desc = A handheld device used for remotely sending signals to objects within a small radius of about 15 meters.
+ent-RemoteSignaller = дистанционный сигнальщик
+    .desc = Портативное устройство, используемое для удаленной отправки сигналов объектам в пределах небольшого радиуса около 15 метров.
 
-ent-RemoteSignallerAdvanced = advanced remote signaller
-    .desc = A handheld device used for remotely sending signals to objects within a small radius of about 50 meters.
+ent-RemoteSignallerAdvanced = продвинутый дистанционный сигнальщик
+    .desc = Портативное устройство, используемое для удаленной отправки сигналов объектам в пределах небольшого радиуса около 50 метров.

@@ -1,7 +1,7 @@
 ent-Holoprojector = проектор голографических знаков
     .desc = Удобный голографический проектор, отображающий табличку уборщика.
 
-ent-HoloprojectorEmpty = { ent-Holoprojector }
+ent-HoloprojectorEmpty = проектор голографических знаков
     .desc = { ent-Holoprojector.desc }
     .suffix = Пустой
 
@@ -14,28 +14,28 @@ ent-HoloprojectorClownBorg = проектор голокожурки
     .suffix = Борг
 
 ent-HolofanProjector = голофановый проектор
-    .desc = Stop suicidal passengers from killing everyone during atmos emergencies.
+    .desc = Остановите суицидальных пассажиров от убийства всех во время чрезвычайных ситуаций.
 
-ent-HolofanProjectorEmpty = { ent-HolofanProjector }
+ent-HolofanProjectorEmpty = атмос голопроектор
     .desc = { ent-HolofanProjector.desc }
     .suffix = Пустой
 
-ent-HolofanProjectorBorg = integrated holofan
+ent-HolofanProjectorBorg = интегрированный голофан
     .desc = Stops idiots from causing more crew harm during atmospheric emergencies. Installed directly into an engineering cyborg, it recharges over time.
 
-ent-HoloprojectorXenoField = Xenoborg deflector field projector
-    .desc = An alien device, projecting fields that deflect projectiles.
+ent-HoloprojectorXenoField = Ксеноборгский полевой проектор
+    .desc = Инопланетное устройство, проецирующее поля, отклоняющие снаряды.
 
 ent-HoloprojectorField = проектор силового поля
     .desc = Создаёт непроходимое силовое поле, через которое ничего не проходит. Нахождение в непосредственной близости может вызвать рак, а может и не вызвать.
 
-ent-HoloprojectorFieldEmpty = { ent-HoloprojectorField }
+ent-HoloprojectorFieldEmpty = проектор силового поля
     .desc = { ent-HoloprojectorField.desc }
     .suffix = Пустой
 
-ent-HoloprojectorSecurity = holobarrier projector
-    .desc = Creates a solid but fragile holographic barrier.
+ent-HoloprojectorSecurity = голобарьерный проектор
+    .desc = Создает прочный, но хрупкий голографический барьер.
 
-ent-HoloprojectorSecurityEmpty = { ent-HoloprojectorSecurity }
+ent-HoloprojectorSecurityEmpty = проектор голобарьера
     .desc = { ent-HoloprojectorSecurity.desc }
     .suffix = Пустой

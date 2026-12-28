@@ -1,4 +1,4 @@
-ent-SignalTimerElectronics = signal timer electronics
+ent-SignalTimerElectronics = Сигнал таймера электроники
     .desc = An electronics board used in timer circuitry. Похоже, вы могли бы использовать отвертку, чтобы изменить тип платы.
     .suffix = { ent-BaseElectronicsBoard.suffix }
 

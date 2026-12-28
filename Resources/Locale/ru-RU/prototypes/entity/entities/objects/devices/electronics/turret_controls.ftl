@@ -1,14 +1,14 @@
-ent-WeaponEnergyTurretStationControlPanelElectronicsBase = sentry turret control panel electronics
-    .desc = An electronics board used in a sentry turret control panel.
+ent-WeaponEnergyTurretStationControlPanelElectronicsBase = Электроника пульта управления башней
+    .desc = Электронная доска, используемая в панели управления часовой башней.
 
-ent-WeaponEnergyTurretSecurityControlPanelElectronics = { ent-WeaponEnergyTurretStationControlPanelElectronicsBase }
+ent-WeaponEnergyTurretSecurityControlPanelElectronics = электроника панели управления турелями
     .desc = { ent-WeaponEnergyTurretStationControlPanelElectronicsBase.desc }
     .suffix = СБ
 
-ent-WeaponEnergyTurretAIControlPanelElectronics = { ent-WeaponEnergyTurretStationControlPanelElectronicsBase }
+ent-WeaponEnergyTurretAIControlPanelElectronics = электроника панели управления турелями
     .desc = { ent-WeaponEnergyTurretStationControlPanelElectronicsBase.desc }
     .suffix = ИИ, кремний
 
-ent-WeaponEnergyTurretCommandControlPanelElectronics = { ent-WeaponEnergyTurretStationControlPanelElectronicsBase }
+ent-WeaponEnergyTurretCommandControlPanelElectronics = электроника панели управления турелями
     .desc = { ent-WeaponEnergyTurretStationControlPanelElectronicsBase.desc }
     .suffix = Командование
