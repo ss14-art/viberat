@@ -1,14 +1,15 @@
-ent-CigCartonGreen = Spessman's Smokes carton
-    .desc = Картон, содержащий 6 пакетов дымов Спессмана.
+ent-CigCartonGreen = блок сигарет Spessman's Smokes
+    .desc = Блок из пяти пачек сигарет Spessman's Smokes.
 
-ent-CigCartonRed = DromedaryCo carton
-    .desc = Картон, содержащий 6 пакетов Dromedarycos.
+ent-CigCartonRed = блок сигарет DromedaryCo
+    .desc = Блок из пяти пачек сигарет DromedaryCo.
 
-ent-CigCartonBlue = AcmeCo carton
-    .desc = Картон, содержащий 6 пакетов AcmeCo.
+ent-CigCartonBlue = блок сигарет AcmeCo
+    .desc = Блок из пяти пачек сигарет AcmeCo.
 
-ent-CigCartonBlack = Nomads carton
-    .desc = Картон, содержащий 6 пакетов кочевников.
+ent-CigCartonBlack = блок сигарет Nomads
+    .desc = Блок из пяти пачек сигарет Nomads.
 
-ent-CigCartonMixed = Dan's soaked smokes
-    .desc = Картон содержит 3 пакета дыма Дэна.
+ent-CigCartonMixed = блок пропитанных сигарет Дэна
+    .desc = Картонная коробка, содержащая 3 пачки пропитанных сигарет Дэна.
+

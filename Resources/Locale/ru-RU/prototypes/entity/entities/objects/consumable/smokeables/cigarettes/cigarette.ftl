@@ -5,7 +5,7 @@ ent-SoakedCigarette = сигарета
     .desc = Скрутка с табаком и никотином, пропитанная какими-то химикатами.
     .suffix = Пропитанная
 
-ent-CigaretteSpent = { ent-Cigarette }
+ent-CigaretteSpent = сигарета
     .desc = { ent-Cigarette.desc }
     .suffix = Окурок
 
@@ -93,8 +93,8 @@ ent-CigaretteLicoxide = Пробуждающий звонок
     .desc = { ent-SoakedCigarette.desc }
     .suffix = { ent-SoakedCigarette.suffix }
 
-ent-CigaretteWeldingFuel = Plasma Sauce
-    .desc = { ent-SoakedCigarette.desc }
+ent-CigaretteWeldingFuel = Плазменный соус
+    .desc = Скрутка с табаком и никотином, пропитанная какими-то химикатами.
     .suffix = { ent-SoakedCigarette.suffix }
 
 ent-CigaretteRobustHarvest = Романтическая новелла хиппи

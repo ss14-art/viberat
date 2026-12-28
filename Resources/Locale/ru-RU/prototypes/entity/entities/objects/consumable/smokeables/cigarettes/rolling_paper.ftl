@@ -8,7 +8,7 @@ ent-PaperRolling = сигаретная бумага
     .desc = Тонкий лист бумаги, используемый для изготовления самокруток.
     .suffix = Полный
 
-ent-PaperRolling1 = { ent-PaperRolling }
+ent-PaperRolling1 = сигаретная бумага
     .desc = { ent-PaperRolling.desc }
     .suffix = Одиночный
 
@@ -16,6 +16,6 @@ ent-CigaretteFilter = сигаретный фильтр
     .desc = Полоска плотной бумаги, используемая в качестве фильтра для самокруток.
     .suffix = Полный
 
-ent-CigaretteFilter1 = { ent-CigaretteFilter }
+ent-CigaretteFilter1 = сигаретный фильтр
     .desc = { ent-CigaretteFilter.desc }
     .suffix = Одиночный
