@@ -77,4 +77,4 @@ alerts-stealthy-desc = Определяет режим скрытой кражи
 alerts-prying-name = Вскрытие
 alerts-prying-desc = Вы можете вскрывать двери, используя альтернативное взаимодействие.
 alerts-changeling-chemicals-name = Химические вещества
-alerts-changeling-chemicals-desc = The chemicals stored within our glands. We use them for many of our abilities to function. Они со временем регенерируют.
+alerts-changeling-chemicals-desc = Химические вещества, хранящиеся в наших железах. Мы используем их для многих наших способностей функционировать.

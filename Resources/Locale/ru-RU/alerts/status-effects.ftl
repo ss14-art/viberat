@@ -13,4 +13,4 @@ alerts-blind-desc = Ты не можешь понять, что происход
 alerts-frail-name = [color=yellow]немощный[/color]
 alerts-mild-frail-desc = Ты [color=yellow]слабый[/color]! Вы получаете больше вреда от [color=white]{ damage-group-brute }[/color] и [color=white]{ damage-group-burn }[/color]
 alerts-rushed-metabolism-name = Разрушенный метаболизм
-alerts-rushed-metabolism-desc = Ваш метаболизм ускоряется. Reagents will act faster within your body.
+alerts-rushed-metabolism-desc = Реагенты будут действовать быстрее в вашем теле.
