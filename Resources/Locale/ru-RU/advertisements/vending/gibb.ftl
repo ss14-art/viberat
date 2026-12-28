@@ -1,6 +1,6 @@
 advertisement-gibb-1 = Вкуснотища!
 advertisement-gibb-2 = Рекомендовано как минимум одним доктором!
-advertisement-gibb-3 = Over 1 million drinks sold!
+advertisement-gibb-3 = Продано более 1 миллиона напитков!
 advertisement-gibb-4 = Доктор Гибб, что самое худшее, что может произойти?
 advertisement-gibb-5 = Доктор Гибб, взрыв вкуса!
 advertisement-gibb-6 = Доверьтесь мне, я доктор!

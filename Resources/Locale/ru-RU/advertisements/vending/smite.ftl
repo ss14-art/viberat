@@ -1,6 +1,6 @@
 advertisement-smite-1 = СМАЙТ! Забань жажду!
 advertisement-smite-2 = Мистический заряд лимона и лайма!
-advertisement-smite-3 = Over 1 million drinks sold!
+advertisement-smite-3 = Продано более 1 миллиона напитков!
 advertisement-smite-4 = СМАЙТ! Бросьте 2к8 для определения вкуса.
 advertisement-smite-5 = СМАЙТ! Давайте займёмся оформлением документов!
 advertisement-smite-6 = Уборщик точит зуб на вас!

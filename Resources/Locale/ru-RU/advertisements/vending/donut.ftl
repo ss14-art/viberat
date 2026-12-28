@@ -1,6 +1,6 @@
 advertisement-donut-1 = Каждый из нас немножко коп!
 advertisement-donut-2 = Надеемся, что вы голодны!
-advertisement-donut-3 = Over 1 million donuts sold!
+advertisement-donut-3 = Продано более 1 миллиона пончиков!
 advertisement-donut-4 = Мы гордимся постоянством нашей продукции!
 advertisement-donut-5 = Сладкие, приторные и восхитительные!
 advertisement-donut-6 = Надо радоваться, не надо напрягаться!
