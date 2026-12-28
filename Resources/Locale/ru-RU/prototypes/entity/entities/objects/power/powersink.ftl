@@ -1,2 +1,2 @@
 ent-PowerSink = источник питания
-    .desc = Drains immense amounts of electricity from the grid.
+    .desc = Высасывает огромное количество электроэнергии из сети.

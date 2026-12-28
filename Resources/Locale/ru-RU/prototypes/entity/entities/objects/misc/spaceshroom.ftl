@@ -1,5 +1,5 @@
 ent-Spaceshroom = космодром
-    .desc = A cluster of wild mushrooms that likes to grow in dark, moist environments.
+    .desc = Скопление диких грибов, которые любят расти в темной, влажной среде.
     .suffix = Структура
 
 ent-FoodSpaceshroom = космогриб

@@ -1,5 +1,5 @@
 ent-BaseCargoPallet = грузовой поддон
-    .desc = Common fixture of logistics and cargo. Subtle reminder where crates go during transport to avoid bruised shins.
+    .desc = Обычная фиксация логистики и груза. Тонкое напоминание, куда ходят ящики во время транспортировки, чтобы избежать ушибов голеней.
 
 ent-CargoPallet = { ent-BaseCargoPallet }
     .desc = { ent-BaseCargoPallet.desc }

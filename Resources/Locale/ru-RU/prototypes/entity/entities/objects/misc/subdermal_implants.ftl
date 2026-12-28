@@ -1,5 +1,5 @@
 ent-BaseSubdermalImplant = имплантат
-    .desc = A microscopic chip that's injected under the skin.
+    .desc = Микроскопический чип, который вводится под кожу.
 
 ent-SadTromboneImplant = имплант "грустный тромбон"
     .desc = Этот имплант играет грустную мелодию, когда пользователь умирает.
