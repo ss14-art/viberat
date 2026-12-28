@@ -1,30 +1,30 @@
 ent-MobOreCrab = рудный краб
 
-ent-MobQuartzCrab = { ent-MobOreCrab }
+ent-MobQuartzCrab = рудокраб
     .desc = Рудный краб, состоящий из кварца.
     .suffix = Кварц
 
-ent-MobIronCrab = { ent-MobOreCrab }
+ent-MobIronCrab = рудокраб
     .desc = Рудный краб, состоящий из железа.
     .suffix = Железо
 
-ent-MobCoalCrab = { ent-MobOreCrab }
+ent-MobCoalCrab = рудокраб
     .desc = Рудный краб, состоящий из угля.
     .suffix = Уголь
 
-ent-MobUraniumCrab = { ent-MobOreCrab }
+ent-MobUraniumCrab = рудокраб
     .desc = Рудный краб, состоящий из урана.
     .suffix = Уран
 
-ent-MobBananiumCrab = { ent-MobOreCrab }
+ent-MobBananiumCrab = рудокраб
     .desc = Рудный краб, состоящий из бананиума.
     .suffix = Бананиум
 
-ent-MobSilverCrab = { ent-MobOreCrab }
+ent-MobSilverCrab = рудокраб
     .desc = Рудный краб, состоящий из серебра.
     .suffix = Серебро
 
-ent-MobGoldCrab = { ent-MobOreCrab }
+ent-MobGoldCrab = рудокраб
     .desc = Рудный краб, состоящий из золота.
     .suffix = Золото
 
@@ -34,50 +34,50 @@ ent-ReagentSlime = химический слайм
 
 ent-ReagentSlimeSpawner = спавнер химический слайм
 
-ent-ReagentSlimeBeer = { ent-ReagentSlime }
+ent-ReagentSlimeBeer = химический слайм
     .desc = { ent-ReagentSlime.desc }
     .suffix = Пиво
 
-ent-ReagentSlimePax = { ent-ReagentSlime }
+ent-ReagentSlimePax = химический слайм
     .desc = { ent-ReagentSlime.desc }
     .suffix = Пакс
 
-ent-ReagentSlimeNocturine = { ent-ReagentSlime }
+ent-ReagentSlimeNocturine = химический слайм
     .desc = { ent-ReagentSlime.desc }
     .suffix = Ноктюрин
 
-ent-ReagentSlimeTHC = { ent-ReagentSlime }
+ent-ReagentSlimeTHC = химический слайм
     .desc = { ent-ReagentSlime.desc }
     .suffix = ТГК
 
-ent-ReagentSlimeBicaridine = { ent-ReagentSlime }
+ent-ReagentSlimeBicaridine = химический слайм
     .desc = { ent-ReagentSlime.desc }
     .suffix = Бикаридин
 
-ent-ReagentSlimeToxin = { ent-ReagentSlime }
+ent-ReagentSlimeToxin = химический слайм
     .desc = { ent-ReagentSlime.desc }
     .suffix = Токсин
 
-ent-ReagentSlimeNapalm = { ent-ReagentSlime }
+ent-ReagentSlimeNapalm = химический слайм
     .desc = { ent-ReagentSlime.desc }
     .suffix = Напалм
 
-ent-ReagentSlimeOmnizine = { ent-ReagentSlime }
+ent-ReagentSlimeOmnizine = химический слайм
     .desc = { ent-ReagentSlime.desc }
     .suffix = Омнизин
 
-ent-ReagentSlimeMuteToxin = { ent-ReagentSlime }
+ent-ReagentSlimeMuteToxin = химический слайм
     .desc = { ent-ReagentSlime.desc }
     .suffix = Токсин немоты
 
-ent-ReagentSlimeNorepinephricAcid = { ent-ReagentSlime }
+ent-ReagentSlimeNorepinephricAcid = химический слайм
     .desc = { ent-ReagentSlime.desc }
     .suffix = Норэпинефриновая кислота
 
-ent-ReagentSlimeEphedrine = { ent-ReagentSlime }
+ent-ReagentSlimeEphedrine = химический слайм
     .desc = { ent-ReagentSlime.desc }
     .suffix = Эфедрин
 
-ent-ReagentSlimeRobustHarvest = { ent-ReagentSlime }
+ent-ReagentSlimeRobustHarvest = химический слайм
     .desc = { ent-ReagentSlime.desc }
     .suffix = Робаст харвест

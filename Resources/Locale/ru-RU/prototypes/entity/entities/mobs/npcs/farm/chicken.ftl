@@ -12,4 +12,4 @@ ent-MobChicken2 = { ent-MobChicken }
 
 ent-FoodEggChickenFertilized = { ent-FoodEgg }
     .desc = { ent-FoodEggBase.desc }
-    .suffix = Fertilized, Chicken
+    .suffix = Оплодотворенная, курица

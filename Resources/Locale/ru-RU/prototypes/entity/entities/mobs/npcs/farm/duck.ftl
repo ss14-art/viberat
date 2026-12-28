@@ -12,4 +12,4 @@ ent-MobDuckBrown = коричневая утка
 
 ent-FoodEggDuckFertilized = { ent-FoodEgg }
     .desc = { ent-FoodEggBase.desc }
-    .suffix = Fertilized, Duck
+    .suffix = Оплодотворенная, утка
