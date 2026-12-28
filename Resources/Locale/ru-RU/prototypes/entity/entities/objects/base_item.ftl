@@ -1,3 +1,3 @@
-ent-BaseItem = item
+ent-BaseItem = пункт
 
-ent-BaseStorageItem = storage item
+ent-BaseStorageItem = складской элемент

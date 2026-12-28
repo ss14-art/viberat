@@ -1,2 +1,2 @@
-ent-ReplayObserver = { ent-MobObserverBase }
+ent-ReplayObserver = наблюдатель
     .desc = { ent-MobObserverBase.desc }
