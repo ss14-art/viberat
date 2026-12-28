@@ -1,58 +1,58 @@
-ent-AltarBase = altar
-    .desc = Altar of the Gods.
+ent-AltarBase = жертвенник
+    .desc = Алтарь богов.
 
-ent-AltarNanotrasen = nanotrasen altar
+ent-AltarNanotrasen = Нанотрасеновый алтарь
     .desc = { ent-AltarBase.desc }
 
-ent-AltarChaos = chaos altar
+ent-AltarChaos = Хаосовый алтарь
     .desc = { ent-AltarBase.desc }
 
-ent-AltarDruid = druid altar
+ent-AltarDruid = Алтарь друидов
     .desc = { ent-AltarBase.desc }
 
-ent-AltarToolbox = toolbox altar
+ent-AltarToolbox = инструментальный алтарь
     .desc = { ent-AltarBase.desc }
 
-ent-AltarSpaceChristian = space-Christian altar
+ent-AltarSpaceChristian = Космо-христианский алтарь
     .desc = { ent-AltarBase.desc }
 
-ent-AltarSatana = satanic altar
+ent-AltarSatana = Сатанинский алтарь
     .desc = { ent-AltarBase.desc }
 
-ent-AltarTechnology = technology altar
+ent-AltarTechnology = Технологический алтарь
     .desc = { ent-AltarBase.desc }
 
-ent-AltarConvertFestival = festival altar
+ent-AltarConvertFestival = Фестивальный алтарь
     .desc = { ent-AltarBase.desc }
 
-ent-AltarConvertMaint = maint altar
+ent-AltarConvertMaint = Главный алтарь
     .desc = { ent-AltarBase.desc }
 
-ent-AltarConvertBlue = blue altar
+ent-AltarConvertBlue = Голубой алтарь
     .desc = { ent-AltarBase.desc }
 
-ent-AltarConvertBurden = burden altar
+ent-AltarConvertBurden = Обязанность алтаря
     .desc = { ent-AltarBase.desc }
 
-ent-AltarConvert = convert altar
+ent-AltarConvert = Преображенный алтарь
     .desc = { ent-AltarBase.desc }
 
-ent-AltarConvertOrange = orange altar
+ent-AltarConvertOrange = Оранжевый алтарь
     .desc = { ent-AltarBase.desc }
 
-ent-AltarConvertRed = red altar
+ent-AltarConvertRed = Красный алтарь
     .desc = { ent-AltarBase.desc }
 
-ent-AltarConvertWhite = white altar
+ent-AltarConvertWhite = Белый алтарь
     .desc = { ent-AltarBase.desc }
 
-ent-AltarConvertYellow = yellow altar
+ent-AltarConvertYellow = Желтый алтарь
     .desc = { ent-AltarBase.desc }
 
-ent-AltarHeaven = heaven altar
+ent-AltarHeaven = Небесный алтарь
     .desc = { ent-AltarBase.desc }
 
-ent-AltarFangs = fanged altar
+ent-AltarFangs = клыкавый алтарь
     .desc = { ent-AltarBase.desc }
 
 ent-AltarBananium = алтарь Хонкоматери

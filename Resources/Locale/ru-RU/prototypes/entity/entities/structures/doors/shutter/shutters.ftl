@@ -1,24 +1,24 @@
-ent-BaseShutter = shutter
+ent-BaseShutter = затвор
     .desc = One shudders to think about what might be behind this shutter.
 
-ent-ShuttersNormal = { ent-BaseShutter }
+ent-ShuttersNormal = ставни
     .desc = { ent-BaseShutter.desc }
 
-ent-ShuttersNormalOpen = { ent-BaseShutter }
+ent-ShuttersNormalOpen = ставни
     .desc = { ent-BaseShutter.desc }
     .suffix = Открыто
 
 ent-ShuttersRadiation = радиационные ставни
     .desc = Ставни с особо стойкой к радиации краской.
 
-ent-ShuttersRadiationOpen = { ent-ShuttersRadiation }
+ent-ShuttersRadiationOpen = радиационные ставни
     .desc = { ent-ShuttersRadiation.desc }
     .suffix = Открыто
 
 ent-ShuttersWindow = оконные ставни
     .desc = Лучшее (TM) место, чтобы поглядеть, как взрываются твои друзья!
 
-ent-ShuttersWindowOpen = { ent-ShuttersWindow }
+ent-ShuttersWindowOpen = оконные ставни
     .desc = { ent-ShuttersWindow.desc }
     .suffix = Открыто
 
