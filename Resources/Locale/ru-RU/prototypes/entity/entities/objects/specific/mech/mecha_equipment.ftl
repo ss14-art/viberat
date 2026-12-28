@@ -1,8 +1,8 @@
 ent-MechEquipmentGrabber = гидравлический зажим
-    .desc = Gives the mech the ability to grab things and drag them around.
+    .desc = Дает меху возможность хватать вещи и таскать их вокруг.
 
 ent-MechEquipmentGrabberSmall = малая гидравлическая клешня
     .desc = Даёт меху возможность хватать и перемещать предметы.
 
 ent-MechEquipmentHorn = рог мех
-    .desc = An enhanced bike horn that plays a hilarious array of sounds for the enjoyment of the crew. Хок!
+    .desc = Усовершенствованный рог велосипеда, который играет веселый набор звуков для удовольствия экипажа.

@@ -14,4 +14,4 @@ ent-HydroponicsToolSpade = лопатка
     .desc = Небольшой инструмент для копания и перемещения грунта.
 
 ent-PlantBag = сумка для растений
-    .desc = A bag for botanists to easily move their huge harvests.
+    .desc = Мешок для ботаников, чтобы с легкостью переместить свои огромные урожаи.

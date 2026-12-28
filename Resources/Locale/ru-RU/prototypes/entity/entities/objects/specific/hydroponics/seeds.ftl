@@ -70,7 +70,7 @@ ent-CannabisSeeds = Пакет семян каннабиса
     .desc = Налогооблагаемый.
 
 ent-RainbowCannabisSeeds = Пакет радужных семян каннабиса
-    .desc = These seeds grow into rainbow weed. Groovy... and also highly addictive.
+    .desc = Эти семена вырастают в радужные сорняки. Гроовы... а также вызывают сильную зависимость.
 
 ent-NettleSeeds = пакет семян (крапива)
     .desc = Работать в перчатках.
@@ -162,7 +162,8 @@ ent-PyrottonSeeds = пакет семян (пирохлопок)
 ent-RealCapfruitSeeds = пакет семян (пистофрукт)
     .desc = Это настоящий или фальшивый?
 
-ent-FakeCapfruitSeeds = пакет семян (пистофрукт)
+ent-FakeCapfruitSeeds = пакет семян (пистофрукт)
+
     .desc = { ent-RealCapfruitSeeds.desc }
     .suffix = Боевой
 
