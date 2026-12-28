@@ -1,5 +1,6 @@
-ent-ShardCrystalBase = crystal shard
+ent-ShardCrystalBase = 
     .desc = Небольшой кусочек кристалла.
+
 
 ent-ShardCrystalCyan = голубой осколок кристалла
     .desc = Небольшой кусочек кристалла.

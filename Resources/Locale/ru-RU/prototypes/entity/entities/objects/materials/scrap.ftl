@@ -1,10 +1,10 @@
-ent-BaseScrap = scrap
+ent-BaseScrap = сдавать
     .desc = Worthless junk. You could probably get some materials out of it though.
-    .suffix = Scrap
+    .suffix = Сорвать
 
-ent-BaseScrapLarge = scrap
+ent-BaseScrapLarge = сдавать
     .desc = Worthless junk. You could probably get some materials out of it though.
-    .suffix = Scrap
+    .suffix = Сорвать
 
 ent-ScrapSteel = взорванная куча стали
     .desc = Груда стали, сваренная вместе при экстремальной жаре. В целом она приличного размера, из неё можно получить достаточное количество листов.

@@ -1,5 +1,5 @@
 ent-IngotBase =
-    .desc = A heavy metal ingot stamped with the Nanotrasen logo.
+    .desc = Тяжелый металлический слиток с логотипом Nanotrasen.
 
 ent-IngotGold = золотой слиток
     .desc = { ent-IngotBase.desc }
