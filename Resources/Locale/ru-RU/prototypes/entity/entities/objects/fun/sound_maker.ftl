@@ -13,13 +13,13 @@ ent-BananiumHorn = бананиумовый клаксон
 ent-PushHorn = толкающий клаксон
     .desc = Этот мощный велосипедный клаксон точно оттолкнёт всю хмурость.
 
-ent-BaseWhistle = whistle
-    .desc = Someone forgot to turn off a kettle?
+ent-BaseWhistle = свисток
+    .desc = Кто-то забыл выключить чайник?
 
-ent-Whistle = { ent-BaseWhistle }
+ent-Whistle = свисток
     .desc = { ent-BaseWhistle.desc }
 
-ent-SecurityWhistle = { ent-BaseWhistle }
+ent-SecurityWhistle = свисток
     .desc = От его звука становится страшно.
 
 ent-SyndicateWhistle = траншейный свисток

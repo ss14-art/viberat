@@ -12,4 +12,4 @@ ent-BeachBall = пляжный мяч
 
 ent-EvilBeachBall = { ent-BeachBall }
     .desc = Кто-то нарисовал на боку пляжного мяча «>:3c» несмываемыми чернилами.
-    .suffix = EVIL/ADMEME
+    .suffix = Зло/АДМЕМЕ

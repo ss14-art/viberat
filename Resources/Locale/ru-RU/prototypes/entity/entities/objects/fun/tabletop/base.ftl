@@ -1,4 +1,4 @@
-ent-BaseBoardEntity = board
-    .desc = A blank board.
+ent-BaseBoardEntity = совет
+    .desc = Чистая доска.
 
-ent-BaseBoardTabletop = baseboard
+ent-BaseBoardTabletop = основание

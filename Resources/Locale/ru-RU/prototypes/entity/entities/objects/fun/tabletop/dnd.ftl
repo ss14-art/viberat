@@ -1,5 +1,5 @@
-ent-BaseBattlemap = battlemap
-    .desc = A battlemap for your epic dungeon exploring to begin, pieces not included!
+ent-BaseBattlemap = карта битвы
+    .desc = Карта битвы для вашего эпического подземелья, чтобы начать, части не включены!
 
 ent-GrassBattlemap = поле боя: трава
     .desc = Поле боя для начала вашего эпического путешествия по подземельям, фигурки в комплект не входят!
