@@ -1,6 +1,6 @@
 plant-component-plant-success-popup = Вы сажаете: { $seedName } ({ $seedNoun }).
 plant-component-already-seeded-popup = { CAPITALIZE($name) } уже содержит семена!
-plant-component-something-already-growing-message = The [color=limegreen]{$seedName}[/color] Здесь растет.
+plant-component-something-already-growing-message = Здесь уже растёт [color=limegreen]{$seedName}[/color].
 plant-component-something-already-growing-low-health-message = Растение выглядит [color=crimson]{$healthState}[/color].
 plant-component-plant-old-adjective = [color=crimson]старый и увядающий[/color]
 plant-component-plant-unhealthy-adjective = [color=crimson]нездоровый[/color]
