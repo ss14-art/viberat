@@ -16,8 +16,8 @@ ent-ClothingBackpackBrigmedic = рюкзак бригмедика
 ent-ClothingBackpackEngineering = рюкзак инженера
     .desc = Это крепкий рюкзак на все случаи жизни на станции.
 
-ent-ClothingBackpackAtmospherics = atmospherics backpack
-    .desc = Это рюкзак из огнестойких волокон. Пахнет плазмой.
+ent-ClothingBackpackAtmospherics = рюкзак атмос-инженера
+    .desc = Рюкзак из огнестойких волокон. Пахнет плазмой.
 
 ent-ClothingBackpackMedical = рюкзак медика
     .desc = Это особый рюкзак, разработанный для работы в стерильных условиях.

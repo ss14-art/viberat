@@ -14,7 +14,7 @@ ent-ClothingBackpackDuffelClownSmuggler = клоунский вещмешок к
     .desc = { ent-ClothingBackpackDuffelClown.desc }
     .suffix = Контрабанда, Не Маппить
 
-ent-ClothingBackpackSatchelSmugglerFilled = { ent-ClothingBackpackSatchelSmuggler }
+ent-ClothingBackpackSatchelSmugglerFilled = сумка контрабандиста
     .desc = { ent-ClothingBackpackSatchelSmuggler.desc }
     .suffix = Контрабанда, Не Маппить
 

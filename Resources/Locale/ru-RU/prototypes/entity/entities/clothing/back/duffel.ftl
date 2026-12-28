@@ -4,8 +4,8 @@ ent-ClothingBackpackDuffel = вещмешок
 ent-ClothingBackpackDuffelEngineering = вещмешок инженера
     .desc = Большой вещмешок для хранения дополнительных инструментов и припасов.
 
-ent-ClothingBackpackDuffelAtmospherics = atmospherics duffel bag
-    .desc = Большая сумка из огнестойких волокон. Пахнет плазмой.
+ent-ClothingBackpackDuffelAtmospherics = вещмешок атмос-инженера
+    .desc = Большой вещмешок из огнестойких волокон. Пахнет плазмой.
 
 ent-ClothingBackpackDuffelMedical = вещмешок медика
     .desc = Большой вещмешок для хранения дополнительных медицинских припасов.
@@ -49,10 +49,10 @@ ent-ClothingBackpackDuffelSalvage = вещмешок утилизатора
 ent-ClothingBackpackDuffelSyndicate = чёрно-красный вещмешок
     .desc = Большой вещмешок для хранения дополнительных предательских предметов.
 
-ent-ClothingBackpackDuffelSyndicateAmmo = { ent-ClothingBackpackDuffelSyndicate }
+ent-ClothingBackpackDuffelSyndicateAmmo = чёрно-красный вещмешок
     .desc = { ent-ClothingBackpackDuffelSyndicate.desc }
 
-ent-ClothingBackpackDuffelSyndicateMedical = { ent-ClothingBackpackDuffelSyndicate }
+ent-ClothingBackpackDuffelSyndicateMedical = чёрно-красный вещмешок
     .desc = { ent-ClothingBackpackDuffelSyndicate.desc }
 
 ent-ClothingBackpackDuffelHolding = блюспейс вещмешок

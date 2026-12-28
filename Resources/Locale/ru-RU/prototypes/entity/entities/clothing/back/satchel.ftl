@@ -7,8 +7,8 @@ ent-ClothingBackpackSatchelLeather = кожаная сумка
 ent-ClothingBackpackSatchelEngineering = сумка инженера
     .desc = Прочная сумка с дополнительными карманами.
 
-ent-ClothingBackpackSatchelAtmospherics = atmospherics satchel
-    .desc = Жесткая сумка из огнестойких волокон. Пахнет плазмой.
+ent-ClothingBackpackSatchelAtmospherics = сумка атмос-инженера
+    .desc = Прочная сумка из огнестойких волокон. Пахнет плазмой.
 
 ent-ClothingBackpackSatchelClown = сумка клоуна
     .desc = Чтобы быстро убегать от охраны.
