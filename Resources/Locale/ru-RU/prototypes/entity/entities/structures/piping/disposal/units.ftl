@@ -1,5 +1,5 @@
 ent-DisposalUnitBase =
-    .desc = A pneumatic waste disposal unit.
+    .desc = Пневматическая установка для удаления отходов.
 
 ent-DisposalUnit = утилизационный блок
     .desc = { ent-DisposalUnitBase.desc }
