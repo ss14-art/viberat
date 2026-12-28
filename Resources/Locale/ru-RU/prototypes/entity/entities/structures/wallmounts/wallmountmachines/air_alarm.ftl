@@ -1,5 +1,5 @@
 ent-AirAlarm = воздушная тревога
-    .desc = An air alarm. Alarms... air?
+    .desc = Воздушная тревога, тревога... воздух?
 
 ent-AirAlarmAssembly = Авиационная сигнализация
-    .desc = An air alarm. Doesn't look like it'll be alarming air any time soon.
+    .desc = Не похоже, что в ближайшее время это будет тревожный сигнал.
