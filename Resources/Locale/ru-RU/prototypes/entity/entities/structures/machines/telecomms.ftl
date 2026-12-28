@@ -1,38 +1,38 @@
 ent-TelecomServer = телекоммуникационный сервер
     .desc = Будучи запитанным и оснащённым ключами шифрования, он обеспечивает гарнитурную радиосвязь.
 
-ent-TelecomServerFilled = { ent-TelecomServer }
+ent-TelecomServerFilled = телекоммуникационный сервер
     .desc = { ent-TelecomServer.desc }
     .suffix = Заполненный всеми
 
-ent-TelecomServerFilledCommon = { ent-TelecomServer }
+ent-TelecomServerFilledCommon = телекоммуникационный сервер
     .desc = { ent-TelecomServer.desc }
     .suffix = Общий
 
-ent-TelecomServerFilledCargo = { ent-TelecomServer }
+ent-TelecomServerFilledCargo = телекоммуникационный сервер
     .desc = { ent-TelecomServer.desc }
     .suffix = Снабжение
 
-ent-TelecomServerFilledEngineering = { ent-TelecomServer }
+ent-TelecomServerFilledEngineering = телекоммуникационный сервер
     .desc = { ent-TelecomServer.desc }
     .suffix = Инженерный отдел
 
-ent-TelecomServerFilledMedical = { ent-TelecomServer }
+ent-TelecomServerFilledMedical = телекоммуникационный сервер
     .desc = { ent-TelecomServer.desc }
     .suffix = Медицинский отдел
 
-ent-TelecomServerFilledScience = { ent-TelecomServer }
+ent-TelecomServerFilledScience = телекоммуникационный сервер
     .desc = { ent-TelecomServer.desc }
     .suffix = Научный отдел
 
-ent-TelecomServerFilledSecurity = { ent-TelecomServer }
+ent-TelecomServerFilledSecurity = телекоммуникационный сервер
     .desc = { ent-TelecomServer.desc }
     .suffix = СБ
 
-ent-TelecomServerFilledService = { ent-TelecomServer }
+ent-TelecomServerFilledService = телекоммуникационный сервер
     .desc = { ent-TelecomServer.desc }
     .suffix = Сервис
 
-ent-TelecomServerFilledCommand = { ent-TelecomServer }
+ent-TelecomServerFilledCommand = телекоммуникационный сервер
     .desc = { ent-TelecomServer.desc }
     .suffix = Командование

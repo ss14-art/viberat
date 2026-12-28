@@ -1,7 +1,7 @@
-ent-SurveillanceCameraRouterBase = camera router
+ent-SurveillanceCameraRouterBase = роутер камеры
     .desc = A surveillance camera router. It routes. Perhaps.
 
-ent-SurveillanceCameraRouterConstructed = { ent-SurveillanceCameraRouterBase }
+ent-SurveillanceCameraRouterConstructed = маршрутизатор камер
     .desc = { ent-SurveillanceCameraRouterBase.desc }
     .suffix = Построенный
 
@@ -37,10 +37,10 @@ ent-SurveillanceCameraRouterGeneral = маршрутизатор камер (о�
     .desc = { ent-SurveillanceCameraRouterBase.desc }
     .suffix = Общий
 
-ent-SurveillanceCameraWirelessRouterBase = wireless camera router
+ent-SurveillanceCameraWirelessRouterBase = беспроводной маршрутизатор камеры
     .desc = A wireless surveillance camera router. It routes. Perhaps.
 
-ent-SurveillanceCameraWirelessRouterConstructed = { ent-SurveillanceCameraWirelessRouterBase }
+ent-SurveillanceCameraWirelessRouterConstructed = маршрутизатор беспроводных камер
     .desc = { ent-SurveillanceCameraWirelessRouterBase.desc }
     .suffix = Построенный
 

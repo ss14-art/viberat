@@ -1,7 +1,7 @@
-ent-BaseVendingMachine = vending machine
-    .desc = Just add capitalism!
+ent-BaseVendingMachine = торговый автомат
+    .desc = Добавьте капитализм!
 
-ent-VendingMachineWallmount = vending machine
+ent-VendingMachineWallmount = торговый автомат
 
 ent-VendingMachineCondiments = Островок соусов
     .desc = Нанесите эти густые тягучие вещества на еду для полноты вкусовых ощущений.
@@ -36,7 +36,7 @@ ent-VendingMachineCoffee = Лучшие горячие напитки Солне
 ent-VendingMachineCola = Прохладительные напитки Робаст
     .desc = Автомат прохладительных напитков, предоставленный компанией Робаст Индастрис.
 
-ent-VendingMachineColaBlack = { ent-VendingMachineCola }
+ent-VendingMachineColaBlack = Прохладительные напитки Робаст
     .desc = { ent-VendingMachineCola.desc }
     .suffix = Чёрный
 
@@ -46,7 +46,7 @@ ent-VendingMachineColaRed = торгомат Спейс Кола
 ent-VendingMachineSpaceUp = торгомат Спейс-Ап!
     .desc = Почувствуйте настоящий взрыв вкусов.
 
-ent-VendingMachineSoda = { ent-VendingMachineCola }
+ent-VendingMachineSoda = Прохладительные напитки Робаст
     .desc = { ent-VendingMachineCola.desc }
     .suffix = Газировка
 
@@ -93,7 +93,7 @@ ent-VendingMachineSeedsUnlocked = МегаРаздатчик Семян
     .desc = Для тех случаев, когда семена нужны срочно. Лучший ассортимент семян на станции!
     .suffix = Разблокированный
 
-ent-VendingMachineSeeds = { ent-VendingMachineSeedsUnlocked }
+ent-VendingMachineSeeds = МегаРаздатчик Семян
     .desc = { ent-VendingMachineSeedsUnlocked.desc }
     .suffix = Гидропоника
 
@@ -103,25 +103,25 @@ ent-VendingMachineSnack = Гетмор Шоколад
 ent-VendingMachineSustenance = тюремный торгомат
     .desc = Торговый автомат, который реализует продукты питания, как того требует раздел 47-C Соглашения об этическом обращении с заключёнными NT.
 
-ent-VendingMachineSnackBlue = { ent-VendingMachineSnack }
+ent-VendingMachineSnackBlue = Гетмор Шоколад
     .desc = { ent-VendingMachineSnack.desc }
     .suffix = Синий
 
-ent-VendingMachineSnackOrange = { ent-VendingMachineSnack }
+ent-VendingMachineSnackOrange = Гетмор Шоколад
     .desc = { ent-VendingMachineSnack.desc }
     .suffix = Оранжевый
 
-ent-VendingMachineSnackGreen = { ent-VendingMachineSnack }
+ent-VendingMachineSnackGreen = Гетмор Шоколад
     .desc = { ent-VendingMachineSnack.desc }
     .suffix = Зелёный
 
-ent-VendingMachineSnackTeal = { ent-VendingMachineSnack }
+ent-VendingMachineSnackTeal = Гетмор Шоколад
     .desc = { ent-VendingMachineSnack.desc }
     .suffix = Сине-зелёный
 
 ent-VendingMachineSovietSoda = ВОДА
     .desc = Старый торговый автомат со сладкой водой.
-    .suffix = VODA
+    .suffix = Вода
 
 ent-VendingMachineTheater = ТеатроШкаф
     .desc = Торговый автомат с костюмами.
@@ -141,12 +141,12 @@ ent-VendingMachineGames = Безобидные развлечения
 ent-VendingMachineChang = Мистер Чанг
     .desc = Автомат самообслуживания с китайской едой, для всех ваших потребностей в китайской еде.
 
-ent-VendingMachineSalvage = Salvage Vendor
-    .desc = A dwarf's best friend!
+ent-VendingMachineSalvage = Спасатель-поставщик
+    .desc = Лучший друг карлика!
 
 ent-VendingMachineSalvageCargo = { ent-VendingMachineSalvage }
     .desc = { ent-VendingMachineSalvage.desc }
-    .suffix = Cargo Access
+    .suffix = Грузовой доступ
 
 ent-VendingMachineDonut = Пончики Монкис
     .desc = Автомат пончиков, предоставленный компанией Робаст Индастрис.
@@ -230,7 +230,7 @@ ent-VendingMachineChemicals = ХимкоМат
 
 ent-VendingMachineChemicalsMed = { ent-VendingMachineChemicals }
     .desc = { ent-VendingMachineChemicals.desc }
-    .suffix = Medical Access
+    .suffix = Медицинский доступ
 
 ent-VendingMachineChemicalsSyndicate = СиндиСоки
     .desc = Надеюсь, не из свежевыжатых синдикатовцев?
