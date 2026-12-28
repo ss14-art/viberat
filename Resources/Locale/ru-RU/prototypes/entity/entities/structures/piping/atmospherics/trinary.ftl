@@ -9,15 +9,15 @@ ent-GasFilterAlt2 = газовый фильтр
 
 ent-GasFilterFlipped = газовый фильтр
     .desc = Разделяет газовую смесь на составляющие.
-    .suffix = Flipped
+    .suffix = перевернутый
 
 ent-GasFilterFlippedAlt1 = газовый фильтр
     .desc = Разделяет газовую смесь на составляющие.
-    .suffix = Flipped
+    .suffix = перевернутый
 
 ent-GasFilterFlippedAlt2 = газовый фильтр
     .desc = Разделяет газовую смесь на составляющие.
-    .suffix = Flipped
+    .suffix = перевернутый
 
 ent-GasMixer = газовый смеситель
     .desc = Смешивает газы в заданной пропорции.
@@ -30,15 +30,15 @@ ent-GasMixerAlt2 = газовый смеситель
 
 ent-GasMixerFlipped = газовый смеситель
     .desc = Смешивает газы в заданной пропорции.
-    .suffix = Flipped
+    .suffix = перевернутый
 
 ent-GasMixerFlippedAlt1 = газовый смеситель
     .desc = Смешивает газы в заданной пропорции.
-    .suffix = Flipped
+    .suffix = перевернутый
 
 ent-GasMixerFlippedAlt2 = газовый смеситель
     .desc = Смешивает газы в заданной пропорции.
-    .suffix = Flipped
+    .suffix = перевернутый
 
 ent-PressureControlledValve = пневматический клапан
     .desc = Двусторонний клапан с управлением по давлению. Открывается, когда давление в выходной трубе на 101,325 кПа ниже, чем в управляющей.

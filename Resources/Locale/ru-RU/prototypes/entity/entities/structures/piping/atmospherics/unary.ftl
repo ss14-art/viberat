@@ -34,7 +34,7 @@ ent-GasOutletInjectorAlt1 = инжектор воздуха
 ent-GasOutletInjectorAlt2 = инжектор воздуха
     .desc = Оснащён клапаном и насосом.
 
-ent-BaseGasThermoMachine = thermomachine
+ent-BaseGasThermoMachine = термомашина
 
 ent-GasThermoMachineFreezer = охладитель
     .desc = Охлаждает газ в подключённых трубах.

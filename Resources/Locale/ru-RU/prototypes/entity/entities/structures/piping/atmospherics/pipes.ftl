@@ -3,66 +3,66 @@ ent-GasPipeSansLayersIndestructible = газовая труба
 
 ent-GasPipeHalf = газовая труба
     .desc = Содержит газ.
-    .suffix = Half
+    .suffix = половина
 
 ent-GasPipeHalfAlt1 = газовая труба
     .desc = Содержит газ.
-    .suffix = Half
+    .suffix = половина
 
 ent-GasPipeHalfAlt2 = газовая труба
     .desc = Содержит газ.
-    .suffix = Half
+    .suffix = половина
 
 ent-GasPipeStraight = газовая труба
     .desc = Содержит газ.
-    .suffix = Straight
+    .suffix = Прямой
 
 ent-GasPipeStraightAlt1 = газовая труба
     .desc = Содержит газ.
-    .suffix = Straight
+    .suffix = Прямой
 
 ent-GasPipeStraightAlt2 = газовая труба
     .desc = Содержит газ.
-    .suffix = Straight
+    .suffix = Прямой
 
 ent-GasPipeBend = газовая труба
     .desc = Содержит газ.
-    .suffix = Bend
+    .suffix = сгибаться
 
 ent-GasPipeBendAlt1 = газовая труба
     .desc = Содержит газ.
-    .suffix = Bend
+    .suffix = сгибаться
 
 ent-GasPipeBendAlt2 = газовая труба
     .desc = Содержит газ.
-    .suffix = Bend
+    .suffix = сгибаться
 
 ent-GasPipeTJunction = газовая труба
     .desc = Содержит газ.
-    .suffix = TJunction
+    .suffix = Щункция
 
 ent-GasPipeTJunctionAlt1 = газовая труба
     .desc = Содержит газ.
-    .suffix = TJunction
+    .suffix = Щункция
 
 ent-GasPipeTJunctionAlt2 = газовая труба
     .desc = Содержит газ.
-    .suffix = TJunction
+    .suffix = Щункция
 
 ent-GasPipeFourway = газовая труба
     .desc = Содержит газ.
-    .suffix = Fourway
+    .suffix = Фоурвейн
 
 ent-GasPipeFourwayAlt1 = газовая труба
     .desc = Содержит газ.
-    .suffix = Fourway
+    .suffix = Фоурвейн
 
 ent-GasPipeFourwayAlt2 = газовая труба
     .desc = Содержит газ.
-    .suffix = Fourway
+    .suffix = Фоурвейн
 
-ent-GasPipeBroken = broken pipe
-    .desc = It used to hold gas.
+ent-GasPipeBroken = сломанная труба
+    .desc = Раньше он держал газ.
 
 ent-GasPipeManifold = газовый коллектор
     .desc = Позволяет газовым трубам разных конфигураций соединяться вместе.
