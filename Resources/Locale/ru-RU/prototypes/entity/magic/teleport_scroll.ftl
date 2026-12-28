@@ -1,2 +1,2 @@
-ent-WizardTeleportScroll = teleport scroll
+ent-WizardTeleportScroll = телепортировать свиток
     .suffix = Волшебник

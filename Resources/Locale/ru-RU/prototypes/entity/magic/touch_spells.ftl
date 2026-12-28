@@ -1,11 +1,11 @@
 ent-ActionSmite = Смит
-    .desc = Instantly gibs a target.
+    .desc = Мгновенно метите цель.
 
 ent-ActionSmiteNoReq = { ent-ActionSmite }
     .desc = { ent-ActionSmite.desc }
 
-ent-ActionCluwne = Cluwne's Curse
-    .desc = Turns someone into a Cluwne!
+ent-ActionCluwne = Проклятие Клуна
+    .desc = Превращает кого-то в клюв!
 
-ent-ActionSlippery = Slippery Slope
-    .desc = Make someone slippery.
+ent-ActionSlippery = Скользкая слопа
+    .desc = Сделай кого-нибудь скользким.

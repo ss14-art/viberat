@@ -1,5 +1,5 @@
-ent-RGBStaff = RGB staff
+ent-RGBStaff = Сотрудники RGB
     .desc = Helps fix the underabundance of RGB gear on the station.
 
-ent-AnimationStaff = staff of animation
-    .desc = Brings inanimate objects to life!
+ent-AnimationStaff = Персонал анимации
+    .desc = Принесите неодушевленные предметы в жизнь!
