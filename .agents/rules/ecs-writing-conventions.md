@@ -78,7 +78,7 @@ Do not raise a new event merely to reach into another system's component.
   RaiseLocalEvent(ref ev, target);
   ```
 - Use `readonly record struct` when the event carries no intent to mutate. 155 events in this repository do.
-- Handlers take `ref <Event> args` for mutable events and plain `args` for readonly ones.
+- Handlers for `[ByRefEvent]` payloads take `ref <Event> args`, including `readonly record struct` events.
 - Name the event for what happened, with a timing or direction prefix when useful: `BeforeAnchorAttemptEvent`, `DamageChangedEvent`, `AnchorAttemptFailedEvent`.
 - `[ByRefEvent]` on a network event additionally needs `[NetSerializable]`.
 
