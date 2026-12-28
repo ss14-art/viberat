@@ -1,10 +1,10 @@
-ent-ArcadeBase = arcade
-    .desc = An arcade cabinet.
+ent-ArcadeBase = аркадный
+    .desc = Аркадный кабинет.
 
 ent-SpaceVillainArcade = аркада Космический злодей
     .desc = { ent-ArcadeBase.desc }
 
-ent-SpaceVillainArcadeFilled = { ent-SpaceVillainArcade }
+ent-SpaceVillainArcadeFilled = аркада Космический злодей
     .desc = { ent-ArcadeBase.desc }
     .suffix = Заполнено
 

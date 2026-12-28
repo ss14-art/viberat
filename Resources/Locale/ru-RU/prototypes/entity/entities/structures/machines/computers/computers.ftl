@@ -7,8 +7,8 @@ ent-ComputerAtmosMonitoring = консоль мониторинга атмосф
 ent-ComputerEmergencyShuttle = консоль аварийного шаттла
     .desc = Выдаёт разрешение на досрочный запуск шаттла.
 
-ent-BaseComputerShuttle = shuttle console
-    .desc = Used to pilot a shuttle.
+ent-BaseComputerShuttle = Шаттл-консоль
+    .desc = Раньше пилотировал шаттл.
 
 ent-ComputerShuttle = консоль управления шаттлом
     .desc = Используется для пилотирования корабля.
@@ -44,9 +44,9 @@ ent-ComputerCrewMonitoring = консоль мониторинга экипаж�
 ent-ComputerStationTeleportersControl = консоль управления телепортами станции
     .desc = Позволяет следить за работой системы телепортации станции.
 
-ent-ComputerStationTeleportersControlFilled = { ent-ComputerStationTeleportersControl }
+ent-ComputerStationTeleportersControlFilled = консоль управления телепортами станции
     .desc = { ent-ComputerStationTeleportersControl.desc }
-    .suffix = Autofilled, Nanotrasen Network
+    .suffix = Автозаполненная сеть Nanotrasen
 
 ent-ComputerSyndicateTeleportersControl = консоль управления телепортами Синдиката
     .desc = { ent-ComputerStationTeleportersControl.desc }
@@ -60,8 +60,8 @@ ent-ComputerAnalysisConsole = аналитическая консоль
 ent-ComputerId = консоль ID-карт
     .desc = Компьютер для программирования ID-карт сотрудников НаноТрейзен, для доступа к разным частям станции.
 
-ent-ComputerBodyScanner = body scanner computer
-    .desc = A body scanner.
+ent-ComputerBodyScanner = Компьютерный сканер
+    .desc = Сканер тела.
 
 ent-ComputerComms = коммуникационная консоль
     .desc = Консоль, используемая для подачи объявлений на всю станцию посредством клавиатуры, изменения уровня угрозы и вызова эвакуационного шаттла.
@@ -69,7 +69,7 @@ ent-ComputerComms = коммуникационная консоль
 ent-SyndicateComputerComms = коммуникационная консоль Синдиката
     .desc = Консоль, позволяющая удалённо вмешиваться в систему связи станции. Использование этой консоли для подачи объявления предупредит станцию о вашем присутствии.
 
-ent-WizardComputerComms = wizard communications computer
+ent-WizardComputerComms = Компьютер связи Wizard
     .desc = A computer capable of magically projecting your speech to the station. Using this to make an announcement will alert the station to your presence.
 
 ent-CentcommComputerComms = коммуникационная консоль Центрального командования
