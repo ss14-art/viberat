@@ -1,2 +1,2 @@
-ent-EscapeThiefShuttleObjective = Escape to CentComm alive and unrestrained via the escape shuttle.
-    .desc = You don't want your illegal activities to be discovered by anyone, do you?
+ent-EscapeThiefShuttleObjective = Побег в Центкомм живым и безудержным через спасательный шаттл.
+    .desc = Ты же не хочешь, чтобы твои незаконные действия были обнаружены кем-то, не так ли?

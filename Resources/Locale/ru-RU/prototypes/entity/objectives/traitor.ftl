@@ -1,29 +1,29 @@
-ent-EscapeShuttleObjective = Escape to CentComm alive and unrestrained via the escape shuttle.
-    .desc = One of our undercover agents will debrief you when you arrive. Don't show up in cuffs.
+ent-EscapeShuttleObjective = Побег в Центкомм живым и безудержным через спасательный шаттл.
+    .desc = Один из наших агентов под прикрытием допросит вас, когда вы приедете.
 
 ent-DieObjective = Умереть славной смертью
     .desc = Умри.
 
 ent-KillRandomPersonObjective =
-    .desc = Do it however you like, just make sure they don't get off the station.
+    .desc = Делайте это, как вам нравится, просто убедитесь, что они не выходят из станции.
 
 ent-KillRandomHeadObjective =
-    .desc = We need this head gone and you probably know why. Make sure they don't make it to CentComm, even if they're dead. Good luck, agent.
+    .desc = Нам нужно, чтобы эта голова исчезла, и вы, вероятно, знаете почему. Убедитесь, что они не доберутся до CentComm, даже если они мертвы.
 
 ent-KillStationAiObjective =
-    .desc = Nanotrasen proudly boasts about their state of the art artificial intelligence. Remind them it's just another toy that can be broken.
+    .desc = Нанотрасен гордо хвастается своим современным искусственным интеллектом. Напомните им, что это просто еще одна игрушка, которую можно разбить.
 
 ent-RandomTraitorAliveObjective =
-    .desc = Identify yourself at your own risk. We just need them alive.
+    .desc = Определите себя на свой страх и риск, они нам нужны живыми.
 
 ent-RandomTraitorProgressObjective =
-    .desc = Identify yourself at your own risk. We just need them to succeed.
+    .desc = Определите себя на свой страх и риск. Нам просто нужно, чтобы они преуспели.
 
 ent-SupercritAnomaliesObjective =
-    .desc = Nanotrasen is very interested in anomalies with potentially catastrophic consequences. Introduce them to the fire they're playing with.
+    .desc = Нанотрасен очень заинтересован в аномалиях с потенциально катастрофическими последствиями. Введите их в огонь, с которым они играют.
 
 ent-HijackTradeStationObjective = Угоните автоматизированную торговую станцию.
-    .desc = Your uplink has been authorized one hijack beacon. Deploy it on the Automated Trade Station and defend it whilst it hijacks the trade station.
+    .desc = Ваш восходящий канал связи был авторизован одним маяком захвата. Разместите его на Автоматизированной торговой станции и защитите его, пока он захватывает торговую станцию.
 
 ent-MailFraudObjective =
-    .desc = We're interested in Nanotrasen's correspondence. Letter opener not provided.
+    .desc = Мы заинтересованы в переписке Нанотрасена.

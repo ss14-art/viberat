@@ -1,2 +1,2 @@
 ent-ChangelingMeteor = Странный метеорит
-    .desc = This meteor looks more akin to a fossil than to an aggregate of minerals.
+    .desc = Этот метеор больше похож на ископаемое, чем на совокупность минералов.

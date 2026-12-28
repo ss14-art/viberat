@@ -1,5 +1,5 @@
 ent-WizardSurviveObjective = Выжить
-    .desc = The Space Wizards Federation want you to live!
+    .desc = Федерация космических волшебников хочет, чтобы вы жили!
 
 ent-WizardDemonstrateObjective = Причина хаоса
-    .desc = Teach those station welps to never disrespect a Wizard again!
+    .desc = Научите этих людей никогда больше не проявлять неуважение к Волшебнику!

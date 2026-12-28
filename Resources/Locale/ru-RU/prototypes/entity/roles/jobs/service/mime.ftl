@@ -1,2 +1,2 @@
 ent-ActionMimeInvisibleWall = Создайте невидимую стену
-    .desc = Create an invisible wall in front of you, if placeable there.
+    .desc = Создайте перед собой невидимую стену, если она будет располагаться там.
