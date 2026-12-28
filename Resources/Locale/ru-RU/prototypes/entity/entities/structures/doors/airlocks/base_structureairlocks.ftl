@@ -1,8 +1,8 @@
-ent-BaseAirlockIndestructible = airlock
-    .desc = It opens, it closes, and maybe crushes you.
+ent-BaseAirlockIndestructible = воздушный шлюз
+    .desc = Он открывается, закрывается и, возможно, раздавливает вас.
 
 ent-Airlock = { ent-BaseAirlockIndestructible }
-    .desc = It opens, it closes, and maybe crushes you.
+    .desc = Он открывается, закрывается и, возможно, раздавливает вас.
 
 ent-AirlockGlass = стеклянный шлюз
     .desc = { ent-Airlock.desc }

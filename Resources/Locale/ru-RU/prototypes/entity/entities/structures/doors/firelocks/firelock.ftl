@@ -1,7 +1,7 @@
 ent-BaseFirelock = пожарный
-    .desc = Apply crowbar.
+    .desc = Применяйте лом.
 
-ent-Firelock = { ent-BaseFirelock }
+ent-Firelock = пожарный шлюз
     .desc = { ent-BaseFirelock.desc }
 
 ent-FirelockGlass = стеклянный пожарный шлюз
@@ -9,4 +9,4 @@ ent-FirelockGlass = стеклянный пожарный шлюз
 
 ent-FirelockEdge = пожарный
     .desc = { ent-BaseFirelock.desc }
-    .suffix = Edge
+    .suffix = край

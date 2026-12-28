@@ -1,10 +1,10 @@
-ent-AirlockShuttle = docking airlock
+ent-AirlockShuttle = стыковочный шлюз
     .desc = Necessary for connecting two space craft together.
 
-ent-AirlockGlassShuttle = docking glass airlock
+ent-AirlockGlassShuttle = стыковочный стеклянный шлюз
     .desc = { ent-AirlockShuttle.desc }
 
-ent-AirlockShuttleAssembly = docking airlock assembly
+ent-AirlockShuttleAssembly = Стыковка шлюзового узла
     .desc = An incomplete structure necessary for connecting two space craft together.
 
 ent-AirlockGlassShuttleSyndicate = { ent-AirlockGlassShuttle }
@@ -15,6 +15,6 @@ ent-AirlockShuttleSyndicate = { ent-AirlockShuttle }
     .desc = { ent-AirlockShuttle.desc }
     .suffix = Синдикат
 
-ent-AirlockShuttleXenoborg = mechadermis docking airlock
+ent-AirlockShuttleXenoborg = шлюз для стыковки с мехадерми
     .desc = { ent-AirlockShuttle.desc }
-    .suffix = Xenoborg
+    .suffix = Ксеноборг

@@ -1,14 +1,14 @@
 ent-EnergyGate = энергетические ворота
     .desc = Усовершенствованные ворота: пропускают только в одну сторону и не дают проскочить следом.
 
-ent-EnergyGateGenpopEnter = { ent-EnergyGate }
+ent-EnergyGateGenpopEnter = энергетические ворота
     .desc = { ent-EnergyGate.desc }
-    .suffix = Genpop Enter
+    .suffix = Genpop входит
 
-ent-EnergyGateGenpopLeave = { ent-EnergyGate }
+ent-EnergyGateGenpopLeave = энергетические ворота
     .desc = { ent-EnergyGate.desc }
-    .suffix = Genpop Leave
+    .suffix = Genpop уходит
 
 ent-EnergyGateAirtight = герметичные энергетические ворота
     .desc = { ent-EnergyGate.desc }
-    .suffix = Airtight
+    .suffix = герметичный
