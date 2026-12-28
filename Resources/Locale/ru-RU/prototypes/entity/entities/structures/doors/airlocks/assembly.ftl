@@ -1,146 +1,146 @@
-ent-AirlockAssemblyAtmospherics = { ent-AirlockAssembly }
+ent-AirlockAssemblyAtmospherics = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = Атмосферный
 
-ent-AirlockAssemblyAtmosphericsGlass = { ent-AirlockAssembly }
+ent-AirlockAssemblyAtmosphericsGlass = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = Атмосферный, Стеклянный
 
-ent-AirlockAssemblyCargo = { ent-AirlockAssembly }
+ent-AirlockAssemblyCargo = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = Снабжение
 
-ent-AirlockAssemblyCargoGlass = { ent-AirlockAssembly }
+ent-AirlockAssemblyCargoGlass = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = Снабжение, Стеклянный
 
-ent-AirlockAssemblyCommand = { ent-AirlockAssembly }
+ent-AirlockAssemblyCommand = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = Командование
 
-ent-AirlockAssemblyCommandGlass = { ent-AirlockAssembly }
+ent-AirlockAssemblyCommandGlass = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = Командный, Стеклянный
 
-ent-AirlockAssemblyEngineering = { ent-AirlockAssembly }
+ent-AirlockAssemblyEngineering = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = Инженерный отдел
 
-ent-AirlockAssemblyEngineeringGlass = { ent-AirlockAssembly }
+ent-AirlockAssemblyEngineeringGlass = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = Инженерный, Стеклянный
 
-ent-AirlockAssemblyExternal = external airlock assembly
+ent-AirlockAssemblyExternal = внешний блок воздушного шлюза
     .desc = { ent-AirlockAssembly.desc }
 
-ent-AirlockAssemblyExternalGlass = external airlock assembly
+ent-AirlockAssemblyExternalGlass = внешний блок воздушного шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = Стекло
 
-ent-AirlockAssemblyGlass = { ent-AirlockAssembly }
+ent-AirlockAssemblyGlass = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = Стеклянный
 
-ent-AirlockAssemblyFreezer = { ent-AirlockAssembly }
+ent-AirlockAssemblyFreezer = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = Холодильник
 
-ent-AirlockAssemblyHydroponics = { ent-AirlockAssembly }
+ent-AirlockAssemblyHydroponics = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = Гидропоника
 
-ent-AirlockAssemblyHydroponicsGlass = { ent-AirlockAssembly }
+ent-AirlockAssemblyHydroponicsGlass = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = Гидропоника, Стекло
 
-ent-AirlockAssemblyMaintenance = { ent-AirlockAssembly }
+ent-AirlockAssemblyMaintenance = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = Техобслуживание
 
-ent-AirlockAssemblyMaintenanceGlass = { ent-AirlockAssembly }
+ent-AirlockAssemblyMaintenanceGlass = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = Техобслуживание, Стеклянный
 
-ent-AirlockAssemblyMedical = { ent-AirlockAssembly }
+ent-AirlockAssemblyMedical = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = Медицинский отдел
 
-ent-AirlockAssemblyMedicalGlass = { ent-AirlockAssembly }
+ent-AirlockAssemblyMedicalGlass = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = Медицинский, Стеклянный
 
-ent-AirlockAssemblySalvage = { ent-AirlockAssembly }
+ent-AirlockAssemblySalvage = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = Утилизаторы
 
-ent-AirlockAssemblySalvageGlass = { ent-AirlockAssembly }
+ent-AirlockAssemblySalvageGlass = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = Утилизаторы, Стеклянный
 
-ent-AirlockAssemblyScience = { ent-AirlockAssembly }
+ent-AirlockAssemblyScience = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = Научный отдел
 
-ent-AirlockAssemblyScienceGlass = { ent-AirlockAssembly }
+ent-AirlockAssemblyScienceGlass = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = Научный, Стеклянный
 
-ent-AirlockAssemblySecurity = { ent-AirlockAssembly }
+ent-AirlockAssemblySecurity = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = СБ
 
-ent-AirlockAssemblySecurityGlass = { ent-AirlockAssembly }
+ent-AirlockAssemblySecurityGlass = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = Служба Безопасности, Стеклянный
 
 ent-AirlockAssemblyShuttle = { ent-AirlockShuttleAssembly }
     .desc = { ent-AirlockShuttleAssembly.desc }
-    .suffix = Shuttle
+    .suffix = Шаттл
 
 ent-AirlockAssemblyShuttleGlass = { ent-AirlockShuttleAssembly }
     .desc = { ent-AirlockShuttleAssembly.desc }
     .suffix = Shuttle, Стекло
 
-ent-AirlockAssemblyVirology = { ent-AirlockAssembly }
+ent-AirlockAssemblyVirology = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = Вирусология
 
-ent-AirlockAssemblyVirologyGlass = { ent-AirlockAssembly }
+ent-AirlockAssemblyVirologyGlass = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = Вирусология, Стеклянный
 
-ent-AirlockAssemblyCentralCommand = { ent-AirlockAssembly }
+ent-AirlockAssemblyCentralCommand = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = ЦК
 
-ent-AirlockAssemblyCentralCommandGlass = { ent-AirlockAssembly }
+ent-AirlockAssemblyCentralCommandGlass = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = ЦК, Стеклянный
 
-ent-AirlockAssemblyMining = { ent-AirlockAssembly }
+ent-AirlockAssemblyMining = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = Шахтёрский
 
-ent-AirlockAssemblyMiningGlass = { ent-AirlockAssembly }
+ent-AirlockAssemblyMiningGlass = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = Шахтёрский, Стеклянный
 
-ent-AirlockAssemblySyndicate = { ent-AirlockAssembly }
+ent-AirlockAssemblySyndicate = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = Синдикат
 
-ent-AirlockAssemblySyndicateGlass = { ent-AirlockAssembly }
+ent-AirlockAssemblySyndicateGlass = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = Синдикат, Стеклянный
 
 ent-AirlockAssemblyShuttleSyndicate = { ent-AirlockShuttleAssembly }
     .desc = { ent-AirlockShuttleAssembly.desc }
-    .suffix = ShuttleSyndicate
+    .suffix = Шаттл Синдикат
 
 ent-AirlockAssemblyShuttleSyndicateGlass = { ent-AirlockShuttleAssembly }
     .desc = { ent-AirlockShuttleAssembly.desc }
     .suffix = ShuttleSyndicate, Стекло
 
-ent-AirlockAssemblyHighSec = { ent-AirlockAssembly }
+ent-AirlockAssemblyHighSec = каркас шлюза
     .desc = { ent-AirlockAssembly.desc }
     .suffix = Бронированная дверь

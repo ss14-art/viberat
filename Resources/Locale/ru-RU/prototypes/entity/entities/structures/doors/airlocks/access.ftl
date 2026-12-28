@@ -2,31 +2,31 @@ ent-AirlockServiceLocked = { ent-BaseAirlockIndestructible }
     .desc = { ent-Airlock.desc }
     .suffix = Сервис, Заперто
 
-ent-AirlockLawyerLocked = { ent-BaseAirlockIndestructible }
+ent-AirlockLawyerLocked = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Юридический, Закрыт
 
-ent-AirlockTheatreLocked = { ent-BaseAirlockIndestructible }
+ent-AirlockTheatreLocked = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Театр, Закрыт
 
 ent-AirlockServiceTheatreLocked = { ent-BaseAirlockIndestructible }
     .desc = { ent-Airlock.desc }
-    .suffix = Theatre, Locked Theatre-Service
+    .suffix = Закрытый театр / Locked Theatre-Service
 
-ent-AirlockChapelLocked = { ent-BaseAirlockIndestructible }
+ent-AirlockChapelLocked = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Церковь, Закрыт
 
-ent-AirlockJanitorLocked = { ent-BaseAirlockIndestructible }
+ent-AirlockJanitorLocked = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Уборщик, Закрыт
 
-ent-AirlockKitchenLocked = { ent-BaseAirlockIndestructible }
+ent-AirlockKitchenLocked = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Кухня, Закрыт
 
-ent-AirlockBarLocked = { ent-BaseAirlockIndestructible }
+ent-AirlockBarLocked = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Бар, Закрыт
 
@@ -34,7 +34,7 @@ ent-AirlockBarKitchenLocked = { ent-BaseAirlockIndestructible }
     .desc = { ent-Airlock.desc }
     .suffix = Bar-Kitchen, Заперто
 
-ent-AirlockHydroponicsLocked = { ent-BaseAirlockIndestructible }
+ent-AirlockHydroponicsLocked = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Гидропоника, Закрыт
 
@@ -82,19 +82,19 @@ ent-AirlockFreezerHydroponicsLocked = { ent-BaseAirlockIndestructible }
     .desc = { ent-Airlock.desc }
     .suffix = Hydroponics-Freezer, Заперто
 
-ent-AirlockEngineeringLocked = { ent-BaseAirlockIndestructible }
+ent-AirlockEngineeringLocked = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Инженерный, Закрыт
 
-ent-AirlockAtmosphericsLocked = { ent-BaseAirlockIndestructible }
+ent-AirlockAtmosphericsLocked = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Атмосферный, Закрыт
 
-ent-AirlockCargoLocked = { ent-BaseAirlockIndestructible }
+ent-AirlockCargoLocked = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Снабжение, Закрыт
 
-ent-AirlockSalvageLocked = { ent-BaseAirlockIndestructible }
+ent-AirlockSalvageLocked = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Утилизаторский, Закрыт
 
@@ -104,9 +104,9 @@ ent-AirlockCargoSalvageLocked = { ent-BaseAirlockIndestructible }
 
 ent-AirlockMiningLocked = { ent-BaseAirlockIndestructible }
     .desc = { ent-Airlock.desc }
-    .suffix = Mining, Locked Salvage
+    .suffix = Горнодобывающая промышленность, Locked Salvage
 
-ent-AirlockMedicalLocked = { ent-BaseAirlockIndestructible }
+ent-AirlockMedicalLocked = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Медицинский, Закрыт
 
@@ -114,7 +114,7 @@ ent-AirlockVirologyLocked = { ent-BaseAirlockIndestructible }
     .desc = { ent-Airlock.desc }
     .suffix = Вирусология, Locked Medical
 
-ent-AirlockChemistryLocked = { ent-BaseAirlockIndestructible }
+ent-AirlockChemistryLocked = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Химия, Закрыт
 
@@ -122,7 +122,7 @@ ent-AirlockMedicalMorgueLocked = { ent-BaseAirlockIndestructible }
     .desc = { ent-Airlock.desc }
     .suffix = Medical-Morgue, Locked Medical-Detective-Chapel
 
-ent-AirlockScienceLocked = { ent-BaseAirlockIndestructible }
+ent-AirlockScienceLocked = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Научный, Закрыт
 
@@ -134,7 +134,7 @@ ent-AirlockCentralCommandLocked = { ent-BaseAirlockIndestructible }
     .desc = { ent-Airlock.desc }
     .suffix = CentralCommand, Заперто
 
-ent-AirlockCommandLocked = { ent-BaseAirlockIndestructible }
+ent-AirlockCommandLocked = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Командование, Закрыт
 
@@ -166,17 +166,17 @@ ent-AirlockQuartermasterLocked = { ent-BaseAirlockIndestructible }
     .desc = { ent-Airlock.desc }
     .suffix = Командование, Locked Quartermaster
 
-ent-AirlockSecurityLocked = { ent-BaseAirlockIndestructible }
+ent-AirlockSecurityLocked = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Служба безопасности, Закрыт
 
-ent-AirlockDetectiveLocked = { ent-BaseAirlockIndestructible }
+ent-AirlockDetectiveLocked = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Детектив, Закрыт
 
 ent-AirlockBrigLocked = { ent-BaseAirlockIndestructible }
     .desc = { ent-Airlock.desc }
-    .suffix = Security-Brig, Locked Brig
+    .suffix = Закрытый бриг, Locked Brig
 
 ent-AirlockSecurityLawyerLocked = { ent-BaseAirlockIndestructible }
     .desc = { ent-Airlock.desc }
@@ -184,33 +184,33 @@ ent-AirlockSecurityLawyerLocked = { ent-BaseAirlockIndestructible }
 
 ent-AirlockArmoryLocked = { ent-BaseAirlockIndestructible }
     .desc = { ent-Airlock.desc }
-    .suffix = Security-Armory, Locked Armory
+    .suffix = Оружейная палата, Запертая Оружейная палата
 
 ent-AirlockVaultLocked = { ent-BaseAirlockIndestructible }
     .desc = { ent-Airlock.desc }
-    .suffix = Security-Vault, Locked Security-Command
+    .suffix = Закрытое хранилище, охранный ордер
 
 ent-AirlockEVALocked = { ent-BaseAirlockIndestructible }
     .desc = { ent-Airlock.desc }
     .suffix = Ева, Locked External-Command
 
-ent-AirlockServiceGlassLocked = { ent-AirlockGlass }
+ent-AirlockServiceGlassLocked = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Сервисный, Закрыт
 
-ent-AirlockLawyerGlassLocked = { ent-AirlockGlass }
+ent-AirlockLawyerGlassLocked = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Юридический, Закрыт
 
-ent-AirlockTheatreGlassLocked = { ent-AirlockGlass }
+ent-AirlockTheatreGlassLocked = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Театр, Закрыт
 
 ent-AirlockServiceTheatreGlassLocked = { ent-AirlockGlass }
     .desc = { ent-Airlock.desc }
-    .suffix = Theatre, Locked Theatre-Service
+    .suffix = Закрытый театр / Locked Theatre-Service
 
-ent-AirlockBarGlassLocked = { ent-AirlockGlass }
+ent-AirlockBarGlassLocked = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Бар, Закрыт
 
@@ -242,27 +242,27 @@ ent-AirlockExternalGlassAtmosphericsLocked = { ent-AirlockExternalGlass }
     .desc = { ent-AirlockExternal.desc }
     .suffix = атмосфера, Заперто
 
-ent-AirlockKitchenGlassLocked = { ent-AirlockGlass }
+ent-AirlockKitchenGlassLocked = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Кухня, Закрыт
 
-ent-AirlockJanitorGlassLocked = { ent-AirlockGlass }
+ent-AirlockJanitorGlassLocked = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Уборщик, Закрыт
 
-ent-AirlockHydroGlassLocked = { ent-AirlockGlass }
+ent-AirlockHydroGlassLocked = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Гидропоника, Закрыт
 
-ent-AirlockChapelGlassLocked = { ent-AirlockGlass }
+ent-AirlockChapelGlassLocked = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Церковь, Закрыт
 
-ent-AirlockEngineeringGlassLocked = { ent-AirlockGlass }
+ent-AirlockEngineeringGlassLocked = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Инженерный, Закрыт
 
-ent-AirlockAtmosphericsGlassLocked = { ent-AirlockGlass }
+ent-AirlockAtmosphericsGlassLocked = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Атмосферный, Закрыт
 
@@ -270,11 +270,11 @@ ent-AirlockAtmosphericsEngineeringGlassLocked = { ent-AirlockGlass }
     .desc = { ent-Airlock.desc }
     .suffix = Atmospherics-Engineering, Заперто
 
-ent-AirlockCargoGlassLocked = { ent-AirlockGlass }
+ent-AirlockCargoGlassLocked = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Снабжение, Закрыт
 
-ent-AirlockSalvageGlassLocked = { ent-AirlockGlass }
+ent-AirlockSalvageGlassLocked = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Утилизаторский, Закрыт
 
@@ -284,9 +284,9 @@ ent-AirlockCargoSalvageGlassLocked = { ent-AirlockGlass }
 
 ent-AirlockMiningGlassLocked = { ent-AirlockGlass }
     .desc = { ent-Airlock.desc }
-    .suffix = Mining, Locked Salvage
+    .suffix = Горнодобывающая промышленность, Locked Salvage
 
-ent-AirlockChemistryGlassLocked = { ent-AirlockGlass }
+ent-AirlockChemistryGlassLocked = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Химия, Закрыт
 
@@ -298,7 +298,7 @@ ent-AirlockMedicalMorgueGlassLocked = { ent-AirlockGlass }
     .desc = { ent-Airlock.desc }
     .suffix = Medical-Morgue, Locked Medical-Detective-Chapel
 
-ent-AirlockMedicalGlassLocked = { ent-AirlockGlass }
+ent-AirlockMedicalGlassLocked = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Медицинский, Закрыт
 
@@ -306,7 +306,7 @@ ent-AirlockVirologyGlassLocked = { ent-AirlockGlass }
     .desc = { ent-Airlock.desc }
     .suffix = Вирусология, Locked Medical
 
-ent-AirlockScienceGlassLocked = { ent-AirlockGlass }
+ent-AirlockScienceGlassLocked = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Научный, Закрыт
 
@@ -318,7 +318,7 @@ ent-AirlockCentralCommandGlassLocked = { ent-AirlockGlass }
     .desc = { ent-Airlock.desc }
     .suffix = CentralCommand, Заперто
 
-ent-AirlockCommandGlassLocked = { ent-AirlockGlass }
+ent-AirlockCommandGlassLocked = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Командование, Закрыт
 
@@ -350,17 +350,17 @@ ent-AirlockQuartermasterGlassLocked = { ent-AirlockGlass }
     .desc = { ent-Airlock.desc }
     .suffix = Командование, Locked Quartermaster
 
-ent-AirlockSecurityGlassLocked = { ent-AirlockGlass }
+ent-AirlockSecurityGlassLocked = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Служба безопасности, Закрыт
 
-ent-AirlockDetectiveGlassLocked = { ent-AirlockGlass }
+ent-AirlockDetectiveGlassLocked = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Детектив, Закрыт
 
 ent-AirlockBrigGlassLocked = { ent-AirlockGlass }
     .desc = { ent-Airlock.desc }
-    .suffix = Security-Brig, Locked Brig
+    .suffix = Закрытый бриг, Locked Brig
 
 ent-AirlockSecurityLawyerGlassLocked = { ent-AirlockGlass }
     .desc = { ent-Airlock.desc }
@@ -368,13 +368,13 @@ ent-AirlockSecurityLawyerGlassLocked = { ent-AirlockGlass }
 
 ent-AirlockArmoryGlassLocked = { ent-AirlockGlass }
     .desc = { ent-Airlock.desc }
-    .suffix = Security-Armory, Locked Armory
+    .suffix = Оружейная палата, Запертая Оружейная палата
 
 ent-AirlockEVAGlassLocked = { ent-AirlockGlass }
     .desc = { ent-Airlock.desc }
     .suffix = Ева, Locked External-Command
 
-ent-AirlockSyndicateGlassLocked = { ent-AirlockGlass }
+ent-AirlockSyndicateGlassLocked = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Синдикат, Закрыт
 
@@ -448,7 +448,7 @@ ent-AirlockMaintTheatreLocked = { ent-BaseAirlockIndestructible }
 
 ent-AirlockMaintServiceTheatreLocked = { ent-BaseAirlockIndestructible }
     .desc = { ent-Airlock.desc }
-    .suffix = Theatre-Maint, Locked Theatre-Service
+    .suffix = Театр-мэнт, Закрытый театр-сервис
 
 ent-AirlockMaintKitchenLocked = { ent-BaseAirlockIndestructible }
     .desc = { ent-Airlock.desc }
@@ -488,41 +488,41 @@ ent-AirlockMaintDetectiveLocked = { ent-BaseAirlockIndestructible }
 
 ent-AirlockMaintHOPLocked = { ent-BaseAirlockIndestructible }
     .desc = { ent-Airlock.desc }
-    .suffix = Command-Maint, Locked HeadOfPersonnel
+    .suffix = Командный состав, запертый HeadOfPersonnel
 
 ent-AirlockMaintCaptainLocked = { ent-BaseAirlockIndestructible }
     .desc = { ent-Airlock.desc }
-    .suffix = Command-Maint, Locked Captain
+    .suffix = Капитан, запертый капитан
 
 ent-AirlockMaintChiefEngineerLocked = { ent-BaseAirlockIndestructible }
     .desc = { ent-Airlock.desc }
-    .suffix = Command-Maint, Locked ChiefEngineer
+    .suffix = Командный состав, Запертый Главный Инженер
 
 ent-AirlockMaintChiefMedicalOfficerLocked = { ent-BaseAirlockIndestructible }
     .desc = { ent-Airlock.desc }
-    .suffix = Command-Maint, Locked ChiefMedicalOfficer
+    .suffix = Начальник штаба, запертый главный врач
 
 ent-AirlockMaintHeadOfSecurityLocked = { ent-BaseAirlockIndestructible }
     .desc = { ent-Airlock.desc }
-    .suffix = Command-Maint, Locked HeadOfSecurity
+    .suffix = Скриншоты из игры Locked HeadOfSecurity
 
 ent-AirlockMaintResearchDirectorLocked = { ent-BaseAirlockIndestructible }
     .desc = { ent-Airlock.desc }
-    .suffix = Command-Maint, Locked ResearchDirector
+    .suffix = Command-Maint, Закрытый исследовательский директор
 
 ent-AirlockMaintQuartermasterLocked = { ent-BaseAirlockIndestructible }
     .desc = { ent-Airlock.desc }
-    .suffix = Command-Maint, Locked Quartermaster
+    .suffix = Запертый квартирмейстер / Locked Quartermaster
 
 ent-AirlockMaintArmoryLocked = { ent-BaseAirlockIndestructible }
     .desc = { ent-Airlock.desc }
-    .suffix = Security-Armory-Maint, Locked Armory
+    .suffix = Закрытый склад оружия, Locked Armory
 
 ent-AirlockMaintEVALocked = { ent-BaseAirlockIndestructible }
     .desc = { ent-Airlock.desc }
-    .suffix = EVA-Maint, Locked External-Command
+    .suffix = EVA-Maint, Закрытое внешнее командование
 
-ent-AirlockSyndicateLocked = { ent-BaseAirlockIndestructible }
+ent-AirlockSyndicateLocked = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Синдикат, Закрыт
 
@@ -536,7 +536,7 @@ ent-AirlockXenoborgLocked = { ent-AirlockXenoborg }
 
 ent-AirlockExternalShuttleLocked = { ent-AirlockShuttle }
     .desc = { ent-AirlockShuttle.desc }
-    .suffix = Locked External
+    .suffix = Закрытый внешний
 
 ent-AirlockExternalShuttleSyndicateLocked = { ent-AirlockShuttle }
     .desc = { ent-AirlockShuttle.desc }
@@ -552,7 +552,7 @@ ent-AirlockGlassShuttleXenoborgLocked = { ent-AirlockShuttleXenoborg }
 
 ent-AirlockExternalGlassShuttleLocked = { ent-AirlockGlassShuttle }
     .desc = { ent-AirlockShuttle.desc }
-    .suffix = Locked External
+    .suffix = Закрытый внешний
 
 ent-AirlockExternalGlassShuttleSyndicateLocked = { ent-AirlockGlassShuttle }
     .desc = { ent-AirlockShuttle.desc }
@@ -562,39 +562,39 @@ ent-AirlockExternalGlassShuttleNukeopLocked = { ent-AirlockGlassShuttle }
     .desc = { ent-AirlockShuttle.desc }
     .suffix = NukeOp, Заперто
 
-ent-AirlockExternalGlassShuttleEmergencyLocked = emergency docking glass airlock
+ent-AirlockExternalGlassShuttleEmergencyLocked = аварийный стыковочный стеклянный шлюз
     .desc = { ent-AirlockShuttle.desc }
-    .suffix = Locked External
+    .suffix = Закрытый внешний
 
-ent-AirlockExternalGlassShuttleArrivals = arrivals docking glass airlock
+ent-AirlockExternalGlassShuttleArrivals = Прибывшие стыковывают стеклянный шлюз
     .desc = { ent-AirlockShuttle.desc }
-    .suffix = Locked External
+    .suffix = Закрытый внешний
 
-ent-AirlockExternalGlassShuttleCargo = cargo docking glass airlock
+ent-AirlockExternalGlassShuttleCargo = стыковочный шлюз для грузов
     .desc = { ent-AirlockShuttle.desc }
-    .suffix = Locked External
+    .suffix = Закрытый внешний
 
-ent-AirlockExternalGlassShuttleEscape = escape pod docking glass airlock
+ent-AirlockExternalGlassShuttleEscape = стыковочный шлюз
     .desc = { ent-AirlockShuttle.desc }
-    .suffix = 3x4, Locked External
+    .suffix = 3x4, Закрытое внешнее
 
 ent-HighSecCentralCommandLocked = { ent-HighSecDoor }
     .desc = { ent-HighSecDoor.desc }
-    .suffix = Locked CentralCommand
+    .suffix = Закрытая центральная команда
 
 ent-HighSecCommandLocked = { ent-HighSecDoor }
     .desc = { ent-HighSecDoor.desc }
-    .suffix = Locked Command
+    .suffix = Запертая команда
 
 ent-HighSecCaptainLocked = { ent-HighSecDoor }
     .desc = { ent-HighSecDoor.desc }
-    .suffix = Locked Captain
+    .suffix = Запертый капитан
 
-ent-HighSecArmoryLocked = { ent-HighSecDoor }
+ent-HighSecArmoryLocked = бронированная дверь
     .desc = { ent-HighSecDoor.desc }
     .suffix = Оружейная, Закрыт
 
-ent-AirlockHatchSyndicateLocked = { ent-AirlockHatch }
+ent-AirlockHatchSyndicateLocked = герметичный люк
     .desc = { ent-Airlock.desc }
     .suffix = Синдикат, Закрыт
 

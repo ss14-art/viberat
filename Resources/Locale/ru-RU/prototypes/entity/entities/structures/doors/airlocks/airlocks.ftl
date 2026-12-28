@@ -2,149 +2,149 @@ ent-AirlockService = { ent-BaseAirlockIndestructible }
     .desc = { ent-Airlock.desc }
     .suffix = Сервис
 
-ent-AirlockFreezer = { ent-BaseAirlockIndestructible }
+ent-AirlockFreezer = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Холодильник
 
-ent-AirlockEngineering = { ent-BaseAirlockIndestructible }
+ent-AirlockEngineering = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Инженерный отдел
 
-ent-AirlockAtmospherics = { ent-BaseAirlockIndestructible }
+ent-AirlockAtmospherics = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Атмосферный
 
-ent-AirlockCargo = { ent-BaseAirlockIndestructible }
+ent-AirlockCargo = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Снабжение
 
-ent-AirlockSalvage = { ent-BaseAirlockIndestructible }
+ent-AirlockSalvage = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Утилизаторы
 
-ent-AirlockHydroponics = { ent-BaseAirlockIndestructible }
+ent-AirlockHydroponics = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Гидропоника
 
-ent-AirlockMedical = { ent-BaseAirlockIndestructible }
+ent-AirlockMedical = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Медицинский отдел
 
-ent-AirlockVirology = { ent-BaseAirlockIndestructible }
+ent-AirlockVirology = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Вирусология
 
-ent-AirlockChemistry = { ent-BaseAirlockIndestructible }
+ent-AirlockChemistry = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Химия
 
-ent-AirlockScience = { ent-BaseAirlockIndestructible }
+ent-AirlockScience = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Научный отдел
 
-ent-AirlockCommand = { ent-BaseAirlockIndestructible }
+ent-AirlockCommand = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Командование
 
-ent-AirlockSecurity = { ent-BaseAirlockIndestructible }
+ent-AirlockSecurity = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = СБ
 
 ent-AirlockMaint = { ent-BaseAirlockIndestructible }
     .desc = { ent-Airlock.desc }
-    .suffix = Maintenance
+    .suffix = техническое обслуживание
 
-ent-AirlockSyndicate = { ent-BaseAirlockIndestructible }
+ent-AirlockSyndicate = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Синдикат
 
 ent-AirlockMining = { ent-BaseAirlockIndestructible }
     .desc = { ent-Airlock.desc }
-    .suffix = Mining
+    .suffix = Горнодобывающая промышленность
 
-ent-AirlockCentralCommand = { ent-BaseAirlockIndestructible }
+ent-AirlockCentralCommand = шлюз
     .desc = { ent-Airlock.desc }
     .suffix = ЦК
 
 ent-AirlockHatch = герметичный люк
     .desc = { ent-Airlock.desc }
 
-ent-AirlockXenoborg = mechadermis airlock
+ent-AirlockXenoborg = шлюз мехадермис
     .desc = { ent-Airlock.desc }
-    .suffix = Xenoborg
+    .suffix = Ксеноборг
 
 ent-AirlockHatchMaintenance = { ent-AirlockHatch }
     .desc = { ent-Airlock.desc }
-    .suffix = Maintenance
+    .suffix = техническое обслуживание
 
 ent-AirlockHatchSyndicate = { ent-AirlockHatch }
     .desc = { ent-Airlock.desc }
     .suffix = Синдикат
 
-ent-AirlockEngineeringGlass = { ent-AirlockGlass }
+ent-AirlockEngineeringGlass = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Инженерный отдел
 
-ent-AirlockMaintGlass = { ent-AirlockGlass }
+ent-AirlockMaintGlass = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Техобслуживание
 
-ent-AirlockAtmosphericsGlass = { ent-AirlockGlass }
+ent-AirlockAtmosphericsGlass = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Атмосферный
 
-ent-AirlockCargoGlass = { ent-AirlockGlass }
+ent-AirlockCargoGlass = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Снабжение
 
-ent-AirlockSalvageGlass = { ent-AirlockGlass }
+ent-AirlockSalvageGlass = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Утилизаторы
 
-ent-AirlockHydroponicsGlass = { ent-AirlockGlass }
+ent-AirlockHydroponicsGlass = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Гидропоника
 
-ent-AirlockMedicalGlass = { ent-AirlockGlass }
+ent-AirlockMedicalGlass = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Медицинский отдел
 
-ent-AirlockChemistryGlass = { ent-AirlockGlass }
+ent-AirlockChemistryGlass = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Химия
 
-ent-AirlockVirologyGlass = { ent-AirlockGlass }
+ent-AirlockVirologyGlass = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Вирусология
 
-ent-AirlockScienceGlass = { ent-AirlockGlass }
+ent-AirlockScienceGlass = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Научный отдел
 
-ent-AirlockCommandGlass = { ent-AirlockGlass }
+ent-AirlockCommandGlass = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Командование
 
-ent-AirlockSecurityGlass = { ent-AirlockGlass }
+ent-AirlockSecurityGlass = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = СБ
 
-ent-AirlockSyndicateGlass = { ent-AirlockGlass }
+ent-AirlockSyndicateGlass = стеклянный шлюз
     .desc = { ent-Airlock.desc }
     .suffix = Синдикат
 
 ent-AirlockMiningGlass = { ent-AirlockGlass }
     .desc = { ent-Airlock.desc }
-    .suffix = Mining
+    .suffix = Горнодобывающая промышленность
 
 ent-AirlockCentralCommandGlass = { ent-AirlockGlass }
     .desc = { ent-Airlock.desc }
-    .suffix = CentralCommand
+    .suffix = Центральный комитет
 
 ent-AirlockXeno = экзодермический шлюз
     .desc = { ent-Airlock.desc }
-    .suffix = Exo
+    .suffix = экзо
 
 ent-AirlockGlassXeno = экзодермический шлюз из смолы
     .desc = { ent-Airlock.desc }
-    .suffix = Exo
+    .suffix = экзо
