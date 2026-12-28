@@ -5,7 +5,7 @@ ent-ClusterBangFull = кластерная светошумовая гранат
     .desc = Запускает три светошумовые гранаты по истечении таймера.
     .suffix = Полный
 
-ent-ClusterGrenade = clustergrenade
+ent-ClusterGrenade = кассетная граната
     .desc = Why use one grenade when you can use three at once!
 
 ent-ClusterBananaPeel = кластерная банановая кожура

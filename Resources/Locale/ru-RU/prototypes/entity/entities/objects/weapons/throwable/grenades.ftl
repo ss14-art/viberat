@@ -10,10 +10,10 @@ ent-SyndieMiniBomb = минибомба
 ent-SelfDestructSeq = самоуничтожение
     .desc = Уйти на своих условиях!
 
-ent-SingularityGrenade = singularity grenade
+ent-SingularityGrenade = граната сингулярности
     .desc = Grenade that simulates the power of a singularity, pulling things in a heap.
 
-ent-WhiteholeGrenade = whitehole grenade
+ent-WhiteholeGrenade = граната с белыми дырками
     .desc = Grenade that repulses everything around for some time.
 
 ent-NuclearGrenade = критическая масса
@@ -22,8 +22,8 @@ ent-NuclearGrenade = критическая масса
 ent-ModularGrenade = модульная граната
     .desc = Корпус гранаты. Требуется триггер и заряд.
 
-ent-EmpGrenade = EMP grenade
-    .desc = A grenade designed to wreak havoc on electronic systems.
+ent-EmpGrenade = ЭМИ граната
+    .desc = Граната, предназначенная для поражения электрических систем.
 
 ent-HolyHandGrenade = святая граната
     .desc = «Благослови, Господи, сию ручную державу, да помоги мне исполнить мечты мои!».
