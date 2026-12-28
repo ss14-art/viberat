@@ -1,6 +1,7 @@
 ent-Mirror = зеркало
-    .desc = Mirror mirror on the wall , who's the most robust of them all?
+    .desc = Зеркальное зеркало на стене, кто из них самый надежный?
 
-ent-MirrorModern = зеркало
+ent-MirrorModern = зеркало
+
     .desc = { ent-Mirror.desc }
     .suffix = Прямоугольное

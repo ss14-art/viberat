@@ -1,5 +1,5 @@
 ent-Morgue = морг
-    .desc = Used to store bodies until someone fetches them. Includes a high-tech alert system for false-positives!
+    .desc = Используется для хранения тел до тех пор, пока кто-то их не выследит. Включает высокотехнологичную систему оповещения о ложноположительных!
 
 ent-Crematorium = крематорий
-    .desc = A human incinerator. Works well on barbecue nights.
+    .desc = Человек-сжигатель, хорошо работает на барбекю.

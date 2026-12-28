@@ -11,7 +11,7 @@ ent-FilingCabinetTall = высокий кабинет
     .suffix = { ent-BaseFilingCabinet.suffix }
 
 ent-FilingCabinetDrawer = ящик для груди
-    .desc = A small drawer for all your filing needs, Now with wheels!
+    .desc = Небольшой ящик для всех ваших потребностей в подаче документов, теперь с колесами!
     .suffix = { ent-BaseFilingCabinet.suffix }
 
 ent-BaseBureaucraticStorageFill =

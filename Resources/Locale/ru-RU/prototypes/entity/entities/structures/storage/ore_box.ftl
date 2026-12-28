@@ -1,2 +1,2 @@
 ent-OreBox = рудная коробка
-    .desc = A large storage container for holding unprocessed ores.
+    .desc = Большой контейнер для хранения необработанных руд.
