@@ -1,6 +1,6 @@
-ent-StatusEffectSlowdown = slowdown
+ent-StatusEffectSlowdown = замедление
 
-ent-StatusEffectSpeed = speed
+ent-StatusEffectSpeed = скорость
 
 ent-ReagentSpeedStatusEffect = изменение скорости от реагента
 
@@ -14,7 +14,7 @@ ent-StatusEffectStaminaLow = низкая выносливость
 
 ent-StatusEffectFriction = трение
 
-ent-StatusEffectWeakenedEffect = weakened
+ent-StatusEffectWeakenedEffect = ослабленный
 
 ent-StatusEffectStunned = оглушение
 
