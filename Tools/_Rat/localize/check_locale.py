@@ -480,7 +480,14 @@ def main():
                         entity_sources, english_display, russian_display, "description")
     except (OSError, ValueError, YAMLError) as error:
         parser.error(f"Cannot index entity localization sources: {error}")
-    stale = sorted(ru_only - yaml_backed)
+    # Map rendering asks for descriptions of technical spawners even when the
+    # prototype has no description field. Keep those explicit Russian fallbacks
+    # visible to the runtime without treating them as accidental extra keys.
+    runtime_desc = {
+        field for field in ru_only
+        if field.startswith("ent-") and field.endswith(".desc")
+    }
+    stale = sorted(ru_only - yaml_backed - runtime_desc)
     yaml_variables = [f"{field}: YAML source supplies no variables"
                       for field in sorted(yaml_backed) if ru_contracts[field].variables]
     wrong_paths = [f"{key}: EN={source[key][0].as_posix()}, RU={target[key][0].as_posix()}"
