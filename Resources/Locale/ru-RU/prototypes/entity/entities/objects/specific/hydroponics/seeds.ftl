@@ -66,10 +66,10 @@ ent-EggySeeds = пакет семян (яйцефрут)
 ent-TobaccoSeeds = пакет семян (табак)
     .desc = Из этих семян вырастут кусты табака.
 
-ent-CannabisSeeds = packet of cannabis seeds
-    .desc = Taxable.
+ent-CannabisSeeds = Пакет семян каннабиса
+    .desc = Налогооблагаемый.
 
-ent-RainbowCannabisSeeds = packet of rainbow cannabis seeds
+ent-RainbowCannabisSeeds = Пакет радужных семян каннабиса
     .desc = These seeds grow into rainbow weed. Groovy... and also highly addictive.
 
 ent-NettleSeeds = пакет семян (крапива)
@@ -93,9 +93,9 @@ ent-PoppySeeds = пакет семян (мак)
 ent-LilySeeds = пакет семян (лилия)
     .desc = Из этих семян вырастают лилии.
 
-ent-AloeIgnisSeeds = packet of aloe ignis seeds
+ent-AloeIgnisSeeds = Пакет семян алоэ игниса
 
-ent-DragonTailSeeds = packet of dragon's tail seeds
+ent-DragonTailSeeds = Пакет семян хвоста дракона
 
 ent-LingzhiSeeds = пакет спор (линчжи)
     .desc = Также известен как трутовик.
@@ -162,7 +162,7 @@ ent-PyrottonSeeds = пакет семян (пирохлопок)
 ent-RealCapfruitSeeds = пакет семян (пистофрукт)
     .desc = Это настоящий или фальшивый?
 
-ent-FakeCapfruitSeeds = { ent-RealCapfruitSeeds }
+ent-FakeCapfruitSeeds = пакет семян (пистофрукт)
     .desc = { ent-RealCapfruitSeeds.desc }
     .suffix = Боевой
 
@@ -172,8 +172,8 @@ ent-AnomalyBerrySeeds = пакет семян (аномальные ягоды)
 
 ent-BloonionSeeds = пакет семян (лук-летун)
 
-ent-SunflowerSeeds = packet of sunflower seeds
+ent-SunflowerSeeds = пакет семян подсолнечника
 
-ent-SolarflowerSeeds = packet of solarflower seeds
+ent-SolarflowerSeeds = Пакет семян подсолнечника
 
-ent-ShadowflowerSeeds = packet of shadowflower seeds
+ent-ShadowflowerSeeds = Пакет семян теневой капусты
