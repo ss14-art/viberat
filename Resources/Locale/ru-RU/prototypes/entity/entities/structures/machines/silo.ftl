@@ -1,2 +1,2 @@
-ent-MachineMaterialSilo = material silo
+ent-MachineMaterialSilo = становая шахта
     .desc = An advanced machine, capable of using bluespace technology to transmit materials to nearby machines.
