@@ -1,5 +1,5 @@
-ent-BedsheetBase = BedsheetBase
-    .desc = A surprisingly soft linen bedsheet.
+ent-BedsheetBase = Благоустройство
+    .desc = На удивление мягкое постельное белье.
 
 ent-BedsheetBlack = чёрное одеяло
     .desc = { ent-BedsheetBase.desc }

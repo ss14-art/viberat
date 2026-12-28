@@ -1,8 +1,8 @@
-ent-BookBase = book
-    .desc = A hardcover book.
+ent-BookBase = книга
+    .desc = Книга в твердом переплете.
 
 ent-BaseGuidebook =
-    .suffix = guidebook
+    .suffix = путеводитель
 
 ent-BookSpaceEncyclopedia = Космическая энциклопедия
     .desc = Энциклопедия, содержащая все знания мира. Автор неизвестен.
@@ -64,11 +64,11 @@ ent-BookSpaceLaw = Корпоративный закон
     .desc = Набор правил НаноТрейзен для поддержания закона и порядка на своих космических станциях.
     .suffix = { ent-BaseGuidebook.suffix }
 
-ent-BookRandom = { ent-BookBase }
+ent-BookRandom = книга
     .desc = Каждая книга уникальна! Что таится в этой?
     .suffix = Случайная обложка
 
-ent-BookRandomStory = { ent-BookBase }
+ent-BookRandomStory = книга
     .desc = { ent-BookRandom.desc }
     .suffix = Случайная обложка, случайная история
 
