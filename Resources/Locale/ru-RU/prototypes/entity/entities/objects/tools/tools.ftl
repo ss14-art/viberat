@@ -19,7 +19,7 @@ ent-PowerDrill = электродрель
 ent-RCD = РСУ
     .desc = Новейшее ручное строительное устройство, которое может быстро размещать и демонтировать стены, полы и шлюзы.
 
-ent-RCDEmpty = { ent-RCD }
+ent-RCDEmpty = РСУ
     .desc = { ent-RCD.desc }
     .suffix = Пустой
 

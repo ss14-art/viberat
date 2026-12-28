@@ -2,14 +2,14 @@ ent-SprayPainterRecharging = краскопульт
     .desc = Краскопульт для окрашивания шлюзов и труб.
     .suffix = Админ
 
-ent-SprayPainter = { ent-SprayPainterRecharging }
+ent-SprayPainter = краскопульт
     .desc = { ent-SprayPainterRecharging.desc }
 
 ent-SprayPainterBorg = экспериментальный краскопульт
     .desc = Экспериментальный самозаряжающийся распылитель, способный бесконечно восполнять запас сжатой краски.
-    .suffix = Borg
+    .suffix = Борг
 
-ent-SprayPainterEmpty = { ent-SprayPainterRecharging }
+ent-SprayPainterEmpty = краскопульт
     .desc = { ent-SprayPainterRecharging.desc }
     .suffix = Пустой
 

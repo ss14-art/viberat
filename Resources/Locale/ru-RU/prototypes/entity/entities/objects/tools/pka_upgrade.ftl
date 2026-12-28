@@ -1,11 +1,11 @@
-ent-BasePKAUpgrade = PKA modkit
-    .desc = A modkit for a proto-kinetic accelerator.
+ent-BasePKAUpgrade = Модкит PKA
+    .desc = Модкит для протокинетического ускорителя.
 
-ent-PKAUpgradeDamage = PKA modkit (damage)
+ent-PKAUpgradeDamage = Модкит PKA (ущерб)
     .desc = { ent-BasePKAUpgrade.desc }
 
-ent-PKAUpgradeRange = PKA modkit (range)
+ent-PKAUpgradeRange = Модкит PKA (диапазон)
     .desc = { ent-BasePKAUpgrade.desc }
 
-ent-PKAUpgradeFireRate = PKA modkit (fire rate)
+ent-PKAUpgradeFireRate = Модкит PKA (коэффициент пожаротушения)
     .desc = { ent-BasePKAUpgrade.desc }
