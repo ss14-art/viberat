@@ -4,27 +4,31 @@ ent-CartridgeRocket = выстрел ПГ-7ВЛ
 ent-CartridgeRocketSlow = выстрел ПГ-7ВЛ "Улитка"
     .desc = A 1.5 warhead designed for the RPG-7 launcher. It's unusually slow.
 
-ent-BaseGrenade = base grenade
+ent-BaseGrenade = базовая граната
 
 ent-GrenadeBaton = шоковый снаряд
     .desc = Гранатомётный выстрел с одним нелетальным снарядом. Как удар под дых.
 
-ent-GrenadeBlast = blast grenade round
+ent-GrenadeBlast = фугасный снаряд (40 мм)
     .desc = Гранатомётный выстрел для пробивания укреплённой обшивки космических станций.
 
-ent-GrenadeFlash = flash grenade round
+
+ent-GrenadeFlash = светошумовой снаряд (40 мм)
     .desc = Гранатомётный выстрел, который при попадании даёт ослепительную вспышку.
 
-ent-GrenadeFrag = frag grenade round
+
+ent-GrenadeFrag = осколочный снаряд (40 мм)
     .desc = Осколочный гранатомётный выстрел. Особенно опасен вблизи места попадания.
 
-ent-GrenadeCleanade = cleanade grenade round
+ent-GrenadeCleanade = чистящий снаряд (40 мм)
     .desc = Гранатомётный выстрел с пеной из космического чистящего средства. Для тех, кто решил объявить беспорядку войну.
 
-ent-GrenadeEMP = EMP grenade round
+
+ent-GrenadeEMP = ЭМИ-снаряд (40 мм)
     .desc = Гранатомётный выстрел, создающий при попадании электромагнитный импульс.
 
-ent-BaseCannonBall = base cannon ball
+
+ent-BaseCannonBall = Мяч базовой пушки
 
 ent-CannonBall = пушечное ядро
     .desc = Вышибалы на пределе.

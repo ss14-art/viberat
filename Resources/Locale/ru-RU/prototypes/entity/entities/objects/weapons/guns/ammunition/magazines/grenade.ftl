@@ -1,4 +1,4 @@
-ent-BaseMagazineGrenade = grenade cartridge
+ent-BaseMagazineGrenade = гранатовый патрон
 
 ent-MagazineGrenadeEmpty = картридж гранат
 

@@ -1,7 +1,7 @@
-ent-BaseMagazinePistolCaselessRifle = pistol magazine (.25 caseless)
+ent-BaseMagazinePistolCaselessRifle = Пистолетный журнал (.25)
 
-ent-MagazinePistolCaselessRifle = pistol magazine (.25 caseless)
+ent-MagazinePistolCaselessRifle = Пистолетный журнал (.25)
     .desc = 10-round magazine for the Cobra pistol. Intended to hold general-purpose kinetic ammunition.
 
-ent-MagazinePistolCaselessRiflePractice = pistol magazine (.25 caseless practice)
+ent-MagazinePistolCaselessRiflePractice = Пистолетный журнал (.25 бесхарактерная практика)
     .desc = 10-round magazine for the Cobra pistol. Intended to hold harmless practice ammunition.

@@ -1,4 +1,4 @@
-ent-BaseCartridgeCap = cartridge (cap)
+ent-BaseCartridgeCap = патрон (капель)
 
 ent-CartridgeCap = пистон
     .desc = Игрушечный пистолетный патрон. Даёт хлопок и дым, но ничем не стреляет.
