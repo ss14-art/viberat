@@ -3,7 +3,7 @@ ent-Armblade = рука-клинок
 
 ent-ArmbladeDull = { ent-Armblade }
     .desc = { ent-Armblade.desc }
-    .suffix = Dull
+    .suffix = тупой
 
 ent-ArmbladeHorror = { ent-Armblade }
     .desc = { ent-Armblade.desc }

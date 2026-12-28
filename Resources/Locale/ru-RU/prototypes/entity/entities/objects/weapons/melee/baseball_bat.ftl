@@ -1,5 +1,5 @@
-ent-BaseBallBat = baseball bat
-    .desc = A robust baseball bat.
+ent-BaseBallBat = бейсбольная бита
+    .desc = Сильная бейсбольная бита.
 
 ent-IncompleteBaseBallBat = незаконченная бейсбольная бита
     .desc = Несколько деревянных досок, скреплённых между собой.

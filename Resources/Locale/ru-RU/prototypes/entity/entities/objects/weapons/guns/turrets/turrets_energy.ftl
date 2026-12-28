@@ -1,14 +1,14 @@
-ent-WeaponEnergyTurretStationBase = sentry turret
+ent-WeaponEnergyTurretStationBase = сторожевая башня
     .desc = A high-tech autonomous weapons system designed to keep unauthorized personnel out of sensitive areas.
 
-ent-WeaponEnergyTurretAI = { ent-WeaponEnergyTurretStationBase }
+ent-WeaponEnergyTurretAI = охранная турель ИИ
     .desc = { ent-WeaponEnergyTurretStationBase.desc }
     .suffix = ИИ, Борги
 
-ent-WeaponEnergyTurretSecurity = { ent-WeaponEnergyTurretStationBase }
+ent-WeaponEnergyTurretSecurity = охранная турель
     .desc = { ent-WeaponEnergyTurretStationBase.desc }
     .suffix = СБ
 
-ent-WeaponEnergyTurretCommand = { ent-WeaponEnergyTurretStationBase }
+ent-WeaponEnergyTurretCommand = охранная турель
     .desc = { ent-WeaponEnergyTurretStationBase.desc }
     .suffix = Командование
