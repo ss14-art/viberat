@@ -1,77 +1,77 @@
 ent-BaseXenoArtifactTrigger = неизвестный
 
-ent-TriggerMusic = Harmonical sound vibrations
+ent-TriggerMusic = Гармонические звуковые вибрации
 
-ent-TriggerHeat = High temperature gas
+ent-TriggerHeat = Газ высокой температуры
 
-ent-TriggerCold = Low temperature gas
+ent-TriggerCold = Низкая температура газа
 
-ent-TriggerNoOxygen = Oxygen-free environment
+ent-TriggerNoOxygen = Безкислородная среда
 
 ent-TriggerWater = вода
 
-ent-TriggerCO2 = Carbon dioxide
+ent-TriggerCO2 = Диоксид углерода
 
-ent-TriggerPlasma = Non-solid plasma
+ent-TriggerPlasma = Нетвердая плазма
 
 ent-TriggerTritium = тритий
 
 ent-TriggerAmmonia = аммиак
 
-ent-TriggerN2O = Nitrous oxide
+ent-TriggerN2O = Закись азота
 
 ent-TriggerFrezon = Фрезон
 
-ent-TriggerRadiation = Heavy-ion radiation
+ent-TriggerRadiation = Ионоизлучение
 
-ent-TriggerPressureHigh = High pressure
+ent-TriggerPressureHigh = Высокое давление
 
-ent-TriggerPressureLow = Low pressure
+ent-TriggerPressureLow = Низкое давление
 
-ent-TriggerExamine = Close inspection
+ent-TriggerExamine = Внимательная проверка
 
-ent-TriggerBruteDamage = Physical damage
+ent-TriggerBruteDamage = Физический ущерб
 
-ent-TriggerInteraction = Physical interaction
+ent-TriggerInteraction = Физическое взаимодействие
 
-ent-TriggerWrenching = Tightening
+ent-TriggerWrenching = ужесточение
 
-ent-TriggerPrying = Prying
+ent-TriggerPrying = похотливый
 
-ent-TriggerScrewing = Screwing
+ent-TriggerScrewing = Винт
 
-ent-TriggerPulsing = Pulsing
+ent-TriggerPulsing = пульсирующий
 
-ent-TriggerTimer = Regular self-activation
+ent-TriggerTimer = Регулярная самоактивация
 
-ent-TriggerBlood = Blood
+ent-TriggerBlood = кровь
 
-ent-TriggerDeath = Death
+ent-TriggerDeath = Смерть
 
-ent-TriggerMagnet = Magnetic waves
+ent-TriggerMagnet = Магнитные волны
 
-ent-TriggerConsumeMoney = Bribery
+ent-TriggerConsumeMoney = Подкуп
 
-ent-TriggerConsumeKnowledge = Knowledge intake
+ent-TriggerConsumeKnowledge = Познание
 
-ent-TriggerConsumeCarbs = Carbohydrate intake
+ent-TriggerConsumeCarbs = Углеводосодержащий прием
 
-ent-TriggerConsumeMeat = Protein intake
+ent-TriggerConsumeMeat = Потребление белка
 
-ent-TriggerConsumeProduce = Healthy produce intake
+ent-TriggerConsumeProduce = Здоровый продукт потребление
 
-ent-TriggerInteractStamp = Bureaucratic approval
+ent-TriggerInteractStamp = Бюрократическое одобрение
 
-ent-TriggerInteractShock = Electrical shock
+ent-TriggerInteractShock = Электрический шок
 
-ent-TriggerAttackParticleEngine = Singularity-Effecting particles
+ent-TriggerAttackParticleEngine = Сингулярность-эффектирующие частицы
 
-ent-TriggerAttackParticleAnomaly = Anomaly-Affecting particles
+ent-TriggerAttackParticleAnomaly = Аномалия, затрагивающая частицы
 
-ent-TriggerAttackStaminaDamage = Organic exhaustion
+ent-TriggerAttackStaminaDamage = Органическое истощение
 
-ent-TriggerAttackLaser = High-Intensity photon impacts
+ent-TriggerAttackLaser = Высокоинтенсивные фотонные воздействия
 
-ent-TriggerMicrowave = Microwave radiation
+ent-TriggerMicrowave = Микроволновое излучение
 
-ent-TriggerThrow = Being thrown
+ent-TriggerThrow = быть брошенным
