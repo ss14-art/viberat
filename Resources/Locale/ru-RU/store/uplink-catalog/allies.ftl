@@ -1,8 +1,8 @@
 uplink-holopara-kit-name = Набор "Голопаразит"
-uplink-holopara-kit-desc = Гордость и радость Киберсун. Contains an injector that hosts a sentient metaphysical guardian made of hard light which resides in the user's body when not active.
+uplink-holopara-kit-desc = Гордость и киберкон содержит инжектор, в котором находится разумный метафизический хранитель, сделанный из жесткого света, который находится в теле пользователя, когда он не активен.
     The guardian can punch rapidly and is immune to hazardous environments while being resistant to direct trauma, but shares any damage it takes with the user.
 uplink-reinforcement-radio-name = Телепорт подкрепления
-uplink-reinforcement-radio-traitor-desc = Radio in a reinforcement agent of extremely questionable quality. No off button, buy this if you're ready to party. Call in a combat medic, spy, or thief to help you out. Удачи.
+uplink-reinforcement-radio-traitor-desc = Радио в агенте подкрепления крайне сомнительного качества. Нет кнопки выключения, купите это, если вы готовы к вечеринке. Позвоните боевому медику, шпиону или вору, чтобы помочь вам.
 uplink-reinforcement-radio-nukeops-name = Телепорт Ядерного оперативника
 uplink-reinforcement-radio-nukeops-desc = Телепортирует в качестве подкрепления сомнительного качества ядерного оперативника. Не имеет кнопки отключения, покупайте его только если вы готовы к вечеринке. У них будет базовое снаряжение ядерного оперативника.
 uplink-reinforcement-radio-cyborg-assault-name = Телепорт штурмового киборга Синдиката

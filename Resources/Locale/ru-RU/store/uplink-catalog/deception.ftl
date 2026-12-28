@@ -1,5 +1,5 @@
 uplink-syndicate-id-card-name = Адаптивная ID-карта синдиката
-uplink-syndicate-id-card-desc = An adaptive Syndicate ID card, with Syndicate access. Goes great with reconfigured doors. Does not come with access-copying functionality, but can be modified to fool security HUDs and access logs.
+uplink-syndicate-id-card-desc = Адаптивная ID-карта Syndicate, с доступом Syndicate. Отлично подходит с перенастроенными дверями. Не поставляется с функцией копирования доступа, но может быть изменена, чтобы обмануть HUD-системы безопасности и журналы доступа.
 uplink-agent-id-card-name = ID-карта агента
 uplink-agent-id-card-desc = Модифицированная ID карта, которая может копировать доступы с других карт и менять своё имя и должность по усмотрению.
 uplink-stealth-box-name = Стелс-коробка
@@ -7,7 +7,7 @@ uplink-stealth-box-desc = Ящик, оснащённый технологией 
 uplink-chameleon-projector-name = Маскировочный проектор
 uplink-chameleon-projector-desc = Исчезните из поля зрения, создав вокруг себя голограмму какого-либо предмета, замаскировавшись под этот предмет!. Не используйте его для игры «Prop Hunt».
 uplink-encryption-key-name = Синдикат ключи шифрования
-uplink-encryption-key-desc = Two encryption keys for access to the secret frequency of our special agents. Give the spare to a friend, but make sure it doesn't fall into enemy hands.
+uplink-encryption-key-desc = Два ключа шифрования для доступа к секретной частоте наших спецагентов. Отдайте запасной другу, но убедитесь, что он не попадет в руки врага.
 uplink-binary-translator-key-name = Двоичный ключ шифрования
 uplink-binary-translator-key-desc = Позволяет подключиться к двоичному каналу связи роботов. По нему лучше не говорить, по крайней мере, без голосовой маски.
 uplink-cyberpen-name = Ручка Cybersun

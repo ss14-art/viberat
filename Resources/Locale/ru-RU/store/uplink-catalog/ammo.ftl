@@ -1,13 +1,13 @@
 uplink-pistol-magazine-name = Журнал Пистоля (.35)
-uplink-pistol-magazine-desc = Pistol magazine with 15 cartridges. Совместим с гадюкой.
+uplink-pistol-magazine-desc = Журнал "Пистоль" с 15 патронами. Сырсорсингс.
 uplink-pistol-magazine-c20r-name = Журнал SMG (.35)
 uplink-pistol-magazine-c20r-desc = Журнал СМГ с 30 патронами. Совместим с C-20r.
 uplink-magazine-bulldog-pellet-name = Журнал барабанов (.50 pellet)
-uplink-magazine-bulldog-pellet-desc = Shotgun magazine with 8 shells filled with buckshot. Compatible with the Bulldog.
+uplink-magazine-bulldog-pellet-desc = Дробовик-журнал с 8 снарядами, наполненными баксшотом. Совместим с бульдогом.
 uplink-magazine-bulldog-slug-name = Журнал барабанов (.50 слизняков)
-uplink-magazine-bulldog-slug-desc = Shotgun magazine with 8 shells filled with slugs. Compatible with the Bulldog.
+uplink-magazine-bulldog-slug-desc = Дробовик с 8 снарядами, наполненными слизняками. Совместим с бульдогом.
 uplink-pistol-magazine-caseless-name = Журнал Пистоля (.25 без казеи)
-uplink-pistol-magazine-caseless-desc = Pistol magazine with 10 cartridges. Совместим с коброй.
+uplink-pistol-magazine-caseless-desc = Журнал "Пистоль" с 10 патронами. С.О.С.Р.С. К.Т.П.
 uplink-mosin-ammo-name = Коробка патронов (.30 винтовочные)
 uplink-mosin-ammo-desc = Коробка с 60 патронами для резервной винтовки.
 uplink-estoc-ammo-name = Винтовочный магазин (.20 винтовочный)
