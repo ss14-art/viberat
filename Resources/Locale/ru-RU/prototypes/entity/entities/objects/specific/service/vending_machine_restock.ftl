@@ -1,5 +1,5 @@
 ent-BaseVendingMachineRestock = коробка для пополнения торгового автомата
-    .desc = A box for restocking vending machines with corporate goodies.
+    .desc = Коробка для пополнения торговых автоматов корпоративными лакомствами.
 
 ent-VendingMachineRestockBooze = набор пополнения АлкоМат
     .desc = Поместите в АлкоМат чтобы начать вечеринку! Не для продажи ассистентам, не достигшим совершеннолетия.
@@ -56,7 +56,7 @@ ent-VendingMachineRestockSecTech = набор пополнения СБТех
     .desc = Коммунисты берегитесь: подкрепление прибыло! На этикетке написано "ТОЛЬКО ДЛЯ СОТРУДНИКОВ СЛУЖБЫ БЕЗОПАСНОСТИ".
 
 ent-VendingMachineRestockSalvageEquipment = Пополнение ящика Salvage Vendor
-    .desc = Strike the earth ere the space carp nip your behind! Slam into a salvage vendor to begin.
+    .desc = Нанеси удар по земле, пока космический карп не сбил тебя сзади! Начни с торговца спасательными средствами.
 
 ent-VendingMachineRestockSeeds = набор пополнения МегаРаздатчик Семян
     .desc = На этикетке написано, что этими семенами пользовались и передавали по наследству ещё наши предки. Загрузите их в МегаРаздатчик Семян!

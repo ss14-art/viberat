@@ -1,16 +1,19 @@
 ent-Telecrystal = телекристаллический
-    .desc = It seems to be pulsing with suspiciously enticing energies.
+    .desc = Кажется, что она пульсирует с подозрительно заманчивой энергией.
     .suffix = 20 TC
 
-ent-Telecrystal1 = красный кристалл
+ent-Telecrystal1 = красный кристалл
+
     .desc = { ent-Telecrystal.desc }
     .suffix = 1 ТК, Телекристалл
 
-ent-Telecrystal5 = красный кристалл
+ent-Telecrystal5 = красный кристалл
+
     .desc = { ent-Telecrystal.desc }
     .suffix = 5 ТК, Телекристалл
 
-ent-Telecrystal10 = красный кристалл
+ent-Telecrystal10 = красный кристалл
+
     .desc = { ent-Telecrystal.desc }
     .suffix = 10 ТК, Телекристалл
 
@@ -34,6 +37,7 @@ ent-BaseUplinkRadio60TC = { ent-BaseUplinkRadio }
     .desc = { ent-BaseUplinkRadio.desc }
     .suffix = 60 ТК, LoneOps
 
-ent-BaseUplinkRadioDebug = радио аплинк
+ent-BaseUplinkRadioDebug = радио аплинк
+
     .desc = { ent-BaseUplinkRadio.desc }
     .suffix = Отладка
