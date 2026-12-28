@@ -1,31 +1,31 @@
-ent-PelletShotgunSlug = pellet (.50 slug)
+ent-PelletShotgunSlug = пеллета (.50 слизняк)
     .desc = { ent-BaseBullet.desc }
 
 ent-PelletShotgunBeanbag = дробина (.50)
     .desc = { ent-BaseBullet.desc }
 
-ent-PelletShotgun = pellet (.50)
+ent-PelletShotgun = пеллета (.50)
     .desc = { ent-BaseBullet.desc }
 
-ent-PelletShotgunSpread = { ent-PelletShotgun }
+ent-PelletShotgunSpread = дробина (.50)
     .desc = { ent-BaseBullet.desc }
 
-ent-PelletShotgunIncendiary = pellet (.50 incendiary)
+ent-PelletShotgunIncendiary = пеллета (.50 зажигательной)
     .desc = { ent-BaseBullet.desc }
 
-ent-PelletShotgunIncendiarySpread = { ent-PelletShotgunIncendiary }
+ent-PelletShotgunIncendiarySpread = дробина (.50 зажигательная)
     .desc = { ent-BaseBullet.desc }
 
 ent-PelletShotgunPractice = дробина (.50 учебная)
     .desc = { ent-BaseBullet.desc }
 
-ent-PelletShotgunPracticeSpread = { ent-PelletShotgunPractice }
+ent-PelletShotgunPracticeSpread = дробина (.50 учебная)
     .desc = { ent-BaseBullet.desc }
 
-ent-PelletShotgunImprovised = improvised pellet
+ent-PelletShotgunImprovised = импровизированная гранула
     .desc = { ent-BaseBullet.desc }
 
-ent-PelletShotgunImprovisedSpread = { ent-PelletShotgunImprovised }
+ent-PelletShotgunImprovisedSpread = самодельная дробина (.50)
     .desc = { ent-BaseBullet.desc }
 
 ent-PelletShotgunTranquilizer = дробина (.50 транквилизатор)
@@ -33,20 +33,20 @@ ent-PelletShotgunTranquilizer = дробина (.50 транквилизатор
 
 ent-PelletShotgunFlare = дробина (.50 фальшфейер)
 
-ent-PelletShotgunUranium = pellet (.50 uranium)
+ent-PelletShotgunUranium = пеллета (.50 уран)
     .desc = { ent-BaseBullet.desc }
 
-ent-PelletShotgunUraniumSpread = { ent-PelletShotgunUranium }
+ent-PelletShotgunUraniumSpread = дробина (.50 урановая)
     .desc = { ent-BaseBullet.desc }
 
 ent-PelletGrapeshot = картечина
     .desc = { ent-BaseBullet.desc }
 
-ent-PelletGrapeshotSpread = { ent-PelletGrapeshot }
+ent-PelletGrapeshotSpread = картечина
     .desc = { ent-BaseBullet.desc }
 
 ent-PelletGlass = стеклянный осколок
     .desc = { ent-BaseBullet.desc }
 
-ent-PelletGlassSpread = { ent-PelletGlass }
+ent-PelletGlassSpread = стеклянный осколок
     .desc = { ent-BaseBullet.desc }

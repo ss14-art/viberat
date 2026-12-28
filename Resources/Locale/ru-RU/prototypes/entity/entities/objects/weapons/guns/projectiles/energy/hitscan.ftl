@@ -8,7 +8,7 @@ ent-RangeLaser = зелёный лазер
 
 ent-RedLaser = красный лазерный луч
 
-ent-RedLaserMakeshift = weak red laser ray
+ent-RedLaserMakeshift = слабый красный лазерный луч
 
 ent-RedMediumLaser = усиленный красный лазерный луч
 

@@ -13,10 +13,10 @@ ent-BulletDisablerPractice = заряд тренировочного станн�
 ent-BulletDisablerSmgBase = импульс станнера-пулемёта
     .desc = { ent-BaseBullet.desc }
 
-ent-BulletDisablerSmgSlowing = { ent-BulletDisablerSmgBase }
+ent-BulletDisablerSmgSlowing = импульс станнера-пулемёта
     .desc = { ent-BaseBullet.desc }
 
-ent-BulletDisablerSmgStunning = { ent-BulletDisablerSmgBase }
+ent-BulletDisablerSmgStunning = импульс станнера-пулемёта
     .desc = { ent-BaseBullet.desc }
 
 ent-BulletDisablerSmgSpread = оглушающий лазерный залп

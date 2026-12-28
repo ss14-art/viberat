@@ -1,19 +1,19 @@
 ent-AnomalousParticleDelta = дельта-частицы
     .desc = { ent-BaseBullet.desc }
 
-ent-AnomalousParticleDeltaStrong = { ent-AnomalousParticleDelta }
+ent-AnomalousParticleDeltaStrong = дельта-частицы
     .desc = { ent-BaseBullet.desc }
 
 ent-AnomalousParticleEpsilon = эпсилон-частицы
     .desc = { ent-BaseBullet.desc }
 
-ent-AnomalousParticleEpsilonStrong = { ent-AnomalousParticleEpsilon }
+ent-AnomalousParticleEpsilonStrong = эпсилон-частицы
     .desc = { ent-BaseBullet.desc }
 
 ent-AnomalousParticleZeta = зета-частицы
     .desc = { ent-BaseBullet.desc }
 
-ent-AnomalousParticleZetaStrong = { ent-AnomalousParticleZeta }
+ent-AnomalousParticleZetaStrong = зета-частицы
     .desc = { ent-BaseBullet.desc }
 
 ent-AnomalousParticleOmegaStrong = омега-частицы
