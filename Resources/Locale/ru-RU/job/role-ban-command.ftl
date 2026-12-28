@@ -1,5 +1,5 @@
 cmd-roleban-desc = Запрещает пользователю играть на роли
-cmd-roleban-help = Usage: roleban <name or user ID> <job> <reason> [duration in minutes, leave out or 0 for permanent ban]
+cmd-roleban-help = Использование: roleban <name или user ID> <job> <reason> [duration in minutes, leave out or 0 for permanent ban]
 cmd-roleban-hint-1 = <имя или ID пользователя>
 cmd-roleban-hint-2 = <должность>
 cmd-roleban-hint-3 = <причина>
@@ -30,4 +30,4 @@ cmd-roleban-success = { $target } запрещено играть на роли 
 cmd-roleban-inf = навсегда
 cmd-roleban-until = до { $expires }
 cmd-departmentban-desc = Запрещает пользователю играть на ролях, входящих в отдел
-cmd-departmentban-help = Usage: departmentban <name or user ID> <department> <reason> [duration in minutes, leave out or 0 for permanent ban]
+cmd-departmentban-help = Использование: Departmentban <имя или идентификатор пользователя> <отдел> <разум> [duration in minutes, leave out or 0 for permanent ban]

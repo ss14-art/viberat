@@ -25,8 +25,8 @@ lathe-menu-material-amount =
     }
 lathe-menu-material-amount-missing =
     { $amount ->
-        [1] { NATURALFIXED($amount, 2) } { $unit } { $material } ([color=red]{ NATURALFIXED($missingAmount, 2) } { $unit } не хватает[/color])
-       *[other] { NATURALFIXED($amount, 2) } { $unit } { $material } ([color=red]{ NATURALFIXED($missingAmount, 2) } { $unit } не хватает[/color])
+        [1] { NATURALFIXED($amount, 2) } { $unit } { $material } ([color= красный]{ NATURALFIXED($missingAmount, 2) }ZTOKEN1ZZZ[/color]
+       *[other] { NATURALFIXED($amount, 2) } { $unit } { $material } ([color= красный]{ NATURALFIXED($missingAmount, 2) }ZTOKEN1ZZZ[/color]
     }
 lathe-menu-no-materials-message = Материалы не загружены
 lathe-menu-silo-linked-message = Хранилище связано

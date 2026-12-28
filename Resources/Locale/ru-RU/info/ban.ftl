@@ -1,5 +1,5 @@
 cmd-ban-desc = Банит кого-либо
-cmd-ban-help = Usage: ban <name or user ID> <reason> [duration in minutes, leave out or 0 for permanent ban]
+cmd-ban-help = Использование: запрет <имя или идентификатор пользователя> <разум> [duration in minutes, leave out or 0 for permanent ban]
 cmd-ban-player = Не удалось найти игрока с таким именем.
 cmd-ban-invalid-minutes = { $minutes } не является допустимым количеством минут!
 cmd-ban-invalid-severity = { $severity } не является допустимой тяжестью!
