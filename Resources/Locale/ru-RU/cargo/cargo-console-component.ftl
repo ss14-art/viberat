@@ -67,7 +67,7 @@ cargo-funding-alloc-console-label-balance = [bold] Баланс [/bold]
 cargo-funding-alloc-console-label-cut = [bold] Разделение дохода (%) [/bold]
 cargo-funding-alloc-console-label-primary-cut = Урезание грузовых средств из неведомственных источников блокировки (%):
 cargo-funding-alloc-console-label-lockbox-cut = Урезание грузовых средств от продаж блок-боксов (%):
-cargo-funding-alloc-console-label-help-non-adjustible = Грузы получают {$percent}% of profits from non-departmental lock box sales. The rest is split as specified below:
+cargo-funding-alloc-console-label-help-non-adjustible = Грузы получают {$percent}% прибыли от продаж ящиков, не относящихся к отделам. Остаток распределяется следующим образом:
 cargo-funding-alloc-console-label-help-adjustible = Оставшиеся средства из недепартаментских источников блокировки распределяются следующим образом:
 cargo-funding-alloc-console-button-save = Сохранить изменения
 cargo-funding-alloc-console-label-save-fail = [bold]Разделение выручки невалидно![/bold] [color=red]({ $pos ->

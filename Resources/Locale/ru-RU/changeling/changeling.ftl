@@ -20,7 +20,7 @@ changeling-devour-doafter-windup = [color=red]{ CAPITALIZE(POSS-ADJ($user)) } л
 changeling-devour-doafter = [color=red]{ CAPITALIZE(SUBJECT($user)) } { CONJUGATE-BE($user) } Ворваться в плоть {$target}![/color]
 changeling-transform-attempt-self = Наши кости хрустят, мышцы рвутся, одна плоть превращается в другую.
 changeling-transform-attempt-others = У { $user } хрустят кости, рвутся мышцы, и тело принимает чужой облик.
-changeling-transform-doafter = [color=red]Поверхность { POSS-ADJ($user) } skin is melting, taking another shape.[/color]
+changeling-transform-doafter = [color=red]Кожа { POSS-ADJ($user) } плавится и принимает новую форму.[/color]
 changeling-transform-bui-select-entity = { $entity }
 changeling-transform-bui-drop-identity-menu = Избавиться от поглощённой личности.
 changeling-transform-bui-drop-identity-entity = Избавиться от { $entity }

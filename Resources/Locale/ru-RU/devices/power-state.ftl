@@ -1,1 +1,1 @@
-power-state-access-locked = The {$target} Доступ заблокирован!
+power-state-access-locked = Доступ к объекту {$target} заблокирован!

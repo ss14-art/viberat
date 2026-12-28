@@ -48,8 +48,8 @@ gun-revolver-spun = Барабан вращается
 gun-speedloader-empty = Спидлоадер пуст
 examine-gun-spread-modifier-reduction = Разброс снижен на [color=yellow]{ $percentage }%[/color].
 examine-gun-spread-modifier-increase = Разброс повышен на [color=yellow]{ $percentage }%[/color].
-gun-access-locked = The {$target} Доступ заблокирован!
-gun-toggle-on = The {$target} Включается.
-gun-toggle-off = The {$target} выключается.
-gun-not-anchored = The {$target} Не привязан к земле!
+gun-access-locked = Доступ к объекту {$target} заблокирован!
+gun-toggle-on = Объект {$target} включён.
+gun-toggle-off = Объект {$target} выключен.
+gun-not-anchored = Объект {$target} не привязан к земле!
 gun-network-ammo-examine = Текущий тип снаряда [color=yellow]{$ammo}[/color].
