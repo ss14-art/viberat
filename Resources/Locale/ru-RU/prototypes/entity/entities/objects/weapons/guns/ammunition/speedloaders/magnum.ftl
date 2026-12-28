@@ -1,4 +1,4 @@
-ent-BaseSpeedLoaderMagnum = speed loader (.45 magnum)
+ent-BaseSpeedLoaderMagnum = скоростной погрузчик (.45 magnum)
 
 ent-SpeedLoaderMagnum = спидлоадер (.45 магнум)
     .desc = Ускоритель заряжания револьвера: до шести патронов .45 Magnum. Предназначен для стандартных боеприпасов.

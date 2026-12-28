@@ -7,8 +7,8 @@ ent-WeaponWandPolymorphMonkey = волшебная палочка обезьян
 ent-WeaponWandFireball = волшебная палочка огненного шара
     .desc = Огромные огненные шары!
 
-ent-WeaponWandLocker = wand of the locker
-    .desc = Stuff nerds at a distance!
+ent-WeaponWandLocker = палочка шкафчика
+    .desc = Нервы на расстоянии!
 
 ent-WeaponWandDeath = волшебная палочка мгновенной смерти
     .desc = Над созданием этого чуда трудились только лучшие умы отдела РНД Космических Магов.

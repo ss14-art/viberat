@@ -1,5 +1,5 @@
-ent-WeaponStaffHealing = staff of healing
+ent-WeaponStaffHealing = Персонал исцеления
     .desc = You don't foresee having to use this in your quest for carnage too often.
 
-ent-WeaponStaffPolymorphDoor = staff of entrance
-    .desc = For when you need a get-away route.
+ent-WeaponStaffPolymorphDoor = Персонал входа
+    .desc = Когда вам нужен маршрут для бегства.
