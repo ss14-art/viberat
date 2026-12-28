@@ -1,7 +1,7 @@
 ent-BaseMagazinePistolCaselessRifle = Пистолетный журнал (.25)
 
 ent-MagazinePistolCaselessRifle = Пистолетный журнал (.25)
-    .desc = 10-round magazine for the Cobra pistol. Intended to hold general-purpose kinetic ammunition.
+    .desc = 10-раундовый журнал для пистолета Кобра, предназначенный для хранения кинетических боеприпасов общего назначения.
 
 ent-MagazinePistolCaselessRiflePractice = Пистолетный журнал (.25 бесхарактерная практика)
-    .desc = 10-round magazine for the Cobra pistol. Intended to hold harmless practice ammunition.
+    .desc = 10-раундовый журнал для пистолета Кобра, предназначенный для хранения безвредных патронов.

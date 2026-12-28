@@ -1,23 +1,23 @@
 ent-BoxBeanbag = Боеприпасы (.50 beanbag)
-    .desc = A cardboard box of .50 shotgun shells. Intended to hold less-than-lethal beanbag ammunition.
+    .desc = Картонная коробка из 50-ти выстрелов, предназначенная для хранения боеприпасов.
 
 ent-BoxLethalshot = ящик с боеприпасами (.50 pellet)
-    .desc = A cardboard box of .50 shotgun shells. Intended to hold general-purpose kinetic ammunition.
+    .desc = Картонная коробка из 50-ти выстрелов, предназначенная для хранения кинетических боеприпасов общего назначения.
 
 ent-BoxShotgunSlug = Боеприпасы (.50 слизняков)
-    .desc = A cardboard box of .50 shotgun shells. Intended to hold long-ranged slug ammunition.
+    .desc = Картонная коробка из 50-ти выстрелов, предназначенная для хранения боеприпасов с пулями дальнего действия.
 
 ent-BoxShotgunFlare = Боекомплект (.50)
-    .desc = A cardboard box of .50 shotgun shells. Intended to hold illuminating flare ammunition.
+    .desc = Картонная коробка из 50-ти выстрелов, предназначенная для хранения осветительных патронов.
 
 ent-BoxShotgunIncendiary = Боеприпасы (.50 зажигательных)
-    .desc = A cardboard box of .50 shotgun shells. Intended to hold self-igniting incendiary ammunition.
+    .desc = Картонная коробка из 50-ти выстрелов, предназначенная для хранения зажигательных боеприпасов.
 
 ent-BoxShotgunUranium = Боекомплект (.50 уран)
-    .desc = A cardboard box of .50 shotgun shells. Intended to hold exotic uranium-core ammunition.
+    .desc = Картонная коробка из 50-ти снарядов, предназначенная для хранения экзотических урановых боеприпасов.
 
 ent-BoxShotgunPractice = Боеприпасы (.50 практика)
-    .desc = A cardboard box of .50 shotgun shells. Intended to hold harmless practice ammunition.
+    .desc = Картонная коробка из 50-ти выстрелов, предназначенная для хранения безвредных патронов.
 
 ent-BoxShellTranquilizer = Коробка с боеприпасами (.50 транквилизатор)
-    .desc = A cardboard box of .50 shotgun shells. Intended to hold nonlethal tranquilizer ammunition.
+    .desc = Картонная коробка из 50-ти выстрелов, предназначенная для хранения несмертельных транквилизаторов.

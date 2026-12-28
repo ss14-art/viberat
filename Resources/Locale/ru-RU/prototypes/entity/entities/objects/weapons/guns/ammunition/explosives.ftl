@@ -1,8 +1,8 @@
 ent-CartridgeRocket = выстрел ПГ-7ВЛ
-    .desc = A 1.5 warhead designed for the RPG-7 launcher. Has tubular shape.
+    .desc = Боеголовка 1,5, предназначенная для пусковой установки РПГ-7, имеет трубчатую форму.
 
 ent-CartridgeRocketSlow = выстрел ПГ-7ВЛ "Улитка"
-    .desc = A 1.5 warhead designed for the RPG-7 launcher. It's unusually slow.
+    .desc = 1.5-я боеголовка, предназначенная для пусковой установки РПГ-7.
 
 ent-BaseGrenade = базовая граната
 

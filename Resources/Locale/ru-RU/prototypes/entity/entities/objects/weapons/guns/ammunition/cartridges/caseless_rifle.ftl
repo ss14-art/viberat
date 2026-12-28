@@ -1,7 +1,7 @@
 ent-BaseCartridgeCaselessRifle = картридж (.25 без казеи)
 
 ent-CartridgeCaselessRifle = картридж (.25 без казеи)
-    .desc = A small caliber utilizing caseless technology, omitting conventional brass casing in favor of hardened propellant. Standard kinetic ammunition is common and useful in most situations.
+    .desc = Небольшой калибр с использованием бескапотной технологии, опускающий обычный латунный корпус в пользу закаленного топлива. Стандартные кинетические боеприпасы распространены и полезны в большинстве ситуаций.
 
 ent-CartridgeCaselessRiflePractice = картридж (.25 бесхарактерная практика)
-    .desc = A small caliber utilizing caseless technology, omitting conventional brass casing in favor of hardened propellant. Practice ammunition fires a chalk projectile that stings a little, but otherwise causes no lasting damage.
+    .desc = Маленький калибр, использующий бескапотную технологию, опускающий обычный латунный корпус в пользу закаленного топлива.Практика боеприпасов стреляет меловым снарядом, который немного жалит, но в противном случае не наносит долговременного ущерба.
