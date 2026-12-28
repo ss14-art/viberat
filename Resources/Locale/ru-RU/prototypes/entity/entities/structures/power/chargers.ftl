@@ -8,13 +8,13 @@ ent-WeaponCapacitorRecharger = зарядник энергооружия
     .desc = Современная зарядная станция для элементов питания и небольших электронных устройств.
 
 ent-TurboItemRecharger = турбонаддув
-    .desc = An overclocked recharger. Not recommended for use around asthmatics.
+    .desc = Разогнанный зарядник не рекомендуется для использования у астматиков.
 
 ent-WallWeaponCapacitorRecharger = настенный зарядник энергооружия
     .desc = Компактная настенная зарядная станция. Заряжает только электронику: для элементов питания места нет.
 
 ent-BorgCharger = киборгская зарядная станция
-    .desc = A stationary charger for various robotic and cyborg entities. Surprisingly spacious.
+    .desc = Неподвижное зарядное устройство для различных роботов и киборгов.
 
 ent-BorgChargerXenoborg = зарядная станция ксеноборгов
     .desc = Стационарная зарядная станция для ксеноборгов. Внутри тесно до жути.

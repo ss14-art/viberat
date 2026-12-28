@@ -1,2 +1,2 @@
 ent-DisposalMachineFrame = Рамка машины высокого давления
-    .desc = A machine frame made to withstand the amount of pressure used in the station's disposal system.
+    .desc = Рама машины, выполненная так, чтобы выдерживать величину давления, используемого в системе утилизации станции.
