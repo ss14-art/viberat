@@ -2,32 +2,32 @@ ent-Solution = раствор
 
 ent-SolutionCryo = раствор
 
-ent-SolutionVeryTiny = { ent-Solution }
+ent-SolutionVeryTiny = раствор
 
-ent-SolutionToolVeryTiny = { ent-Solution }
+ent-SolutionToolVeryTiny = раствор
 
-ent-SolutionTiny = { ent-Solution }
+ent-SolutionTiny = раствор
 
-ent-SolutionToolTiny = { ent-Solution }
+ent-SolutionToolTiny = раствор
 
-ent-SolutionSmall = { ent-Solution }
+ent-SolutionSmall = раствор
 
-ent-SolutionToolSmall = { ent-Solution }
+ent-SolutionToolSmall = раствор
 
-ent-SolutionNormal = { ent-Solution }
+ent-SolutionNormal = раствор
 
-ent-SolutionToolNormal = { ent-Solution }
+ent-SolutionToolNormal = раствор
 
-ent-SolutionLarge = { ent-Solution }
+ent-SolutionLarge = раствор
 
-ent-SolutionToolLarge = { ent-Solution }
+ent-SolutionToolLarge = раствор
 
-ent-SolutionHuge = { ent-Solution }
+ent-SolutionHuge = раствор
 
-ent-SolutionDrinkHuge = { ent-Solution }
+ent-SolutionDrinkHuge = раствор
 
-ent-SolutionGinormous = { ent-Solution }
+ent-SolutionGinormous = раствор
 
-ent-SolutionToolGinormous = { ent-Solution }
+ent-SolutionToolGinormous = раствор
 
-ent-Solution3840 = { ent-Solution }
+ent-Solution3840 = раствор

@@ -11,7 +11,7 @@ ent-DrinkCartonLime = лаймовый сок
     .desc = Кисло-сладкое удовольствие.
     .suffix = { ent-DrinkBaseEmptyTrash.suffix }
 
-ent-DrinkJuiceLimeCarton = { ent-DrinkCartonLime }
+ent-DrinkJuiceLimeCarton = лаймовый сок
     .desc = { ent-DrinkCartonLime.desc }
     .suffix = Полный
 
@@ -19,7 +19,7 @@ ent-DrinkCartonOrange = апельсиновый сок
     .desc = Сплошные витамины и наслаждение!
     .suffix = { ent-DrinkBaseEmptyTrash.suffix }
 
-ent-DrinkJuiceOrangeCarton = { ent-DrinkCartonOrange }
+ent-DrinkJuiceOrangeCarton = апельсиновый сок
     .desc = { ent-DrinkCartonOrange.desc }
     .suffix = Полный
 
@@ -27,7 +27,7 @@ ent-DrinkCartonTomato = томатный сок
     .desc = Ну, по крайней мере, это ВЫГЛЯДИТ как томатный сок. По этой красноте ничего не скажешь.
     .suffix = { ent-DrinkBaseEmptyTrash.suffix }
 
-ent-DrinkJuiceTomatoCarton = { ent-DrinkCartonTomato }
+ent-DrinkJuiceTomatoCarton = томатный сок
     .desc = { ent-DrinkCartonTomato.desc }
     .suffix = Полный
 
@@ -39,7 +39,7 @@ ent-DrinkCartonCream = молочные сливки
     .desc = Это сливки. Сделанные из молока. Что ещё вы ожидали здесь найти?
     .suffix = { ent-DrinkBaseEmptyTrash.suffix }
 
-ent-DrinkCreamCarton = { ent-DrinkCartonCream }
+ent-DrinkCreamCarton = молочные сливки
     .desc = { ent-DrinkCartonCream.desc }
     .suffix = Полный
 
@@ -55,7 +55,7 @@ ent-DrinkCartonMilk = молоко
     .desc = Непрозрачная белая жидкость, производимая молочными железами млекопитающих.
     .suffix = { ent-DrinkBaseEmptyTrash.suffix }
 
-ent-DrinkMilkCarton = { ent-DrinkCartonMilk }
+ent-DrinkMilkCarton = молоко
     .desc = { ent-DrinkCartonMilk.desc }
     .suffix = Полный
 
@@ -63,7 +63,7 @@ ent-DrinkCartonSoyMilk = соевое молоко
     .desc = Белое и питательное соевое удовольствие!
     .suffix = { ent-DrinkBaseEmptyTrash.suffix }
 
-ent-DrinkSoyMilkCarton = { ent-DrinkCartonSoyMilk }
+ent-DrinkSoyMilkCarton = соевое молоко
     .desc = { ent-DrinkCartonSoyMilk.desc }
     .suffix = Полный
 
