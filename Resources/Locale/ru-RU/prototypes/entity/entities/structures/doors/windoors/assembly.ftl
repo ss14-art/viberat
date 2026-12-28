@@ -1,8 +1,8 @@
 ent-WindoorAssembly = сборка
-    .desc = It opens, it closes, and you can see through it!
+    .desc = Он открывается, закрывается, и вы можете видеть сквозь него!
 
 ent-WindoorAssemblyPlasma = плазменный Windoor сборка
-    .desc = It opens, it closes, and you can see through it! This one looks purp-, no, pink. Подожди...
+    .desc = Он открывается, закрывается, и вы можете видеть сквозь него! Этот выглядит пурпурно-, нет, розово.
 
 ent-WindoorAssemblyUranium = сборка урана Windoor
-    .desc = It opens, it closes, and you can see through it! This one looks sickly green...
+    .desc = Он открывается, закрывается, и вы можете видеть сквозь него! Этот выглядит больно зеленым...

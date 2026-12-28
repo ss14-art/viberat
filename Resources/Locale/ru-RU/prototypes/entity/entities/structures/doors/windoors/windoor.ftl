@@ -7,7 +7,8 @@ ent-WindoorPlasma = плазменное раздвижное окно
 ent-WindoorUranium = урановое раздвижное окно
     .desc = Это и окно, и раздвижная дверь. Хм? Ох, и оно зелёное!
 
-ent-WindoorCargoLocked = раздвижное окно
+ent-WindoorCargoLocked = раздвижное окно
+
     .desc = { ent-Windoor.desc }
     .suffix = Карго, Снабжение, Закрыт
 
@@ -57,7 +58,7 @@ ent-WindoorArmoryLocked = { ent-Windoor }
 
 ent-WindoorBrigLocked = { ent-Windoor }
     .desc = { ent-Windoor.desc }
-    .suffix = Security-Brig, Заперто
+    .suffix = Спецназ, спецназ.
 
 ent-WindoorDetectiveLocked = { ent-Windoor }
     .desc = { ent-Windoor.desc }
@@ -65,13 +66,15 @@ ent-WindoorDetectiveLocked = { ent-Windoor }
 
 ent-WindoorSecurityLawyerLocked = { ent-Windoor }
     .desc = { ent-Windoor.desc }
-    .suffix = Security-Lawyer, Заперто
+    .suffix = Защитник, Зеперо
 
-ent-WindoorServiceLocked = раздвижное окно
+ent-WindoorServiceLocked = раздвижное окно
+
     .desc = { ent-Windoor.desc }
     .suffix = Сервис, Закрыт
 
-ent-WindoorBarLocked = раздвижное окно
+ent-WindoorBarLocked = раздвижное окно
+
     .desc = { ent-Windoor.desc }
     .suffix = Бар, Закрыт
 
@@ -79,19 +82,23 @@ ent-WindoorBarKitchenLocked = { ent-Windoor }
     .desc = { ent-Windoor.desc }
     .suffix = Bar-Kitchen, Заперто
 
-ent-WindoorChapelLocked = раздвижное окно
+ent-WindoorChapelLocked = раздвижное окно
+
     .desc = { ent-Windoor.desc }
     .suffix = Церковь, Закрыт
 
-ent-WindoorHydroponicsLocked = раздвижное окно
+ent-WindoorHydroponicsLocked = раздвижное окно
+
     .desc = { ent-Windoor.desc }
     .suffix = Гидропоника, Закрыт
 
-ent-WindoorJanitorLocked = раздвижное окно
+ent-WindoorJanitorLocked = раздвижное окно
+
     .desc = { ent-Windoor.desc }
     .suffix = Уборщик, Закрыт
 
-ent-WindoorKitchenLocked = раздвижное окно
+ent-WindoorKitchenLocked = раздвижное окно
+
     .desc = { ent-Windoor.desc }
     .suffix = Кухня, Закрыт
 
@@ -99,7 +106,8 @@ ent-WindoorKitchenHydroponicsLocked = { ent-Windoor }
     .desc = { ent-Windoor.desc }
     .suffix = Kitchen-Hydroponics, Заперто
 
-ent-WindoorTheatreLocked = раздвижное окно
+ent-WindoorTheatreLocked = раздвижное окно
+
     .desc = { ent-Windoor.desc }
     .suffix = Театр, Закрыт
 
@@ -115,11 +123,13 @@ ent-WindoorEVALocked = { ent-Windoor }
     .desc = { ent-Windoor.desc }
     .suffix = Ева, Locked External-Command
 
-ent-WindoorNukeopLocked = раздвижное окно
+ent-WindoorNukeopLocked = раздвижное окно
+
     .desc = { ent-Windoor.desc }
     .suffix = Ядерные оперативники, Закрыт
 
-ent-WindoorSyndicateLocked = раздвижное окно
+ent-WindoorSyndicateLocked = раздвижное окно
+
     .desc = { ent-Windoor.desc }
     .suffix = Синдикат, Закрыт
 
@@ -149,7 +159,7 @@ ent-PlasmaWindoorSecurityLocked = { ent-WindoorPlasma }
 
 ent-PlasmaWindoorArmoryLocked = { ent-WindoorPlasma }
     .desc = { ent-WindoorPlasma.desc }
-    .suffix = Security-Armory, Заперто
+    .suffix = Оружейная палата, ок.
 
 ent-PlasmaWindoorJanitorLocked = { ent-WindoorPlasma }
     .desc = { ent-WindoorPlasma.desc }
