@@ -5,7 +5,7 @@ ent-MobBearSpace = Космический медведь
     .desc = Выглядит дружелюбно. Почему бы тебе не обнять его?
     .suffix = { ent-SimpleSpaceMobBase.suffix }
 
-ent-MobBearSpaceSalvage = { ent-MobBearSpace }
+ent-MobBearSpaceSalvage = космический медведь
     .desc = { ent-MobBearSpace.desc }
     .suffix = Правила утилизации
 
@@ -13,7 +13,7 @@ ent-MobKangarooSpace = космический кенгуру
     .desc = Выглядит дружелюбно. Почему бы тебе не обнять его?
     .suffix = { ent-SimpleSpaceMobBase.suffix }
 
-ent-MobKangarooSpaceSalvage = { ent-MobKangarooSpace }
+ent-MobKangarooSpaceSalvage = космический кенгуру
     .desc = { ent-MobKangarooSpace.desc }
     .suffix = Правила утилизации
 
@@ -21,9 +21,9 @@ ent-MobSpiderSpace = Космический паук
     .desc = Она такая светящаяся, выглядит опасной.
     .suffix = { ent-SimpleSpaceMobBase.suffix }
 
-ent-SolutionVenomSpiderSpace = { ent-Solution }
+ent-SolutionVenomSpiderSpace = раствор
 
-ent-MobSpiderSpaceSalvage = { ent-MobSpiderSpace }
+ent-MobSpiderSpaceSalvage = космический паук
     .desc = { ent-MobSpiderSpace.desc }
     .suffix = Правила утилизации
 
@@ -31,9 +31,9 @@ ent-MobCobraSpace = космическая кобра
     .desc = Длинные клыки и светящийся капюшон, и заманчивый взгляд умоляет подойти ближе.
     .suffix = { ent-SimpleSpaceMobBase.suffix }
 
-ent-SolutionVenomCobraSpace = { ent-Solution }
+ent-SolutionVenomCobraSpace = раствор
 
-ent-MobCobraSpaceSalvage = { ent-MobCobraSpace }
+ent-MobCobraSpaceSalvage = космическая кобра
     .desc = { ent-MobCobraSpace.desc }
     .suffix = Правила утилизации
 
@@ -41,17 +41,17 @@ ent-MobSheepSpace = космическая овца
     .desc = Овца… в космосе!
     .suffix = { ent-SimpleSpaceMobBase.suffix }
 
-ent-SolutionWoolSpaceSheep = { ent-Solution }
+ent-SolutionWoolSpaceSheep = раствор
 
 ent-MobSnail = улитка
     .desc = Отвратительна, только если вы не француз.
     .suffix = { ent-SimpleSpaceMobBase.suffix }
 
-ent-MobSnailInstantDeath = { ent-MobSnail }
+ent-MobSnailInstantDeath = улитка
     .desc = { ent-MobSnail.desc }
     .suffix = Кара
 
-ent-MobSnailSpeed = { ent-MobSnail }
+ent-MobSnailSpeed = улитка
     .desc = { ent-MobSnail.desc }
     .suffix = Скорость
 

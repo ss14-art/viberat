@@ -1,7 +1,7 @@
 ent-MobWatcherBase = наблюдатель
     .desc = Как будто он смотрит прямо сквозь тебя.
 
-ent-MobWatcherLavaland = { ent-MobWatcherBase }
+ent-MobWatcherLavaland = наблюдатель
     .desc = { ent-MobWatcherBase.desc }
     .suffix = { ent-SimpleSpaceMobBase.suffix }
 
