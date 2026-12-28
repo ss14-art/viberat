@@ -76,7 +76,7 @@ This makes a prototype readable top-down: what every instance has, then what mak
 
 ## Quoting
 
-Quote only when required: leading special characters, a value that would parse as another type, or an embedded quote. This is the case the upstream conventions call out explicitly, for `description: 'A label on the packaging reads, ''Wouldn't a slow death make a change?'''`.
+Quote only when required: leading special characters, a value that would parse as another type, or an embedded quote. This is the case the upstream conventions call out explicitly, for `description: 'A label on the packaging reads, ''Wouldn''t a slow death make a change?'''`.
 
 ## Naming
 
