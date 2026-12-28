@@ -1,14 +1,14 @@
 ent-StealResearchObjective =
-    .desc = Your gloves can be used to hack a research server and steal its precious data. If science has been slacking you'll have to get to work.
+    .desc = Ваши перчатки могут быть использованы для взлома исследовательского сервера и кражи его ценных данных.
 
 ent-SpiderChargeObjective =
-    .desc = This bomb can be detonated in a specific location. Note that the bomb will not work anywhere else!
+    .desc = Эта бомба может быть взорвана в определенном месте. Обратите внимание, что бомба больше нигде не будет работать!
 
 ent-NinjaSurviveObjective = Выжить
-    .desc = You wouldn't be a very good ninja if you died, now would you?
+    .desc = Ты бы не был хорошим ниндзя, если бы умер, не так ли?
 
 ent-TerrorObjective = Звонить с угрозой
-    .desc = Use your gloves on a communication console in order to bring another threat to the station.
+    .desc = Используйте перчатки на консоли связи, чтобы принести еще одну угрозу станции.
 
 ent-MassArrestObjective = Установить все, чтобы хотеть
-    .desc = Use your gloves to hack a criminal records console, setting the entire station to be wanted!
+    .desc = Используйте перчатки, чтобы взломать консоль криминальных записей, установив всю станцию в розыск!

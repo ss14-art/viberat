@@ -2,16 +2,16 @@ ent-ChangelingSurviveObjective = Выживи.
     .desc = Мы должны остаться в живых любой ценой.
 
 ent-ChangelingEscapeIdentityObjective =
-    .desc = We must escape with the target person's identity and wear an ID card with their name on it.
+    .desc = Мы должны скрыться с личностью человека, который был целью, и носить удостоверение личности с его именем.
 
 ent-ChangelingEscapeDepartmentObjective =
-    .desc = We must escape with the identity & ID card of any member of this department.
+    .desc = Мы должны сбежать с удостоверением личности и удостоверением личности любого члена этого отдела.
 
 ent-ChangelingKillRandomPersonObjective =
-    .desc = This person is our prey. We must ensure they stay dead on the station.
+    .desc = Этот человек - наша добыча, мы должны убедиться, что они останутся мертвыми на станции.
 
 ent-ChangelingMostDevouredObjective = Пожирайте больше всего гуманоидов.
-    .desc = We must devour the most unique humanoids out of all other changelings.
+    .desc = Мы должны поглотить самых уникальных гуманоидов из всех других подмен.
 
 ent-ChangelingMostExtractedObjective = Извлеките большинство идентичностей.
-    .desc = We must extract the most unique DNA sequences out of all other changelings, via devouring or otherwise.
+    .desc = Мы должны извлечь самые уникальные последовательности ДНК из всех других подмен, пожирая или иным образом.

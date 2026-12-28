@@ -1,5 +1,5 @@
 ent-RGBStaff = Сотрудники RGB
-    .desc = Helps fix the underabundance of RGB gear on the station.
+    .desc = Помогает исправить недоизбыток RGB-экипировки на станции.
 
 ent-AnimationStaff = Персонал анимации
     .desc = Принесите неодушевленные предметы в жизнь!
