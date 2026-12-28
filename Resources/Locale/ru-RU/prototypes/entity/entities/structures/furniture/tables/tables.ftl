@@ -1,97 +1,97 @@
-ent-TableFrame = table frame
+ent-TableFrame = столовая рама
     .desc = Pieces of metal that make the frame of a table.
 
-ent-CounterWoodFrame = wooden counter frame
+ent-CounterWoodFrame = деревянный контррамка
     .desc = Pieces of wood that make the frame of a table.
 
-ent-CounterMetalFrame = metal counter frame
+ent-CounterMetalFrame = металлический контррамка
     .desc = Pieces of metal that make the frame of a table.
 
-ent-Table = table
+ent-Table = стол
     .desc = A square piece of metal standing on four metal legs.
 
-ent-TableReinforced = reinforced table
+ent-TableReinforced = усиленный стол
     .desc = A square piece of metal standing on four metal legs. Extra robust.
 
-ent-TableGlass = glass table
+ent-TableGlass = стеклянный стол
     .desc = A square piece of glass, standing on four metal legs.
 
-ent-TableCard = cardboard table
+ent-TableCard = картонный стол
     .desc = Cardboard sheets wrapped around a metal table frame.
 
-ent-TableReinforcedGlass = reinforced glass table
+ent-TableReinforcedGlass = армированный стеклянный стол
     .desc = A square piece of glass, standing on four metal legs. Extra robust.
 
-ent-TablePlasmaGlass = plasma glass table
+ent-TablePlasmaGlass = плазменный стеклянный стол
     .desc = A square piece of plasma glass, standing on four metal legs. Pretty!
 
-ent-TableBrass = brass table
+ent-TableBrass = латунный стол
     .desc = A shiny, corrosion resistant brass table. Steampunk!
 
-ent-TableWood = wood table
+ent-TableWood = деревянный стол
     .desc = Do not apply fire to this. Rumour says it burns easily.
 
-ent-TableCarpet = gambling table
-    .desc = Play em' cowboy.
+ent-TableCarpet = игровой стол
+    .desc = Играй в ковбоя.
 
-ent-TableStone = stone table
+ent-TableStone = каменный стол
     .desc = Literally the sturdiest thing you have ever seen.
 
-ent-TableWeb = web table
-    .desc = Really smooth and surprisingly durable.
+ent-TableWeb = веб-стол
+    .desc = Действительно гладкий и удивительно прочный.
 
-ent-TableXeno = xeno table
-    .desc = I wouldn't put the silverware on it.
+ent-TableXeno = стол ксенолога
+    .desc = Я бы не стал наносить на него серебряные изделия.
 
-ent-TableFancyBase = fancy table
-    .desc = Expensive and rich.
+ent-TableFancyBase = шикарный стол
+    .desc = Дорого и богато.
 
-ent-TableFancyBlue = { ent-TableFancyBase }
+ent-TableFancyBlue = красивый стол
     .desc = { ent-TableFancyBase.desc }
     .suffix = Синий
 
-ent-TableFancySkyBlue = { ent-TableFancyBase }
+ent-TableFancySkyBlue = красивый стол
     .desc = { ent-TableFancyBase.desc }
-    .suffix = SkyBlue
+    .suffix = Скайблайн
 
-ent-TableFancyCyan = { ent-TableFancyBase }
+ent-TableFancyCyan = красивый стол
     .desc = { ent-TableFancyBase.desc }
     .suffix = Голубой
 
-ent-TableFancyBlack = { ent-TableFancyBase }
+ent-TableFancyBlack = красивый стол
     .desc = { ent-TableFancyBase.desc }
     .suffix = Чёрный
 
-ent-TableFancyRed = { ent-TableFancyBase }
+ent-TableFancyRed = красивый стол
     .desc = { ent-TableFancyBase.desc }
     .suffix = Красный
 
-ent-TableFancyPurple = { ent-TableFancyBase }
+ent-TableFancyPurple = красивый стол
     .desc = { ent-TableFancyBase.desc }
     .suffix = Фиолетовый
 
-ent-TableFancyPink = { ent-TableFancyBase }
+ent-TableFancyPink = красивый стол
     .desc = { ent-TableFancyBase.desc }
     .suffix = Розовый
 
-ent-TableFancyGreen = { ent-TableFancyBase }
+ent-TableFancyGreen = красивый стол
     .desc = { ent-TableFancyBase.desc }
     .suffix = Зелёный
 
-ent-TableFancyOrange = { ent-TableFancyBase }
+ent-TableFancyOrange = красивый стол
     .desc = { ent-TableFancyBase.desc }
     .suffix = Оранжевый
 
-ent-TableFancyWhite = { ent-TableFancyBase }
+ent-TableFancyWhite = красивый стол
     .desc = { ent-TableFancyBase.desc }
     .suffix = Белый
 
-ent-TableDebug = table
-    .desc = PUT ON THEM CODERSOCKS!!
+ent-TableDebug = стол
+    .desc = Наденьте на них КОДЕРСОКЫ!!!
     .suffix = Отладка
 
-ent-TableCounterWood = wood counter
+ent-TableCounterWood = деревянный счетчик
     .desc = Do not apply fire to this. Rumour says it burns easily.
 
-ent-TableCounterMetal = metal counter
-    .desc = Looks like a good place to put a drink down.
+ent-TableCounterMetal = металлический счетчик
+    .desc = Похоже, это хорошее место, чтобы выпить.

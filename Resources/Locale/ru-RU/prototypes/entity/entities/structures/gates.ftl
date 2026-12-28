@@ -1,27 +1,27 @@
-ent-LogicEmptyCircuit = empty circuit
-    .desc = Something seems to be missing.
+ent-LogicEmptyCircuit = пустая схема
+    .desc = Кажется, чего-то не хватает.
 
 ent-LogicGateOr = логический элемент
     .desc = Логический элемент с двумя портами на вход и одним на выход. Можно изменить логическую операцию с помощью отвёртки.
     .suffix = Or, ИЛИ
 
-ent-LogicGateAnd = { ent-LogicGateOr }
+ent-LogicGateAnd = логический элемент
     .desc = { ent-LogicGateOr.desc }
     .suffix = And, И
 
-ent-LogicGateXor = { ent-LogicGateOr }
+ent-LogicGateXor = логический элемент
     .desc = { ent-LogicGateOr.desc }
     .suffix = Xor, Исключающее ИЛИ
 
-ent-LogicGateNor = { ent-LogicGateOr }
+ent-LogicGateNor = логический элемент
     .desc = { ent-LogicGateOr.desc }
     .suffix = Nor, ИЛИ-НЕ
 
-ent-LogicGateNand = { ent-LogicGateOr }
+ent-LogicGateNand = логический элемент
     .desc = { ent-LogicGateOr.desc }
     .suffix = Nand, И-НЕ
 
-ent-LogicGateXnor = { ent-LogicGateOr }
+ent-LogicGateXnor = логический элемент
     .desc = { ent-LogicGateOr.desc }
     .suffix = Xnor, Исключающее ИЛИ-НЕ
 

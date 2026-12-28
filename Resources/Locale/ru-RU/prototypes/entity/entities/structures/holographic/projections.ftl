@@ -1,7 +1,7 @@
 ent-HolosignWetFloor = знак "мокрый пол"
     .desc = Слова мерцают, как будто ничего не значат.
 
-ent-HoloFan = holofan
+ent-HoloFan = голофан
     .desc = A barrier of hard light that blocks air, but nothing else.
 
 ent-HoloPeel = голошкурка
@@ -10,7 +10,7 @@ ent-HoloPeel = голошкурка
 ent-HolosignSecurity = голографический барьер
     .desc = Барьер из твёрдого света, блокирует движение, но довольно хрупкий.
 
-ent-XenoborgDeflectorField = deflector field
+ent-XenoborgDeflectorField = поле дефлектора
     .desc = An energy matrix, comprised of interlocking fields that deflect projectiles. Powerful, but short-lived.
 
 ent-HolosignForcefield = голографическое силовое поле
