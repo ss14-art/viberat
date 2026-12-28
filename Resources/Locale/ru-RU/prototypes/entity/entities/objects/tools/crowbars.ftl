@@ -1,17 +1,22 @@
 ent-BaseCrowbar = лом
-    .desc = A multipurpose tool used for many tasks, such as prying doors or bludgeoning interdimensional invaders.
+    .desc = Многоцелевой инструмент, используемый для многих задач, таких как посторонних дверей или бичевание межпространственных захватчиков.
 
-ent-Crowbar = монтировка
+ent-Crowbar = монтировка
+
     .desc = { ent-BaseCrowbar.desc }
 
-ent-CrowbarRed = монтировка
+ent-CrowbarRed = монтировка
+
     .desc = { ent-BaseCrowbar.desc }
 
-ent-CrowbarGreen = монтировка
+ent-CrowbarGreen = монтировка
+
     .desc = { ent-BaseCrowbar.desc }
 
-ent-CrowbarOrange = монтировка
+ent-CrowbarOrange = монтировка
+
     .desc = { ent-BaseCrowbar.desc }
 
-ent-CrowbarYellow = монтировка
+ent-CrowbarYellow = монтировка
+
     .desc = { ent-BaseCrowbar.desc }

@@ -1,2 +1,2 @@
 ent-MaterialBag = материальный мешок
-    .desc = A robust bag for Xenoborgs to carry large amounts of materials.
+    .desc = Прочная сумка для ксеноборгов, которая перевозит большое количество материалов.

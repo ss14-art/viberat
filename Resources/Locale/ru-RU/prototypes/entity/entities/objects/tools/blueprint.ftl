@@ -1,5 +1,5 @@
 ent-BaseBlueprint = чертеж
-    .desc = A blueprint for some machine. It can be inserted into an autolathe.
+    .desc = Чертеж для какой-нибудь машины. Его можно вставить в автолат.
 
 ent-BlueprintFulton = чертёж фултона
     .desc = Чертёж со схемой фултона. Его можно поместить в автолат.

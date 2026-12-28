@@ -32,4 +32,4 @@ ent-NitrousOxideTank = баллон оксида азота
     .desc = Содержит смесь воздуха и оксида азота. Убедитесь, что вы не заправляете его чистым N2O. Вмещает 5 Л газа.
 
 ent-PlasmaTank = плазменный резервуар
-    .desc = Contains dangerous plasma. Do not inhale. Extremely flammable. It can hold 5 L of gas.
+    .desc = Содержит опасную плазму, не вдыхает, чрезвычайно легковоспламеняется, может вместить 5 л газа.
