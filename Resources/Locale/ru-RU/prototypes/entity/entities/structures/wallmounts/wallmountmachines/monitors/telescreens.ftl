@@ -1,7 +1,7 @@
-ent-WallmountTelescreen = camera monitor
+ent-WallmountTelescreen = монитор камеры
     .desc = A wallmounted surveillance camera monitor. You're watching them. Возможно.
-    .suffix = Wallmount
+    .suffix = Уолл-Столл
 
-ent-WallmountTelescreenFrame = camera monitor frame
+ent-WallmountTelescreenFrame = Камера монитора кадра
     .desc = A frame for a wallmounted surveillance camera monitor.
-    .suffix = Wallmount
+    .suffix = Уолл-Столл

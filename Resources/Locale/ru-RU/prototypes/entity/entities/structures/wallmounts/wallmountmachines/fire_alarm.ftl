@@ -1,5 +1,5 @@
-ent-FireAlarm = fire alarm
+ent-FireAlarm = пожарная сигнализация
     .desc = A fire alarm. Spicy!
 
-ent-FireAlarmAssembly = fire alarm assembly
+ent-FireAlarmAssembly = пожарная сигнализация
     .desc = A fire alarm assembly. Very mild.

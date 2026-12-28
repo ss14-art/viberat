@@ -1,52 +1,52 @@
-ent-BaseIntercom = intercom
+ent-BaseIntercom = интерком
     .desc = An intercom. For when the station just needs to know something.
 
-ent-IntercomAssembly = intercom assembly
+ent-IntercomAssembly = сборка междометий
     .desc = An intercom. It doesn't seem very helpful right now.
 
-ent-IntercomConstructed = { ent-BaseIntercom }
+ent-IntercomConstructed = интерком
     .desc = { ent-BaseIntercom.desc }
     .suffix = Пустой, Панель открыта
 
-ent-Intercom = { ent-BaseIntercom }
+ent-Intercom = интерком
     .desc = { ent-BaseIntercom.desc }
 
-ent-IntercomCommon = { ent-BaseIntercom }
+ent-IntercomCommon = интерком
     .desc = { ent-BaseIntercom.desc }
     .suffix = Общий
 
-ent-IntercomCommand = { ent-BaseIntercom }
+ent-IntercomCommand = интерком
     .desc = Интерком. Он был укреплён металлом.
     .suffix = Командование
 
-ent-IntercomEngineering = { ent-BaseIntercom }
+ent-IntercomEngineering = интерком
     .desc = { ent-BaseIntercom.desc }
     .suffix = Инженерный отдел
 
-ent-IntercomMedical = { ent-BaseIntercom }
+ent-IntercomMedical = интерком
     .desc = { ent-BaseIntercom.desc }
     .suffix = Медицинский отдел
 
-ent-IntercomScience = { ent-BaseIntercom }
+ent-IntercomScience = интерком
     .desc = { ent-BaseIntercom.desc }
     .suffix = Научный отдел
 
-ent-IntercomSecurity = { ent-BaseIntercom }
+ent-IntercomSecurity = интерком
     .desc = Интерком. Он был укреплён металлом из шлемов охраны, поэтому открыть его не так-то просто.
     .suffix = СБ
 
-ent-IntercomService = { ent-BaseIntercom }
+ent-IntercomService = интерком
     .desc = { ent-BaseIntercom.desc }
     .suffix = Сервис
 
-ent-IntercomSupply = { ent-BaseIntercom }
+ent-IntercomSupply = интерком
     .desc = { ent-BaseIntercom.desc }
     .suffix = Снабжение
 
-ent-IntercomAll = { ent-BaseIntercom }
+ent-IntercomAll = интерком
     .desc = { ent-BaseIntercom.desc }
     .suffix = Все
 
-ent-IntercomFreelance = { ent-BaseIntercom }
+ent-IntercomFreelance = интерком
     .desc = { ent-BaseIntercom.desc }
     .suffix = Фриланс
