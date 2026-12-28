@@ -34,7 +34,7 @@ ent-ClothingOuterSuitIan = костюм Иан
 ent-ClothingOuterSuitCarp = костюм карпа
     .desc = Специальный костюм, делающий вас похожим на космического карпа, если у смотрящего плохое зрение.
 
-ent-ClothingOuterHardsuitCarp = { ent-ClothingOuterSuitCarp }
+ent-ClothingOuterHardsuitCarp = костюм карпа
     .desc = { ent-ClothingOuterSuitCarp.desc }
     .suffix = Скафандр, НЕ МАППИТЬ
 

@@ -1,13 +1,13 @@
 ent-ClothingShoesBootsMagBase = магбуты
     .desc = Магнитные ботинки, часто используемые во время внедорожной активности, чтобы обеспечить безопасное прикрепление пользователя к транспортному средству.
 
-ent-ClothingShoesBootsMag = { ent-ClothingShoesBootsMagBase }
+ent-ClothingShoesBootsMag = магнитные сапоги
     .desc = { ent-ClothingShoesBootsMagBase.desc }
 
 ent-ClothingShoesBootsMagAdv = продвинутые магнитные сапоги
     .desc = Новейшие магнитные сапоги, которые не замедляют движения своего владельца.
 
-ent-ClothingShoesBootsMagSci = { ent-ClothingShoesBootsMagBase }
+ent-ClothingShoesBootsMagSci = магнитные сапоги
     .desc = { ent-ClothingShoesBootsMagBase.desc }
 
 ent-ClothingShoesBootsMagBlinding = магнитные сапоги ослепляющей скорости
