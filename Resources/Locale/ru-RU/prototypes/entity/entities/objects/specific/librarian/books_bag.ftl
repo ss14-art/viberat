@@ -1,2 +1,2 @@
-ent-BooksBag = books bag
-    .desc = A refined bag to carry your own library.
+ent-BooksBag = книжный мешок
+    .desc = Утонченный пакет для хранения собственной библиотеки.

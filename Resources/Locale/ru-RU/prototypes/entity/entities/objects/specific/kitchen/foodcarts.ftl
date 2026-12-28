@@ -1,5 +1,5 @@
-ent-FoodCartBase = food cart
-    .desc = A cart for food.
+ent-FoodCartBase = продовольственный карт
+    .desc = Повозка для еды.
 
 ent-FoodCartHot = тележка горячей еды
     .desc = Вопреки заблуждениям, не имеет отношения к собакам.

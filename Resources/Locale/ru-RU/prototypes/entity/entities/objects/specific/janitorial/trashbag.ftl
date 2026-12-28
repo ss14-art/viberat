@@ -1,4 +1,4 @@
-ent-TrashBag = trash bag
+ent-TrashBag = мусорный мешок
 
 ent-TrashBagHolding = блюспейс-мешок для мусора
     .desc = Мусорный мешок, который открывается в карман блюспейса.

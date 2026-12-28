@@ -1,16 +1,16 @@
 ent-RipleyHarness = каркас Рипли
     .desc = Ядро меха Рипли АВП.
 
-ent-RipleyLArm = ripley left arm
+ent-RipleyLArm = Рыжий левый рукав
     .desc = The left arm of the Ripley APLU. It belongs on the harness of the mech.
 
-ent-RipleyLLeg = ripley left leg
+ent-RipleyLLeg = левая нога
     .desc = The left leg of the Ripley APLU. It belongs on the harness of the mech.
 
-ent-RipleyRLeg = ripley right leg
+ent-RipleyRLeg = правая нога
     .desc = The right leg of the Ripley APLU. It belongs on the harness of the mech.
 
-ent-RipleyRArm = ripley right arm
+ent-RipleyRArm = кольцевая правая рука
     .desc = The right arm of the Ripley APLU. It belongs on the harness of the mech.
 
 ent-HonkerHarness = каркас Х.О.Н.К.
@@ -34,16 +34,16 @@ ent-HonkerRArm = правая рука Х.О.Н.К.
 ent-HamtrHarness = каркас ХАМЯК
     .desc = Ядро меха ХАМЯК.
 
-ent-HamtrLArm = HAMTR left arm
+ent-HamtrLArm = ГАМТР левой рукой
     .desc = The left arm of the HAMTR. It belongs on the harness of the mech.
 
-ent-HamtrLLeg = HAMTR left leg
+ent-HamtrLLeg = Удар левой ногой
     .desc = The left leg of the HAMTR. It belongs on the harness of the mech.
 
-ent-HamtrRLeg = HAMTR right leg
+ent-HamtrRLeg = правая нога
     .desc = The right leg of the HAMTR. It belongs on the harness of the mech.
 
-ent-HamtrRArm = HAMTR right arm
+ent-HamtrRArm = Правая рука ГАМТР
     .desc = The right arm of the HAMTR. It belongs on the harness of the mech.
 
 ent-VimHarness = каркас ВИМ

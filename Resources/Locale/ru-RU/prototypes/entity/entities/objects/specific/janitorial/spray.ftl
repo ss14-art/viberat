@@ -12,11 +12,11 @@ ent-SprayBottleWater = распылитель
 
 ent-SprayBottleSpaceCleaner = { ent-SprayBottle }
     .desc = Непенящийся очиститель бренда BLAM!
-    .suffix = Space Cleaner
+    .suffix = Космическая чистота
 
 ent-MegaSprayBottleSpaceCleaner = { ent-MegaSprayBottle }
     .desc = Непенящееся космическое чистящее средство BLAM! в большой упаковке для особенно крупных луж крови.
-    .suffix = Space Cleaner
+    .suffix = Космическая чистота
 
 ent-BorgSprayBottle = внутренний пульверизатор
     .desc = Герметичный резервуар для распыления реагентов, установленный непосредственно в уборочного борга. Обычно заполняется космическим очистителем для устранения неприятных луж.
@@ -28,6 +28,6 @@ ent-BorgMegaSprayBottle = продвинутый внутренний пульв
 
 ent-Vapor = пар
 
-ent-BigVapor = { ent-Vapor }
+ent-BigVapor = пар
 
 ent-FlowerVapor = { ent-Vapor }
