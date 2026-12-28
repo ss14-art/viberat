@@ -4,4 +4,4 @@ ent-BaseWeaponBallisticTurretIndestructible = баллистическая ба�
     .desc = Автобашня с баллистическим пулеметом.
 
 ent-BaseWeaponEnergyTurretIndestructible = лазерная башня
-    .desc = An auto-turret armed with a heavy laser. Its weapon will recharge while connected to an active power grid.
+    .desc = Автобашня, вооруженная тяжелым лазером, будет заряжаться при подключении к активной энергосистеме.
