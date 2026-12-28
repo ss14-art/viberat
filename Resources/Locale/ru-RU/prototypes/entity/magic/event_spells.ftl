@@ -1,8 +1,8 @@
-ent-ActionSummonGhosts = Summon Ghosts
-    .desc = Makes all current ghosts permanently visible
+ent-ActionSummonGhosts = Призраки Summon
+    .desc = Все призраки становятся видимыми навсегда
 
-ent-ActionSummonGuns = Summon Guns
+ent-ActionSummonGuns = Оружие Summon
     .desc = AK47s for everyone! Places a random gun in front of everybody.
 
-ent-ActionSummonMagic = Summon Magic
+ent-ActionSummonMagic = Магия суммонов
     .desc = Places a random magical item in front of everybody. Nothing could go wrong!

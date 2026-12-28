@@ -1,2 +1,2 @@
-ent-ActionForceWall = forcewall
-    .desc = Creates a magical barrier.
+ent-ActionForceWall = форс-мажор
+    .desc = Создает магический барьер.

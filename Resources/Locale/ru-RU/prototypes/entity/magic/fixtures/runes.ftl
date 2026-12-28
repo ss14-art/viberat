@@ -1,21 +1,21 @@
-ent-BaseRune = rune
+ent-BaseRune = руна
 
-ent-CollideRune = collision rune
+ent-CollideRune = руна столкновения
 
-ent-ActivateRune = activation rune
+ent-ActivateRune = Руна активации
 
-ent-CollideTimerRune = collision timed rune
+ent-CollideTimerRune = Руна с временным временем столкновения
 
-ent-ExplosionRune = explosion rune
+ent-ExplosionRune = Руна взрыва
 
-ent-StunRune = stun rune
+ent-StunRune = струна
 
-ent-IgniteRune = ignite rune
+ent-IgniteRune = воспламеняющаяся руна
 
-ent-ExplosionTimedRune = explosion timed rune
+ent-ExplosionTimedRune = Руна, рассчитанная на взрыв
 
-ent-ExplosionActivateRune = explosion activated rune
+ent-ExplosionActivateRune = Взрыв активированной руны
 
-ent-FlashRune = flash rune
+ent-FlashRune = флеш-руна
 
-ent-FlashRuneTimer = flash timed rune
+ent-FlashRuneTimer = флеш-руна с временным временем
