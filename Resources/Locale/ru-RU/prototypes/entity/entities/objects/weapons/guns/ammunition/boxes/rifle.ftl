@@ -1,6 +1,7 @@
 ent-MagazineBoxRifleBig = Боекомплект (.20 винтовка)
     .suffix = Большой
 
+    .desc = Служебная сущность «MagazineBoxRifleBig».
 ent-MagazineBoxRifle = коробка патронов (.20 винтовочные)
     .desc = Картонная коробка для стандартных винтовочных патронов .20.
 
