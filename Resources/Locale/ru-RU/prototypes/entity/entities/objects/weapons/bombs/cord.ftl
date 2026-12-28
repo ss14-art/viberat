@@ -1,5 +1,5 @@
 ent-CableDetStack = взрывной шнурок
-    .desc = Explosive cord for removing whatever is in your way.
+    .desc = Взрывной шнурок для удаления всего, что находится на вашем пути.
     .suffix = Полный
 
 ent-CableDetStack10 = { ent-CableDetStack }

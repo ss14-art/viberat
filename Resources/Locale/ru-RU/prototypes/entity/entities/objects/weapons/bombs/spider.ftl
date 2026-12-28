@@ -1,2 +1,2 @@
 ent-SpiderCharge = подозрительное устройство
-    .desc = A modified C-4 charge supplied to you by the Spider Clan. Its explosive power has been juiced up, but only works in one specific area.
+    .desc = Модифицированный заряд С-4, поставляемый вам кланом Паука, его взрывная мощность была усилена, но работает только в одной конкретной области.

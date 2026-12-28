@@ -1,5 +1,5 @@
 ent-VehicleWheelchair = инвалидное кресло
-    .desc = A chair with big wheels. It looks like you can move in these on your own.
+    .desc = Стул с большими колесами. Похоже, что вы можете двигаться в них самостоятельно.
 
 ent-VehicleWheelchairFolded = { ent-VehicleWheelchair }
     .desc = { ent-VehicleWheelchair.desc }

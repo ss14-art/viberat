@@ -1,7 +1,7 @@
 ent-BaseMagazineBoxCaselessRifle = ящик для боеприпасов (.25 без казеи)
 
 ent-MagazineBoxCaselessRifle = ящик для боеприпасов (.25 без казеи)
-    .desc = A cardboard box of .25 caseless rounds. Intended to hold general-purpose kinetic ammunition.
+    .desc = Картонная коробка из 0,25 безлупых патронов, предназначенная для хранения кинетических боеприпасов общего назначения.
 
 ent-MagazineBoxCaselessRiflePractice = ящик для боеприпасов (.25 беспричинная практика)
-    .desc = A cardboard box of .25 caseless rounds. Intended to hold harmless practice ammunition.
+    .desc = Картонная коробка из 25-ти бесхитростных патронов, предназначенная для хранения безвредных патронов.
