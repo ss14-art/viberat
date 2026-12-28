@@ -1,18 +1,18 @@
 ent-TravelCamera = дорожная камера
     .desc = Один снимок стоит тысячи слов. Есть сверхъяркая вспышка и встроенный запас фотоплёнки, который пополняется сам.
 
-ent-BasePhotograph = photograph
+ent-BasePhotograph = фотография
 
-ent-PhotographBlack = { ent-BasePhotograph }
+ent-PhotographBlack = фотография
 
-ent-PhotographRed = { ent-BasePhotograph }
+ent-PhotographRed = фотография
 
-ent-PhotographBlue = { ent-BasePhotograph }
+ent-PhotographBlue = фотография
 
-ent-PhotographGreen = { ent-BasePhotograph }
+ent-PhotographGreen = фотография
 
-ent-PhotographYellow = { ent-BasePhotograph }
+ent-PhotographYellow = фотография
 
-ent-PhotographPurple = { ent-BasePhotograph }
+ent-PhotographPurple = фотография
 
-ent-PhotographRainbow = { ent-BasePhotograph }
+ent-PhotographRainbow = фотография

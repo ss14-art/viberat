@@ -18,7 +18,7 @@ ent-d6Dice = d6
 
 ent-d6DiceTricked = { ent-d6Dice }
     .desc = { ent-d6Dice.desc }
-    .suffix = Tricked
+    .suffix = обманутый
 
 ent-d4Dice = d4
     .desc = A die with four sides. The nerd's caltrop.
@@ -26,12 +26,12 @@ ent-d4Dice = d4
 ent-d2Dice = монета «Орёл или решка»
     .desc = Что-то вроде двусторонней игральной кости. Символизирует противостояние НаноТрейзен и Синдиката.
 
-ent-d2DiceTricked = { ent-d2Dice }
+ent-d2DiceTricked = монета «Орёл или решка»
     .desc = { ent-d2Dice.desc }
-    .suffix = Tricked
+    .suffix = обманутый
 
-ent-DiceBag = bag of dice
-    .desc = Contains all the luck you'll ever need.
+ent-DiceBag = мешок с кости
+    .desc = Содержит всю удачу, которая вам когда-либо понадобится.
 
 ent-MagicDiceBag = мешочек с костями
     .desc = { ent-DiceBag.desc }

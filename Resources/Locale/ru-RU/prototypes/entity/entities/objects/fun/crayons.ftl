@@ -1,4 +1,4 @@
-ent-CrayonInedible = crayon
+ent-CrayonInedible = карандаш
     .desc = A colourful crayon. A forbidden flavor.
 
 ent-Crayon =
@@ -43,6 +43,6 @@ ent-CrayonPurple = фиолетовый мелок
 ent-CrayonBoxEmpty = коробка для мелков
     .desc = Это коробка с мелками.
 
-ent-CrayonBox = { ent-CrayonBoxEmpty }
+ent-CrayonBox = коробка для мелков
     .desc = { ent-CrayonBoxEmpty.desc }
     .suffix = Заполнено
