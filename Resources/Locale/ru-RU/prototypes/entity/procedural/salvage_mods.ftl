@@ -1,1 +1,1 @@
-ent-SalvageShuttleMarker = salvage shuttle marker
+ent-SalvageShuttleMarker = спасательный шаттл маркер

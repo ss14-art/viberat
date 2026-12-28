@@ -1,8 +1,8 @@
 ent-EscapeShuttleObjective = Escape to CentComm alive and unrestrained via the escape shuttle.
     .desc = One of our undercover agents will debrief you when you arrive. Don't show up in cuffs.
 
-ent-DieObjective = Die a glorious death
-    .desc = Die.
+ent-DieObjective = Умереть славной смертью
+    .desc = Умри.
 
 ent-KillRandomPersonObjective =
     .desc = Do it however you like, just make sure they don't get off the station.
@@ -22,7 +22,7 @@ ent-RandomTraitorProgressObjective =
 ent-SupercritAnomaliesObjective =
     .desc = Nanotrasen is very interested in anomalies with potentially catastrophic consequences. Introduce them to the fire they're playing with.
 
-ent-HijackTradeStationObjective = Hijack the Automated Trade Station.
+ent-HijackTradeStationObjective = Угоните автоматизированную торговую станцию.
     .desc = Your uplink has been authorized one hijack beacon. Deploy it on the Automated Trade Station and defend it whilst it hijacks the trade station.
 
 ent-MailFraudObjective =

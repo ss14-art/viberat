@@ -1,1 +1,1 @@
-ent-BagelTheaterRoomMarker = Bagel Theater interior marker
+ent-BagelTheaterRoomMarker = Интерьер-маркер Bagel Theater

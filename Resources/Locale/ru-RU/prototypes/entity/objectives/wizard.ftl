@@ -1,5 +1,5 @@
-ent-WizardSurviveObjective = Survive
+ent-WizardSurviveObjective = Выжить
     .desc = The Space Wizards Federation want you to live!
 
-ent-WizardDemonstrateObjective = Cause chaos
+ent-WizardDemonstrateObjective = Причина хаоса
     .desc = Teach those station welps to never disrespect a Wizard again!
