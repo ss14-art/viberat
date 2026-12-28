@@ -1,5 +1,5 @@
 ent-SurveillanceCameraBase = камера
-    .desc = A surveillance camera. It's watching you. Kinda.
+    .desc = Камера наблюдения смотрит на тебя.
 
 ent-SurveillanceCameraConstructed = камера
     .desc = { ent-SurveillanceCameraBase.desc }

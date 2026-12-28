@@ -1,18 +1,21 @@
 ent-BaseFenceMetal = ограждение от цепи
-    .desc = A metal piece of fencing cordoning off something likely very important.
+    .desc = Металлический кусок ограждения, оцепляющий что-то, вероятно, очень важное.
 
 ent-FenceMetalBroken = сломанная сетка-рабица
     .desc = Кто-то очень разозлился на неодушевлённый предмет.
 
-ent-FenceMetalStraight = сетка-рабица
+ent-FenceMetalStraight = сетка-рабица
+
     .desc = { ent-BaseFenceMetal.desc }
     .suffix = Прямой
 
-ent-FenceMetalCorner = сетка-рабица
+ent-FenceMetalCorner = сетка-рабица
+
     .desc = { ent-BaseFenceMetal.desc }
     .suffix = Угол
 
-ent-FenceMetalEnd = сетка-рабица
+ent-FenceMetalEnd = сетка-рабица
+
     .desc = { ent-BaseFenceMetal.desc }
     .suffix = Конец
 

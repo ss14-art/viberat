@@ -1,7 +1,7 @@
 ent-WallmountTelescreen = монитор камеры
-    .desc = A wallmounted surveillance camera monitor. You're watching them. Возможно.
+    .desc = Монитор камеры наблюдения, установленный на стене.
     .suffix = Уолл-Столл
 
 ent-WallmountTelescreenFrame = Камера монитора кадра
-    .desc = A frame for a wallmounted surveillance camera monitor.
+    .desc = Рамка для настенного монитора камеры наблюдения.
     .suffix = Уолл-Столл
