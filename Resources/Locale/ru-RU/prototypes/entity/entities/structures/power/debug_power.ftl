@@ -1,4 +1,4 @@
-ent-DebugGenerator = { ent-BaseGenerator }
+ent-DebugGenerator = генератор
     .desc = { ent-BaseGenerator.desc }
     .suffix = Отладка
 
@@ -11,19 +11,19 @@ ent-DebugBatteryStorage = хранилище батареек
 ent-DebugBatteryDischarger = раздатчик батареек
     .suffix = Отладка
 
-ent-DebugSMESRecharging = { ent-BaseSMES }
+ent-DebugSMESRecharging = СМЭС
     .desc = { ent-BaseSMES.desc }
     .suffix = ДЕБАГ, Автозарядка
 
-ent-DebugSubstationRecharging = { ent-BaseSubstation }
+ent-DebugSubstationRecharging = подстанция
     .desc = { ent-BaseSubstation.desc }
     .suffix = ДЕБАГ, Автозарядка
 
-ent-DebugSubstationWallRecharging = { ent-BaseSubstationWall }
+ent-DebugSubstationWallRecharging = настенная подстанция
     .desc = { ent-BaseSubstationWall.desc }
     .suffix = ДЕБАГ, Автозарядка
 
-ent-DebugAPCRecharging = { ent-BaseAPC }
+ent-DebugAPCRecharging = ЛКП
     .desc = { ent-BaseAPC.desc }
     .suffix = ДЕБАГ, Автозарядка
 

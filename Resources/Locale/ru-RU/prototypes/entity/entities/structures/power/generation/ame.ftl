@@ -1,9 +1,9 @@
-ent-AmeController = AME controller
-    .desc = It's a controller for the antimatter engine.
+ent-AmeController = Контроллер AME
+    .desc = Это контроллер для антиматерии.
 
-ent-AmeControllerUnanchored = { ent-AmeController }
+ent-AmeControllerUnanchored = контроллер ДАМ
     .desc = { ent-AmeController.desc }
     .suffix = Не закреплено
 
-ent-AmeShielding = AME shielding
-    .desc = Keeps the antimatter in and the matter out.
+ent-AmeShielding = щиты AME
+    .desc = Держит антиматерию внутри и материю вне.
