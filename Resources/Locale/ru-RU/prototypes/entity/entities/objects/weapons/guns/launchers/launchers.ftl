@@ -1,21 +1,23 @@
-ent-BaseWeaponLauncher = BaseWeaponLauncher
-    .desc = A rooty tooty point and shooty.
+ent-BaseWeaponLauncher = Базовое оружиеЛанчер
+    .desc = Корневая точка и стрельба.
 
 ent-WeaponLauncherChinaLake = China Lake
     .desc = БЛУП.
 
+
 ent-WeaponLauncherHydra = гидра
     .desc = БЛУП... ПШШШШШШ
 
-ent-WeaponLauncherHydraLethal = { ent-WeaponLauncherHydra }
+ent-WeaponLauncherHydraLethal = гидра
     .desc = { ent-WeaponLauncherHydra.desc }
-    .suffix = frag
+    .suffix = хрупкий
 
 ent-WeaponLauncherRocket = РПГ-7
     .desc = Древний ручной реактивный гранатомёт.
 
 ent-WeaponGuidedMissileLauncherXenoborg = XB GML-78
     .desc = Пусковая установка управляемых ракет ксеноборга.
+
 
 ent-WeaponLauncherMultipleRocket = система залпового пуска
     .desc = Модифицированный древний ручной реактивный гранатомёт.

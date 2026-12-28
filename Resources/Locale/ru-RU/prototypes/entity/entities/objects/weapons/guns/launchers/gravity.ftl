@@ -1,14 +1,14 @@
 ent-WeaponTetherGun = гравипушка
     .desc = Манипулирует гравитацией вокруг объектов, чтобы бросать их с высокой скоростью.
 
-ent-WeaponTetherGunEmpty = { ent-WeaponTetherGun }
+ent-WeaponTetherGunEmpty = гравипушка
     .desc = { ent-WeaponTetherGun.desc }
     .suffix = Пустой
 
 ent-WeaponForceGun = силовая пушка
     .desc = Манипулирует гравитацией вокруг объектов, чтобы бросать их с высокой скоростью.
 
-ent-WeaponForceGunEmpty = { ent-WeaponForceGun }
+ent-WeaponForceGunEmpty = силовая пушка
     .desc = { ent-WeaponForceGun.desc }
     .suffix = Пустой
 
