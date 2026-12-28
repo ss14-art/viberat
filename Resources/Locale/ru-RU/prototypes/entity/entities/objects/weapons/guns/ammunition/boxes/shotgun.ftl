@@ -1,23 +1,23 @@
-ent-BoxBeanbag = ammunition box (.50 beanbag)
+ent-BoxBeanbag = Боеприпасы (.50 beanbag)
     .desc = A cardboard box of .50 shotgun shells. Intended to hold less-than-lethal beanbag ammunition.
 
-ent-BoxLethalshot = ammunition box (.50 pellet)
+ent-BoxLethalshot = ящик с боеприпасами (.50 pellet)
     .desc = A cardboard box of .50 shotgun shells. Intended to hold general-purpose kinetic ammunition.
 
-ent-BoxShotgunSlug = ammunition box (.50 slug)
+ent-BoxShotgunSlug = Боеприпасы (.50 слизняков)
     .desc = A cardboard box of .50 shotgun shells. Intended to hold long-ranged slug ammunition.
 
-ent-BoxShotgunFlare = ammunition box (.50 flare)
+ent-BoxShotgunFlare = Боекомплект (.50)
     .desc = A cardboard box of .50 shotgun shells. Intended to hold illuminating flare ammunition.
 
-ent-BoxShotgunIncendiary = ammunition box (.50 incendiary)
+ent-BoxShotgunIncendiary = Боеприпасы (.50 зажигательных)
     .desc = A cardboard box of .50 shotgun shells. Intended to hold self-igniting incendiary ammunition.
 
-ent-BoxShotgunUranium = ammunition box (.50 uranium)
+ent-BoxShotgunUranium = Боекомплект (.50 уран)
     .desc = A cardboard box of .50 shotgun shells. Intended to hold exotic uranium-core ammunition.
 
-ent-BoxShotgunPractice = ammunition box (.50 practice)
+ent-BoxShotgunPractice = Боеприпасы (.50 практика)
     .desc = A cardboard box of .50 shotgun shells. Intended to hold harmless practice ammunition.
 
-ent-BoxShellTranquilizer = ammunition box (.50 tranquilizer)
+ent-BoxShellTranquilizer = Коробка с боеприпасами (.50 транквилизатор)
     .desc = A cardboard box of .50 shotgun shells. Intended to hold nonlethal tranquilizer ammunition.

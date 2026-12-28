@@ -1,5 +1,5 @@
-ent-MagazineBoxRifleBig = ammunition box (.20 rifle)
-    .suffix = Big
+ent-MagazineBoxRifleBig = Боекомплект (.20 винтовка)
+    .suffix = Большой
 
 ent-MagazineBoxRifle = коробка патронов (.20 винтовочные)
     .desc = Картонная коробка для стандартных винтовочных патронов .20.

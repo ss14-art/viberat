@@ -1,4 +1,4 @@
-ent-BoxDonkSoftBase = toy ammunition box
+ent-BoxDonkSoftBase = Игрушечный ящик с боеприпасами
 
 ent-BoxDonkSoftBox = коробка поролоновых дротиков
     .desc = Картонная коробка с поролоновыми дротиками.

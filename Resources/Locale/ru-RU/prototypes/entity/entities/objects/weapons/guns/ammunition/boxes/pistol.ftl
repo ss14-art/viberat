@@ -1,4 +1,4 @@
-ent-BaseMagazineBoxPistol = ammunition box (.35 auto)
+ent-BaseMagazineBoxPistol = Боеприпасы (.35 авто)
 
 ent-MagazineBoxPistol = коробка патронов (.35 Auto)
     .desc = Картонная коробка для стандартных патронов .35 Auto.
