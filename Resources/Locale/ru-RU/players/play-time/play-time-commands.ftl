@@ -1,13 +1,13 @@
 parse-minutes-fail = Не удалось спарсить '{ $minutes }' как минуты
 parse-session-fail = Не найдена сессия для '{ $username }'
 cmd-playtime_addoverall-desc = Добавляет указанное число минут к общему игровому времени игрока
-cmd-playtime_addoverall-help = Использование: { $command } <user name> <minutes>
+cmd-playtime_addoverall-help = ↑ { $command } <имя пользователя> <minds>
 cmd-playtime_addoverall-succeed = Общее игровое время { $username } увеличено на { TOSTRING($time, "dddd\\:hh\\:mm") }.
 cmd-playtime_addoverall-arg-user = <имя пользователя>
 cmd-playtime_addoverall-arg-minutes = <минуты>
 cmd-playtime_addoverall-error-args = Ожидается ровно два аргумента
 cmd-playtime_addrole-desc = Добавляет указанное число минут к времени игрока на определённой роли
-cmd-playtime_addrole-help = Использование: { $command } <user name> <role> <minutes>
+cmd-playtime_addrole-help = ↑ { $command } <имя пользователя> <роль> < минут>
 cmd-playtime_addrole-succeed = Игровое время для { $username } / \'{ $role }\' увеличено на { TOSTRING($time, "dddd\\:hh\\:mm") }.
 cmd-playtime_addrole-arg-user = <имя пользователя>
 cmd-playtime_addrole-arg-role = <роль>
