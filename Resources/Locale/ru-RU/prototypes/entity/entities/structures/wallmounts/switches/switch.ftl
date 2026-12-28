@@ -1,8 +1,8 @@
-ent-SignalSwitch = signal switch
-    .desc = It's a switch for toggling power to things.
+ent-SignalSwitch = сигнальный выключатель
+    .desc = Это переключатель для переключения власти на вещи.
 
-ent-SignalButton = signal button
-    .desc = It's a button for activating something.
+ent-SignalButton = сигнальная кнопка
+    .desc = Это кнопка для активации чего-то.
 
 ent-ApcNetSwitch = apc net switch
     .desc = It's a switch for toggling lights that are connected to the same apc.
@@ -23,149 +23,149 @@ ent-LockableButton = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = { ent-SignalButtonDirectional.suffix }
 
-ent-LockableButtonCaptain = { ent-LockableButton }
+ent-LockableButtonCaptain = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = Капитан
 
-ent-LockableButtonHeadOfPersonnel = { ent-LockableButton }
+ent-LockableButtonHeadOfPersonnel = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = Глава персонала
 
-ent-LockableButtonChiefEngineer = { ent-LockableButton }
+ent-LockableButtonChiefEngineer = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = Старший инженер
 
-ent-LockableButtonChiefMedicalOfficer = { ent-LockableButton }
+ent-LockableButtonChiefMedicalOfficer = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = Главный врач
 
-ent-LockableButtonHeadOfSecurity = { ent-LockableButton }
+ent-LockableButtonHeadOfSecurity = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = Глава службы безопасности
 
-ent-LockableButtonResearchDirector = { ent-LockableButton }
+ent-LockableButtonResearchDirector = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = Научный руководитель
 
-ent-LockableButtonCommand = { ent-LockableButton }
+ent-LockableButtonCommand = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = Командование
 
-ent-LockableButtonCryogenics = { ent-LockableButton }
+ent-LockableButtonCryogenics = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = Криогеника
 
-ent-LockableButtonSecurity = { ent-LockableButton }
+ent-LockableButtonSecurity = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = СБ
 
-ent-LockableButtonDetective = { ent-LockableButton }
+ent-LockableButtonDetective = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = Детектив
 
-ent-LockableButtonArmory = { ent-LockableButton }
+ent-LockableButtonArmory = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = Оружейная
 
-ent-LockableButtonBrig = { ent-LockableButton }
+ent-LockableButtonBrig = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = Бриг
 
-ent-LockableButtonLawyer = { ent-LockableButton }
+ent-LockableButtonLawyer = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = Юридический
 
-ent-LockableButtonEngineering = { ent-LockableButton }
+ent-LockableButtonEngineering = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = Инженерный отдел
 
-ent-LockableButtonMedical = { ent-LockableButton }
+ent-LockableButtonMedical = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = Медицинский отдел
 
-ent-LockableButtonQuartermaster = { ent-LockableButton }
+ent-LockableButtonQuartermaster = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = Квартирмейстер
 
-ent-LockableButtonSalvage = { ent-LockableButton }
+ent-LockableButtonSalvage = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = Утилизаторы
 
-ent-LockableButtonCargo = { ent-LockableButton }
+ent-LockableButtonCargo = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = Снабжение
 
-ent-LockableButtonResearch = { ent-LockableButton }
+ent-LockableButtonResearch = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = Научный
 
-ent-LockableButtonService = { ent-LockableButton }
+ent-LockableButtonService = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = Сервис
 
-ent-LockableButtonMaintenance = { ent-LockableButton }
+ent-LockableButtonMaintenance = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = Техобслуживание
 
-ent-LockableButtonExternal = { ent-LockableButton }
+ent-LockableButtonExternal = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = Внешний
 
-ent-LockableButtonJanitor = { ent-LockableButton }
+ent-LockableButtonJanitor = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = Уборщик
 
-ent-LockableButtonTheatre = { ent-LockableButton }
+ent-LockableButtonTheatre = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = Театр
 
-ent-LockableButtonBar = { ent-LockableButton }
+ent-LockableButtonBar = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = Бар
 
-ent-LockableButtonChemistry = { ent-LockableButton }
+ent-LockableButtonChemistry = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = Химия
 
-ent-LockableButtonKitchen = { ent-LockableButton }
+ent-LockableButtonKitchen = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = Кухня
 
-ent-LockableButtonChapel = { ent-LockableButton }
+ent-LockableButtonChapel = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = Церковь
 
-ent-LockableButtonHydroponics = { ent-LockableButton }
+ent-LockableButtonHydroponics = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = Гидропоника
 
-ent-LockableButtonAtmospherics = { ent-LockableButton }
+ent-LockableButtonAtmospherics = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = Атмосферный
 
-ent-LockableButtonCentcomm = { ent-LockableButton }
+ent-LockableButtonCentcomm = кнопка с замком
     .desc = { ent-SignalButton.desc }
     .suffix = ЦК
 
-ent-ButtonFrame = button frame
+ent-ButtonFrame = кнопка
     .desc = It's a frame to help distinguish switches visually.
 
-ent-ButtonFrameGrey = { ent-ButtonFrame }
+ent-ButtonFrameGrey = каркас кнопки
     .desc = { ent-ButtonFrame.desc }
     .suffix = Серый
 
-ent-ButtonFrameCaution = { ent-ButtonFrame }
+ent-ButtonFrameCaution = каркас кнопки
     .desc = { ent-ButtonFrame.desc }
     .suffix = Внимание
 
-ent-ButtonFrameCautionSecurity = { ent-ButtonFrame }
+ent-ButtonFrameCautionSecurity = каркас кнопки
     .desc = { ent-ButtonFrame.desc }
     .suffix = Внимание, Служба безопасности
 
 ent-ButtonFrameWhite = { ent-ButtonFrame }
     .desc = { ent-ButtonFrame.desc }
-    .suffix = white
+    .suffix = белый
 
-ent-ButtonFrameJanitor = { ent-ButtonFrame }
+ent-ButtonFrameJanitor = каркас кнопки
     .desc = { ent-ButtonFrame.desc }
     .suffix = Уборщик

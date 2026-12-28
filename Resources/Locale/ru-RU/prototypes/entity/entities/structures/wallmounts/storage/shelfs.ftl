@@ -1,16 +1,16 @@
-ent-ShelfBase = shelf
+ent-ShelfBase = полка
     .desc = A strange place to place, well, anything really. You feel like you shouldn't be seeing this.
 
-ent-ShelfBaseReinforced = reinforced shelf
-    .desc = It looks as strong as reality itself.
+ent-ShelfBaseReinforced = усиленный полк
+    .desc = Она выглядит такой же сильной, как и сама реальность.
 
-ent-ShelfWood = wooden shelf
+ent-ShelfWood = деревянная полка
     .desc = A convenient place to place, well, anything really.
 
-ent-ShelfMetal = metal shelf
+ent-ShelfMetal = металлическая полка
     .desc = A sturdy place to place, well, anything really.
 
-ent-ShelfGlass = glass shelf
+ent-ShelfGlass = стеклянная полка
     .desc = A fragile place to place, well, anything really.
 
 ent-ShelfRWood = прочная деревянная полка
@@ -22,15 +22,15 @@ ent-ShelfRMetal = прочная металлическая полка
 ent-ShelfRGlass = прочная стеклянная полка
     .desc = Кристально чистые дверцы из армированного стекла позволят выставить напоказ все ваши модные бутылки, за которые вы точно не продали любимую таракамольку коллеги.
 
-ent-ShelfBar = bar shelf
+ent-ShelfBar = полка бара
     .desc = Made out of the finest synthetic wood for all alcohol holding needs.
 
-ent-ShelfKitchen = kitchen shelf
-    .desc = Holds knifes, spice, and everything nice!
+ent-ShelfKitchen = кухонная полка
+    .desc = Держите ножи, специи и все хорошее!
 
 ent-ShelfChemistry = химическая полка
     .desc = Держите все ваши химикаты в безопасности и подальше от клоу... эээ... публики!
 
-ent-ShelfChemistryChemistrySecure = { ent-ShelfChemistry }
+ent-ShelfChemistryChemistrySecure = химическая полка
     .desc = { ent-ShelfChemistry.desc }
     .suffix = Химия, Защищённый
