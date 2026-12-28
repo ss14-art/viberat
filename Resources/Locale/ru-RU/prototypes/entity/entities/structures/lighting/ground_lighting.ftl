@@ -1,6 +1,6 @@
-ent-LightPostSmall = post light
-    .desc = An always powered light.
-    .suffix = Always Powered
+ent-LightPostSmall = свет пост
+    .desc = Всегда заряженный свет.
+    .suffix = Всегда на властных
 
 ent-PoweredLightPostSmallEmpty = фонарный столб
     .desc = Небольшой фонарь. При наличии лампы-трубки потребляет энергию и светит.
@@ -11,4 +11,4 @@ ent-PoweredLightPostSmall = фонарный столб
 
 ent-PoweredLEDLightPostSmall = фонарный столб
     .desc = { ent-PoweredLightPostSmallEmpty.desc }
-    .suffix = LED
+    .suffix = светодиод

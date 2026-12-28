@@ -1,124 +1,124 @@
-ent-AlwaysPoweredWallLight = light
-    .desc = An always powered light.
-    .suffix = Always powered
+ent-AlwaysPoweredWallLight = свет
+    .desc = Всегда заряженный свет.
+    .suffix = Всегда на власти
 
 ent-PoweredlightEmpty = светильник
     .desc = Осветительный прибор. Потребляет энергию и излучает свет, если оснащён лампой-трубкой.
     .suffix = Пустой
 
-ent-Poweredlight = { ent-PoweredlightEmpty }
+ent-Poweredlight = светильник
     .desc = { ent-PoweredlightEmpty.desc }
 
-ent-PoweredlightLED = { ent-PoweredlightEmpty }
+ent-PoweredlightLED = светильник
     .desc = { ent-PoweredlightEmpty.desc }
     .suffix = LED, Светодиод
 
-ent-AlwaysPoweredLightLED = { ent-AlwaysPoweredWallLight }
+ent-AlwaysPoweredLightLED = светильник
     .desc = { ent-AlwaysPoweredWallLight.desc }
     .suffix = Всегда запитанный, LED, Светодиод
 
-ent-PoweredlightExterior = { ent-PoweredlightEmpty }
+ent-PoweredlightExterior = светильник
     .desc = { ent-PoweredlightEmpty.desc }
     .suffix = Экстерьер
 
-ent-AlwaysPoweredLightExterior = { ent-AlwaysPoweredWallLight }
+ent-AlwaysPoweredLightExterior = светильник
     .desc = { ent-AlwaysPoweredWallLight.desc }
     .suffix = Всегда запитанный, Экстерьер
 
-ent-PoweredlightSodium = { ent-PoweredlightEmpty }
+ent-PoweredlightSodium = светильник
     .desc = { ent-PoweredlightEmpty.desc }
     .suffix = Натриевый
 
-ent-AlwaysPoweredLightSodium = { ent-AlwaysPoweredWallLight }
+ent-AlwaysPoweredLightSodium = светильник
     .desc = { ent-AlwaysPoweredWallLight.desc }
     .suffix = Всегда запитанный, Натриевый
 
-ent-SmallLight = small light
-    .desc = An always powered light.
-    .suffix = Always Powered
+ent-SmallLight = Маленький свет
+    .desc = Всегда заряженный свет.
+    .suffix = Всегда на властных
 
 ent-PoweredSmallLightEmpty = маленький светильник
     .desc = Осветительный прибор. Потребляет энергию и излучает свет, если оснащён лампой накаливания.
     .suffix = Пустой
 
-ent-PoweredLEDSmallLight = { ent-PoweredSmallLightEmpty }
+ent-PoweredLEDSmallLight = маленький светильник
     .desc = { ent-PoweredSmallLightEmpty.desc }
     .suffix = LED, Светодиод
 
-ent-PoweredDimSmallLight = { ent-PoweredSmallLightEmpty }
+ent-PoweredDimSmallLight = маленький светильник
     .desc = { ent-PoweredSmallLightEmpty.desc }
     .suffix = Тусклый
 
-ent-PoweredWarmSmallLight = { ent-PoweredSmallLightEmpty }
+ent-PoweredWarmSmallLight = маленький светильник
     .desc = { ent-PoweredSmallLightEmpty.desc }
     .suffix = Тёплый
 
-ent-PoweredSmallLight = { ent-PoweredSmallLightEmpty }
+ent-PoweredSmallLight = маленький светильник
     .desc = { ent-PoweredSmallLightEmpty.desc }
 
-ent-EmergencyLight = emergency light
+ent-EmergencyLight = аварийный свет
     .desc = A small light with an internal battery that turns on as soon as it stops receiving any power. Nanotrasen technology allows it to adapt its color to alert crew to the conditions of the station.
 
-ent-PoweredlightCyan = { ent-PoweredlightEmpty }
+ent-PoweredlightCyan = светильник
     .desc = { ent-PoweredlightEmpty.desc }
     .suffix = Голубой
 
-ent-AlwaysPoweredlightCyan = { ent-AlwaysPoweredWallLight }
+ent-AlwaysPoweredlightCyan = светильник
     .desc = { ent-AlwaysPoweredWallLight.desc }
     .suffix = Всегда запитанный, Голубой
 
-ent-PoweredlightBlue = { ent-PoweredlightEmpty }
+ent-PoweredlightBlue = светильник
     .desc = { ent-PoweredlightEmpty.desc }
     .suffix = Синий
 
-ent-AlwaysPoweredlightBlue = { ent-AlwaysPoweredWallLight }
+ent-AlwaysPoweredlightBlue = светильник
     .desc = { ent-AlwaysPoweredWallLight.desc }
     .suffix = Всегда запитанный, Синий
 
-ent-PoweredlightYellow = { ent-PoweredlightEmpty }
+ent-PoweredlightYellow = светильник
     .desc = { ent-PoweredlightEmpty.desc }
     .suffix = Жёлтый
 
-ent-AlwaysPoweredlightYellow = { ent-AlwaysPoweredWallLight }
+ent-AlwaysPoweredlightYellow = светильник
     .desc = { ent-AlwaysPoweredWallLight.desc }
     .suffix = Всегда запитанный, Жёлтый
 
-ent-PoweredlightPink = { ent-PoweredlightEmpty }
+ent-PoweredlightPink = светильник
     .desc = { ent-PoweredlightEmpty.desc }
     .suffix = Розовый
 
-ent-AlwaysPoweredlightPink = { ent-AlwaysPoweredWallLight }
+ent-AlwaysPoweredlightPink = светильник
     .desc = { ent-AlwaysPoweredWallLight.desc }
     .suffix = Всегда запитанный, Розовый
 
-ent-PoweredlightOrange = { ent-PoweredlightEmpty }
+ent-PoweredlightOrange = светильник
     .desc = { ent-PoweredlightEmpty.desc }
     .suffix = Оранжевый
 
-ent-AlwaysPoweredlightOrange = { ent-AlwaysPoweredWallLight }
+ent-AlwaysPoweredlightOrange = светильник
     .desc = { ent-AlwaysPoweredWallLight.desc }
     .suffix = Всегда запитанный, Оранжевый
 
-ent-PoweredlightBlack = { ent-PoweredlightEmpty }
+ent-PoweredlightBlack = светильник
     .desc = { ent-PoweredlightEmpty.desc }
     .suffix = Чёрный
 
-ent-AlwaysPoweredlightBlack = { ent-AlwaysPoweredWallLight }
+ent-AlwaysPoweredlightBlack = светильник
     .desc = { ent-AlwaysPoweredWallLight.desc }
     .suffix = Всегда запитанный, Чёрный
 
-ent-PoweredlightRed = { ent-PoweredlightEmpty }
+ent-PoweredlightRed = светильник
     .desc = { ent-PoweredlightEmpty.desc }
     .suffix = Красный
 
-ent-AlwaysPoweredlightRed = { ent-AlwaysPoweredWallLight }
+ent-AlwaysPoweredlightRed = светильник
     .desc = { ent-AlwaysPoweredWallLight.desc }
     .suffix = Всегда запитанный, Красный
 
-ent-PoweredlightGreen = { ent-PoweredlightEmpty }
+ent-PoweredlightGreen = светильник
     .desc = { ent-PoweredlightEmpty.desc }
     .suffix = Зелёный
 
-ent-AlwaysPoweredlightGreen = { ent-AlwaysPoweredWallLight }
+ent-AlwaysPoweredlightGreen = светильник
     .desc = { ent-AlwaysPoweredWallLight.desc }
     .suffix = Всегда запитанный, Зелёный

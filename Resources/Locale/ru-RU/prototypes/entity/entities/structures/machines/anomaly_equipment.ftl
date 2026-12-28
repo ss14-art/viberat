@@ -1,4 +1,4 @@
-ent-MachineAnomalyVessel = anomaly vessel
+ent-MachineAnomalyVessel = аномальный сосуд
     .desc = A container able to harness a scan of an anomaly and turn it into research data.
 
 ent-MachineAnomalyVesselExperimental = экспериментальный сосуд аномалии
