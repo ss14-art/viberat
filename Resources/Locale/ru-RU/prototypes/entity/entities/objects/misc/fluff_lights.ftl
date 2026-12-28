@@ -1,4 +1,4 @@
-ent-BaseLamp = lantern
+ent-BaseLamp = фонарь
 
 ent-Lamp = лампа
     .desc = Светоизлучающее устройство.

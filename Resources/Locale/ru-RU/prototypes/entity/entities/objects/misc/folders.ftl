@@ -7,119 +7,119 @@ ent-BoxFolderFill =
     .suffix = Заполнено
 
 ent-BoxFolderFillThreePapers =
-    .suffix = 3 papers
+    .suffix = 3 статьи
 
-ent-BoxFolderBase = { ent-BoxFolderBaseEmpty }
+ent-BoxFolderBase = папка
     .desc = { ent-BoxFolderBaseEmpty.desc }
     .suffix = { ent-BoxFolderFill.suffix }
 
-ent-BoxFolderBaseThreePapers = { ent-BoxFolderBaseEmpty }
+ent-BoxFolderBaseThreePapers = папка
     .desc = { ent-BoxFolderBaseEmpty.desc }
     .suffix = { ent-BoxFolderFillThreePapers.suffix }
 
-ent-BoxFolderRedEmpty = { ent-BoxFolderBaseEmpty }
+ent-BoxFolderRedEmpty = папка
     .desc = { ent-BoxFolderBaseEmpty.desc }
-    .suffix = Red
+    .suffix = красный
 
-ent-BoxFolderRed = { ent-BoxFolderBaseEmpty }
+ent-BoxFolderRed = папка
     .desc = { ent-BoxFolderBaseEmpty.desc }
     .suffix = Red, Заполнено
 
-ent-BoxFolderRedThreePapers = { ent-BoxFolderBaseEmpty }
+ent-BoxFolderRedThreePapers = папка
     .desc = { ent-BoxFolderBaseEmpty.desc }
-    .suffix = Red, 3 papers
+    .suffix = Красный, 3 бумаги
 
-ent-BoxFolderBlueEmpty = { ent-BoxFolderBaseEmpty }
+ent-BoxFolderBlueEmpty = папка
     .desc = { ent-BoxFolderBaseEmpty.desc }
-    .suffix = Blue
+    .suffix = голубой
 
-ent-BoxFolderBlue = { ent-BoxFolderBaseEmpty }
+ent-BoxFolderBlue = папка
     .desc = { ent-BoxFolderBaseEmpty.desc }
     .suffix = Blue, Заполнено
 
-ent-BoxFolderBlueThreePapers = { ent-BoxFolderBaseEmpty }
+ent-BoxFolderBlueThreePapers = папка
     .desc = { ent-BoxFolderBaseEmpty.desc }
-    .suffix = Blue, 3 papers
+    .suffix = Синий, 3 бумаги
 
-ent-BoxFolderYellowEmpty = { ent-BoxFolderBaseEmpty }
+ent-BoxFolderYellowEmpty = папка
     .desc = { ent-BoxFolderBaseEmpty.desc }
-    .suffix = Yellow
+    .suffix = желтый
 
-ent-BoxFolderYellow = { ent-BoxFolderBaseEmpty }
+ent-BoxFolderYellow = папка
     .desc = { ent-BoxFolderBaseEmpty.desc }
     .suffix = Yellow, Заполнено
 
-ent-BoxFolderYellowThreePapers = { ent-BoxFolderBaseEmpty }
+ent-BoxFolderYellowThreePapers = папка
     .desc = { ent-BoxFolderBaseEmpty.desc }
-    .suffix = Yellow, 3 papers
+    .suffix = Желтый, 3 бумаги
 
-ent-BoxFolderGreyEmpty = { ent-BoxFolderBaseEmpty }
+ent-BoxFolderGreyEmpty = папка
     .desc = { ent-BoxFolderBaseEmpty.desc }
-    .suffix = Grey
+    .suffix = Серый
 
-ent-BoxFolderGrey = { ent-BoxFolderBaseEmpty }
+ent-BoxFolderGrey = папка
     .desc = { ent-BoxFolderBaseEmpty.desc }
     .suffix = Grey, Заполнено
 
-ent-BoxFolderGreyThreePapers = { ent-BoxFolderBaseEmpty }
+ent-BoxFolderGreyThreePapers = папка
     .desc = { ent-BoxFolderBaseEmpty.desc }
-    .suffix = Grey, 3 papers
+    .suffix = Серый, 3 бумаги
 
-ent-BoxFolderBlackEmpty = { ent-BoxFolderBaseEmpty }
+ent-BoxFolderBlackEmpty = папка
     .desc = { ent-BoxFolderBaseEmpty.desc }
-    .suffix = Black
+    .suffix = черный
 
-ent-BoxFolderBlack = { ent-BoxFolderBaseEmpty }
+ent-BoxFolderBlack = папка
     .desc = { ent-BoxFolderBaseEmpty.desc }
     .suffix = Black, Заполнено
 
-ent-BoxFolderBlackThreePapers = { ent-BoxFolderBaseEmpty }
+ent-BoxFolderBlackThreePapers = папка
     .desc = { ent-BoxFolderBaseEmpty.desc }
-    .suffix = Black, 3 papers
+    .suffix = Черный, 3 бумаги
 
-ent-BoxFolderGreenEmpty = { ent-BoxFolderBaseEmpty }
+ent-BoxFolderGreenEmpty = папка
     .desc = { ent-BoxFolderBaseEmpty.desc }
     .suffix = Зеленый
 
-ent-BoxFolderGreen = { ent-BoxFolderBaseEmpty }
+ent-BoxFolderGreen = папка
     .desc = { ent-BoxFolderBaseEmpty.desc }
     .suffix = Зеленый, Заполнено
 
-ent-BoxFolderGreenThreePapers = { ent-BoxFolderBaseEmpty }
+ent-BoxFolderGreenThreePapers = папка
     .desc = { ent-BoxFolderBaseEmpty.desc }
     .suffix = Зеленый, 3 papers
 
-ent-BoxFolderWhiteEmpty = { ent-BoxFolderBaseEmpty }
+ent-BoxFolderWhiteEmpty = папка
     .desc = { ent-BoxFolderBaseEmpty.desc }
-    .suffix = White
+    .suffix = белый
 
-ent-BoxFolderWhite = { ent-BoxFolderBaseEmpty }
+ent-BoxFolderWhite = папка
     .desc = { ent-BoxFolderBaseEmpty.desc }
     .suffix = White, Заполнено
 
-ent-BoxFolderWhiteThreePapers = { ent-BoxFolderBaseEmpty }
+ent-BoxFolderWhiteThreePapers = папка
     .desc = { ent-BoxFolderBaseEmpty.desc }
-    .suffix = White, 3 papers
+    .suffix = Белые, 3 бумаги
 
 ent-BoxFolderCentComEmpty = папка ЦК
     .desc = Жалкая кучка секретов Центрального Командования!
 
-ent-BoxFolderCentCom = { ent-BoxFolderCentComEmpty }
+ent-BoxFolderCentCom = папка ЦК
     .desc = { ent-BoxFolderCentComEmpty.desc }
-    .suffix = DO NOT MAP; Filled
+    .suffix = Не печатайте; заполнено
 
-ent-BoxFolderCentComThreePapers = { ent-BoxFolderCentComEmpty }
+ent-BoxFolderCentComThreePapers = папка ЦК
     .desc = { ent-BoxFolderCentComEmpty.desc }
-    .suffix = DO NOT MAP; 3 papers
+    .suffix = Не печатать; 3 статьи
 
 ent-BoxFolderClipboardEmpty = планшет
     .desc = Оружие тех, кто действует на передовой бюрократии.
 
-ent-BoxFolderClipboard = { ent-BoxFolderClipboardEmpty }
+ent-BoxFolderClipboard = планшет
     .desc = { ent-BoxFolderClipboardEmpty.desc }
     .suffix = { ent-BoxFolderFill.suffix }
 
-ent-BoxFolderClipboardThreePapers = { ent-BoxFolderClipboardEmpty }
+ent-BoxFolderClipboardThreePapers = планшет
     .desc = { ent-BoxFolderClipboardEmpty.desc }
     .suffix = { ent-BoxFolderFillThreePapers.suffix }
 
@@ -137,11 +137,11 @@ ent-BoxFolderPlasticClipboardThreePapers = { ent-BoxFolderPlasticClipboardEmpty 
 ent-BoxFolderCentComClipboardEmpty = планшет ЦК
     .desc = Роскошный планшет, обитый зелёным бархатом. Представители Центрального Командования часто носят его с собой, но редко используют.
 
-ent-BoxFolderCentComClipboard = { ent-BoxFolderCentComClipboardEmpty }
+ent-BoxFolderCentComClipboard = планшет ЦК
     .desc = { ent-BoxFolderCentComClipboardEmpty.desc }
     .suffix = { ent-BoxFolderFill.suffix }
 
-ent-BoxFolderCentComClipboardThreePapers = { ent-BoxFolderCentComClipboardEmpty }
+ent-BoxFolderCentComClipboardThreePapers = планшет ЦК
     .desc = { ent-BoxFolderCentComClipboardEmpty.desc }
     .suffix = { ent-BoxFolderFillThreePapers.suffix }
 

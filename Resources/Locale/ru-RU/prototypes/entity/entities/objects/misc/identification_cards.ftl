@@ -1,7 +1,7 @@
-ent-IDCardStandard = identification card
+ent-IDCardStandard = удостоверение личности
     .desc = A card necessary to access various areas aboard the station.
 
-ent-PassengerIDCard = passenger ID card
+ent-PassengerIDCard = Пассажирский ID
     .desc = { ent-IDCardStandard.desc }
 
 ent-CaptainIDCard = ID-карта капитана
@@ -25,7 +25,7 @@ ent-HoSIDCard = ID-карта главы службы безопасности
 ent-QuartermasterIDCard = ID-карта квартирмейстера
     .desc = { ent-IDCardStandard.desc }
 
-ent-TechnicalAssistantIDCard = technical assistant ID card
+ent-TechnicalAssistantIDCard = Технический помощник ID
     .desc = { ent-IDCardStandard.desc }
 
 ent-EngineeringIDCard = ID-карта инженера
@@ -37,7 +37,7 @@ ent-AtmosIDCard = ID-карта атмосферного техника
 ent-SeniorEngineerIDCard = ID-карта ведущего инженера
     .desc = { ent-IDCardStandard.desc }
 
-ent-MedicalInternIDCard = medical intern ID card
+ent-MedicalInternIDCard = ID-карта медицинского стажера
     .desc = { ent-IDCardStandard.desc }
 
 ent-MedicalIDCard = ID-карта медика
@@ -55,7 +55,7 @@ ent-PsychologistIDCard = ID-карта психолога
 ent-SeniorPhysicianIDCard = ID-карта ведущего врача
     .desc = { ent-IDCardStandard.desc }
 
-ent-ResearchAssistantIDCard = research assistant ID card
+ent-ResearchAssistantIDCard = Исследовательский ассистент ID-карты
     .desc = { ent-IDCardStandard.desc }
 
 ent-ResearchIDCard = ID-карта учёного
@@ -64,7 +64,7 @@ ent-ResearchIDCard = ID-карта учёного
 ent-SeniorResearcherIDCard = ID-карта ведущего учёного
     .desc = { ent-IDCardStandard.desc }
 
-ent-SecurityCadetIDCard = security cadet ID card
+ent-SecurityCadetIDCard = удостоверение личности курсанта
     .desc = { ent-IDCardStandard.desc }
 
 ent-SecurityIDCard = ID-карта службы безопасности
@@ -82,7 +82,7 @@ ent-BrigmedicIDCard = ID-карта бригмедика
 ent-SeniorOfficerIDCard = ID-карта инструктора СБ
     .desc = { ent-IDCardStandard.desc }
 
-ent-ServiceWorkerIDCard = service worker ID card
+ent-ServiceWorkerIDCard = ID-карта работника службы
     .desc = { ent-IDCardStandard.desc }
 
 ent-ClownIDCard = ID-карта клоуна
@@ -121,10 +121,10 @@ ent-LawyerIDCard = ID-карта адвоката
 ent-ReporterIDCard = ID-карта репортёра
     .desc = { ent-IDCardStandard.desc }
 
-ent-BoxerIDCard = boxer ID card
+ent-BoxerIDCard = карточка боксера
     .desc = { ent-IDCardStandard.desc }
 
-ent-ZookeeperIDCard = zookeeper ID card
+ent-ZookeeperIDCard = ID-карта зоопарка
     .desc = { ent-IDCardStandard.desc }
 
 ent-TramDriverIDCard = ID-карта водителя трамвая
@@ -133,7 +133,7 @@ ent-TramDriverIDCard = ID-карта водителя трамвая
 ent-CargoIDCard = ID-карта грузчика
     .desc = { ent-IDCardStandard.desc }
 
-ent-SeniorCourierIDCard = senior courier ID card
+ent-SeniorCourierIDCard = удостоверение старшего курьера
     .desc = { ent-IDCardStandard.desc }
 
 ent-SalvageIDCard = ID-карта утилизатора
@@ -149,24 +149,24 @@ ent-CluwneIDCard = ID-карта клувеня
 ent-VisitorIDCard = ID-карта посетителя
     .desc = { ent-IDCardStandard.desc }
 
-ent-AgentIDCard = passenger ID card
+ent-AgentIDCard = Пассажирский ID
     .desc = { ent-IDCardStandard.desc }
-    .suffix = Agent
+    .suffix = Агент
 
-ent-NukieAgentIDCard = { ent-AgentIDCard }
+ent-NukieAgentIDCard = ID-карта ассистента
     .desc = { ent-IDCardStandard.desc }
     .suffix = Оперативники
 
 ent-SyndicateIDCard = ID-карта Синдиката
     .desc = { ent-IDCardStandard.desc }
 
-ent-SyndicateIDCardAdaptive = syndicate ID card
+ent-SyndicateIDCardAdaptive = ID-карта синдиката
     .desc = { ent-IDCardStandard.desc }
-    .suffix = Adaptive
+    .suffix = Адаптивный
 
 ent-SyndicateIDCardAdaptivePassenger = { ent-SyndicateIDCardAdaptive }
     .desc = { ent-IDCardStandard.desc }
-    .suffix = Adaptive, Passenger Icon
+    .suffix = Адаптивная, пассажирская икона
 
 ent-SyndiOperativeIDCard = ID-карта оперативника Синдиката
     .desc = { ent-IDCardStandard.desc }
@@ -179,7 +179,7 @@ ent-SyndiCommanderIDCard = ID-карта командира Синдиката
 
 ent-NinjaIDCard = ID-карта ниндзя
     .desc = { ent-IDCardStandard.desc }
-    .suffix = Ninja
+    .suffix = Ниндзя
 
 ent-PirateIDCard = ID-карта пирата
     .desc = { ent-IDCardStandard.desc }
@@ -187,10 +187,10 @@ ent-PirateIDCard = ID-карта пирата
 ent-XenoborgIDCard = ID-карта ксеноборга
     .desc = { ent-IDCardStandard.desc }
 
-ent-WizardIDCard = wizard ID card
+ent-WizardIDCard = ID-карта волшебника
     .desc = { ent-IDCardStandard.desc }
 
-ent-CentcomIDCard = CentComm official ID card
+ent-CentcomIDCard = Официальный ID-карта CentComm
     .desc = { ent-IDCardStandard.desc }
 
 ent-ERTLeaderIDCard = ID-карта лидера ОБР
@@ -214,7 +214,7 @@ ent-ERTSecurityIDCard = ID-карта офицера ОБР
 ent-CentcomIDCardDeathsquad = ID-карта эскадрона смерти
     .desc = { ent-IDCardStandard.desc }
 
-ent-CBURNIDcard = CBURN ID card
+ent-CBURNIDcard = Идентификационная карта Burn
     .desc = { ent-IDCardStandard.desc }
     .suffix = Сожжение
 

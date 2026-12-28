@@ -1,77 +1,78 @@
-ent-BaseImplanter = implanter
+ent-BaseImplanter = имплантант
 
 ent-Implanter = экстрактор имплантов
     .desc = Шприц для извлечения подкожных имплантов. Извлечённый имплант остаётся внутри, чтобы его можно было ввести снова. ВНИМАНИЕ: ошибка, например выбор отсутствующего импланта, наносит оператору тяжёлый генетический урон.
 
-ent-ImplanterAdmeme = { ent-Implanter }
+ent-ImplanterAdmeme = экстрактор имплантов
     .desc = { ent-Implanter.desc }
     .suffix = Админ
 
 ent-BaseImplantOnlyImplanter =
     .desc = Одноразовый шприц, специально предназначенный для введения подкожных имплантов.
 
-ent-BaseImplantOnlyImplanterSyndi = syndicate implanter
+ent-BaseImplantOnlyImplanterSyndi = 
     .desc = Компактный одноразовый шприц для введения подкожных имплантов. После использования отмойте его с мылом, чтобы удалить остатки ДНК!
 
-ent-SadTromboneImplanter = sad trombone implanter
+
+ent-SadTromboneImplanter = Грустный тромбоно имплантатор
     .desc = { ent-BaseImplantOnlyImplanter.desc }
 
-ent-LightImplanter = light implanter
+ent-LightImplanter = световой имплантат
     .desc = { ent-BaseImplantOnlyImplanter.desc }
 
-ent-BikeHornImplanter = bike horn implanter
+ent-BikeHornImplanter = велосипедный имплантатор рога
     .desc = { ent-BaseImplantOnlyImplanter.desc }
 
-ent-TrackingImplanter = tracking implanter
+ent-TrackingImplanter = отслеживание имплантата
     .desc = { ent-BaseImplantOnlyImplanter.desc }
 
-ent-StorageImplanter = storage implanter
+ent-StorageImplanter = Имплантатор хранения
     .desc = { ent-BaseImplantOnlyImplanterSyndi.desc }
 
-ent-FreedomImplanter = freedom implanter
+ent-FreedomImplanter = Имплантатор свободы
     .desc = { ent-BaseImplantOnlyImplanterSyndi.desc }
 
-ent-RadioImplanter = syndicate radio implanter
+ent-RadioImplanter = синдикатный радиоимплантатор
     .desc = { ent-BaseImplantOnlyImplanterSyndi.desc }
 
-ent-UplinkImplanter = uplink implanter
+ent-UplinkImplanter = имплантатор
     .desc = { ent-BaseImplantOnlyImplanterSyndi.desc }
 
-ent-EmpImplanter = EMP implanter
+ent-EmpImplanter = Имплантатор EMP
     .desc = { ent-BaseImplantOnlyImplanterSyndi.desc }
 
-ent-ScramImplanter = scram implanter
+ent-ScramImplanter = имплантатор скрем
     .desc = { ent-BaseImplantOnlyImplanterSyndi.desc }
 
-ent-DnaScramblerImplanter = DNA scrambler implanter
+ent-DnaScramblerImplanter = Имплантатор ДНК-скрамблера
     .desc = { ent-BaseImplantOnlyImplanterSyndi.desc }
 
-ent-ChameleonControllerImplanter = chameleon controller implanter
+ent-ChameleonControllerImplanter = имплантатор контроллера хамелеона
     .desc = { ent-BaseImplantOnlyImplanterSyndi.desc }
 
 ent-VoiceMaskImplanter = имплантер маскировки личности
     .desc = { ent-BaseImplantOnlyImplanterSyndi.desc }
 
-ent-MicroBombImplanter = micro-bomb implanter
+ent-MicroBombImplanter = имплантатор микробомбы
     .desc = { ent-BaseImplantOnlyImplanterSyndi.desc }
 
-ent-MacroBombImplanter = macro-bomb implanter
+ent-MacroBombImplanter = макробомбный имплантатор
     .desc = { ent-BaseImplantOnlyImplanterSyndi.desc }
 
-ent-DeathRattleImplanter = death rattle implanter
+ent-DeathRattleImplanter = Имплантатор Death Rattle
     .desc = { ent-BaseImplantOnlyImplanterSyndi.desc }
 
-ent-DeathAcidifierImplanter = death acidifier implanter
+ent-DeathAcidifierImplanter = Имплантатор для подкисления смерти
     .desc = { ent-BaseImplantOnlyImplanterSyndi.desc }
 
-ent-FakeMindShieldImplanter = fake mindshield implanter
+ent-FakeMindShieldImplanter = поддельный имплантатор Mindshield
     .desc = { ent-BaseImplantOnlyImplanterSyndi.desc }
 
-ent-MindShieldImplanter = mindshield implanter
+ent-MindShieldImplanter = имплантатор
     .desc = { ent-BaseImplantOnlyImplanter.desc }
 
-ent-RadioImplanterCentcomm = centcomm radio implanter
+ent-RadioImplanterCentcomm = центробежный радиоимплантатор
     .desc = { ent-BaseImplantOnlyImplanter.desc }
 
-ent-DeathRattleImplanterCentcomm = centcomm death rattle implanter
+ent-DeathRattleImplanterCentcomm = Имплантатор для гремучих мышей Centcomm Death
     .desc = { ent-BaseImplantOnlyImplanter.desc }
