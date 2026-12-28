@@ -17,4 +17,4 @@ ent-ActionAGhostShowCrewMonitoring = Интерфейс мониторинга �
     .desc = Просмотр интерфейса мониторинга экипажа.
 
 ent-ActionAGhostShowStationRecords = Интерфейс записей станций
-    .desc = Посмотреть интерфейс Station Records.
+    .desc = Посмотреть записи станций.

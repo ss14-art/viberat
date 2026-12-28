@@ -41,7 +41,7 @@ ent-DrinkSugarJug = кувшин сахара
 
 ent-DrinkJuiceLemonJug = кувшин лимонного сока
     .desc = Самая настоящая кислятина.
-    .suffix = For Drinks, Полный
+    .suffix = Напитки, полные
 
 ent-DrinkLemonLimeJug = кувшин Смайт
     .desc = Двойное цитрусовое удовольствие.
@@ -53,7 +53,7 @@ ent-DrinkMeadJug = кувшин медовухи
 
 ent-DrinkMilkJug = кувшин молока
     .desc = Два пакета молока в одном!
-    .suffix = For Drinks, Полный
+    .suffix = Напитки, полные
 
 ent-DrinkIceJug = кувшин льда
     .desc = Твёрдая вода. Очень круто.
@@ -81,7 +81,7 @@ ent-DrinkIcedTeaJug = кувшин холодного чая
 
 ent-DrinkJuicePineappleJug = кувшин ананасового сока
     .desc = Самая суть отпуска.
-    .suffix = For Drinks, Полный
+    .suffix = Напитки, полные
 
 ent-DrinkDrGibbJug = кувшин Доктор Гибб
     .desc = 42 различных вкуса... В кувшине!
@@ -93,11 +93,11 @@ ent-DrinkRootBeerJug = кувшин рутбира
 
 ent-DrinkSolDryJug = кувшин «Сол Драй»
     .desc = Отлично помогает с похмелья. Неудивительно, что в баре держат целый кувшин.
-    .suffix = For Drinks, Полный
+    .suffix = Напитки, полные
 
 ent-DrinkJuiceTomatoJug = кувшин томатного сока
     .desc = На вкус как растение, о классификации которого до сих пор спорят.
-    .suffix = For Drinks, Полный
+    .suffix = Напитки, полные
 
 ent-DrinkWaterMelonJuiceJug = кувшин арбузного сока
     .desc = Может содержать остатки семян.

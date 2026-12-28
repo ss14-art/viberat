@@ -3,7 +3,7 @@ ent-RandomHumanoidSpawnerDeathSquad = Смертельный отряд Commando
 
     .desc = Служебная сущность «RandomHumanoidSpawnerDeathSquad».
 ent-RandomHumanoidSpawnerERTLeader = Лидер ERT нерест
-    .suffix = Целевая группа, Basic
+    .suffix = Целевой, Базовый.
 
     .desc = Служебная сущность «RandomHumanoidSpawnerERTLeader».
 ent-RandomHumanoidSpawnerERTLeaderEVA = { ent-RandomHumanoidSpawnerERTLeader }
@@ -15,7 +15,7 @@ ent-RandomHumanoidSpawnerERTLeaderArmed = { ent-RandomHumanoidSpawnerERTLeader }
 
     .desc = Служебная сущность «RandomHumanoidSpawnerERTLeaderArmed».
 ent-RandomHumanoidSpawnerERTChaplain = Нерест капеллана ЭРТ
-    .suffix = Целевая группа, Basic
+    .suffix = Целевой, Базовый.
 
     .desc = Служебная сущность «RandomHumanoidSpawnerERTChaplain».
 ent-RandomHumanoidSpawnerERTChaplainEVA = { ent-RandomHumanoidSpawnerERTChaplain }
@@ -23,7 +23,7 @@ ent-RandomHumanoidSpawnerERTChaplainEVA = { ent-RandomHumanoidSpawnerERTChaplain
 
     .desc = Служебная сущность «RandomHumanoidSpawnerERTChaplainEVA».
 ent-RandomHumanoidSpawnerERTJanitor = Нерест уборщика ЭРТ
-    .suffix = Целевая группа, Basic
+    .suffix = Целевой, Базовый.
 
     .desc = Служебная сущность «RandomHumanoidSpawnerERTJanitor».
 ent-RandomHumanoidSpawnerERTJanitorEVA = { ent-RandomHumanoidSpawnerERTJanitor }
@@ -31,7 +31,7 @@ ent-RandomHumanoidSpawnerERTJanitorEVA = { ent-RandomHumanoidSpawnerERTJanitor }
 
     .desc = Служебная сущность «RandomHumanoidSpawnerERTJanitorEVA».
 ent-RandomHumanoidSpawnerERTEngineer = Инженер ERT нерест
-    .suffix = Целевая группа, Basic
+    .suffix = Целевой, Базовый.
 
     .desc = Служебная сущность «RandomHumanoidSpawnerERTEngineer».
 ent-RandomHumanoidSpawnerERTEngineerEVA = { ent-RandomHumanoidSpawnerERTEngineer }
@@ -43,7 +43,7 @@ ent-RandomHumanoidSpawnerERTEngineerArmed = { ent-RandomHumanoidSpawnerERTEngine
 
     .desc = Служебная сущность «RandomHumanoidSpawnerERTEngineerArmed».
 ent-RandomHumanoidSpawnerERTSecurity = Нерест безопасности ERT
-    .suffix = Целевая группа, Basic
+    .suffix = Целевой, Базовый.
 
     .desc = Служебная сущность «RandomHumanoidSpawnerERTSecurity».
 ent-RandomHumanoidSpawnerERTSecurityEVA = { ent-RandomHumanoidSpawnerERTSecurity }
@@ -67,7 +67,7 @@ ent-RandomHumanoidSpawnerERTSecurityArmedShotgun = { ent-RandomHumanoidSpawnerER
 
     .desc = Служебная сущность «RandomHumanoidSpawnerERTSecurityArmedShotgun».
 ent-RandomHumanoidSpawnerERTMedical = Нерест медика ЭРТ
-    .suffix = Целевая группа, Basic
+    .suffix = Целевой, Базовый.
 
     .desc = Служебная сущность «RandomHumanoidSpawnerERTMedical».
 ent-RandomHumanoidSpawnerERTMedicalEVA = { ent-RandomHumanoidSpawnerERTMedical }

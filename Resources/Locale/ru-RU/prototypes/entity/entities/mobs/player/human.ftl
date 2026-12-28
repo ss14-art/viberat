@@ -1,5 +1,5 @@
 ent-MobHumanSyndicateAgentBase = агент Синдиката
-    .suffix = человек, Base
+    .suffix = База.
 
     .desc = Служебная сущность «MobHumanSyndicateAgentBase».
 ent-MobHumanSyndicateAgent = агент Синдиката

@@ -27,5 +27,5 @@ ent-SpawnMobXenoSpitter = Ксено Спаунер
 
     .desc = Служебная сущность «SpawnMobXenoSpitter».
 ent-SpawnMobXenoLonePraetorian = Ксено Спаунер
-    .suffix = Одинокий преторианец, Exo Station
+    .suffix = Исполнительный директор, Exo Station
     .desc = Служебная сущность «SpawnMobXenoLonePraetorian».
