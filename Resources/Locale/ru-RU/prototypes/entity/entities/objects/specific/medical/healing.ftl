@@ -2,7 +2,8 @@ ent-Ointment = мазь
     .desc = Используется для лечения этих неприятных ожогов. Менее эффективна при кислотных ожогах.
     .suffix = Полный
 
-ent-Ointment1 = мазь
+ent-Ointment1 = мазь
+
     .desc = { ent-Ointment.desc }
     .suffix = Одиночный
 
@@ -10,7 +11,8 @@ ent-RegenerativeMesh = регенеративная сеть
     .desc = Прямо с завода от НТ. Неплохо справляется с ожогами, но всё хуже и хуже, начиная с обморожения, заканчивая кислотными, но как никогда эффективнее мазей.
     .suffix = Полный
 
-ent-OintmentAdvanced1 = улучшенная регенеративная сетка
+ent-OintmentAdvanced1 = улучшенная регенеративная сетка
+
     .desc = { ent-RegenerativeMesh.desc }
     .suffix = Одиночный
 
@@ -18,7 +20,8 @@ ent-Brutepack = набор для ушибов
     .desc = Терапевтический набор гелей и пластырей, предназначенных для лечения ушибов.
     .suffix = Полный
 
-ent-Brutepack1 = набор для ушибов
+ent-Brutepack1 = набор для ушибов
+
     .desc = { ent-Brutepack.desc }
     .suffix = Одиночный
 
@@ -26,7 +29,8 @@ ent-MedicatedSuture = медицинская нить
     .desc = Нить, пропитанная лекарством, эффективно лечит механические травмы и закрывает раны.
     .suffix = Полный
 
-ent-BrutepackAdvanced1 = медицинская нить
+ent-BrutepackAdvanced1 = медицинская нить
+
     .desc = { ent-MedicatedSuture.desc }
     .suffix = Одиночный
 
@@ -34,7 +38,8 @@ ent-Bloodpack = пакет крови
     .desc = Содержит новый инновационный универсальный кровезаменитель, разработанный передовыми учёными компании НаноТрейзен.
     .suffix = Полный
 
-ent-Bloodpack1 = пакет крови
+ent-Bloodpack1 = пакет крови
+
     .desc = { ent-Bloodpack.desc }
     .suffix = Одиночный
 
@@ -45,7 +50,8 @@ ent-Gauze = марлевый бинт
     .desc = Несколько стерильных марлевых полосок для оборачивания кровоточащих культей.
     .suffix = Полный
 
-ent-Gauze1 = марлевый бинт
+ent-Gauze1 = марлевый бинт
+
     .desc = { ent-Gauze.desc }
     .suffix = Одиночный
 
@@ -54,7 +60,7 @@ ent-AloeCream = алоэ крем
     .suffix = { ent-Ointment.suffix }
 
 ent-DragonTailCompress = Хвост дракона компресс
-    .desc = A soothing salve extracted from dragon's tail plants. Used to treat heat and cold burns.
+    .desc = Успокаивающий салат, извлеченный из хвостовых растений дракона, используется для лечения жары и холодных ожогов.
 
 ent-HealingToolbox = лечащий тулбокс
     .desc = Мощный тулбокс, пропитанный энергией робаста. Залечит ваши ранения и наполнит вас убийственными намерениями.
@@ -163,63 +169,78 @@ ent-PillAmbuzol = таблетка амбузола
 ent-PillAmbuzolPlus = таблетка амбузола плюс
     .desc = { ent-Pill.desc }
 
-ent-PillCanisterRandom = баночка для таблеток
+ent-PillCanisterRandom = баночка для таблеток
+
     .desc = { ent-PillCanister.desc }
     .suffix = Случайный
 
-ent-SyringeEphedrine = шприц
+ent-SyringeEphedrine = шприц
+
     .desc = { ent-BaseSyringe.desc }
     .suffix = Эфедрин
 
-ent-SyringeInaprovaline = шприц
+ent-SyringeInaprovaline = шприц
+
     .desc = { ent-BaseSyringe.desc }
     .suffix = Инапровалин
 
-ent-SyringeTranexamicAcid = шприц
+ent-SyringeTranexamicAcid = шприц
+
     .desc = { ent-BaseSyringe.desc }
     .suffix = Транексамовая кислота
 
-ent-SyringeBicaridine = шприц
+ent-SyringeBicaridine = шприц
+
     .desc = { ent-BaseSyringe.desc }
     .suffix = Бикаридин
 
-ent-SyringeDermaline = шприц
+ent-SyringeDermaline = шприц
+
     .desc = { ent-BaseSyringe.desc }
     .suffix = Дермалин
 
-ent-SyringeHyronalin = шприц
+ent-SyringeHyronalin = шприц
+
     .desc = { ent-BaseSyringe.desc }
     .suffix = Хироналин
 
-ent-SyringeIpecac = шприц
+ent-SyringeIpecac = шприц
+
     .desc = { ent-BaseSyringe.desc }
     .suffix = Ипекак
 
-ent-SyringeAmbuzol = шприц
+ent-SyringeAmbuzol = шприц
+
     .desc = { ent-BaseSyringe.desc }
     .suffix = Амбузол
 
-ent-SyringeSigynate = шприц
+ent-SyringeSigynate = шприц
+
     .desc = { ent-BaseSyringe.desc }
     .suffix = Сигинат
 
-ent-SyringeEthylredoxrazine = шприц
+ent-SyringeEthylredoxrazine = шприц
+
     .desc = { ent-BaseSyringe.desc }
     .suffix = Этилредоксразин
 
-ent-SyringePhalanximine = шприц
+ent-SyringePhalanximine = шприц
+
     .desc = { ent-BaseSyringe.desc }
     .suffix = Фалангимин
 
-ent-SyringeSaline = шприц
+ent-SyringeSaline = шприц
+
     .desc = { ent-BaseSyringe.desc }
     .suffix = Физраствор
 
-ent-SyringeRomerol = шприц
+ent-SyringeRomerol = шприц
+
     .desc = { ent-BaseSyringe.desc }
     .suffix = Ромерол
 
-ent-SyringeStimulants = шприц
+ent-SyringeStimulants = шприц
+
     .desc = { ent-BaseSyringe.desc }
     .suffix = Стимулятор
 

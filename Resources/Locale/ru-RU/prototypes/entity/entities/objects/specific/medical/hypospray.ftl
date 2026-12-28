@@ -1,8 +1,8 @@
 ent-Hypospray = гипоспрей
-    .desc = A sterile injector for rapid administration of drugs to patients.
+    .desc = Стерильный инжектор для быстрого введения препаратов пациентам.
 
 ent-SyndiHypo = Гипоспрей горлекса
-    .desc = A sterile injector for rapid administration of drugs. Reverse-engineered from Nanotrasen designs, Cybersun produces these in limited quantities for Gorlex Marauders' corpsmen.
+    .desc = Стерильная инжектор для быстрого введения наркотиков.Обратно спроектированная по проектам Nanotrasen, Cybersun производит их в ограниченных количествах для корпусменов Горлекса Мародера.
 
 ent-BorgHypo = борг-гипоспрей
     .desc = Стерильный инъектор для быстрого введения лекарств. Эта встроенная модель предназначена для медицинских боргов.
@@ -48,7 +48,7 @@ ent-SpaceMedipen = космический медипен
     .desc = Временно защищает от низкого давления и помогает поддерживать температуру тела.
 
 ent-Stimpack = стимпак
-    .desc = A chemical injector containing a large shot of pure hyperzine. For when it's time to throw down. Effects last for about 60 seconds.
+    .desc = Химический инжектор, содержащий большой укол чистого гиперзина. Когда пора сбрасывать. Эффект длится около 60 секунд.
 
 ent-StimpackMini = мини-стимпак
     .desc = Микроинъектор с небольшой дозой чистого гиперзина. Эффект длится около 30 секунд.
@@ -56,7 +56,8 @@ ent-StimpackMini = мини-стимпак
 ent-CombatMedipen = боевой медипен
     .desc = Одноразовый медипен со смесью препаратов против большинства видов повреждений.
 
-ent-Hypopen = ручка
+ent-Hypopen = ручка
+
     .desc = { ent-Pen.desc }
     .suffix = Гипоручка
 

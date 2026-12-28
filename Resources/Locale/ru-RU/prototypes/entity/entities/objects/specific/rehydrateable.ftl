@@ -29,7 +29,7 @@ ent-CockroachCube = тараканий кубик
     .desc = Просто добавь во- О БОЖЕ!
 
 ent-SlimeCube = кубик слизи
-    .desc = Just add water, carefully, they're sensitive to it.
+    .desc = Просто добавьте воду, осторожно, они чувствительны к ней.
 
 ent-SpaceCarpCube = карпий кубик
     .desc = Просто добавь воды! На свой страх и риск.
@@ -43,7 +43,8 @@ ent-AbominationCube = мерзостный кубик
 ent-DehydratedSpaceCarp = обезвоженный космический карп
     .desc = Выглядит как плюшевый игрушечный карп, но стоит только добавить воды, и он превращается в настоящего космического карпа!
 
-ent-SyndicateSponge = обезьяний кубик
+ent-SyndicateSponge = обезьяний кубик
+
     .desc = { ent-RehydratableAnimalCube.desc }
     .suffix = Синдикат
 

@@ -2,13 +2,13 @@ ent-Cautery = электрокоагулятор
     .desc = Хирургический инструмент, используемый для прижигания открытых ран.
 
 ent-Drill = сверлить
-    .desc = A surgical drill for making holes into hard material.
+    .desc = Хирургическое сверло для создания отверстий в твердом материале.
 
 ent-Scalpel = скальпель
-    .desc = A surgical tool used to make incisions into flesh.
+    .desc = Хирургическое средство, используемое для разрезания плоти.
 
 ent-ScalpelShiv = рубить
-    .desc = A pointy piece of glass, abraded to an edge and wrapped in tape for a handle.
+    .desc = Заостренный кусок стекла, прижатый к краю и завернутый в ленту для рукоятки.
 
 ent-ScalpelAdvanced = улучшенный скальпель
     .desc = Сделан из более дорогих материалов, более острый и, как правило, более надёжный.
@@ -20,16 +20,16 @@ ent-Retractor = ретрактор
     .desc = Хирургический инструмент, используемый для фиксации открытых разрезов.
 
 ent-Hemostat = гемостаз
-    .desc = A surgical tool used to compress blood vessels to prevent bleeding.
+    .desc = Хирургическое средство, используемое для сжатия кровеносных сосудов для предотвращения кровотечения.
 
 ent-Saw = металлическая пила
-    .desc = For cutting wood and other objects to pieces. Or sawing bones, in case of emergency.
+    .desc = Для рубки дерева и других предметов на куски или распилы костей, в случае чрезвычайной ситуации.
 
 ent-SawImprov = чоппа
-    .desc = A wicked serrated blade made of whatever nasty sharp things you could find.
+    .desc = Злой зазубренный клинок, сделанный из любых неприятных острых вещей, которые вы могли найти.
 
 ent-SawElectric = дисковая пила
     .desc = Для интенсивной резки.
 
 ent-SawAdvanced = передовая круглая пила
-    .desc = Interdyne's state-of-the-art surgical saw. Guaranteed to stay spotless and sterile, no matter how messy the job.
+    .desc = Современная хирургическая пила Интердайн гарантированно останется безупречной и стерильной, независимо от того, насколько грязной будет работа.
