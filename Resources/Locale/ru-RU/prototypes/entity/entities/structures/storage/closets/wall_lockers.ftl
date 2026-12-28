@@ -2,7 +2,7 @@ ent-ClosetWall = технический настенный шкаф
     .desc = Это хранилище.
 
 ent-ClosetWallEmergency = аварийный настенный шкаф
-    .desc = It's a storage unit for emergency breath masks and O2 tanks.
+    .desc = Это хранилище для аварийных дыхательных масок и резервуаров О2.
 
 ent-ClosetWallEmergencyN2 = аварийный азотный настенный шкаф
     .desc = Полон спасательного оборудования. При условии, что вы дышите азотом.
@@ -50,31 +50,38 @@ ent-LockerWallBasePrisoner = настенный шкаф заключённог�
     .desc = Это защищённый шкафчик для персональных вещей заключённого во время его пребывания в тюрьме.
     .suffix = 1
 
-ent-LockerWallPrisoner2 = настенный шкаф заключённого
+ent-LockerWallPrisoner2 = настенный шкаф заключённого
+
     .desc = { ent-LockerWallBasePrisoner.desc }
     .suffix = 2
 
-ent-LockerWallPrisoner3 = настенный шкаф заключённого
+ent-LockerWallPrisoner3 = настенный шкаф заключённого
+
     .desc = { ent-LockerWallBasePrisoner.desc }
     .suffix = 3
 
-ent-LockerWallPrisoner4 = настенный шкаф заключённого
+ent-LockerWallPrisoner4 = настенный шкаф заключённого
+
     .desc = { ent-LockerWallBasePrisoner.desc }
     .suffix = 4
 
-ent-LockerWallPrisoner5 = настенный шкаф заключённого
+ent-LockerWallPrisoner5 = настенный шкаф заключённого
+
     .desc = { ent-LockerWallBasePrisoner.desc }
     .suffix = 5
 
-ent-LockerWallPrisoner6 = настенный шкаф заключённого
+ent-LockerWallPrisoner6 = настенный шкаф заключённого
+
     .desc = { ent-LockerWallBasePrisoner.desc }
     .suffix = 6
 
-ent-LockerWallPrisoner7 = настенный шкаф заключённого
+ent-LockerWallPrisoner7 = настенный шкаф заключённого
+
     .desc = { ent-LockerWallBasePrisoner.desc }
     .suffix = 7
 
-ent-LockerWallPrisoner8 = настенный шкаф заключённого
+ent-LockerWallPrisoner8 = настенный шкаф заключённого
+
     .desc = { ent-LockerWallBasePrisoner.desc }
     .suffix = 8
 

@@ -97,7 +97,7 @@ ent-CrateRodentCage = хомячья клетка
     .desc = { ent-BaseCrate.desc }
 
 ent-CrateBaseLockBox = замок
-    .desc = A secure lock box. Funds from its sale will be distributed back to the department. Just remember: Cargo always takes a cut.
+    .desc = Средства от его продажи будут распределены обратно в отдел. Просто помните: Груз всегда берет разрез.
 
 ent-CrateLockBoxEngineering = инженерный ящик с замком
     .desc = { ent-CrateBaseLockBox.desc }
@@ -127,7 +127,7 @@ ent-CrateToyBox = коробка игрушек
     .suffix = Пустой
 
 ent-CrateCoffin = гроб
-    .desc = A comfy coffin, excellent place for the vampires and corpses.
+    .desc = Уютный гроб, отличное место для вампиров и трупов.
 
 ent-CrateWoodenGrave = могила
     .desc = Здесь кто-то умер...
@@ -147,6 +147,7 @@ ent-CrateTrashCartJani = мусорная тележка уборщика
     .desc = { ent-BaseCrate.desc }
     .suffix = { ent-CrateBaseSecure.suffix }
 
-ent-InvisibleCrate = ящик
+ent-InvisibleCrate = ящик
+
     .desc = { ent-BaseCrate.desc }
     .suffix = Стелс

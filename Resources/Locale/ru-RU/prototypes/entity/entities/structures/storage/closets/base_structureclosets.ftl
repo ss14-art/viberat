@@ -5,7 +5,7 @@ ent-ClosetSteelBase = { ent-ClosetBase }
     .desc = { ent-ClosetBase.desc }
 
 ent-BaseWallCloset = настенный шкаф
-    .desc = A standard-issue Nanotrasen storage unit, now on walls.
+    .desc = Стандартный блок хранения Nanotrasen, теперь на стенах.
 
 ent-SuitStorageBase = складское отделение
-    .desc = A fancy hi-tech storage unit made for storing space suits.
+    .desc = Причудливый высокотехнологичный блок хранения, предназначенный для хранения скафандров.

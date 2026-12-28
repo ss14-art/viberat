@@ -5,7 +5,7 @@ ent-ClosetRadiationSuit = шкаф радиационных костюмов
     .desc = Это хранилище для радиационных костюмов.
 
 ent-ClosetEmergency = аварийный шкаф
-    .desc = It's a storage unit for emergency breath masks and O2 tanks.
+    .desc = Это хранилище для аварийных дыхательных масок и резервуаров О2.
 
 ent-ClosetEmergencyN2 = аварийный азотный шкаф
     .desc = Заполнен спасательным снаряжением. При условии, что вы дышите азотом.
@@ -22,16 +22,20 @@ ent-ClosetJanitorBomb = шкаф сапёро-уборочного костюм�
 ent-ClosetL3 = шкаф снаряжения 3-го уровня биологической опасности
     .desc = Это хранилище для снаряжения 3-го уровня биологической опасности.
 
-ent-ClosetL3Science = шкаф снаряжения 3-го уровня биологической опасности
+ent-ClosetL3Science = шкаф снаряжения 3-го уровня биологической опасности
+
     .desc = { ent-ClosetL3.desc }
 
-ent-ClosetL3Virology = шкаф снаряжения 3-го уровня биологической опасности
+ent-ClosetL3Virology = шкаф снаряжения 3-го уровня биологической опасности
+
     .desc = { ent-ClosetL3.desc }
 
-ent-ClosetL3Security = шкаф снаряжения 3-го уровня биологической опасности
+ent-ClosetL3Security = шкаф снаряжения 3-го уровня биологической опасности
+
     .desc = { ent-ClosetL3.desc }
 
-ent-ClosetL3Janitor = шкаф снаряжения 3-го уровня биологической опасности
+ent-ClosetL3Janitor = шкаф снаряжения 3-го уровня биологической опасности
+
     .desc = { ent-ClosetL3.desc }
 
 ent-ClosetMaintenance = технический шкаф
