@@ -1,5 +1,5 @@
 ent-AirSensor = датчик воздуха
-    .desc = Air sensor. It senses air.
+    .desc = Датчик воздуха. Он чувствует воздух.
 
 ent-AirSensorAssembly = сборка датчика воздуха
-    .desc = Air sensor assembly. An assembly of air sensors?
+    .desc = Сборка датчиков воздуха. Сборка датчиков воздуха?

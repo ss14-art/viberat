@@ -1,5 +1,5 @@
 ent-HydroponicsSoil = почва
-    .desc = A mix of organic matter and minerals creating a soil to grow your plant in space. Seems to be dry.
+    .desc = Смесь органических веществ и минералов, создающих почву для выращивания растений в космосе.
 
 ent-FungalSoil = грибковая почва
-    .desc = A mix of organic matter and fungal root creating a soil to grow your plant in space. Seems to be dry.
+    .desc = Смесь органических веществ и грибковых корней, создающих почву для выращивания растений в космосе.

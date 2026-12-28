@@ -1,5 +1,5 @@
 ent-ChangelingFleshCocoon = плоть кокон
-    .desc = An oozing mass of flesh, encasing a victim and harvesting their body for nutrients.
+    .desc = Сосущая масса плоти, поглощающая жертву и собирающая их тело для питательных веществ.
 
 ent-ChangelingFleshCocoonHeadstart = { ent-ChangelingFleshCocoon }
     .desc = { ent-ChangelingFleshCocoon.desc }
