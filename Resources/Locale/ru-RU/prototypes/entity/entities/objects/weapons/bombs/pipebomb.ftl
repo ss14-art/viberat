@@ -1,10 +1,11 @@
-ent-PipeBomb = pipe bomb
-    .desc = An improvised explosive made from pipes and wire.
+ent-PipeBomb = трубчатая бомба
+    .desc = Самодельное взрывное устройство, изготовленное из трубы и проводов.
 
-ent-PipeBombGunpowder = pipe bomb
-    .desc = An improvised explosive made from a pipe. This one has no gunpowder.
-    .suffix = Gunpowder
+ent-PipeBombGunpowder = трубчатая бомба
+    .desc = Самодельное взрывное устройство, изготовленное из трубы. В этом нет пороха.
+    .suffix = Порох
 
-ent-PipeBombCable = pipe bomb
-    .desc = An improvised explosive made from a pipe. This one has no cable.
-    .suffix = Cable
+ent-PipeBombCable = трубчатая бомба
+    .desc = Самодельное взрывное устройство, изготовленное из трубы. В этом нет проводов.
+    .suffix = Провода
+

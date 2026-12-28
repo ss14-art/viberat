@@ -1,7 +1,7 @@
-ent-BaseMagazineBoxLightRifle = ammunition box (.30 rifle)
+ent-BaseMagazineBoxLightRifle = Боекомплект (.30 винтовка)
 
-ent-MagazineBoxLightRifleBig = ammunition box (.30 rifle)
-    .suffix = Big
+ent-MagazineBoxLightRifleBig = Боекомплект (.30 винтовка)
+    .suffix = Большой
 
 ent-MagazineBoxLightRifle = коробка патронов (.30 винтовочные)
     .desc = Картонная коробка для стандартных винтовочных патронов .30.
