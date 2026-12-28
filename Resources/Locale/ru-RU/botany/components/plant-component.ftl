@@ -9,6 +9,6 @@ plant-component-ligneous-cant-harvest-message = Растение слишком 
 plant-component-improper-heat-warning = Растение [color=orange]температурные условия[/color] Они не подходят.
 plant-component-improper-pressure-warning = Растение [color=lightblue]Условия давления[/color] Они не подходят.
 plant-component-missing-gas-warning = Растение [color=skyblue]газовые условия[/color] Они не подходят.
-plant-component-toxins-high-warning = The [color=mediumpurple]уровень токсинов[/color] Это опасно для этого растения.
-plant-component-weeds-high-warning = The [color=lightgreen]уровень сорняков[/color] Это опасно для этого растения.
-plant-component-pests-high-warning = The [color=gray]уровень вредителей[/color] Это опасно для этого растения.
+plant-component-toxins-high-warning = [color=mediumpurple]Уровень токсинов[/color] опасен для этого растения.
+plant-component-weeds-high-warning = [color=lightgreen]Уровень сорняков[/color] опасен для этого растения.
+plant-component-pests-high-warning = [color=gray]Уровень вредителей[/color] опасен для этого растения.
