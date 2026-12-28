@@ -1,4 +1,4 @@
-ent-BaseLighter = basic lighter
+ent-BaseLighter = базовый зажигалка
 
 ent-Lighter = простая зажигалка
     .desc = Простая пластмассовая зажигалка.
@@ -31,7 +31,7 @@ ent-CentCommFlippo = гравированная флиппо ЦК
     .desc = Роскошная флиппо с нефритовым тиснением и позолотой, оснащённая блюспейс джет-струёй. Замок с миниатюрным считывателем доступа, реагирует только на сотрудников Центрального Командования. Самая изысканная зажигалка.
     .suffix = НЕ МАППИТЬ
 
-ent-SpiderclanFlippo = Spider-Clan lighter
+ent-SpiderclanFlippo = Скриншоты Spider-Clan Lighter
     .desc = A high tech jet lighter, engineered to function even in deep space. Runs on a tiny microfusion cell.
 
 ent-WaffleCoFlippo = зажигалка флиппо Ваффель Ко.

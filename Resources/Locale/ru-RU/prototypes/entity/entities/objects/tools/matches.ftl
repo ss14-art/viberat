@@ -1,7 +1,7 @@
 ent-Matchstick = спичка
     .desc = Простая спичка, используемая для поджигания хороших курительных смесей.
 
-ent-MatchstickSpent = { ent-Matchstick }
+ent-MatchstickSpent = спичка
     .desc = { ent-Matchstick.desc }
     .suffix = Использованный
 
