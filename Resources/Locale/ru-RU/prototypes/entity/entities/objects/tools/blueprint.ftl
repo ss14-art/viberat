@@ -1,4 +1,4 @@
-ent-BaseBlueprint = blueprint
+ent-BaseBlueprint = чертеж
     .desc = A blueprint for some machine. It can be inserted into an autolathe.
 
 ent-BlueprintFulton = чертёж фултона

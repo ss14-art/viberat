@@ -160,7 +160,7 @@ ent-FloorTileItemSnow = плитка снега
 ent-FloorTileItemWoodPattern = деревянный узорчатый пол
     .desc = { ent-FloorTileItemBase.desc }
 
-ent-FloorTileItemFlesh = flesh floor
+ent-FloorTileItemFlesh = плоть
     .desc = { ent-FloorTileItemBase.desc }
 
 ent-FloorTileItemSteelMaint = стальной технический пол
