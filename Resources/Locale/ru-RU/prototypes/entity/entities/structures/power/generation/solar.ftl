@@ -1,28 +1,28 @@
 ent-SolarPanelBasePhysSprite = солнечная панель
 
-ent-SolarPanelPlasma = solar panel plasma
+ent-SolarPanelPlasma = Солнечная плазма
     .desc = A few sheets of plasma glass that generate electricity when hit by photons.
 
-ent-SolarPanelUranium = solar panel uranium
+ent-SolarPanelUranium = Солнечный уран Solar Uran
     .desc = A few sheets of uranium glass that generate electricity when hit by photons.
 
-ent-SolarPanel = solar panel
+ent-SolarPanel = Солнечная панель
     .desc = A few sheets of glass that generate electricity when hit by photons.
 
-ent-SolarPanelBroken = solar panel
-    .desc = A broken solar panel.
+ent-SolarPanelBroken = Солнечная панель
+    .desc = Разбитая солнечная панель.
     .suffix = Сломано
 
-ent-SolarPanelPlasmaBroken = plasma solar panel
-    .desc = A broken plasma solar panel.
+ent-SolarPanelPlasmaBroken = плазменная солнечная панель
+    .desc = Разбитая плазменная солнечная панель.
     .suffix = Сломано
 
-ent-SolarPanelUraniumBroken = uranium solar panel
-    .desc = A broken uranium solar panel.
+ent-SolarPanelUraniumBroken = Солнечная батарея из урана
+    .desc = Разбитая солнечная панель из урана.
     .suffix = Сломано
 
-ent-SolarAssembly = solar assembly
+ent-SolarAssembly = Солнечная сборка
     .desc = A solar assembly. Anchor to a wire to start building a solar panel.
 
-ent-SolarTracker = solar tracker
+ent-SolarTracker = Солнечный трекер
     .desc = A solar tracker. Tracks the nearest star.
