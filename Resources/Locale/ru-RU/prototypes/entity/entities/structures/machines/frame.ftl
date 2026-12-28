@@ -5,4 +5,5 @@ ent-UnfinishedMachineFrame = машинный каркас
 ent-MachineFrame = машинный каркас
     .suffix = Готовы
 
+    .desc = Служебная сущность «MachineFrame».
 ent-MachineFrameDestroyed = разрушенный машинный каркас

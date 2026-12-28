@@ -31,5 +31,7 @@ ent-RedShuttleLaser = красный лазерный луч шаттла
 ent-DebugLaser = отладочный лазерный луч
     .suffix = Отладка
 
+    .desc = Служебная сущность «DebugLaser».
 ent-DebugLaserGib = отладочный расчленяющий луч
     .suffix = Отладка
+    .desc = Служебная сущность «DebugLaserGib».

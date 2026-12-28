@@ -1,34 +1,56 @@
 ent-BaseAnomalyInjector = инжектор аномалии
 
-ent-AnomalyTrapPyroclastic = инъектор аномалии
+ent-AnomalyTrapPyroclastic = инъектор аномалии
+
     .suffix = пирокластический
 
-ent-AnomalyTrapElectricity = инъектор аномалии
+    .desc = Служебная сущность «AnomalyTrapPyroclastic».
+ent-AnomalyTrapElectricity = инъектор аномалии
+
     .suffix = Электричество
 
-ent-AnomalyTrapShadow = инъектор аномалии
+    .desc = Служебная сущность «AnomalyTrapElectricity».
+ent-AnomalyTrapShadow = инъектор аномалии
+
     .suffix = Тень
 
-ent-AnomalyTrapIce = инъектор аномалии
+    .desc = Служебная сущность «AnomalyTrapShadow».
+ent-AnomalyTrapIce = инъектор аномалии
+
     .suffix = лед
 
-ent-AnomalyTrapFlora = инъектор аномалии
+    .desc = Служебная сущность «AnomalyTrapIce».
+ent-AnomalyTrapFlora = инъектор аномалии
+
     .suffix = Флора
 
-ent-AnomalyTrapBluespace = инъектор аномалии
+    .desc = Служебная сущность «AnomalyTrapFlora».
+ent-AnomalyTrapBluespace = инъектор аномалии
+
     .suffix = Голубой космос
 
-ent-AnomalyTrapFlesh = инъектор аномалии
+    .desc = Служебная сущность «AnomalyTrapBluespace».
+ent-AnomalyTrapFlesh = инъектор аномалии
+
     .suffix = плоть
 
-ent-AnomalyTrapGravity = инъектор аномалии
+    .desc = Служебная сущность «AnomalyTrapFlesh».
+ent-AnomalyTrapGravity = инъектор аномалии
+
     .suffix = гравитация
 
-ent-AnomalyTrapTech = инъектор аномалии
+    .desc = Служебная сущность «AnomalyTrapGravity».
+ent-AnomalyTrapTech = инъектор аномалии
+
     .suffix = Техника
 
-ent-AnomalyTrapRock = инъектор аномалии
+    .desc = Служебная сущность «AnomalyTrapTech».
+ent-AnomalyTrapRock = инъектор аномалии
+
     .suffix = рок
 
-ent-AnomalyTrapSanta = инъектор аномалии
+    .desc = Служебная сущность «AnomalyTrapRock».
+ent-AnomalyTrapSanta = инъектор аномалии
+
     .suffix = Санта-Клаус
+    .desc = Служебная сущность «AnomalyTrapSanta».
