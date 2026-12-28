@@ -27,7 +27,7 @@ book-text-ame-scribbles =
     Золотое правило - 2 впрыска на 1 ядро. В целях экономии топлива можно поставить меньше.
     Поставите больше - и это приведёт к перегреву ДАМ, что в конечном итоге вызовет взрыв. Давайте без этого.
     Не забывайте заправлять ДАМ, так как топливо имеет тенденцию заканчиваться в самый неподходящий момент.
-book-text-agrichemkit-manual = Thank you for choosing the safe-for-all-ages NanoTrasen Agri-Chem is Fun! chemistry kit, the best learning-adjacent toy of 2468! Be prepared to discover all about the biggest innovations in agriculture since people buried fish with their corn seeds.
+book-text-agrichemkit-manual = Спасибо, что выбрали безопасный для всех возрастов набор для химии NanoTrasen Agri-Chem - Fun!, лучшую игрушку 2468 года, которая будет доступна для обучения! Будьте готовы узнать все о самых больших инновациях в сельском хозяйстве, поскольку люди хоронили рыбу с семенами кукурузы.
       Contents:
       5 handily labeled 30u bottles, 1 each of nitrogen, phosphorus, hydrogen, potassium, and ethanol
       2 Safe-T-Fun(TM) sized 5u vials, 1 each of chlorine and radium
