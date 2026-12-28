@@ -83,7 +83,7 @@ ent-ClothingOuterHardsuitERTEngineer = Жесткий костюм инжене�
 ent-ClothingOuterHardsuitERTMedical = Жесткий костюм врача ЭРТ
     .desc = Защитный костюм, который носят медики команды экстренного реагирования.
 
-ent-ClothingOuterHardsuitERTSecurity = Жесткий костюм ERT Security
+ent-ClothingOuterHardsuitERTSecurity = Опасность ERT Security
     .desc = Защитный костюм, который носят сотрудники службы безопасности группы реагирования на чрезвычайные ситуации.
 
 ent-ClothingOuterHardsuitERTJanitor = Жесткий костюм уборщика ЭРТ

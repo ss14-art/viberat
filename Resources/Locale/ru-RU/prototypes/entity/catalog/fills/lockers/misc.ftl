@@ -8,8 +8,8 @@ ent-LockerSyndicateWallFilled = { ent-LockerWallSyndicate }
 
 ent-ClosetMaintenanceFilledRandom = { ent-ClosetMaintenance }
     .desc = { ent-ClosetMaintenance.desc }
-    .suffix = Заполнено, Random
+    .suffix = Взломанный, случайный
 
 ent-ClosetWallMaintenanceFilledRandom = { ent-ClosetWall }
     .desc = { ent-ClosetWall.desc }
-    .suffix = Заполнено, Random
+    .suffix = Взломанный, случайный

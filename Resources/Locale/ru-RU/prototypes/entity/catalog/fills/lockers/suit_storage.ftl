@@ -4,7 +4,7 @@ ent-SuitStorageEVA = { ent-SuitStorageBase }
 
 ent-SuitStorageEVAAlternate = { ent-SuitStorageBase }
     .desc = { ent-SuitStorageBase.desc }
-    .suffix = Ева, Large Helmet
+    .suffix = Ева, большой шлем
 
 ent-SuitStorageEVAEmergency = { ent-SuitStorageBase }
     .desc = { ent-SuitStorageBase.desc }
