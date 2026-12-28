@@ -1,5 +1,5 @@
 ent-WeaponStaffHealing = Персонал исцеления
-    .desc = You don't foresee having to use this in your quest for carnage too often.
+    .desc = Вы не предвидите, что вам придется использовать это в своих поисках резни слишком часто.
 
 ent-WeaponStaffPolymorphDoor = Персонал входа
     .desc = Когда вам нужен маршрут для бегства.

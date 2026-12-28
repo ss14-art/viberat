@@ -2,16 +2,16 @@ ent-BaseWeaponPistol = Базовый пистолет
     .desc = Корневая точка и стрельба.
 
 ent-WeaponPistolViper = Гадюка
-    .desc = A common handgun illegally modified by the Syndicate. The Viper sports a selector switch between semi-auto and ‘rock and roll’. The standard sidearm for any soldier who fights under the three serpents. Feeds from .35 pistol magazines.
+    .desc = Обычный пистолет, незаконно модифицированный синдикатом. Вайпер имеет переключатель селектора между полуавто и «рок-н-роллом». Стандартное оружие для любого солдата, который сражается под тремя змеями. Корм из пистолетных журналов .35.
 
 ent-WeaponPistolEchis = Эфа
     .desc = Версия пистолета «Гадюка» для боргов. Пополняет запас патронов из встроенного самозарядного фабрикатора.
 
 ent-WeaponPistolCobra = Кобра
-    .desc = Integrally suppressed semi-automatic pistol used by the Syndicate, firing caseless subsonic rounds. Favored by any agent who likes to keep things quiet and leave no evidence behind. Feeds from .25 pistol magazines.
+    .desc = Интегрально подавленный полуавтоматический пистолет, используемый Синдикатом, стреляет бесказеозными дозвуковыми патронами. Любому агенту, который любит держать вещи в секрете и не оставлять никаких улик. Корм из журналов с пистолетами .25.
 
 ent-WeaponPistolMk58 = МК 58
-    .desc = Designed by Nanotrasen’s Small Arms Division, the Mk58 is a conventional semi-automatic pistol with a simple recoil-operated action and excellent reliability. The standard sidearm of Nanotrasen’s station security and emergency response teams. Feeds from .35 pistol magazines.
+    .desc = Разработанный дивизией стрелкового оружия Nanotrasen, Mk58 представляет собой обычный полуавтоматический пистолет с простым действием отдачи и отличной надежностью. Стандартное оружие команд безопасности станции Nanotrasen и реагирования на чрезвычайные ситуации.
 
 ent-WeaponPistolN1984 = N1984
-    .desc = An exceptionally powerful ‘hand cannon’ designed as part of Nanotrasen's BFG initiative. Chambered in .45, the lord’s caliber, it is generally considered too unwieldy for standard use but has become something of a status symbol among Nanotrasen officials. Feeds from .45 pistol magazines.
+    .desc = Исключительно мощная «ручная пушка», разработанная в рамках инициативы BFG Нанотрасена. Занятая в .45, калибр лорда, она, как правило, считается слишком громоздкой для стандартного использования, но стала чем-то вроде символа статуса среди чиновников Нанотрасена.

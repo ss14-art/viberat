@@ -9,12 +9,14 @@ ent-BorgLauncherCreamPie = экспериментальный пирогомёт
     .desc = Доставляйте щедрую порцию крема прямо в лицо экипажу! Автоматически выпекает пироги со временем.
 
 ent-LauncherSyringe = шприцевое ружье
-    .desc = Load full of poisoned syringes for optimal fun.
+    .desc = Загрузка полна отравленных шприцев для оптимального удовольствия.
 
-ent-WeaponImprovisedPneumaticCannonGun = импровизированная пневматическая пушка
+ent-WeaponImprovisedPneumaticCannonGun = импровизированная пневматическая пушка
+
     .desc = { ent-WeaponImprovisedPneumaticCannon.desc }
     .suffix = Оружие
 
-ent-WeaponImprovisedPneumaticCannonAdmeme = импровизированная пневматическая пушка
+ent-WeaponImprovisedPneumaticCannonAdmeme = импровизированная пневматическая пушка
+
     .desc = { ent-WeaponImprovisedPneumaticCannon.desc }
     .suffix = Админ
