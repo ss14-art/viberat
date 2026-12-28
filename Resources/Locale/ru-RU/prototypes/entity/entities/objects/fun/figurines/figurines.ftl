@@ -1,5 +1,5 @@
-ent-BaseFigurine = figurine
-    .desc = A small miniature.
+ent-BaseFigurine = фигурка
+    .desc = Маленькая миниатюра.
 
 ent-ToyFigurineHeadOfPersonnel = фигурка главы персонала
     .desc = Фигурка, изображающая прославленного главу всея персонала, как обычно, отсутствующего в своём кабинете.

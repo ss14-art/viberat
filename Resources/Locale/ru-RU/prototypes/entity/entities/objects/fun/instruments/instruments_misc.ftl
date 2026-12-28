@@ -1,29 +1,29 @@
-ent-MusicalLungInstrument = musical lung
-    .desc = The spiritual and magical lung of a former opera singer. Though, to be honest, the vocal chords make the performance.
+ent-MusicalLungInstrument = музыкальное лёгкое
+    .desc = Духовное и магическое лёгкое бывшей оперной певицы. Хотя, если честно, всё выступление делают голосовые связки.
 
-ent-SeashellInstrument = seashell
-    .desc = For laying down the shoreline beat.
+ent-SeashellInstrument = морская раковина
+    .desc = Для создания ритма береговой линии.
 
-ent-BirdToyInstrument = bird whistle
-    .desc = A delightful little whistle in the shape of a bird. It sings beautifully.
+ent-BirdToyInstrument = птичий свисток
+    .desc = Очаровательный маленький свисток в форме птички. Он прекрасно звучит.
 
-ent-PhoneInstrument = red phone
-    .desc = Should anything ever go wrong...
+ent-PhoneInstrument = красный телефон
+    .desc = Если что-то пойдёт не так...
 
-ent-PhoneInstrumentSyndicate = blood-red phone
-    .desc = For evil people to call their friends.
+ent-PhoneInstrumentSyndicate = кроваво-красный телефон
+    .desc = Для злых людей, для связи с друзьями.
 
-ent-HelicopterInstrument = toy helicopter
-    .desc = Ch-ka-ch-ka-ch-ka-ch-ka-ch-ka-ch-ka...
+ent-HelicopterInstrument = игрушечный вертолёт
+    .desc = Ч-ка-ч-ка-ч-ка-ч-ка-ч-ка-ч-ка...
 
-ent-CannedApplauseInstrument = canned applause
-    .desc = Seems like someone already used it all up...
+ent-CannedApplauseInstrument = консервированные аплодисменты
+    .desc = Похоже, кто-то уже всё израсходовал...
 
-ent-GunpetInstrument = gunpet
-    .desc = Why do you need to examine this? Is it not self-explanatory?
+ent-GunpetInstrument = писольлет
+    .desc = Зачем вам проверять его? Разве это не очевидно?
 
-ent-BikeHornInstrument = gilded bike horn
-    .desc = An exquisitely decorated bike horn, capable of honking in a variety of notes.
+ent-BikeHornInstrument = позолоченный велосипедный клаксон
+    .desc = Изысканно украшенный велосипедный клаксон, способный издавать разнообразные ноты.
 
-ent-BananaPhoneInstrument = banana phone
-    .desc = A direct line to the Honkmother. Seems to always go to voicemail.
+ent-BananaPhoneInstrument = бананафон
+    .desc = Прямая линия с Хонкоматерью. Почему-то все вызовы идут в голосовую почту.

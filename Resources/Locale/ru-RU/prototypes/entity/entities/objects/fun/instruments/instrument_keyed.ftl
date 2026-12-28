@@ -1,16 +1,17 @@
-ent-SynthesizerInstrument = synthesizer
-    .desc = { ent-BaseHandheldInstrument.desc }
+ent-SynthesizerInstrument = синтезатор
+    .desc = Это музыкальный инструмент.
 
-ent-SuperSynthesizerInstrument = super synthesizer
-    .desc = Blasting the ghetto with Touhou MIDIs since 2020.
+ent-SuperSynthesizerInstrument = суперсинтезатор
+    .desc = Разрываем гетто с помощью Touhou MIDIs с 2020 года.
     .suffix = Адмирал
 
-ent-SuperSynthesizerNoLimitInstrument = { ent-SuperSynthesizerInstrument }
+ent-SuperSynthesizerNoLimitInstrument = безлимитный суперсинтезатор
     .desc = { ent-SuperSynthesizerInstrument.desc }
     .suffix = NoLimits Admin
 
-ent-AccordionInstrument = accordion
-    .desc = { ent-BaseHandheldInstrument.desc }
+ent-AccordionInstrument = аккордеон
+    .desc = Это музыкальный инструмент.
 
-ent-KalimbaInstrument = kalimba
-    .desc = The power of a piano right at your thumbs.
+ent-KalimbaInstrument = калимба
+    .desc = Мощь фортепиано прямо под вашими пальцами.
+

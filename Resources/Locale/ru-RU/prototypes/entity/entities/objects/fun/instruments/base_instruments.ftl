@@ -1,6 +1,6 @@
 ent-BaseHandheldInstrument =
-    .desc = That's an instrument.
+    .desc = Это инструмент.
 
-ent-BasePlaceableInstrument = baseinstrument
+ent-BasePlaceableInstrument = базовый инструмент
 
-ent-BasePlaceableInstrumentRotatable = baseinstrumentrotatable
+ent-BasePlaceableInstrumentRotatable = удобряемый
