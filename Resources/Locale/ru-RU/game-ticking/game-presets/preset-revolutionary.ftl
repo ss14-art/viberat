@@ -1,5 +1,5 @@
 roles-antag-rev-head-name = Глава революции
-roles-antag-rev-head-objective = Assume control of the station by converting people to your cause and eliminating all members of Command.
+roles-antag-rev-head-objective = Возьми управление станцией, переведя людей в свою команду и уничтожив всех членов командования.
 head-rev-role-greeting =
     Ты - революционер. You are tasked with removing all of Command from power through death, restraint, or conversion.
     The Syndicate has sponsored you with a flash that converts others to your cause. Beware, this won't work on those with eye protection or mindshield implants. Remember that Command and Security are implanted with mindshields as part of the hiring process.
@@ -9,7 +9,7 @@ head-rev-briefing =
     Kill, restrain, or convert all members of Command to take over the station.
 head-rev-break-mindshield = Имплант "Щит разума" был уничтожен!
 roles-antag-rev-name = Революционер
-roles-antag-rev-objective = Ensure the safety of the head revolutionaries, and follow their orders to help them assume control of the station.
+roles-antag-rev-objective = Обеспечить безопасность главных революционеров и следовать их приказам, чтобы помочь им взять под контроль станцию.
 rev-break-control =
     { $name } { GENDER($name) ->
         [male] вспомнил, кому он верен

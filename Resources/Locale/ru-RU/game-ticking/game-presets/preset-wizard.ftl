@@ -23,7 +23,7 @@ objective-issuer-swf = [color=turquoise]Федерация космически�
 wizard-title = Волшебник
 wizard-description = На станции есть волшебник! You never know what they might do.
 roles-antag-wizard-name = Волшебник
-roles-antag-wizard-objective = Use your mastery of the arcane to sow chaos and discord.
+roles-antag-wizard-objective = Используйте свое мастерство в тайне, чтобы посеять хаос и раздор.
 wizard-role-greeting =
     Время волшебников!
     Tensions between the Space Wizards Federation and Nanotrasen are on the rise. You've been selected to pay a visit to one of Nanotrasen's space stations and "remind" them why wizards are not to be trifled with.
