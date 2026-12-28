@@ -5,7 +5,7 @@ ent-PaperWrittenAMEScribbles = { ent-Paper }
 ent-HoloparasiteInfo = Условия и положения голопаразитов
     .desc = Небольшой объемный дисплей для документов заставляет задуматься, не слишком ли высок законный бюджет Cybersun.
 
-ent-PaperAgrichemManual = NT «AgriChem Is Fun» (документальный фильм)
+ent-PaperAgrichemManual = Руководство НТ «Агрохимия - это весело»
     .desc = Единый лист инструкций, который пришел в комплекте.
 
 ent-PaperWrittenCombatBakeryKit = Боевой хлебопекарный комплект инструкция

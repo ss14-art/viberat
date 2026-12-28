@@ -8,4 +8,4 @@ ent-LockerSyndicateShipGearBasic = { ent-LockerSyndicate }
 
 ent-LockerSyndicateShipGearBasicChameleonKit = { ent-LockerSyndicate }
     .desc = { ent-LockerSyndicate.desc }
-    .suffix = Главная→Исполнители→Chameleon Kit→Random
+    .suffix = Основной комплект → случайный набор хамелеона

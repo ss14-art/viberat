@@ -1,6 +1,6 @@
 ent-AppearanceDwarf = карликовый внешний вид
 
-ent-MobDwarf = Urist McHands The Dwarf (альбом)
+ent-MobDwarf = Дворф Урист МакХэндс
 
 ent-OrganDwarf =
     .suffix = карлик
