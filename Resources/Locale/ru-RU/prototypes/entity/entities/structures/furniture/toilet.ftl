@@ -17,7 +17,7 @@ ent-ToiletDirtyWater = унитаз
 ent-ToiletFilled = унитаз
 
     .desc = { ent-ToiletEmpty.desc }
-    .suffix = Оригинальное название: Random Cistern Loot
+    .suffix = Случайная добыча из цистерны
 
 ent-ToiletDirtyWaterFilled = унитаз
 
