@@ -1,2 +1,2 @@
-ent-Bookshelf = bookshelf
-    .desc = Mostly filled with books.
+ent-Bookshelf = книжная полка
+    .desc = В основном заполнены книгами.

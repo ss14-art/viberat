@@ -1,72 +1,72 @@
-ent-SeatBase = chair
+ent-SeatBase = стул
     .desc = You sit in this. Either by will or force.
 
-ent-UnanchoredChairBase = chair
+ent-UnanchoredChairBase = стул
 
-ent-ChairBase = chair
+ent-ChairBase = стул
 
-ent-OfficeChairBase = chair
+ent-OfficeChairBase = стул
 
-ent-StoolBase = stool
+ent-StoolBase = стул
 
-ent-Chair = chair
+ent-Chair = стул
     .desc = { ent-SeatBase.desc }
 
 ent-ChairGreyscale = стул
     .desc = { ent-SeatBase.desc }
     .suffix = Белый
 
-ent-Stool = stool
-    .desc = Apply butt.
+ent-Stool = стул
+    .desc = Прикладывай задницу.
 
-ent-StoolBar = bar stool
+ent-StoolBar = барный стул
     .desc = { ent-SeatBase.desc }
 
-ent-ChairBrass = brass chair
+ent-ChairBrass = латунный стул
     .desc = { ent-SeatBase.desc }
 
-ent-ChairOfficeLight = white office chair
+ent-ChairOfficeLight = Белый офисный стул
     .desc = { ent-SeatBase.desc }
 
-ent-ChairOfficeDark = dark office chair
+ent-ChairOfficeDark = Темный офисный стул
     .desc = { ent-SeatBase.desc }
 
-ent-ComfyChair = comfy chair
-    .desc = It looks comfy.
+ent-ComfyChair = удобный стул
+    .desc = Выглядит уютно.
 
-ent-ChairPilotSeat = pilot seat
-    .desc = The pilot seat of a prestigious ship.
+ent-ChairPilotSeat = пилотное кресло
+    .desc = Пилотное кресло престижного корабля.
 
-ent-ChairWood = wooden chair
+ent-ChairWood = деревянный стул
     .desc = { ent-SeatBase.desc }
 
 ent-ChairRitual = ритуальный стул
     .desc = Выглядит неудобно.
 
-ent-ChairMeat = meat chair
-    .desc = Uncomfortably sweaty.
+ent-ChairMeat = мясной стул
+    .desc = Неудобно потный.
 
 ent-ChairCursed = проклятый стул
     .desc = Он смотрит в ответ.
 
-ent-ChairWeb = web chair
-    .desc = For true web developers.
+ent-ChairWeb = веб-студия
+    .desc = Настоящие веб-разработчики.
 
-ent-ChairFolding = folding chair
+ent-ChairFolding = складной стул
     .desc = If you carry six of these you become the coolest kid at church.
 
-ent-ChairFoldingSpawnFolded = { ent-ChairFolding }
+ent-ChairFoldingSpawnFolded = раскладной стул
     .desc = { ent-ChairFolding.desc }
     .suffix = Сложенный
 
-ent-SteelBench = steel bench
+ent-SteelBench = стальной скамейка
     .desc = A long chair made for a metro. Really standard design.
 
-ent-CardStool = cardboard stool
-    .desc = Make sure you sit *really* gently.
+ent-CardStool = картонный стул
+    .desc = Убедитесь, что вы сидите *действительно * мягко.
 
-ent-WoodenBench = wooden bench
+ent-WoodenBench = деревянная скамейка
     .desc = Did you get a splinter? Well, at least it’s eco friendly.
 
-ent-ChairXeno = xeno chair
+ent-ChairXeno = ксено-кресло
     .desc = { ent-SeatBase.desc }

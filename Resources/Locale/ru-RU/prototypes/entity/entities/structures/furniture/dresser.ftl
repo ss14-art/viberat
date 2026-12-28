@@ -1,6 +1,6 @@
-ent-Dresser = dresser
+ent-Dresser = комод
     .desc = Wooden dresser, can store things inside itself, ideal for underwear, and someone's kidneys?...
 
-ent-DresserFilled = { ent-Dresser }
+ent-DresserFilled = комод
     .desc = { ent-Dresser.desc }
     .suffix = Заполнено

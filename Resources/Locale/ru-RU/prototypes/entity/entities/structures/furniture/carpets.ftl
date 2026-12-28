@@ -1,47 +1,47 @@
-ent-CarpetBase = carpet
-    .desc = Fancy walking surface.
+ent-CarpetBase = ковер
+    .desc = Причудливая пешеходная поверхность.
 
-ent-Carpet = { ent-CarpetBase }
+ent-Carpet = ковёр
     .desc = { ent-CarpetBase.desc }
     .suffix = Красный
 
-ent-CarpetBlack = { ent-CarpetBase }
+ent-CarpetBlack = ковёр
     .desc = { ent-CarpetBase.desc }
     .suffix = Чёрный
 
-ent-CarpetPink = { ent-CarpetBase }
+ent-CarpetPink = ковёр
     .desc = { ent-CarpetBase.desc }
     .suffix = Розовый
 
-ent-CarpetBlue = { ent-CarpetBase }
+ent-CarpetBlue = ковёр
     .desc = { ent-CarpetBase.desc }
     .suffix = Синий
 
-ent-CarpetGreen = { ent-CarpetBase }
+ent-CarpetGreen = ковёр
     .desc = { ent-CarpetBase.desc }
     .suffix = Зелёный
 
-ent-CarpetOrange = { ent-CarpetBase }
+ent-CarpetOrange = ковёр
     .desc = { ent-CarpetBase.desc }
     .suffix = Оранжевый
 
-ent-CarpetSBlue = { ent-CarpetBase }
+ent-CarpetSBlue = ковёр
     .desc = { ent-CarpetBase.desc }
     .suffix = Небесно-голубой
 
-ent-CarpetPurple = { ent-CarpetBase }
+ent-CarpetPurple = ковёр
     .desc = { ent-CarpetBase.desc }
     .suffix = Фиолетовый
 
-ent-CarpetCyan = { ent-CarpetBase }
+ent-CarpetCyan = ковёр
     .desc = { ent-CarpetBase.desc }
     .suffix = Голубой
 
-ent-CarpetWhite = { ent-CarpetBase }
+ent-CarpetWhite = ковёр
     .desc = { ent-CarpetBase.desc }
     .suffix = Белый
 
 ent-CarpetChapel = ковёр церкви
 
-ent-CarpetCard = cardboard "carpet"
-    .desc = Even lino is better.
+ent-CarpetCard = картонный «ковер»
+    .desc = Даже Лино лучше.
