@@ -2,7 +2,7 @@ ent-Smoke = дым
 
 ent-TearGasSmoke = слезоточивый газ
 
-ent-TearGasSmokeWhite = { ent-TearGasSmoke }
+ent-TearGasSmokeWhite = слезоточивый газ
 
 ent-WizardSmoke = дым
 

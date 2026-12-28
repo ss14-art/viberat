@@ -1,20 +1,20 @@
 ent-BasePortal = Bluespace Портал
     .desc = Перевозит вас в связанное место назначения!
 
-ent-PortalRed = { ent-BasePortal }
+ent-PortalRed = блюспейс портал
     .desc = Этот больше похож на редспейс портал.
 
-ent-PortalBlue = { ent-BasePortal }
+ent-PortalBlue = блюспейс портал
     .desc = { ent-BasePortal.desc }
 
-ent-PortalArtifact = { ent-BasePortal }
+ent-PortalArtifact = блюспейс портал
     .desc = { ent-BasePortal.desc }
 
 ent-ShadowPortal = теневой разлом
     .desc = Выглядит нестабильно.
 
-ent-PortalGatewayBlue = { ent-BasePortal }
+ent-PortalGatewayBlue = блюспейс портал
     .desc = { ent-BasePortal.desc }
 
-ent-PortalGatewayOrange = { ent-BasePortal }
+ent-PortalGatewayOrange = блюспейс портал
     .desc = { ent-BasePortal.desc }

@@ -7,14 +7,14 @@ ent-ClickTestRotatingCornerVisible = ClickTestRotatingCornerVisible
 ent-ClickTestRotatingCornerVisibleNoRot = ClickTestRotatingCornerVisibleNoRot
     .suffix = { ent-ClickTestBase.suffix }
 
-ent-ClickTestRotatingCornerInvisible = ClickTestRotatingCornerInvisible
+ent-ClickTestRotatingCornerInvisible = ClickTestRotatingCornerНевидимый
     .suffix = { ent-ClickTestBase.suffix }
 
-ent-ClickTestRotatingCornerInvisibleNoRot = ClickTestRotatingCornerInvisibleNoRot
+ent-ClickTestRotatingCornerInvisibleNoRot = ClickTestRotatingCornerНевидимыйНот
     .suffix = { ent-ClickTestBase.suffix }
 
 ent-ClickTestFixedCornerVisible = ClickTestFixedCornerVisible
     .suffix = { ent-ClickTestBase.suffix }
 
-ent-ClickTestFixedCornerInvisible = ClickTestFixedCornerInvisible
+ent-ClickTestFixedCornerInvisible = ClickTestFixedCornerНевидимый
     .suffix = { ent-ClickTestBase.suffix }
