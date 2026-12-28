@@ -1,5 +1,5 @@
 ent-BaseRockGibtonite =
-    .suffix = Gibtonite
+    .suffix = Гибтонит
 
 ent-BaseVeinCoal =
     .desc = Жила, богатая углём.
@@ -39,133 +39,133 @@ ent-BaseVeinSalt =
 
 ent-BaseVeinArtifactFragment =
     .desc = Жила, богатая странными артефактами.
-    .suffix = Artifact Fragment
+    .suffix = Артефактный фрагмент
 
 ent-BaseVeinRandom =
-    .desc = A vein rich with strange artifacts.
-    .suffix = 33% Random Ores
+    .desc = Вена, богатая странными артефактами.
+    .suffix = 33% случайные оры
 
-ent-BaseAsteroidRockVisuals = asteroid rock
-    .desc = A rocky asteroid.
+ent-BaseAsteroidRockVisuals = астероидный камень
+    .desc = Скалистый астероид.
 
-ent-AsteroidRock = { ent-BaseAsteroidRockVisuals }
+ent-AsteroidRock = астероидный камень
     .desc = { ent-BaseAsteroidRockVisuals.desc }
 
-ent-AsteroidRockCoal = { ent-BaseAsteroidRockVisuals }
+ent-AsteroidRockCoal = астероидный камень
     .desc = { ent-BaseVeinCoal.desc }
     .suffix = { ent-BaseVeinCoal.suffix }
 
-ent-AsteroidRockCoalCrab = { ent-BaseAsteroidRockVisuals }
+ent-AsteroidRockCoalCrab = астероидный камень
     .desc = { ent-BaseVeinCoal.desc }
-    .suffix = Coal Crab
+    .suffix = Угольный краб
 
-ent-AsteroidRockGold = { ent-BaseAsteroidRockVisuals }
+ent-AsteroidRockGold = астероидный камень
     .desc = { ent-BaseVeinGold.desc }
     .suffix = { ent-BaseVeinGold.suffix }
 
-ent-AsteroidRockGoldCrab = { ent-BaseAsteroidRockVisuals }
+ent-AsteroidRockGoldCrab = астероидный камень
     .desc = { ent-BaseVeinGold.desc }
-    .suffix = Gold Crab
+    .suffix = Золотой краб
 
-ent-AsteroidRockDiamond = { ent-BaseAsteroidRockVisuals }
+ent-AsteroidRockDiamond = астероидный камень
     .desc = { ent-BaseVeinDiamond.desc }
     .suffix = { ent-BaseVeinDiamond.suffix }
 
-ent-AsteroidRockPlasma = { ent-BaseAsteroidRockVisuals }
+ent-AsteroidRockPlasma = астероидный камень
     .desc = { ent-BaseVeinPlasma.desc }
     .suffix = { ent-BaseVeinPlasma.suffix }
 
-ent-AsteroidRockQuartz = { ent-BaseAsteroidRockVisuals }
+ent-AsteroidRockQuartz = астероидный камень
     .desc = { ent-BaseVeinQuartz.desc }
     .suffix = { ent-BaseVeinQuartz.suffix }
 
-ent-AsteroidRockQuartzCrab = { ent-BaseAsteroidRockVisuals }
+ent-AsteroidRockQuartzCrab = астероидный камень
     .desc = { ent-BaseVeinQuartz.desc }
-    .suffix = Quartz Crab
+    .suffix = Кварцевый краб
 
-ent-AsteroidRockSilver = { ent-BaseAsteroidRockVisuals }
+ent-AsteroidRockSilver = астероидный камень
     .desc = { ent-BaseVeinSilver.desc }
     .suffix = { ent-BaseVeinSilver.suffix }
 
-ent-AsteroidRockSilverCrab = { ent-BaseAsteroidRockVisuals }
+ent-AsteroidRockSilverCrab = астероидный камень
     .desc = { ent-BaseVeinSilver.desc }
-    .suffix = Silver Crab
+    .suffix = Серебряный краб
 
-ent-AsteroidRockTin = { ent-BaseAsteroidRockVisuals }
+ent-AsteroidRockTin = астероидный камень
     .desc = { ent-BaseVeinSteel.desc }
     .suffix = { ent-BaseVeinSteel.suffix }
 
-ent-AsteroidRockTinCrab = { ent-BaseAsteroidRockVisuals }
+ent-AsteroidRockTinCrab = астероидный камень
     .desc = { ent-BaseVeinSteel.desc }
-    .suffix = Iron Crab
+    .suffix = Железный краб
 
-ent-AsteroidRockUranium = { ent-BaseAsteroidRockVisuals }
+ent-AsteroidRockUranium = астероидный камень
     .desc = { ent-BaseVeinUranium.desc }
     .suffix = { ent-BaseVeinUranium.suffix }
 
-ent-AsteroidRockUraniumCrab = { ent-BaseAsteroidRockVisuals }
+ent-AsteroidRockUraniumCrab = астероидный камень
     .desc = { ent-BaseVeinUranium.desc }
-    .suffix = Uranium Crab
+    .suffix = Краб урана
 
-ent-AsteroidRockSalt = { ent-BaseAsteroidRockVisuals }
+ent-AsteroidRockSalt = астероидный камень
     .desc = { ent-BaseVeinSalt.desc }
     .suffix = { ent-BaseVeinSalt.suffix }
 
-ent-AsteroidRockArtifactFragment = { ent-BaseAsteroidRockVisuals }
+ent-AsteroidRockArtifactFragment = астероидный камень
     .desc = { ent-BaseVeinArtifactFragment.desc }
     .suffix = { ent-BaseVeinArtifactFragment.suffix }
 
-ent-AsteroidRockGibtonite = { ent-BaseAsteroidRockVisuals }
+ent-AsteroidRockGibtonite = астероидный камень
     .desc = { ent-BaseAsteroidRockVisuals.desc }
     .suffix = { ent-BaseRockGibtonite.suffix }
 
-ent-AsteroidRockMining = { ent-BaseAsteroidRockVisuals }
+ent-AsteroidRockMining = астероидный камень
     .desc = { ent-BaseVeinRandom.desc }
     .suffix = { ent-BaseVeinRandom.suffix }
 
-ent-BaseIronRockVisuals = ironrock
-    .desc = A rocky asteroid.
+ent-BaseIronRockVisuals = гладкая
+    .desc = Скалистый астероид.
 
-ent-IronRock = { ent-BaseIronRockVisuals }
+ent-IronRock = железный камень
     .desc = { ent-BaseIronRockVisuals.desc }
 
-ent-IronRockMining = { ent-BaseIronRockVisuals }
+ent-IronRockMining = железный камень
     .desc = { ent-BaseVeinRandom.desc }
     .suffix = { ent-BaseVeinRandom.suffix }
 
-ent-IronRockCoal = { ent-BaseIronRockVisuals }
+ent-IronRockCoal = железный камень
     .desc = { ent-BaseVeinCoal.desc }
     .suffix = { ent-BaseVeinCoal.suffix }
 
-ent-IronRockGold = { ent-BaseIronRockVisuals }
+ent-IronRockGold = железный камень
     .desc = { ent-BaseVeinGold.desc }
     .suffix = { ent-BaseVeinGold.suffix }
 
-ent-IronRockPlasma = { ent-BaseIronRockVisuals }
+ent-IronRockPlasma = железный камень
     .desc = { ent-BaseVeinPlasma.desc }
     .suffix = { ent-BaseVeinPlasma.suffix }
 
-ent-IronRockQuartz = { ent-BaseIronRockVisuals }
+ent-IronRockQuartz = железный камень
     .desc = { ent-BaseVeinQuartz.desc }
     .suffix = { ent-BaseVeinQuartz.suffix }
 
-ent-IronRockSilver = { ent-BaseIronRockVisuals }
+ent-IronRockSilver = железный камень
     .desc = { ent-BaseVeinSilver.desc }
     .suffix = { ent-BaseVeinSilver.suffix }
 
-ent-IronRockIron = { ent-BaseIronRockVisuals }
+ent-IronRockIron = железный камень
     .desc = { ent-BaseVeinSteel.desc }
     .suffix = { ent-BaseVeinSteel.suffix }
 
-ent-IronRockUranium = { ent-BaseIronRockVisuals }
+ent-IronRockUranium = железный камень
     .desc = { ent-BaseVeinUranium.desc }
     .suffix = { ent-BaseVeinUranium.suffix }
 
-ent-IronRockSalt = { ent-BaseIronRockVisuals }
+ent-IronRockSalt = железный камень
     .desc = { ent-BaseVeinSalt.desc }
     .suffix = { ent-BaseVeinSalt.suffix }
 
-ent-IronRockArtifactFragment = { ent-BaseIronRockVisuals }
+ent-IronRockArtifactFragment = железный камень
     .desc = { ent-BaseVeinArtifactFragment.desc }
     .suffix = { ent-BaseVeinArtifactFragment.suffix }
 
@@ -173,51 +173,51 @@ ent-IronRockGibtonite = { ent-BaseIronRockVisuals }
     .desc = { ent-BaseIronRockVisuals.desc }
     .suffix = { ent-BaseRockGibtonite.suffix }
 
-ent-IronRockDiamond = { ent-BaseIronRockVisuals }
+ent-IronRockDiamond = железный камень
     .desc = { ent-BaseVeinDiamond.desc }
     .suffix = { ent-BaseVeinDiamond.suffix }
 
 ent-WallRock = камень
     .desc = { ent-BaseStructureWall.desc }
-    .suffix = planetmap
+    .suffix = карта планет
 
-ent-WallRockCoal = { ent-WallRock }
+ent-WallRockCoal = камень
     .desc = { ent-BaseVeinCoal.desc }
     .suffix = { ent-BaseVeinCoal.suffix }
 
-ent-WallRockGold = { ent-WallRock }
+ent-WallRockGold = камень
     .desc = { ent-BaseVeinGold.desc }
     .suffix = { ent-BaseVeinGold.suffix }
 
-ent-WallRockDiamond = { ent-WallRock }
+ent-WallRockDiamond = камень
     .desc = { ent-BaseVeinDiamond.desc }
     .suffix = { ent-BaseVeinDiamond.suffix }
 
-ent-WallRockPlasma = { ent-WallRock }
+ent-WallRockPlasma = камень
     .desc = { ent-BaseVeinPlasma.desc }
     .suffix = { ent-BaseVeinPlasma.suffix }
 
-ent-WallRockQuartz = { ent-WallRock }
+ent-WallRockQuartz = камень
     .desc = { ent-BaseVeinQuartz.desc }
     .suffix = { ent-BaseVeinQuartz.suffix }
 
-ent-WallRockSilver = { ent-WallRock }
+ent-WallRockSilver = камень
     .desc = { ent-BaseVeinSilver.desc }
     .suffix = { ent-BaseVeinSilver.suffix }
 
-ent-WallRockTin = { ent-WallRock }
+ent-WallRockTin = камень
     .desc = { ent-BaseVeinSteel.desc }
     .suffix = { ent-BaseVeinSteel.suffix }
 
-ent-WallRockUranium = { ent-WallRock }
+ent-WallRockUranium = камень
     .desc = { ent-BaseVeinUranium.desc }
     .suffix = { ent-BaseVeinUranium.suffix }
 
-ent-WallRockArtifactFragment = { ent-WallRock }
+ent-WallRockArtifactFragment = камень
     .desc = { ent-BaseVeinArtifactFragment.desc }
     .suffix = { ent-BaseVeinArtifactFragment.suffix }
 
-ent-WallRockSalt = { ent-WallRock }
+ent-WallRockSalt = камень
     .desc = { ent-BaseVeinSalt.desc }
     .suffix = { ent-BaseVeinSalt.suffix }
 
@@ -225,43 +225,43 @@ ent-WallRockSnow = сугроб
     .desc = { ent-BaseStructureWall.desc }
     .suffix = { ent-WallRock.suffix }
 
-ent-WallRockSnowCoal = { ent-WallRockSnow }
+ent-WallRockSnowCoal = сугроб
     .desc = { ent-BaseVeinCoal.desc }
     .suffix = { ent-BaseVeinCoal.suffix }
 
-ent-WallRockSnowGold = { ent-WallRockSnow }
+ent-WallRockSnowGold = сугроб
     .desc = { ent-BaseVeinGold.desc }
     .suffix = { ent-BaseVeinGold.suffix }
 
-ent-WallRockSnowDiamond = { ent-WallRockSnow }
+ent-WallRockSnowDiamond = сугроб
     .desc = { ent-BaseVeinDiamond.desc }
     .suffix = { ent-BaseVeinDiamond.suffix }
 
-ent-WallRockSnowPlasma = { ent-WallRockSnow }
+ent-WallRockSnowPlasma = сугроб
     .desc = { ent-BaseVeinPlasma.desc }
     .suffix = { ent-BaseVeinPlasma.suffix }
 
-ent-WallRockSnowQuartz = { ent-WallRockSnow }
+ent-WallRockSnowQuartz = сугроб
     .desc = { ent-BaseVeinQuartz.desc }
     .suffix = { ent-BaseVeinQuartz.suffix }
 
-ent-WallRockSnowSilver = { ent-WallRockSnow }
+ent-WallRockSnowSilver = сугроб
     .desc = { ent-BaseVeinSilver.desc }
     .suffix = { ent-BaseVeinSilver.suffix }
 
-ent-WallRockSnowTin = { ent-WallRockSnow }
+ent-WallRockSnowTin = сугроб
     .desc = { ent-BaseVeinSteel.desc }
     .suffix = { ent-BaseVeinSteel.suffix }
 
-ent-WallRockSnowUranium = { ent-WallRockSnow }
+ent-WallRockSnowUranium = сугроб
     .desc = { ent-BaseVeinUranium.desc }
     .suffix = { ent-BaseVeinUranium.suffix }
 
-ent-WallRockSnowArtifactFragment = { ent-WallRockSnow }
+ent-WallRockSnowArtifactFragment = сугроб
     .desc = { ent-BaseVeinArtifactFragment.desc }
     .suffix = { ent-BaseVeinArtifactFragment.suffix }
 
-ent-WallRockSnowSalt = { ent-WallRockSnow }
+ent-WallRockSnowSalt = сугроб
     .desc = { ent-BaseVeinSalt.desc }
     .suffix = { ent-BaseVeinSalt.suffix }
 
@@ -269,43 +269,43 @@ ent-WallRockSand = песчаник
     .desc = { ent-BaseStructureWall.desc }
     .suffix = { ent-WallRock.suffix }
 
-ent-WallRockSandCoal = { ent-WallRockSand }
+ent-WallRockSandCoal = песчаник
     .desc = { ent-BaseVeinCoal.desc }
     .suffix = { ent-BaseVeinCoal.suffix }
 
-ent-WallRockSandGold = { ent-WallRockSand }
+ent-WallRockSandGold = песчаник
     .desc = { ent-BaseVeinGold.desc }
     .suffix = { ent-BaseVeinGold.suffix }
 
-ent-WallRockSandDiamond = { ent-WallRockSand }
+ent-WallRockSandDiamond = песчаник
     .desc = { ent-BaseVeinDiamond.desc }
     .suffix = { ent-BaseVeinDiamond.suffix }
 
-ent-WallRockSandPlasma = { ent-WallRockSand }
+ent-WallRockSandPlasma = песчаник
     .desc = { ent-BaseVeinPlasma.desc }
     .suffix = { ent-BaseVeinPlasma.suffix }
 
-ent-WallRockSandQuartz = { ent-WallRockSand }
+ent-WallRockSandQuartz = песчаник
     .desc = { ent-BaseVeinQuartz.desc }
     .suffix = { ent-BaseVeinQuartz.suffix }
 
-ent-WallRockSandSilver = { ent-WallRockSand }
+ent-WallRockSandSilver = песчаник
     .desc = { ent-BaseVeinSilver.desc }
     .suffix = { ent-BaseVeinSilver.suffix }
 
-ent-WallRockSandTin = { ent-WallRockSand }
+ent-WallRockSandTin = песчаник
     .desc = { ent-BaseVeinSteel.desc }
     .suffix = { ent-BaseVeinSteel.suffix }
 
-ent-WallRockSandUranium = { ent-WallRockSand }
+ent-WallRockSandUranium = песчаник
     .desc = { ent-BaseVeinUranium.desc }
     .suffix = { ent-BaseVeinUranium.suffix }
 
-ent-WallRockSandArtifactFragment = { ent-WallRockSand }
+ent-WallRockSandArtifactFragment = песчаник
     .desc = { ent-BaseVeinArtifactFragment.desc }
     .suffix = { ent-BaseVeinArtifactFragment.suffix }
 
-ent-WallRockSandSalt = { ent-WallRockSand }
+ent-WallRockSandSalt = песчаник
     .desc = { ent-BaseVeinSalt.desc }
     .suffix = { ent-BaseVeinSalt.suffix }
 
@@ -313,42 +313,42 @@ ent-WallRockChromite = хромит
     .desc = { ent-BaseStructureWall.desc }
     .suffix = { ent-WallRock.suffix }
 
-ent-WallRockChromiteCoal = { ent-WallRockChromite }
+ent-WallRockChromiteCoal = хромит
     .desc = { ent-BaseVeinCoal.desc }
     .suffix = { ent-BaseVeinCoal.suffix }
 
-ent-WallRockChromiteGold = { ent-WallRockChromite }
+ent-WallRockChromiteGold = хромит
     .desc = { ent-BaseVeinGold.desc }
     .suffix = { ent-BaseVeinGold.suffix }
 
-ent-WallRockChromiteDiamond = { ent-WallRockChromite }
+ent-WallRockChromiteDiamond = хромит
     .desc = { ent-BaseVeinDiamond.desc }
     .suffix = { ent-BaseVeinDiamond.suffix }
 
-ent-WallRockChromitePlasma = { ent-WallRockChromite }
+ent-WallRockChromitePlasma = хромит
     .desc = { ent-BaseVeinPlasma.desc }
     .suffix = { ent-BaseVeinPlasma.suffix }
 
-ent-WallRockChromiteQuartz = { ent-WallRockChromite }
+ent-WallRockChromiteQuartz = хромит
     .desc = { ent-BaseVeinQuartz.desc }
     .suffix = { ent-BaseVeinQuartz.suffix }
 
-ent-WallRockChromiteSilver = { ent-WallRockChromite }
+ent-WallRockChromiteSilver = хромит
     .desc = { ent-BaseVeinSilver.desc }
     .suffix = { ent-BaseVeinSilver.suffix }
 
-ent-WallRockChromiteTin = { ent-WallRockChromite }
+ent-WallRockChromiteTin = хромит
     .desc = { ent-BaseVeinSteel.desc }
     .suffix = { ent-BaseVeinSteel.suffix }
 
-ent-WallRockChromiteUranium = { ent-WallRockChromite }
+ent-WallRockChromiteUranium = хромит
     .desc = { ent-BaseVeinUranium.desc }
     .suffix = { ent-BaseVeinUranium.suffix }
 
-ent-WallRockChromiteArtifactFragment = { ent-WallRockChromite }
+ent-WallRockChromiteArtifactFragment = хромит
     .desc = { ent-BaseVeinArtifactFragment.desc }
     .suffix = { ent-BaseVeinArtifactFragment.suffix }
 
-ent-WallRockChromiteSalt = { ent-WallRockChromite }
+ent-WallRockChromiteSalt = хромит
     .desc = { ent-BaseVeinSalt.desc }
     .suffix = { ent-BaseVeinSalt.suffix }

@@ -1,8 +1,8 @@
-ent-BaseStructureWall = basewall
-    .desc = Keeps the air in and the greytide out.
+ent-BaseStructureWall = цокольный
+    .desc = Держит воздух внутри и вытаскивает серый.
 
 ent-WallDiagonalBase =
-    .suffix = Diagonal
+    .suffix = диагональ
 
 ent-WallBrick = кирпичная стена
     .desc = { ent-BaseStructureWall.desc }
@@ -10,8 +10,8 @@ ent-WallBrick = кирпичная стена
 ent-WallBrass = латунная стена
     .desc = { ent-BaseStructureWall.desc }
 
-ent-WallMeat = meat wall
-    .desc = Sticky.
+ent-WallMeat = Мясная стена
+    .desc = Липкий.
 
 ent-WallDebug = дебаг стена
     .desc = { ent-BaseStructureWall.desc }
@@ -28,8 +28,8 @@ ent-WallDebugB = дебаг стена
 ent-WallGold = золотая стена
     .desc = { ent-BaseStructureWall.desc }
 
-ent-WallPlasma = plasma wall
-    .desc = { ent-BaseStructureWall.desc }
+ent-WallPlasma = плазменная стена
+    .desc = Удерживает воздух внутри, а ассистентов снаружи.
 
 ent-WallPlastitaniumIndestructible = пластитановая стена
     .desc = { ent-BaseStructureWall.desc }
@@ -49,7 +49,7 @@ ent-WallPlastitaniumDiagonal = пластитановая стена
 ent-WallReinforced = укреплённая стена
     .desc = { ent-BaseStructureWall.desc }
 
-ent-WallReinforcedRust = { ent-WallReinforced }
+ent-WallReinforcedRust = укреплённая стена
     .desc = { ent-BaseStructureWall.desc }
     .suffix = Ржавый
 
@@ -59,7 +59,7 @@ ent-WallReinforcedDiagonal = укреплённая стена
 
 ent-WallMarbleIndestructible = мраморная стена
     .desc = { ent-BaseStructureWall.desc }
-    .suffix = indestructible
+    .suffix = неразрушимый
 
 ent-WallMarble = мраморная стена
     .desc = { ent-BaseStructureWall.desc }
@@ -81,7 +81,7 @@ ent-WallSolidDiagonal = обычная стена
     .desc = { ent-BaseStructureWall.desc }
     .suffix = { ent-WallDiagonalBase.suffix }
 
-ent-WallSolidRust = { ent-WallSolid }
+ent-WallSolidRust = обычная стена
     .desc = { ent-BaseStructureWall.desc }
     .suffix = Ржавый
 
