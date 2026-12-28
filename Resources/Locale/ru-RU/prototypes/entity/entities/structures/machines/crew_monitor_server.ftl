@@ -1,2 +1,2 @@
 ent-CrewMonitoringServer = Сверхпроводник для мониторинга экипажа
-    .desc = Receives and relays the status of all active suit sensors on the station.
+    .desc = Получает и передает статус всех активных датчиков костюма на станции.

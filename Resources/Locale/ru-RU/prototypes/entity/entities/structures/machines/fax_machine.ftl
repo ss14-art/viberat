@@ -1,5 +1,5 @@
 ent-FaxMachineBase = факсовая машина дальнего действия
-    .desc = Bluespace technologies on the application of bureaucracy.
+    .desc = Технологии Bluespace на примере бюрократии.
 
 ent-FaxMachineCentcom = факс дальнего действия ЦК
     .desc = { ent-FaxMachineBase.desc }

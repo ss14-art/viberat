@@ -44,7 +44,8 @@ ent-ComputerCrewMonitoring = консоль мониторинга экипаж�
 ent-ComputerStationTeleportersControl = консоль управления телепортами станции
     .desc = Позволяет следить за работой системы телепортации станции.
 
-ent-ComputerStationTeleportersControlFilled = консоль управления телепортами станции
+ent-ComputerStationTeleportersControlFilled = консоль управления телепортами станции
+
     .desc = { ent-ComputerStationTeleportersControl.desc }
     .suffix = Автозаполненная сеть Nanotrasen
 
@@ -69,8 +70,8 @@ ent-ComputerComms = коммуникационная консоль
 ent-SyndicateComputerComms = коммуникационная консоль Синдиката
     .desc = Консоль, позволяющая удалённо вмешиваться в систему связи станции. Использование этой консоли для подачи объявления предупредит станцию о вашем присутствии.
 
-ent-WizardComputerComms = Компьютер связи Wizard
-    .desc = A computer capable of magically projecting your speech to the station. Using this to make an announcement will alert the station to your presence.
+ent-WizardComputerComms = Компьютерный волшебник
+    .desc = Компьютер, способный волшебным образом проецировать вашу речь на станцию. Используя это, чтобы сделать объявление, он предупредит станцию о вашем присутствии.
 
 ent-CentcommComputerComms = коммуникационная консоль Центрального командования
     .desc = Консоль, используемая для рассылки объявлений по всему миру с помощью клавиатуры. Старший кузен обычной консоли связи.

@@ -1,5 +1,5 @@
 ent-UnfinishedMachineFrame = машинный каркас
-    .desc = A machine under construction. Needs more parts.
+    .desc = Машина в стадии строительства, ей нужно больше деталей.
     .suffix = Незаконченный
 
 ent-MachineFrame = машинный каркас
