@@ -1,15 +1,15 @@
 ent-SheetGlassBase = стекло
-    .desc = A sheet of glass, used often on the station in various applications.
+    .desc = Лист стекла, часто используемый на станции в различных приложениях.
 
-ent-SheetGlass = { ent-SheetGlassBase }
+ent-SheetGlass = стекло
     .desc = { ent-SheetGlassBase.desc }
     .suffix = Полный
 
-ent-SheetGlass10 = { ent-SheetGlassBase }
+ent-SheetGlass10 = стекло
     .desc = { ent-SheetGlassBase.desc }
     .suffix = 10
 
-ent-SheetGlass1 = { ent-SheetGlassBase }
+ent-SheetGlass1 = стекло
     .desc = { ent-SheetGlassBase.desc }
     .suffix = Одиночный
 
@@ -21,19 +21,19 @@ ent-SheetRGlass1 = бронестекло
     .desc = { ent-SheetRGlass.desc }
     .suffix = Одиночный
 
-ent-SheetPGlass = plasma glass
-    .desc = A sheet of translucent plasma.
+ent-SheetPGlass = плазменное стекло
+    .desc = Лист полупрозрачного плазменного стекла.
     .suffix = Полный
 
-ent-SheetPGlass1 = plasma glass
+ent-SheetPGlass1 = плазменный стакан
     .desc = { ent-SheetPGlass.desc }
     .suffix = Одиночный
 
-ent-SheetRPGlass = reinforced plasma glass
-    .desc = A reinforced sheet of translucent plasma.
+ent-SheetRPGlass = плазменное бронестекло
+    .desc = Лист армированного полупрозрачного плазменного стекла.
     .suffix = Полный
 
-ent-SheetRPGlass1 = reinforced plasma glass
+ent-SheetRPGlass1 = усиленное плазменное стекло
     .desc = { ent-SheetRPGlass.desc }
     .suffix = Одиночный
 

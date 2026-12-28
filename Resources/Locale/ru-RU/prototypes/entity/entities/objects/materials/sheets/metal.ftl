@@ -1,5 +1,5 @@
 ent-SheetMetalBase =
-    .desc = A sheet of metal, used often on the station in various applications.
+    .desc = Лист металла, часто используемый на станции в различных приложениях.
 
 ent-SheetSteel = сталь
     .desc = { ent-SheetMetalBase.desc }

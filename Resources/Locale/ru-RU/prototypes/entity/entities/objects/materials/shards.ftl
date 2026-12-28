@@ -1,5 +1,5 @@
 ent-ShardBase =
-    .desc = It's a shard of some unknown material.
+    .desc = Это осколок какого-то неизвестного материала.
 
 ent-ShardGlass = осколок стекла
     .desc = Небольшой кусок стекла.
@@ -7,8 +7,8 @@ ent-ShardGlass = осколок стекла
 ent-ShardGlassReinforced = осколок бронестекла
     .desc = Небольшой кусок армированного стекла.
 
-ent-ShardGlassPlasma = plasma glass shard
-    .desc = A small piece of plasma glass.
+ent-ShardGlassPlasma = осколок плазменного стекла
+    .desc = Небольшой кусок плазменного стекла.
 
 ent-ShardGlassUranium = осколок уранового стекла
     .desc = Небольшой кусок уранового стекла.

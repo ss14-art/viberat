@@ -1,5 +1,5 @@
 ent-SheetOtherBase =
-    .desc = A sheet of material, used often on the station in various applications.
+    .desc = Лист материала, часто используемый на станции в различных приложениях.
 
 ent-SheetPaper = бумага
     .desc = { ent-SheetOtherBase.desc }
@@ -13,7 +13,7 @@ ent-SheetPlasma = плазма
     .desc = { ent-SheetOtherBase.desc }
     .suffix = Полный
 
-ent-SheetPlasma10 = { ent-SheetPlasma }
+ent-SheetPlasma10 = плазма
     .desc = { ent-SheetOtherBase.desc }
     .suffix = 10
 
@@ -45,6 +45,6 @@ ent-MaterialSheetMeat = мясной лист
     .desc = { ent-SheetOtherBase.desc }
     .suffix = Полный
 
-ent-MaterialSheetMeat1 = { ent-MaterialSheetMeat }
+ent-MaterialSheetMeat1 = мясо
     .desc = { ent-SheetOtherBase.desc }
     .suffix = Одиночный
