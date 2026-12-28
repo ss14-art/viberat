@@ -1,34 +1,34 @@
 ent-BaseCrystalStalagmite = хруст
-    .desc = An outcrop of jagged crystals.
+    .desc = Выпадение зубчатых кристаллов.
 
-ent-CrystalGreen = { ent-BaseCrystalStalagmite }
+ent-CrystalGreen = кристалл
     .desc = { ent-BaseCrystalStalagmite.desc }
     .suffix = зеленый
 
-ent-CrystalPink = { ent-BaseCrystalStalagmite }
+ent-CrystalPink = кристалл
     .desc = { ent-BaseCrystalStalagmite.desc }
-    .suffix = pink
+    .suffix = розовый
 
-ent-CrystalGrey = { ent-BaseCrystalStalagmite }
+ent-CrystalGrey = кристалл
     .desc = { ent-BaseCrystalStalagmite.desc }
     .suffix = красный
 
-ent-CrystalOrange = { ent-BaseCrystalStalagmite }
+ent-CrystalOrange = кристалл
     .desc = { ent-BaseCrystalStalagmite.desc }
     .suffix = апельсиновый
 
-ent-CrystalBlack = { ent-BaseCrystalStalagmite }
+ent-CrystalBlack = кристалл
     .desc = { ent-BaseCrystalStalagmite.desc }
-    .suffix = black
+    .suffix = черный
 
-ent-CrystalBlue = { ent-BaseCrystalStalagmite }
+ent-CrystalBlue = кристалл
     .desc = { ent-BaseCrystalStalagmite.desc }
-    .suffix = blue
+    .suffix = голубой
 
-ent-CrystalYellow = { ent-BaseCrystalStalagmite }
+ent-CrystalYellow = кристалл
     .desc = { ent-BaseCrystalStalagmite.desc }
     .suffix = желтый
 
-ent-CrystalCyan = { ent-BaseCrystalStalagmite }
+ent-CrystalCyan = кристалл
     .desc = { ent-BaseCrystalStalagmite.desc }
-    .suffix = cyan
+    .suffix = циан

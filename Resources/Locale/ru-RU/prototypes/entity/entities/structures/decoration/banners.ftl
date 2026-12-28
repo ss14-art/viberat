@@ -1,4 +1,4 @@
-ent-BannerBase = base banner
+ent-BannerBase = Базовый баннер
     .desc = It's the concept of a banner, you shouldn't be seeing this.
 
 ent-BannerNanotrasen = знамя НаноТрейзен
