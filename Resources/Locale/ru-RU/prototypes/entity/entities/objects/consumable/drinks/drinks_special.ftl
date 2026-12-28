@@ -7,7 +7,8 @@ ent-DrinkIceBucket = ведёрко для льда
 ent-DrinkTeapot = чайник
     .desc = Элегантный заварочный чайник. Он излучает теплоту.
 
-ent-DrinkCanPack = 6pack
+ent-DrinkCanPack = держатель для напитков
+
 
 ent-DrinkShaker = шейкер
     .desc = Верный, смешивающий приятель бармена. Хэй диджей...

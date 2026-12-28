@@ -4,18 +4,18 @@ ent-FoodBoxDonut = коробка пончиков
 ent-FoodContainerEgg = картонная упаковка яиц
     .desc = Не урони!
 
-ent-EggBoxBroken = { ent-FoodContainerEgg }
+ent-EggBoxBroken = картонная упаковка яиц
     .desc = { ent-FoodContainerEgg.desc }
     .suffix = Сломано
 
 ent-FoodBoxPizza = коробка пиццы
     .desc = Коробка для пиццы. Хранит тепло, аромат и воспоминания о лучших пяти минутах вашей жизни.
 
-ent-FoodBoxPizzaFilled = { ent-FoodBoxPizza }
+ent-FoodBoxPizzaFilled = коробка пиццы
     .desc = { ent-FoodBoxPizza.desc }
     .suffix = Заполнено
 
-ent-FoodBoxPizzaCotton = { ent-FoodBoxPizza }
+ent-FoodBoxPizzaCotton = коробка пиццы
     .desc = { ent-FoodBoxPizza.desc }
     .suffix = Хлопковая пицца
 
@@ -56,7 +56,7 @@ ent-HappyHonk = обед Хэппи Хонк
     .desc = Игрушка съедобнее, чем еда.
     .suffix = Игрушка Безопасный
 
-ent-HappyHonkMime = { ent-HappyHonk }
+ent-HappyHonkMime = обед Хэппи Хонк
     .desc = Лимитированная мимская версия обеда Хэппи Хонк.
     .suffix = Игрушка Безопасный
 
@@ -72,7 +72,7 @@ ent-HappyHonkCluwne = обед Жалкий Клувень
     .desc = Ничего хорошего из этого не выйдет.
     .suffix = { ent-HappyHonk.suffix }
 
-ent-FoodMealHappyHonkClown = { ent-HappyHonk }
+ent-FoodMealHappyHonkClown = обед Хэппи Хонк
     .desc = { ent-HappyHonk.desc }
     .suffix = спавнер случайный обед
 
