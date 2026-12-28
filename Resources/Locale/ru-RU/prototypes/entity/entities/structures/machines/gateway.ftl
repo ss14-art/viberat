@@ -1,2 +1,2 @@
 ent-Gateway = шлюз
-    .desc = A mysterious gateway built by unknown hands, it allows for faster than light travel to far-flung locations.
+    .desc = Таинственный шлюз, построенный неизвестными руками, позволяет быстрее, чем свет, путешествовать в отдаленные места.

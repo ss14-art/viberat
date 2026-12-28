@@ -1,2 +1,2 @@
 ent-CargoMailTeleporter = телепортация почты
-    .desc = Periodically teleports in mail to deliver across the station.
+    .desc = Периодически телепортируется по почте для доставки через станцию.

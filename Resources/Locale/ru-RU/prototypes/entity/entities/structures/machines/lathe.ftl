@@ -1,24 +1,25 @@
 ent-BaseLathe = токарный станок
 
-ent-SolutionLatheLube = раствор
+ent-SolutionLatheLube = раствор
+
 
 ent-Autolathe = автолат
     .desc = Производит базовые изделия из металла и стекла. Имеет возможность обрабатывать чертежи для печати по новым рецептам.
 
 ent-AutolatheHyperConvection = гиперконвекционный автолат
-    .desc = A highly-experimental autolathe that harnesses the power of extreme heat to slowly create objects more cost-effectively.
+    .desc = Высокоэкспериментальный автолат, который использует силу экстремального тепла для медленного создания объектов более экономично.
 
 ent-Protolathe = протолат
     .desc = Преобразует сырьё в продвинутые предметы.
 
 ent-ProtolatheHyperConvection = гиперконвекционный протолат
-    .desc = A highly-experimental protolathe that harnesses the power of extreme heat to slowly create objects more cost-effectively.
+    .desc = Высокоэкспериментальный протолат, который использует силу экстремального тепла для медленного создания объектов более экономично.
 
 ent-CircuitImprinter = принтер плат
     .desc = Печатает платы для машин.
 
 ent-CircuitImprinterHyperConvection = гиперконвекционная схема Imprinter
-    .desc = A highly-experimental circuit imprinter that harnesses the power of extreme heat to slowly create objects more cost-effectively.
+    .desc = Высокоэкспериментальный импринтер, который использует силу экстремального тепла для медленного создания объектов более экономично.
 
 ent-ExosuitFabricator = фабрикатор экзокостюмов
     .desc = Печатает запчасти для создания робототехники и других механизмов.
@@ -45,7 +46,7 @@ ent-OreProcessor = рудный процессор
     .desc = Он производит листы и слитки с использованием руд.
 
 ent-OreProcessorIndustrial = Промышленный рудный процессор
-    .desc = An ore processor specifically designed for mass-producing metals in industrial applications.
+    .desc = Рудный процессор, специально разработанный для массового производства металлов в промышленных применениях.
 
 ent-Sheetifier = лист-мастер 2000
     .desc = Довольно мяссивное устройство.
