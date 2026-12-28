@@ -1,2 +1,2 @@
-ent-Mannequin = mannequin
-    .desc = It can wear any clothing with style.
+ent-Mannequin = манекен
+    .desc = Он может носить любую одежду со стилем.

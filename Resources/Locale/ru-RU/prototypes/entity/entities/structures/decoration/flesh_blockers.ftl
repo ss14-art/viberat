@@ -1,2 +1,2 @@
-ent-FleshBlocker = flesh clump
-    .desc = An annoying clump of flesh.
+ent-FleshBlocker = плоть сгусток
+    .desc = Досадный комок плоти.

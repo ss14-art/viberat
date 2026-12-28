@@ -1,4 +1,4 @@
-ent-BaseShowcaseRobot = security robot showcase
+ent-BaseShowcaseRobot = Робот безопасности
     .desc = A non-functional replica of an old security robot.
 
 ent-ShowcaseRobot = макет охранного робота

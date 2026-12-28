@@ -1,2 +1,2 @@
-ent-Fireplace = fireplace
+ent-Fireplace = камин
     .desc = A place that has fire. Cozy!
