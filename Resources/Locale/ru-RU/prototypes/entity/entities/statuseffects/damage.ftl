@@ -1,5 +1,5 @@
 ent-StatusEffectDamageModifierBase =
-    .desc = Status effect for modifying incoming sources of damage. You shouldn't be seeing this.
+    .desc = Эффект состояния для изменения входящих источников повреждения.
 
 ent-StatusEffectRadiationProtection = защита от радиации
     .desc = { ent-StatusEffectDamageModifierBase.desc }

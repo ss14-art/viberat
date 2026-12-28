@@ -11,10 +11,10 @@ ent-SelfDestructSeq = самоуничтожение
     .desc = Уйти на своих условиях!
 
 ent-SingularityGrenade = граната сингулярности
-    .desc = Grenade that simulates the power of a singularity, pulling things in a heap.
+    .desc = Граната, которая имитирует силу сингулярности, тянет вещи в кучу.
 
 ent-WhiteholeGrenade = граната с белыми дырками
-    .desc = Grenade that repulses everything around for some time.
+    .desc = Граната, которая отталкивает все вокруг в течение некоторого времени.
 
 ent-NuclearGrenade = критическая масса
     .desc = Пожалуйста не бросай её, подумай о детях.

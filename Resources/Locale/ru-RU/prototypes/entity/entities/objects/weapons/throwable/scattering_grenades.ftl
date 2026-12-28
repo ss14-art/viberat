@@ -6,7 +6,7 @@ ent-ClusterBangFull = кластерная светошумовая гранат
     .suffix = Полный
 
 ent-ClusterGrenade = кассетная граната
-    .desc = Why use one grenade when you can use three at once!
+    .desc = Зачем использовать одну гранату, если можно использовать сразу три?
 
 ent-ClusterBananaPeel = кластерная банановая кожура
     .desc = После приземления распадается на 6 взрывоопасных банановых кожур, веселье гарантировано!

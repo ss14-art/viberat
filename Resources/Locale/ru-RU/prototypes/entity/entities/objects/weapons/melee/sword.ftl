@@ -17,4 +17,4 @@ ent-Claymore = клеймор
     .desc = Древний воинский меч.
 
 ent-Throngler = тронглер
-    .desc = If Security dares take it from you, just remind them that they are indeed mortal.
+    .desc = Если вы не будете в состоянии защитить себя, то напомните им, что они действительно смертны.

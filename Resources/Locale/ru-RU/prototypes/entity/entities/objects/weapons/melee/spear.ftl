@@ -1,5 +1,5 @@
 ent-Spear = копье
-    .desc = Definition of a Classic. Keeping murder affordable since 200,000 BCE.
+    .desc = Сохранение убийства доступным с 200 000 г. до н.э.
 
 ent-SpearReinforced = усиленное копьё
     .desc = Копьё с осколком бронестекла в качестве наконечника.
