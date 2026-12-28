@@ -1,8 +1,8 @@
-ent-SinkEmpty = sink
+ent-SinkEmpty = раковина
     .desc = The faucets have been tightened to the maximum possible torque but are still known to drip.
     .suffix = Пустой
 
-ent-Sink = { ent-SinkEmpty }
+ent-Sink = раковина
     .desc = { ent-SinkEmpty.desc }
     .suffix = Вода
 
