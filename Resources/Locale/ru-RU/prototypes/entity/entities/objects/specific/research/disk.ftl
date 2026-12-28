@@ -14,25 +14,25 @@ ent-ResearchDiskDebug = диск исследовательских очков
 ent-TechnologyDisk = технологический диск
 
 ent-TechnologyDiskT1 = { ent-TechnologyDisk }
-    .suffix = Tier 1
+    .suffix = Уровень 1
 
 ent-TechnologyDiskT2 = { ent-TechnologyDisk }
-    .suffix = Tier 2
+    .suffix = Уровень 2
 
 ent-TechnologyDiskT3 = { ent-TechnologyDisk }
-    .suffix = Tier 3
+    .suffix = Уровень 3
 
 ent-TechnologyDiskIndustrial = { ent-TechnologyDisk }
-    .suffix = Industrial
+    .suffix = промышленный
 
 ent-TechnologyDiskArsenal = { ent-TechnologyDisk }
-    .suffix = Arsenal
+    .suffix = Арсенал
 
 ent-TechnologyDiskExperimental = { ent-TechnologyDisk }
-    .suffix = Experimental
+    .suffix = экспериментальный
 
 ent-TechnologyDiskCivilianServices = { ent-TechnologyDisk }
-    .suffix = Civilian Services
+    .suffix = Гражданские службы
 
-ent-TechnologyDiskRare = { ent-TechnologyDisk }
-    .suffix = rare.
+ent-TechnologyDiskRare = технологический диск
+    .suffix = редкость.

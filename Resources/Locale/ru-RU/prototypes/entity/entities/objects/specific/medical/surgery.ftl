@@ -1,13 +1,13 @@
 ent-Cautery = электрокоагулятор
     .desc = Хирургический инструмент, используемый для прижигания открытых ран.
 
-ent-Drill = drill
+ent-Drill = сверлить
     .desc = A surgical drill for making holes into hard material.
 
-ent-Scalpel = scalpel
+ent-Scalpel = скальпель
     .desc = A surgical tool used to make incisions into flesh.
 
-ent-ScalpelShiv = shiv
+ent-ScalpelShiv = рубить
     .desc = A pointy piece of glass, abraded to an edge and wrapped in tape for a handle.
 
 ent-ScalpelAdvanced = улучшенный скальпель
@@ -19,17 +19,17 @@ ent-ScalpelLaser = лазерный скальпель
 ent-Retractor = ретрактор
     .desc = Хирургический инструмент, используемый для фиксации открытых разрезов.
 
-ent-Hemostat = hemostat
+ent-Hemostat = гемостаз
     .desc = A surgical tool used to compress blood vessels to prevent bleeding.
 
-ent-Saw = metal saw
+ent-Saw = металлическая пила
     .desc = For cutting wood and other objects to pieces. Or sawing bones, in case of emergency.
 
-ent-SawImprov = choppa
+ent-SawImprov = чоппа
     .desc = A wicked serrated blade made of whatever nasty sharp things you could find.
 
 ent-SawElectric = дисковая пила
     .desc = Для интенсивной резки.
 
-ent-SawAdvanced = advanced circular saw
+ent-SawAdvanced = передовая круглая пила
     .desc = Interdyne's state-of-the-art surgical saw. Guaranteed to stay spotless and sterile, no matter how messy the job.

@@ -1,7 +1,7 @@
 ent-Hypospray = гипоспрей
     .desc = A sterile injector for rapid administration of drugs to patients.
 
-ent-SyndiHypo = gorlex hypospray
+ent-SyndiHypo = Гипоспрей горлекса
     .desc = A sterile injector for rapid administration of drugs. Reverse-engineered from Nanotrasen designs, Cybersun produces these in limited quantities for Gorlex Marauders' corpsmen.
 
 ent-BorgHypo = борг-гипоспрей
@@ -56,7 +56,7 @@ ent-StimpackMini = мини-стимпак
 ent-CombatMedipen = боевой медипен
     .desc = Одноразовый медипен со смесью препаратов против большинства видов повреждений.
 
-ent-Hypopen = { ent-Pen }
+ent-Hypopen = ручка
     .desc = { ent-Pen.desc }
     .suffix = Гипоручка
 
@@ -68,4 +68,4 @@ ent-WehMedipenTiny = автоинъектор веха
 
 ent-WehMedipen = автоинъектор веха
     .desc = Медипен на несколько доз веха. Повторно заправить нельзя.
-    .suffix = DO NOT MAP
+    .suffix = Не делай карт

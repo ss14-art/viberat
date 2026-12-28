@@ -9,10 +9,10 @@ ent-AnomalyLocatorUnpowered = локатор аномалий
     .desc = Устройство, предназначенное для помощи в поиске аномалий. Вы уже проверили газодобытчики?
     .suffix = Не требует питания
 
-ent-AnomalyLocator = { ent-AnomalyLocatorUnpowered }
+ent-AnomalyLocator = локатор аномалий
     .desc = { ent-AnomalyLocatorUnpowered.desc }
 
-ent-AnomalyLocatorEmpty = { ent-AnomalyLocatorUnpowered }
+ent-AnomalyLocatorEmpty = локатор аномалий
     .desc = { ent-AnomalyLocatorUnpowered.desc }
     .suffix = Пустой
 
@@ -20,10 +20,10 @@ ent-AnomalyLocatorWideUnpowered = локатор аномалий широког
     .desc = Устройство, способное обнаруживать аномалии на большом расстоянии, но без возможности определить расстояние до них.
     .suffix = Не требует питания
 
-ent-AnomalyLocatorWide = { ent-AnomalyLocatorWideUnpowered }
+ent-AnomalyLocatorWide = локатор аномалий широкого спектра
     .desc = { ent-AnomalyLocatorWideUnpowered.desc }
 
-ent-AnomalyLocatorWideEmpty = { ent-AnomalyLocatorWideUnpowered }
+ent-AnomalyLocatorWideEmpty = локатор аномалий широкого спектра
     .desc = { ent-AnomalyLocatorWideUnpowered.desc }
     .suffix = Пустой
 
