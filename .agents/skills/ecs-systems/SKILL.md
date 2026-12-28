@@ -16,7 +16,7 @@ Locate state owner, entry event, APIs, dependency boundary, query scope, lifecyc
 ## Правила и границы
 
 Systems own behavior. Handlers route, validation does not mutate, and execution has one mutation path. Dependencies and subscriptions follow system lifecycle.
-Resolve dependencies through the established dependency mechanism. For a fixed handler compatible with the current generator, `[SubscribeLocalEvent]` may replace a matching manual registration; retain an explicit subscription when its conditional/dynamic lifetime or other contract cannot be expressed by the generator, and never use both forms. `[Dependency]` fields require a partial containing type and must not be readonly; injected `EntityQuery<T>` is supported when a cached query is needed. Keep handlers thin, route reusable operations through Try methods, and keep Can checks mutation-free.
+Resolve dependencies through the established dependency mechanism. For a fixed handler compatible with the current generator, prefer `[SubscribeLocalEvent]` over a matching manual registration; retain an explicit subscription only when its conditional/dynamic lifetime or other contract cannot be expressed by the generator, and never use both forms. `[Dependency]` fields require a partial containing type and must not be readonly; injected `EntityQuery<T>` is supported when a cached query is needed. Keep handlers thin, route reusable operations through Try methods, and keep Can checks mutation-free.
 
 ### Source ledger
 
