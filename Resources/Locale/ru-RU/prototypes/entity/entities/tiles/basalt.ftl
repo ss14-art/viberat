@@ -1,18 +1,18 @@
 ent-BasaltOne = базальт
     .desc = Камень.
 
-ent-BasaltTwo = { ent-BasaltOne }
+ent-BasaltTwo = базальт
     .desc = { ent-BasaltOne.desc }
 
-ent-BasaltThree = { ent-BasaltOne }
+ent-BasaltThree = базальт
     .desc = { ent-BasaltOne.desc }
 
-ent-BasaltFour = { ent-BasaltOne }
+ent-BasaltFour = базальт
     .desc = { ent-BasaltOne.desc }
 
-ent-BasaltFive = { ent-BasaltOne }
+ent-BasaltFive = базальт
     .desc = { ent-BasaltOne.desc }
 
-ent-BasaltRandom = { ent-BasaltOne }
+ent-BasaltRandom = базальт
     .desc = { ent-BasaltOne.desc }
     .suffix = Случайный

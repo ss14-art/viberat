@@ -1,29 +1,29 @@
-ent-BaseWindowStructure = window
-    .desc = Don't smudge up the glass down there.
+ent-BaseWindowStructure = окно
+    .desc = Не забивай стекло там внизу.
 
-ent-Window = { ent-BaseWindowStructure }
+ent-Window = окно
     .desc = { ent-BaseWindowStructure.desc }
 
 ent-TintedWindow = тонированное окно
     .desc = { ent-BaseWindowStructure.desc }
 
-ent-BaseWindowStructureDirectional = directional window
-    .desc = Don't smudge up the glass down there.
+ent-BaseWindowStructureDirectional = направленное окно
+    .desc = Не забивай стекло там внизу.
 
-ent-WindowDirectional = { ent-BaseWindowStructureDirectional }
+ent-WindowDirectional = направленное окно
     .desc = { ent-BaseWindowStructureDirectional.desc }
 
-ent-WindowDirectionalCorner = { ent-BaseWindowStructureDirectional }
+ent-WindowDirectionalCorner = направленное окно
     .desc = { ent-BaseWindowStructureDirectional.desc }
     .suffix = Угол
 
 ent-WindowFrostedDirectional = направленное матовое окно
     .desc = Смотри не заляпай.
 
-ent-WindowFrostedDirectionalCorner = { ent-WindowFrostedDirectional }
+ent-WindowFrostedDirectionalCorner = направленное матовое окно
     .desc = { ent-WindowFrostedDirectional.desc }
     .suffix = Угол
 
-ent-WindowDiagonal = { ent-BaseWindowStructure }
+ent-WindowDiagonal = окно
     .desc = { ent-BaseWindowStructure.desc }
     .suffix = По диагонали
