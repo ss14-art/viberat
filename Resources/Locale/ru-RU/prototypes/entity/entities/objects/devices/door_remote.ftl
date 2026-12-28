@@ -1,5 +1,5 @@
-ent-DoorRemoteDefault = door remote
-    .desc = A gadget which can open and bolt doors remotely.
+ent-DoorRemoteDefault = дверной пульт
+    .desc = Гаджет, который может открывать и болтать двери удаленно.
 
 ent-DoorRemoteCommand = пульт от шлюзов командования
     .desc = { ent-DoorRemoteDefault.desc }

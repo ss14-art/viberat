@@ -1,2 +1,2 @@
-ent-VoiceSensor = voice sensor
-    .desc = This microphone, invented by Micheal Phone during his time working at Michealsoft, sends signals when a prerecorded code phrase is uttered!
+ent-VoiceSensor = голосовой сенсор
+    .desc = Этот микрофон, изобретенный Мишелем Фоне во время его работы в Michealsoft, посылает сигналы, когда произносится заранее записанная кодовая фраза!

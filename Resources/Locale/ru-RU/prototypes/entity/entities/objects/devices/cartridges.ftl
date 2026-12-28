@@ -13,14 +13,14 @@ ent-CrewManifestCartridge = картридж Манифест экипажа
 ent-NetProbeCartridge = картридж Зонд сетей
     .desc = Программа для получения адресов и частот сетевых устройств.
 
-ent-LogProbeCartridge = LogProbe cartridge
-    .desc = A program for getting access logs from devices.
+ent-LogProbeCartridge = картридж LogProbe
+    .desc = Программа для получения журналов доступа с устройств.
 
-ent-WantedListCartridge = Wanted list cartridge
-    .desc = A program to get a list of wanted persons.
+ent-WantedListCartridge = Требуемый картридж
+    .desc = Программа для получения списка разыскиваемых лиц.
 
-ent-MedTekCartridge = MedTek cartridge
-    .desc = A program that provides medical diagnostic tools.
+ent-MedTekCartridge = Картридж MedTek
+    .desc = Программа, которая предоставляет медицинские диагностические инструменты.
 
-ent-AstroNavCartridge = AstroNav cartridge
-    .desc = A program for navigation that provides GPS coordinates.
+ent-AstroNavCartridge = Картридж AstroNav
+    .desc = Программа для навигации, которая обеспечивает GPS координаты.
