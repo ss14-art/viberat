@@ -71,7 +71,7 @@ ent-ClothingHeadHelmetPodWars = Железнодорожный шлем II
 ent-ClothingHeadHelmetJustice = штурвал правосудия
     .desc = Продвинутые средства безопасности. Защищает станцию от не-де-лун. Его неэффективные схемы, кажется, поедают силовые элементы, как сумасшедшие.
 
-ent-ClothingHeadHelmetJusticeEmpty = { ent-ClothingHeadHelmetJustice }
+ent-ClothingHeadHelmetJusticeEmpty = шлем правосудия
     .desc = { ent-ClothingHeadHelmetJustice.desc }
     .suffix = Пустой
 

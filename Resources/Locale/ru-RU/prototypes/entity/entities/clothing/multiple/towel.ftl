@@ -1,5 +1,6 @@
-ent-BaseTowel = base towel
+ent-BaseTowel = 
     .desc = Если вы хотите выжить здесь, вы должны знать, где находится ваше полотенце.
+
 
 ent-TowelColorWhite = белое полотенце
     .desc = { ent-BaseTowel.desc }
