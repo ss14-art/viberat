@@ -1,31 +1,49 @@
 ent-AdminInstantEffectBase = мгновенный эффект
 
-ent-AdminInstantEffectEMP = моментальный эффект
+ent-AdminInstantEffectEMP = моментальный эффект
+
     .suffix = ЭМИ
 
-ent-AdminInstantEffectBluespace = моментальный эффект
+    .desc = Служебная сущность «AdminInstantEffectEMP».
+ent-AdminInstantEffectBluespace = моментальный эффект
+
     .suffix = Блюспейсфлеш
 
-ent-AdminInstantEffectFlash = моментальный эффект
+    .desc = Служебная сущность «AdminInstantEffectBluespace».
+ent-AdminInstantEffectFlash = моментальный эффект
+
     .suffix = Флэш
 
-ent-AdminInstantEffectSmoke3 = моментальный эффект
+    .desc = Служебная сущность «AdminInstantEffectFlash».
+ent-AdminInstantEffectSmoke3 = моментальный эффект
+
     .suffix = Дым (03 сек)
 
-ent-AdminInstantEffectSmoke10 = моментальный эффект
+    .desc = Служебная сущность «AdminInstantEffectSmoke3».
+ent-AdminInstantEffectSmoke10 = моментальный эффект
+
     .suffix = Дым (10 секунд)
 
-ent-AdminInstantEffectSmoke30 = моментальный эффект
+    .desc = Служебная сущность «AdminInstantEffectSmoke10».
+ent-AdminInstantEffectSmoke30 = моментальный эффект
+
     .suffix = Дым (30 сек)
 
-ent-AdminInstantEffectTearGas = моментальный эффект
+    .desc = Служебная сущность «AdminInstantEffectSmoke30».
+ent-AdminInstantEffectTearGas = моментальный эффект
+
     .suffix = Слезоточивый газ
 
-ent-AdminInstantEffectGravityWell = моментальный эффект
+    .desc = Служебная сущность «AdminInstantEffectTearGas».
+ent-AdminInstantEffectGravityWell = моментальный эффект
+
     .suffix = Гравитация хорошо
 
+    .desc = Служебная сущность «AdminInstantEffectGravityWell».
 ent-AdminInstantEffectLightning = { ent-AdminInstantEffectBase }
     .suffix = Молния
 
+    .desc = Служебная сущность «AdminInstantEffectLightning».
 ent-AdminInstantEffectScreech = { ent-AdminInstantEffectBase }
     .suffix = визг
+    .desc = Служебная сущность «AdminInstantEffectScreech».
