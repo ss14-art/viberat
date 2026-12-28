@@ -1,5 +1,5 @@
 ent-BaseBorgModule = модуль Борг
-    .desc = A piece of tech that gives cyborgs new abilities.
+    .desc = Это технология, которая дает киборгам новые способности.
 
 ent-ActionBorgSwapModule = Сменить модуль
     .desc = Выбор этого модуля позволит вам использовать предоставляемые им инструменты.
@@ -37,7 +37,8 @@ ent-BorgModuleTraversal = поперечный модуль борга
 ent-BorgModuleAdvancedTool = продвинутый инструментальный модуль борга
     .desc = Техническая деталь, дающая боргам новые способности.
 
-ent-BorgModuleConstructionMaterialPlaceholder = маркёр стройматериала
+ent-BorgModuleConstructionMaterialPlaceholder = маркёр стройматериала
+
 
 ent-BorgModuleConstruction = строительный модуль борга
     .desc = { ent-BaseBorgModule.desc }
@@ -105,7 +106,7 @@ ent-BorgModuleSyndicateWeapon = оружейный модуль борга
     .desc = { ent-BaseBorgModule.desc }
 
 ent-BorgModuleOperative = Оперативный киборг-модуль
-    .desc = A module that comes with a crowbar, an Emag, an Access Breaker and a syndicate pinpointer.
+    .desc = Модуль, который поставляется с ломом, Emag, Access Breaker и точечным синдикатом.
 
 ent-BorgModuleEsword = модуль борга c двухклинковым энергомечом
     .desc = Боевой модуль с энергетическим мечом.

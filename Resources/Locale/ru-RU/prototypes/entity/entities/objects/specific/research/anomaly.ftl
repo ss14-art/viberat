@@ -9,10 +9,12 @@ ent-AnomalyLocatorUnpowered = локатор аномалий
     .desc = Устройство, предназначенное для помощи в поиске аномалий. Вы уже проверили газодобытчики?
     .suffix = Не требует питания
 
-ent-AnomalyLocator = локатор аномалий
+ent-AnomalyLocator = локатор аномалий
+
     .desc = { ent-AnomalyLocatorUnpowered.desc }
 
-ent-AnomalyLocatorEmpty = локатор аномалий
+ent-AnomalyLocatorEmpty = локатор аномалий
+
     .desc = { ent-AnomalyLocatorUnpowered.desc }
     .suffix = Пустой
 
@@ -20,12 +22,14 @@ ent-AnomalyLocatorWideUnpowered = локатор аномалий широког
     .desc = Устройство, способное обнаруживать аномалии на большом расстоянии, но без возможности определить расстояние до них.
     .suffix = Не требует питания
 
-ent-AnomalyLocatorWide = локатор аномалий широкого спектра
+ent-AnomalyLocatorWide = локатор аномалий широкого спектра
+
     .desc = { ent-AnomalyLocatorWideUnpowered.desc }
 
-ent-AnomalyLocatorWideEmpty = локатор аномалий широкого спектра
+ent-AnomalyLocatorWideEmpty = локатор аномалий широкого спектра
+
     .desc = { ent-AnomalyLocatorWideUnpowered.desc }
     .suffix = Пустой
 
 ent-WeaponGauntletGorilla = G.O.R.I.L.L.A. gauntlet
-    .desc = A robust piece of research equipment. When powered with an anomaly core, a single blow can launch anomalous objects through the air.
+    .desc = При питании ядром аномалии один удар может запустить аномальные объекты по воздуху.
