@@ -1,10 +1,11 @@
 ent-Recycler = переработчик
-    .desc = A large crushing machine used to recycle small items inefficiently. There are lights on the side.
+    .desc = Большая дробильная машина, используемая для неэффективной переработки мелких предметов, сбоку есть светильники.
 
 ent-IndustrialSmelter = промышленная плавильная печь
     .desc = Массивная стационарная машина, способная перемалывать полы и стены. Без питания не работает.
     .suffix = Не картографируйте
 
-ent-IndustrialSmelterAdmeme = промышленная плавильная печь
+ent-IndustrialSmelterAdmeme = промышленная плавильная печь
+
     .desc = { ent-IndustrialSmelter.desc }
     .suffix = No Grid Whitelist, Админ

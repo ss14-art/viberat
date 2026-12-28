@@ -1,4 +1,4 @@
 ent-ResearchAndDevelopmentServer = R&D сервер
-    .desc = Contains the collective knowledge of the station's scientists. Destroying it would send them back to the stone age. You don't want that do you?
+    .desc = Содержит коллективные знания ученых станции. Уничтожение ее отправит их обратно в каменный век. Вы не хотите этого?
 
 ent-BaseResearchAndDevelopmentPointSource = Источник R&D Point Source
