@@ -1,2 +1,2 @@
-ent-ActionChargeSpell = Charge
-    .desc = Adds a charge back to your wand
+ent-ActionChargeSpell = Зарядка
+    .desc = Добавить заряд обратно в палочку

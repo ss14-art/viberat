@@ -1,2 +1,2 @@
-ent-DragonSurviveObjective = Survive
-    .desc = You have to stay alive to maintain control.
+ent-DragonSurviveObjective = Выжить
+    .desc = Вы должны оставаться в живых, чтобы сохранить контроль.
