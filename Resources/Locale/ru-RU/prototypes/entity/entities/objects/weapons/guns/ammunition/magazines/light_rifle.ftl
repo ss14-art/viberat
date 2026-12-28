@@ -1,4 +1,4 @@
-ent-BaseMagazineLightRifle = magazine (.30 rifle)
+ent-BaseMagazineLightRifle = Оружие (.30 rifle)
 
 ent-MagazineLightRifleBox = коробчатый магазин L6 SAW (.30 винтовочные)
     .desc = Короб с лентой на 100 стандартных винтовочных патронов .30. Используется ручными пулемётами, в том числе L6.

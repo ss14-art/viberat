@@ -1,4 +1,4 @@
-ent-BaseMagazineRifle = magazine (.20 rifle)
+ent-BaseMagazineRifle = Оружие (.20)
 
 ent-MagazineRifle = магазин (.20 винтовочные)
     .desc = Двухрядный магазин на 25 патронов для боевых винтовок. Предназначен для стандартных боеприпасов.

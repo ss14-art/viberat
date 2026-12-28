@@ -1,4 +1,4 @@
-ent-BaseMagazineMagnum = pistol magazine (.45 magnum)
+ent-BaseMagazineMagnum = Пистолетный журнал (.45 magnum)
 
 ent-MagazineMagnumEmpty = пистолетный магазин (.45 магнум любые)
     .desc = 7-round single stack magazine for large-caliber pistols.

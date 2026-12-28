@@ -1,23 +1,23 @@
-ent-BaseMagazineShotgun = ammo drum (.50 shells)
+ent-BaseMagazineShotgun = барабан с боеприпасами (.50 снарядов)
 
-ent-MagazineShotgunEmpty = ammo drum (.50 shells any)
+ent-MagazineShotgunEmpty = барабан с боеприпасами (.50 снарядов)
     .desc = A large drum magazine used by some military-grade automatic shotguns.
     .suffix = Пустой
 
-ent-MagazineShotgun = ammo drum (.50 pellet)
+ent-MagazineShotgun = барабан с боеприпасами (.50 pellet)
     .desc = A large drum magazine used by some military-grade automatic shotguns. Intended to hold general-purpose kinetic ammunition.
 
-ent-MagazineShotgunBeanbag = ammo drum (.50 beanbag)
+ent-MagazineShotgunBeanbag = барабан с боеприпасами (.50 beanbag)
     .desc = A large drum magazine used by some military-grade automatic shotguns. Intended to hold less-than-lethal beanbag ammunition.
 
-ent-MagazineShotgunSlug = ammo drum (.50 slug)
+ent-MagazineShotgunSlug = барабан с боеприпасами (.50 слизняк)
     .desc = A large drum magazine used by some military-grade automatic shotguns. Intended to hold long-ranged slug ammunition.
 
-ent-MagazineShotgunIncendiary = ammo drum (.50 incendiary)
+ent-MagazineShotgunIncendiary = барабан с боеприпасами (.50 зажигательных)
     .desc = A large drum magazine used by some military-grade automatic shotguns. Intended to hold self-igniting incendiary ammunition.
 
-ent-MagazineShotgunUranium = ammo drum (.50 uranium)
+ent-MagazineShotgunUranium = барабан (.50 уран)
     .desc = A large drum magazine used by some military-grade automatic shotguns. Intended to hold pellet uranium ammunition.
 
-ent-MagazineShotgunTranquilizer = ammo drum (.50 tranquilizer)
+ent-MagazineShotgunTranquilizer = барабан с боеприпасами (.50 транквилизатор)
     .desc = A large drum magazine used by some military-grade automatic shotguns. Intended to hold strong sedative ammunition.

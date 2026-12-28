@@ -1,6 +1,6 @@
-ent-BaseMagazinePistol = pistol magazine (.35 auto)
+ent-BaseMagazinePistol = Пистолетный журнал (.35)
 
-ent-BaseMagazinePistolHighCapacity = machine pistol magazine (.35 auto)
+ent-BaseMagazinePistolHighCapacity = Журнал пистолетов-автомобилей (.35)
 
 ent-BaseMagazinePistolSubMachineGun = Журнал SMG (.35)
 
@@ -11,20 +11,20 @@ ent-MagazinePistolSubMachineGunTopMountedEmpty = надствольный маг
     .desc = Необычный верхний магазин на 30 патронов для пистолета-пулемёта WT550.
     .suffix = Пустой
 
-ent-MagazinePistol = pistol magazine (.35 auto)
+ent-MagazinePistol = Пистолетный журнал (.35)
     .desc = 10-round single-stack magazine for pistols. Intended to hold general-purpose kinetic ammunition.
 
-ent-MagazinePistolEmpty = pistol magazine (.35 auto any)
-    .desc = 10-round single-stack magazine for pistols.
+ent-MagazinePistolEmpty = Пистолетный журнал (.35 авто)
+    .desc = 10-раундовый одностековой журнал для пистолетов.
     .suffix = Пустой
 
-ent-MagazinePistolIncendiary = pistol magazine (.35 auto incendiary)
+ent-MagazinePistolIncendiary = Пистолетный журнал (.35 автозажигательное)
     .desc = 10-round single-stack magazine for pistols. Intended to hold self-igniting incendiary ammunition.
 
-ent-MagazinePistolPractice = pistol magazine (.35 auto practice)
+ent-MagazinePistolPractice = Пистолетный журнал (.35 автопрактика)
     .desc = 10-round single-stack magazine for pistols. Intended to hold harmless practice ammunition.
 
-ent-MagazinePistolUranium = pistol magazine (.35 auto uranium)
+ent-MagazinePistolUranium = Пистолетный журнал (.35 авто уран)
     .desc = 10-round single-stack magazine for pistols. Intended to hold exotic uranium-core ammunition.
 
 ent-MagazinePistolSubMachineGun = магазин пистолета-пулемёта (.35 Auto)
