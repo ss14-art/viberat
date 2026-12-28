@@ -1,5 +1,5 @@
 ent-HydroponicsTray = гидропонный лоток
-    .desc = An interstellar-grade space farmplot allowing for rapid growth and selective breeding of crops. Just... keep in mind the space weeds.
+    .desc = Межзвездная космическая ферма, позволяющая быстро расти и селекции сельскохозяйственных культур. Просто... имейте в виду космические сорняки.
 
 ent-HydroponicsTrayEmpty = { ent-HydroponicsTray }
     .desc = { ent-HydroponicsTray.desc }

@@ -5,9 +5,10 @@ ent-TrainingBomb = учебная бомба
     .desc = Бомба для чайников, инструкция в комплект не входит.
 
 ent-SyndicateBomb = синдикатская бомба
-    .desc = A bomb for Syndicate operatives and agents alike. The real deal, no more training, get to it!
+    .desc = Бомба для оперативников и агентов Синдиката. Реальная сделка, больше никаких тренировок, доберитесь до нее!
 
-ent-SyndicateBombFake = бомба синдиката
+ent-SyndicateBombFake = бомба синдиката
+
     .desc = { ent-SyndicateBomb.desc }
     .suffix = Обманка
 
