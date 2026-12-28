@@ -1,4 +1,4 @@
-connecting-title = Space Station 14
+connecting-title = Космическая станция 14
 connecting-exit = Выйти
 connecting-retry = Повторить
 connecting-reconnect = Переподключиться

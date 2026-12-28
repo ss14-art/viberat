@@ -8,5 +8,5 @@ department-Science-description = Изучайте и разрабатывайт�
 department-Security-description = Защищайте станцию и поддерживайте порядок.
 department-Service-description = Удовлетворяйте основные физические и психологические потребности экипажа.
 department-Silicon-description = Следуйте установленным вам законам.
-department-Task-Force-description = Perform special operations under Central Command's authority.
+department-Task-Force-description = Выполнять спецоперации под руководством Центрального командования.
 department-Specific-description = Должности, которые есть не на всех станциях.
