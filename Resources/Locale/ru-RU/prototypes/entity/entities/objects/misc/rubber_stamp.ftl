@@ -1,7 +1,7 @@
-ent-RubberStampBase = generic rubber stamp
+ent-RubberStampBase = универсальный резиновый штамп
     .desc = A rubber stamp for stamping important documents.
 
-ent-RubberStampBaseAlt = alternate rubber stamp
+ent-RubberStampBaseAlt = альтернативный резиновый штамп
 
 ent-RubberStampCaptain = печать капитана
     .desc = { ent-RubberStampBase.desc }

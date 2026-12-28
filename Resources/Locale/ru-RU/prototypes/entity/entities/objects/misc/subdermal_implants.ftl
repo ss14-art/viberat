@@ -1,4 +1,4 @@
-ent-BaseSubdermalImplant = implant
+ent-BaseSubdermalImplant = имплантат
     .desc = A microscopic chip that's injected under the skin.
 
 ent-SadTromboneImplant = имплант "грустный тромбон"
@@ -22,8 +22,8 @@ ent-FreedomImplant = имплант "свобода"
 ent-RadioImplant = имплант "радио"
     .desc = Этот имплант даёт доступ к радиочастоте Синдиката без гарнитуры.
 
-ent-UplinkImplant = uplink implant
-    .desc = This implant lets the user access a hidden Syndicate uplink at will.
+ent-UplinkImplant = имплант "Аплинк"
+    .desc = Этот имплант позволяет пользователю получить доступ к скрытому аплинку Синдиката по желанию.
 
 ent-EmpImplant = имплант "ЭМИ"
     .desc = Этот имплант создаёт электромагнитный импульс при активации.
