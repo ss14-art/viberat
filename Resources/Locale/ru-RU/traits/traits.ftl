@@ -44,4 +44,4 @@ trait-hemophilia-desc = Ваш организм не справляется со
 trait-impaired-mobility-name = Нарушение подвижности
 trait-impaired-mobility-desc = Вам тяжело передвигаться без посторонней помощи.
 trait-blink-dyspraxia-name = Диспраксия моргания
-trait-blink-dyspraxia-desc = Веки не имеют координации. Blinking requires conscious effort, and sometimes your eyes just refuse to sync up.
+trait-blink-dyspraxia-desc = Моргание требует сознательных усилий, и иногда ваши глаза просто отказываются синхронизироваться.
