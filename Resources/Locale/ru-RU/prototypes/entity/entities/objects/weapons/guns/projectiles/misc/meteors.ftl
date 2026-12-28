@@ -1,18 +1,18 @@
-ent-BaseMeteor = meteor
+ent-BaseMeteor = метеор
     .desc = You prefer them when they're burning up in the atmosphere.
 
 ent-MeteorSpaceDust = космическая пыль
     .desc = Заставляет станцию чихать.
 
-ent-MeteorSmall = { ent-BaseMeteor }
+ent-MeteorSmall = метеор
     .desc = { ent-BaseMeteor.desc }
     .suffix = Маленький
 
-ent-MeteorMedium = { ent-BaseMeteor }
+ent-MeteorMedium = метеор
     .desc = { ent-BaseMeteor.desc }
     .suffix = Средний
 
-ent-MeteorLarge = { ent-BaseMeteor }
+ent-MeteorLarge = метеор
     .desc = { ent-BaseMeteor.desc }
     .suffix = Большой
 
@@ -28,5 +28,5 @@ ent-MeteorClown = Хонкстероид
     .desc = Последний хонк!
     .suffix = Метеор
 
-ent-MeteorPotato = Space potato
+ent-MeteorPotato = Космический картофель
     .desc = A starchy threat from the depths of the space. Contains 200% of your daily sodium intake!
