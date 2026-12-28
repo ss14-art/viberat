@@ -12,20 +12,20 @@ ent-MagazinePistolSubMachineGunTopMountedEmpty = надствольный маг
     .suffix = Пустой
 
 ent-MagazinePistol = Пистолетный журнал (.35)
-    .desc = 10-round single-stack magazine for pistols. Intended to hold general-purpose kinetic ammunition.
+    .desc = 10-раундовый одноствольный магазин для пистолетов, предназначенный для хранения кинетических боеприпасов общего назначения.
 
 ent-MagazinePistolEmpty = Пистолетный журнал (.35 авто)
     .desc = 10-раундовый одностековой журнал для пистолетов.
     .suffix = Пустой
 
 ent-MagazinePistolIncendiary = Пистолетный журнал (.35 автозажигательное)
-    .desc = 10-round single-stack magazine for pistols. Intended to hold self-igniting incendiary ammunition.
+    .desc = 10-раундовый однокомпонентный магазин для пистолетов, предназначенный для хранения самовоспламеняющихся зажигательных боеприпасов.
 
 ent-MagazinePistolPractice = Пистолетный журнал (.35 автопрактика)
-    .desc = 10-round single-stack magazine for pistols. Intended to hold harmless practice ammunition.
+    .desc = 10-раундовый однокомпонентный магазин для пистолетов, предназначенный для хранения безвредных патронов.
 
 ent-MagazinePistolUranium = Пистолетный журнал (.35 авто уран)
-    .desc = 10-round single-stack magazine for pistols. Intended to hold exotic uranium-core ammunition.
+    .desc = 10-раундовый одноствольный журнал для пистолетов, предназначенный для хранения экзотических урановых боеприпасов.
 
 ent-MagazinePistolSubMachineGun = магазин пистолета-пулемёта (.35 Auto)
     .desc = Двухрядный магазин на 30 патронов для пистолета-пулемёта. Предназначен для стандартных боеприпасов.
@@ -44,11 +44,11 @@ ent-MagazinePistolSubMachineGunIncendiary = магазин пистолета-п
     .desc = Двухрядный магазин на 30 патронов для пистолета-пулемёта. Предназначен для самовоспламеняющихся зажигательных боеприпасов.
 
 ent-MagazinePistolHighCapacityEmpty = магазин автоматического пистолета (.35 любые)
-    .desc = Custom 15-round double-stack magazine for the Viper pistol.
+    .desc = Настраиваемый 15-раундовый двухслойный журнал для пистолета Viper.
     .suffix = Пустой
 
 ent-MagazinePistolHighCapacity = магазин автоматического пистолета (.35 Auto)
-    .desc = Custom 15-round double-stack magazine for the Viper pistol. Intended to hold general-purpose kinetic ammunition.
+    .desc = Обычный 15-раундовый двухствольный магазин для пистолета Viper, предназначенный для хранения кинетических боеприпасов общего назначения.
 
 ent-MagazinePistolHighCapacityPractice = магазин автоматического пистолета (.35 Auto учебные)
-    .desc = Custom 15-round double-stack magazine for the Viper pistol. Intended to hold harmless practice ammunition.
+    .desc = Обычный 15-раундовый двойной стек для пистолета Viper, предназначенный для хранения безвредных патронов.

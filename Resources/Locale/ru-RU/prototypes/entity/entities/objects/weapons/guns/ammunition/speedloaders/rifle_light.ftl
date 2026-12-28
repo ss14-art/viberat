@@ -1,2 +1,2 @@
 ent-SpeedLoaderLightRifle = устройство быстрого заряжания (.30 винтовочные)
-    .desc = 5-round 'stripper clip' for quickly reloading the Kardashev-Mosin. Intended to hold general-purpose kinetic ammunition.
+    .desc = 5-раундовый "стриппер-клип" для быстрой перезарядки "Кардашев-Мосин". Предназначен для хранения общецелевых кинетических боеприпасов.

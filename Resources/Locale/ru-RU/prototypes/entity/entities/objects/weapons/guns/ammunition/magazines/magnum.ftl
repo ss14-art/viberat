@@ -1,17 +1,17 @@
 ent-BaseMagazineMagnum = Пистолетный журнал (.45 magnum)
 
 ent-MagazineMagnumEmpty = пистолетный магазин (.45 магнум любые)
-    .desc = 7-round single stack magazine for large-caliber pistols.
+    .desc = 7-раундовый одностековой журнал для крупнокалиберных пистолетов.
     .suffix = Пустой
 
 ent-MagazineMagnum = пистолетный магазин (.45 магнум)
-    .desc = 7-round single stack magazine for large-caliber pistols. Intended to hold general-purpose kinetic ammunition.
+    .desc = 7-раундовый однокомпонентный магазин для крупнокалиберных пистолетов, предназначенный для хранения кинетических боеприпасов общего назначения.
 
 ent-MagazineMagnumPractice = пистолетный магазин (.45 магнум учебные)
-    .desc = 7-round single stack magazine for large-caliber pistols. Intended to hold harmless practice ammunition.
+    .desc = 7-раундовый однокомпонентный магазин для крупнокалиберных пистолетов, предназначенный для хранения безвредных патронов.
 
 ent-MagazineMagnumUranium = пистолетный магазин (.45 магнум урановые)
-    .desc = 7-round single stack magazine for large-caliber pistols. Intended to hold exotic uranium-core ammunition.
+    .desc = 7-раундовый однокомпонентный журнал для крупнокалиберных пистолетов, предназначенный для хранения экзотических урановых боеприпасов.
 
 ent-MagazineMagnumAP = пистолетный магазин (.45 магнум бронебойные)
-    .desc = 7-round single stack magazine for large-caliber pistols. Intended to hold specialized armor-piercing ammunition.
+    .desc = 7-раундовый однокомпонентный магазин для крупнокалиберных пистолетов, предназначенный для хранения специализированных бронебойных боеприпасов.
