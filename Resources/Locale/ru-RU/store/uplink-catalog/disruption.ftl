@@ -1,5 +1,5 @@
 uplink-singularity-grenade-name = Граната сингулярности
-uplink-singularity-grenade-desc = Grenade that simulates the power of a singularity, generates powerful gravity well.
+uplink-singularity-grenade-desc = Граната, которая имитирует силу сингулярности, генерирует мощную гравитацию.
 uplink-access-breaker-name = Взломщик доступа
 uplink-access-breaker-desc = Взломанный конфигуратор доступов и хороший друг ЕМАГа. Это устройство способно принудительно открывать шлюзы, а также стирать требование доступа с оборудования станции. Перезаряжается автоматически.
 uplink-emag-name = Криптографический секвенсор

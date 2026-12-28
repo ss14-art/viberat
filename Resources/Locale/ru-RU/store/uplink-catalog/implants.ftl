@@ -1,7 +1,7 @@
 uplink-storage-implanter-name = Имплантер "Хранилище"
 uplink-storage-implanter-desc = Чудо блюспейса, способное спрятать содержимое, эквивалентное двум пистолетам. Сразу же полезно для хранения использованного имплантера.
 uplink-freedom-implanter-name = Имплантер "Свобода"
-uplink-freedom-implanter-desc = Get away from those nasty sec officers with this three use implant!
+uplink-freedom-implanter-desc = Отойдите от этих мерзких офицеров с этими тремя имплантами!
 uplink-scram-implanter-name = Имплантер "Побег"
 uplink-scram-implanter-desc = A 2-use implant which teleports you within a medium radius. Attempts to teleport you onto an unobstructed tile, but may sometimes fail to do so. Страхование жизни не включено.
 uplink-dna-scrambler-implanter-name = Имплантер "Миксер ДНК"
