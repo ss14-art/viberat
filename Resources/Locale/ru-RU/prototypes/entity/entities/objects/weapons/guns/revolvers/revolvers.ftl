@@ -2,28 +2,31 @@ ent-BaseWeaponRevolver = Оружие Revolver
     .desc = Корневая точка и стрельба.
 
 ent-WeaponRevolverDeckard = Декард
-    .desc = A beautifully machined, custom-built revolver. Used when there is no time for the Voight-Kampff test. Loads 5 rounds of .45 magnum.
+    .desc = Красиво обработанный, изготовленный на заказ револьвер, используемый, когда нет времени для испытания Войт-Кампффа, заряжает 5 патронов .45 магнума.
 
 ent-WeaponRevolverInspector = Инспектор
-    .desc = A double-action revolver manufactured by various companies. It is readily available on the civilian market, making it a popular choice among private investigators. You feel lucky just holding it. Loads 6 rounds of .45 magnum.
+    .desc = Револьвер двойного действия, выпускаемый различными компаниями. Он легко доступен на гражданском рынке, что делает его популярным выбором среди частных детективов. Вам просто повезло держать его. Заряжает 6 патронов .45 магнума.
 
 ent-WeaponRevolverMateba = Матеба
-    .desc = A modern revolver used by Nanotrasen’s elite, near mythical ‘Death Squad’ task force. Its unique trigger action and barrel placement enable a high fire rate with minimal muzzle flip. Many have looked down this barrel, but few have lived to tell of it. Loads 6 rounds of .45 magnum.
+    .desc = Современный револьвер, используемый элитой Нанотрасена, рядом с мифической оперативной группой «Отряд смерти». Его уникальное действие триггера и размещение ствола обеспечивают высокую скорострельность с минимальным опрокидыванием морды. Многие смотрели вниз по этой стволе, но немногие дожили до того, чтобы рассказать об этом. Заряжает 6 патронов .45 магнума.
 
-ent-WeaponRevolverMatebaAP = Матеба
+ent-WeaponRevolverMatebaAP = Матеба
+
     .desc = { ent-WeaponRevolverMateba.desc }
     .suffix = бронебойный
 
 ent-WeaponRevolverPython = Питон
-    .desc = A powerful double-action revolver manufactured by the Syndicate. Loud and flashy, perfect for any agent looking to make a statement. Loads 6 rounds of .45 magnum.
+    .desc = Мощный револьвер двойного действия, изготовленный Синдикатом. Громкий и яркий, идеально подходит для любого агента, желающего сделать заявление. Заряжает 6 патронов .45 магнума.
 
-ent-WeaponRevolverPythonAP = Питон
+ent-WeaponRevolverPythonAP = Питон
+
     .desc = { ent-WeaponRevolverPython.desc }
     .suffix = бронебойный
 
 ent-WeaponRevolverPirate = пиратский револьвер
-    .desc = A crude single-action revolver handmade by a space pirate. Old and covered in rust, it somehow still works. Loads 5 rounds of .45 magnum.
+    .desc = Грубый однотактный револьвер ручной работы космического пирата. Старый и покрытый ржавчиной, он каким-то образом все еще работает. Заряжает 5 патронов .45 магнума.
 
-ent-WeaponRevolverPirateEmpty = пиратский револьвер
+ent-WeaponRevolverPirateEmpty = пиратский револьвер
+
     .desc = { ent-WeaponRevolverPirate.desc }
     .suffix = Пустой

@@ -2,7 +2,7 @@ ent-BaseWeaponShotgun = Оружие-стрельба
     .desc = Корневая точка и стрельба.
 
 ent-WeaponShotgunBulldog = бульдог
-    .desc = An automatic magazine-fed shotgun for close-quarters combat. Kicks like a mule on steroids. Uses .50 shotgun shells.
+    .desc = Автоматический дробовик для ближнего боя, бьющий, как мула на стероидах, использует 50-фунтовые снаряды.
 
 ent-WeaponShotgunDoubleBarreled = двуствольный дробовик
     .desc = An immortal classic. Uses .50 shotgun shells.
@@ -12,14 +12,15 @@ ent-WeaponShotgunDoubleBarreledRubber = двуствольный дробови�
     .suffix = нелетальный
 
 ent-WeaponShotgunEnforcer = исполнитель
-    .desc = A premium semi-automatic shotgun, and the pride of all security forces. Uses .50 shotgun shells.
+    .desc = Премиальный полуавтоматический дробовик, и гордость всех силовиков. Использует снаряды из .50 дробовиков.
 
-ent-WeaponShotgunEnforcerRubber = Силовик
+ent-WeaponShotgunEnforcerRubber = Силовик
+
     .desc = { ent-WeaponShotgunEnforcer.desc }
     .suffix = нелетальный
 
 ent-WeaponShotgunKammerer = Каммер
-    .desc = An old yet faithful design, and a favorite among irregular forces of many worlds. Uses .50 shotgun shells.
+    .desc = Старый, но верный дизайн, и любимый среди нерегулярных сил многих миров. Использует снаряды из 50-ти дробовиков.
 
 ent-WeaponShotgunSawn = ружье для распиловки
     .desc = Groovy! Uses .50 shotgun shells.
@@ -36,11 +37,11 @@ ent-WeaponShotgunBlunderbuss = мушкетон
     .suffix = Пират
 
 ent-WeaponShotgunImprovised = самодельный дробовик
-    .desc = A shitty, hand-made shotgun that uses .50 shotgun shells. It can only hold one round in the chamber.
+    .desc = Дерьмовое ружье ручной работы, в котором используется 50-футовый снаряд. Он может держать только один раунд в камере.
 
 ent-WeaponShotgunImprovisedLoaded = самодельный дробовик
     .desc = { ent-WeaponShotgunImprovised.desc }
     .suffix = Дробовик, Заряжен
 
 ent-WeaponShotgunHushpup = Щекотка
-    .desc = An obscure modification of the Enforcer, fitted with an experimental muffler. Great for those with a strict moral code. Uses .50 shotgun shells.
+    .desc = Неясная модификация "Энфорсера", оснащенная экспериментальным глушителем, отлично подходит для тех, у кого строгий моральный кодекс. Использует снаряды из ружья калибра 50.

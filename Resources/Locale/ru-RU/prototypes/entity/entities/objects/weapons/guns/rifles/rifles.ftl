@@ -2,17 +2,17 @@ ent-BaseWeaponRifle = Оружейная винтовка
     .desc = Корневая точка и стрельба.
 
 ent-WeaponRifleAk = АКМС
-    .desc = A somewhat battered combat rifle of a design originating from old Earth. Favored by criminals, militias, and terrorists due to its famed reliability and easy-to-manufacture design. Feeds from .30 rifle magazines.
+    .desc = Несколько избитая боевая винтовка конструкции, происходящей из старой Земли. Любимая преступниками, ополченцами и террористами из-за ее знаменитой надежности и простоты в изготовлении. Корм из .30 стрелковых журналов.
 
 ent-WeaponRifleLecter = Лектер
-    .desc = Popular gas-operated combat rifle used heavily by Nanotrasen and SolGov. Operating in semi or fully automatic, its accuracy, stopping power, and reliability make it excel in all manner of environments.
+    .desc = Популярная газовая боевая винтовка, используемая в значительной степени Nanotrasen и SolGov. Работающая в полуавтоматическом или полностью автоматическом режиме, ее точность, мощность остановки и надежность делают ее превосходной во всех условиях.
         Feeds from .20 rifle magazines.
 
 ent-WeaponRifleLecterXL8 = XL8
-    .desc = The Experimental Lecter 8
+    .desc = Экспериментальный лектор 8
         An unreasonably expensive military grade assault rifle with integrated optic.
         Uses .20 rifle ammo.
 
 ent-WeaponRifleEstoc = Эсток ДМР
-    .desc = A designated marksman rifle firing in 3-round bursts. The Estoc was designed as the Lecter’s long-range counterpart, equipped with an extended 20-inch barrel and telescopic sight.
+    .desc = Назначенная стрелковая винтовка, стреляющая 3-х круговыми очередями.Estoc был разработан как дальний аналог Lecter, оснащенный удлиненным 20-дюймовым стволом и телескопическим прицелом.
         Feeds from .20 rifle magazines.
