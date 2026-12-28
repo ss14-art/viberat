@@ -1,6 +1,6 @@
 ent-AITimedSpawner = периодический спавнер ИИ
 
-ent-XenoAITimedSpawner = Xeno AI Timed Spawner (недоступная ссылка)
+ent-XenoAITimedSpawner = Спавнер ксено-ИИ по таймеру
 
 ent-MouseTimedSpawner = периодический спавнер мышь
 

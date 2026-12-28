@@ -50,7 +50,7 @@ ent-BoxEncryptionKeyPassenger = ключ шифрования пассажира
 ent-BoxEncryptionKeyCargo = Ключ для шифрования груза
     .desc = { ent-BoxEncryptionKeyPassenger.desc }
 
-ent-BoxEncryptionKeyEngineering = Инженерный шифровальщик Key Box
+ent-BoxEncryptionKeyEngineering = Ящик ключей шифрования для инженерного отдела
     .desc = { ent-BoxEncryptionKeyPassenger.desc }
 
 ent-BoxEncryptionKeyMedicalScience = шифрование ключей med-sci
@@ -59,7 +59,7 @@ ent-BoxEncryptionKeyMedicalScience = шифрование ключей med-sci
 ent-BoxEncryptionKeyMedical = Медицинский ключ шифрования
     .desc = { ent-BoxEncryptionKeyPassenger.desc }
 
-ent-BoxEncryptionKeyRobo = шифрование ключей от robotsech key box
+ent-BoxEncryptionKeyRobo = Ящик ключей шифрования робототехники
     .desc = { ent-BoxEncryptionKeyPassenger.desc }
 
 ent-BoxEncryptionKeyScience = Наука Шифрование ключей
@@ -68,10 +68,10 @@ ent-BoxEncryptionKeyScience = Наука Шифрование ключей
 ent-BoxEncryptionKeySecurity = Защита ключей шифрования
     .desc = { ent-BoxEncryptionKeyPassenger.desc }
 
-ent-BoxEncryptionKeyService = Скачать шифрование Key Box
+ent-BoxEncryptionKeyService = Ящик ключей шифрования сервисного отдела
     .desc = { ent-BoxEncryptionKeyPassenger.desc }
 
-ent-BoxEncryptionKeySyndie = Синдикат шифрования Key Box
+ent-BoxEncryptionKeySyndie = Ящик ключей шифрования Синдиката
     .desc = Два ключа шифрования синдиката по цене одного. Миниатюрные для удобства использования.
 
 ent-BoxLeadLined = свинцовая коробка

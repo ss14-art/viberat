@@ -19,7 +19,7 @@ ent-BibleNarsie = Том Нарси
 ent-BibleNanoTrasen = кодекс nanotrasmus
     .desc = Книга, содержащая священные операционные процедуры.
 
-ent-BibleHonk = Исполнитель: The Honkmother
+ent-BibleHonk = Исполнитель: Хонкмать
     .desc = О великая и славная Мать, Владычица Мирта, Матрона Маски и Счастливых, благословенна она среди нас шутников.
 
 ent-BibleRatvar = Таблетка Ратвара
