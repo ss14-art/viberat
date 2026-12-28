@@ -1,5 +1,5 @@
 cmd-setjobpriority-desc = Устанавливает выбранному персонажу предпочтение по должности для подключённого игрока.
-cmd-setjobpriority-help = Использование: setjobpriority <player> <job> <high|medium|low|never>
+cmd-setjobpriority-help = Использование: setjobpriority <игрок> <должность> <высокий|средний|низкий|никогда>
 cmd-setjobpriority-player-not-found = Игрок { $player } не подключён.
 cmd-setjobpriority-job-not-found = Должность { $job } не существует.
 cmd-setjobpriority-invalid-priority = { $priority } некорректный приоритет должности. Используйте high, medium, low, или never.
