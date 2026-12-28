@@ -1,55 +1,55 @@
-ent-BlastDoorExterior1 = { ent-BlastDoor }
+ent-BlastDoorExterior1 = гермозатвор
     .desc = { ent-BlastDoor.desc }
-    .suffix = Autolink, Ext1
+    .suffix = Автоматическая связь, Ext1
 
-ent-BlastDoorExterior1Open = { ent-BlastDoor }
+ent-BlastDoorExterior1Open = гермозатвор
     .desc = { ent-BlastDoor.desc }
     .suffix = Открыто, Autolink, Ext1
 
-ent-BlastDoorExterior2 = { ent-BlastDoor }
+ent-BlastDoorExterior2 = гермозатвор
     .desc = { ent-BlastDoor.desc }
-    .suffix = Autolink, Ext2
+    .suffix = Автоматическая ссылка, Ext2
 
-ent-BlastDoorExterior2Open = { ent-BlastDoor }
+ent-BlastDoorExterior2Open = гермозатвор
     .desc = { ent-BlastDoor.desc }
     .suffix = Открыто, Autolink, Ext2
 
-ent-BlastDoorExterior3 = { ent-BlastDoor }
+ent-BlastDoorExterior3 = гермозатвор
     .desc = { ent-BlastDoor.desc }
-    .suffix = Autolink, Ext3
+    .suffix = Автоматическая ссылка, Ext3
 
-ent-BlastDoorExterior3Open = { ent-BlastDoor }
+ent-BlastDoorExterior3Open = гермозатвор
     .desc = { ent-BlastDoor.desc }
     .suffix = Открыто, Autolink, Ext3
 
-ent-BlastDoorBridge = { ent-BlastDoor }
+ent-BlastDoorBridge = гермозатвор
     .desc = { ent-BlastDoor.desc }
-    .suffix = Autolink, Bridge
+    .suffix = Автолинк, мост
 
-ent-BlastDoorBridgeOpen = { ent-BlastDoor }
+ent-BlastDoorBridgeOpen = гермозатвор
     .desc = { ent-BlastDoor.desc }
     .suffix = Открыто, Autolink, Bridge
 
-ent-BlastDoorEngineering = { ent-BlastDoor }
+ent-BlastDoorEngineering = гермозатвор
     .desc = { ent-BlastDoor.desc }
     .suffix = Autolink, Инженерный отдел
 
-ent-BlastDoorEngineeringOpen = { ent-BlastDoor }
+ent-BlastDoorEngineeringOpen = гермозатвор
     .desc = { ent-BlastDoor.desc }
     .suffix = Открыто, Autolink, Инженерный отдел
 
-ent-BlastDoorScience = { ent-BlastDoor }
+ent-BlastDoorScience = гермозатвор
     .desc = { ent-BlastDoor.desc }
     .suffix = Autolink, Научный отдел
 
-ent-BlastDoorScienceOpen = { ent-BlastDoor }
+ent-BlastDoorScienceOpen = гермозатвор
     .desc = { ent-BlastDoor.desc }
     .suffix = Открыто, Autolink, Научный отдел
 
-ent-BlastDoorWindows = { ent-BlastDoor }
+ent-BlastDoorWindows = гермозатвор
     .desc = { ent-BlastDoor.desc }
     .suffix = Autolink, Windows
 
-ent-BlastDoorWindowsOpen = { ent-BlastDoor }
+ent-BlastDoorWindowsOpen = гермозатвор
     .desc = { ent-BlastDoor.desc }
     .suffix = Открыто, Autolink, Windows

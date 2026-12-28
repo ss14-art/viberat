@@ -1,7 +1,7 @@
-ent-BlastDoorCentralCommand = { ent-BlastDoor }
+ent-BlastDoorCentralCommand = гермозатвор
     .desc = { ent-BlastDoor.desc }
     .suffix = Central Command, Заперто
 
-ent-ShuttersWindowCentralCommand = { ent-ShuttersWindow }
+ent-ShuttersWindowCentralCommand = оконные ставни
     .desc = { ent-ShuttersWindow.desc }
     .suffix = ЦК, Закрыт

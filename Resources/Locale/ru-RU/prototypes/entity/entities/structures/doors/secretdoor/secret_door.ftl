@@ -1,6 +1,6 @@
-ent-BaseSecretDoor = solid wall
-    .desc = Keeps the air in and the greytide out.
-    .suffix = secret door
+ent-BaseSecretDoor = сплошная стенка
+    .desc = Держит воздух внутри и вытаскивает серый.
+    .suffix = Тайная дверь
 
 ent-BaseSecretDoorAssembly = каркас потайной двери
     .desc = Открывается, закрывается и может вас придавить.

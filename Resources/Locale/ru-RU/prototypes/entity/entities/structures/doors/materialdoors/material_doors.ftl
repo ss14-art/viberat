@@ -1,8 +1,9 @@
-ent-BaseMaterialDoor = door
+ent-BaseMaterialDoor = 
     .desc = Дверь, куда она ведёт?
 
-ent-PlasmaDoor = plasma door
-    .desc = { ent-BaseMaterialDoor.desc }
+
+ent-PlasmaDoor = плазменная дверь
+    .desc = Дверь, куда она ведёт?
 
 ent-GoldDoor = золотая дверь
     .desc = { ent-BaseMaterialDoor.desc }
