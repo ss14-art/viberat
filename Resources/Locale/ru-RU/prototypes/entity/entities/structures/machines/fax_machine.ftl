@@ -1,4 +1,4 @@
-ent-FaxMachineBase = long range fax machine
+ent-FaxMachineBase = факсовая машина дальнего действия
     .desc = Bluespace technologies on the application of bureaucracy.
 
 ent-FaxMachineCentcom = факс дальнего действия ЦК

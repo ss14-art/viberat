@@ -1,8 +1,8 @@
-ent-UnfinishedMachineFrame = machine frame
+ent-UnfinishedMachineFrame = машинный каркас
     .desc = A machine under construction. Needs more parts.
-    .suffix = Unfinished
+    .suffix = Незаконченный
 
-ent-MachineFrame = machine frame
-    .suffix = Ready
+ent-MachineFrame = машинный каркас
+    .suffix = Готовы
 
-ent-MachineFrameDestroyed = destroyed machine frame
+ent-MachineFrameDestroyed = разрушенный машинный каркас
