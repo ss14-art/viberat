@@ -1,13 +1,13 @@
 ent-StatusEffectClumsyAll = неуклюжесть
 
-ent-StatusEffectClumsyClown = { ent-StatusEffectClumsyAll }
+ent-StatusEffectClumsyClown = неуклюжесть
 
-ent-StatusEffectClumsyMonkey = { ent-StatusEffectClumsyAll }
+ent-StatusEffectClumsyMonkey = неуклюжесть
 
-ent-StatusEffectClumsyKobold = { ent-StatusEffectClumsyAll }
+ent-StatusEffectClumsyKobold = неуклюжесть
 
-ent-StatusEffectClumsyCluwne = { ent-StatusEffectClumsyAll }
+ent-StatusEffectClumsyCluwne = неуклюжесть
 
-ent-StatusEffectClumsyGuaranteed = { ent-StatusEffectClumsyAll }
+ent-StatusEffectClumsyGuaranteed = неуклюжесть
 
-ent-StatusEffectClumsyMaid = { ent-StatusEffectClumsyAll }
+ent-StatusEffectClumsyMaid = неуклюжесть

@@ -8,10 +8,11 @@ ent-StatusEffectPainNumbness = сниженная чувствительност
 
 ent-StatusEffectAdrenaline = адреналин
 
-ent-StatusEffectDesoxyStamina = 2x max stamina
+ent-StatusEffectDesoxyStamina = двойной запас выносливости
+
 
 ent-StatusEffectStimulantsStamina = запас выносливости ×1,5
 
 ent-StatusEffectNightVision = ночное зрение
 
-ent-StatusEffectFastMetabolism = rushed metabolism
+ent-StatusEffectFastMetabolism = ускоренный метаболизм

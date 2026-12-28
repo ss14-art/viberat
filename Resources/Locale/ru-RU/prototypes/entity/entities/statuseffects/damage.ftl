@@ -4,5 +4,5 @@ ent-StatusEffectDamageModifierBase =
 ent-StatusEffectRadiationProtection = защита от радиации
     .desc = { ent-StatusEffectDamageModifierBase.desc }
 
-ent-StatusEffectFrail = frailty
+ent-StatusEffectFrail = слабость
     .desc = { ent-StatusEffectDamageModifierBase.desc }

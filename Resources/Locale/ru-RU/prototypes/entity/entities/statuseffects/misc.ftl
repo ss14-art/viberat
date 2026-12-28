@@ -4,15 +4,15 @@ ent-StatusEffectSSDSleeping = принудительный сон
 
 ent-StatusEffectPressureImmunity = невосприимчивость к перепадам давления
 
-ent-MutedStatusEffectBase = muted
+ent-MutedStatusEffectBase = приглушенный
 
-ent-StatusEffectMuted = { ent-MutedStatusEffectBase }
+ent-StatusEffectMuted = немота
 
-ent-StatusEffectMimeMuted = { ent-MutedStatusEffectBase }
+ent-StatusEffectMimeMuted = немота
 
-ent-StatusEffectVentriloquistPuppetMuted = { ent-MutedStatusEffectBase }
+ent-StatusEffectVentriloquistPuppetMuted = немота
 
-ent-StatusEffectChangelingMuted = imperceptibly muted
+ent-StatusEffectChangelingMuted = незаметно приглушенный
 
 ent-StatusEffectDrowsiness = сонливость
 
@@ -30,8 +30,8 @@ ent-StatusEffectForcedItemCatEars = навязанные кошачьи уши
 
 ent-StatusEffectForcedItemMaid = навязанный костюм горничной
 
-ent-StatusEffectForcedItemArmblade = forced armblade
+ent-StatusEffectForcedItemArmblade = принудительная гербовая лезвие
 
-ent-StatusEffectHorrorFormArmblades = forced armblade
+ent-StatusEffectHorrorFormArmblades = принудительная гербовая лезвие
 
-ent-StatusEffectGlowing = Glowing
+ent-StatusEffectGlowing = сияющий
