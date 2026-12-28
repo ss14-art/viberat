@@ -1,7 +1,7 @@
 biomass-reclaimer-suicide-others = { CAPITALIZE($victim) } запрыгивает в переработчик биомассы!
-biomass-reclaimer-invalid-target = This cannot be processed by the biomass reclaimer.
-biomass-reclaimer-unanchored = The biomass reclaimer must be anchored first.
-biomass-reclaimer-unpowered = The biomass reclaimer has no power.
-biomass-reclaimer-safety-enabled = The safety system prevents processing living creatures.
-biomass-reclaimer-busy = The biomass reclaimer is already processing something.
-biomass-reclaimer-soul-present = This body still has an active soul and cannot be processed.
+biomass-reclaimer-invalid-target = Это не может быть обработано регенератором биомассы.
+biomass-reclaimer-unanchored = Сначала необходимо закрепить регенератор биомассы.
+biomass-reclaimer-unpowered = У регенератора биомассы нет мощности.
+biomass-reclaimer-safety-enabled = Система безопасности предотвращает переработку живых существ.
+biomass-reclaimer-busy = Регенератор биомассы уже что-то обрабатывает.
+biomass-reclaimer-soul-present = Это тело все еще имеет активную душу и не может быть обработано.

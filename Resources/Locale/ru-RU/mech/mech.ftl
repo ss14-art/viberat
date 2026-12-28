@@ -1,6 +1,6 @@
 mech-equipment-begin-install = Установка {$item}...
 mech-equipment-finish-install = Завершенная установка {$item}
-mech-cannot-modify-closed-popup = You cannot modify while the cabin is closed!
+mech-cannot-modify-closed-popup = Вы не можете изменить, пока кабина закрыта!
 mech-equipment-select-popup = Выбрано следующее: { $item }
 mech-equipment-select-none-popup = Ничего не выбрано
 mech-radial-no-equipment = Нет оборудования

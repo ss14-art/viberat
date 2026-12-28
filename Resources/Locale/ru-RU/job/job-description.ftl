@@ -38,8 +38,8 @@ job-description-passenger = Наслаждайтесь пребыванием н
 job-description-borg = Получеловек, полумашина. Придерживайтесь своих законов, служите экипажу и преследуйте учёных с просьбами об апгрейде.
 job-description-station-ai = Соблюдайте свои законы, служите экипажу.
 job-description-centcommoff = Выступите в роли официального представителя новейшей, самой современной космической станции во флоте Nanotrasen.
-job-description-cburn = Cleanse the station of all biological contaminants.
-job = description-deathsquad = Eliminate any and all threats to Nanotrasen assets.
+job-description-cburn = Очистите станцию от всех биологических загрязнений.
+job = Описание-эскадрон смерти = Устранение любых угроз для активов Nanotrasen.
 job-description-ertchaplain = Проследите за тем, чтобы последнее право экипажа станции было соблюдено.
 job-description-ertengineer = Убедитесь, что на станции имеется электропитание и чистый воздух.
 job-description-ertjanitor = Убедитесь, что станция убрана должным образом - для поддержания морального духа.
