@@ -23,7 +23,7 @@ Determine the owner, failure mode, layer, and smallest observable contract. Sele
 
 ### Source ledger
 
-Claim: CI test entry points differ by workflow: build-and-test uses produced binaries, and HeisenDetector uses `Content.IntegrationTests.csproj`; both integration invocations set `DOTNET_gcServer=1`.
+Claim: Both workflows build `Content.IntegrationTests.csproj` with `DebugOpt`, then run `Content.Tests` and `Content.IntegrationTests` with `dotnet test --no-build`; both integration invocations set `DOTNET_gcServer=1`.
 Source: `build-test-debug.yml` and `heisendetector.yml`.
 Source type: Ratgore
 Source snapshot reference (verify against the current checkout): `83d6c121f978aee06a4fbd70cf21ce968d0f8bc8`
