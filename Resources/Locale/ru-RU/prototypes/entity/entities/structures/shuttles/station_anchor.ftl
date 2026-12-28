@@ -1,8 +1,8 @@
-ent-StationAnchorBase = station anchor
-    .desc = Prevents stations from moving.
+ent-StationAnchorBase = якорь станции
+    .desc = Предотвращает движение станций.
     .suffix = Над
 
-ent-StationAnchorIndestructible = { ent-StationAnchorBase }
+ent-StationAnchorIndestructible = станционный якорь
     .desc = { ent-StationAnchorBase.desc }
     .suffix = Неразрушимый, Не требует питания
 
@@ -10,6 +10,6 @@ ent-StationAnchor = { ent-StationAnchorBase }
     .desc = { ent-StationAnchorBase.desc }
     .suffix = { ent-StationAnchorBase.suffix }
 
-ent-StationAnchorOff = { ent-StationAnchorBase }
+ent-StationAnchorOff = станционный якорь
     .desc = { ent-StationAnchorBase.desc }
     .suffix = Выключен

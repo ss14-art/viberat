@@ -3,16 +3,16 @@ ent-BaseSMES = МСП
 
 ent-SMESBasic = { ent-BaseSMES }
     .desc = { ent-BaseSMES.desc }
-    .suffix = Basic, 8MJ
+    .suffix = Базовый, 8MJ
 
-ent-SMESBasicEmpty = { ent-BaseSMES }
+ent-SMESBasicEmpty = СМЭС
     .desc = { ent-BaseSMES.desc }
     .suffix = Пустой
 
-ent-SMESAdvanced = advanced SMES
+ent-SMESAdvanced = продвинутые МСП
     .desc = An even-higher-capacity superconducting magnetic energy storage (SMES) unit.
-    .suffix = Advanced, 16MJ
+    .suffix = Продвинутый, 16MJ
 
-ent-SMESAdvancedEmpty = { ent-SMESAdvanced }
+ent-SMESAdvancedEmpty = продвинутый СМЭС
     .desc = { ent-SMESAdvanced.desc }
     .suffix = Пустой
