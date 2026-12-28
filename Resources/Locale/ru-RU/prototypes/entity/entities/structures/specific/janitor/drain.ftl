@@ -1,4 +1,5 @@
 ent-FloorDrain = слив
-    .desc = Drains puddles around it. Useful for dumping mop buckets or keeping certain rooms clean.
+    .desc = Полезно для сброса ведер или поддержания некоторых комнат в чистоте.
 
-ent-SolutionDrainNormal = раствор
+ent-SolutionDrainNormal = раствор
+

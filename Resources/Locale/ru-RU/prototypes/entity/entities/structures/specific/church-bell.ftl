@@ -1,2 +1,2 @@
 ent-ChurchBell = церковный колокол
-    .desc = You feel your soul grow ever closer to the realms beyond for every chime this bell tolls...
+    .desc = Вы чувствуете, что ваша душа становится все ближе к царствам за пределами для каждого звона, который звонит этот колокол.

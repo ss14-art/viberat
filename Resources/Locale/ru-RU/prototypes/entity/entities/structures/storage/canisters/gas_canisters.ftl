@@ -1,5 +1,5 @@
 ent-GasCanister = газовый баллончик
-    .desc = A canister that can contain any type of gas. It can be attached to connector ports using a wrench.
+    .desc = Канистра, которая может содержать любой тип газа, может быть прикреплена к соединительным портам с помощью гаечного ключа.
 
 ent-StorageCanister = канистра для хранения
     .desc = { ent-GasCanister.desc }
@@ -49,37 +49,47 @@ ent-MaxCapCanister = макскап в баллоне
     .suffix = Макс Кэмп
 
 ent-GasCanisterBrokenBase = разбитая газовая баллон
-    .desc = A broken gas canister. Not useless yet, as it can be salvaged for high quality materials.
+    .desc = Разбитая газовая баллончик пока не бесполезен, так как его можно спасти для высококачественных материалов.
 
-ent-StorageCanisterBroken = разбитая канистра для газа
+ent-StorageCanisterBroken = разбитая канистра для газа
+
     .desc = { ent-GasCanisterBrokenBase.desc }
 
-ent-AirCanisterBroken = разбитая канистра для газа
+ent-AirCanisterBroken = разбитая канистра для газа
+
     .desc = { ent-GasCanisterBrokenBase.desc }
 
-ent-OxygenCanisterBroken = разбитая канистра для газа
+ent-OxygenCanisterBroken = разбитая канистра для газа
+
     .desc = { ent-GasCanisterBrokenBase.desc }
 
-ent-NitrogenCanisterBroken = разбитая канистра для газа
+ent-NitrogenCanisterBroken = разбитая канистра для газа
+
     .desc = { ent-GasCanisterBrokenBase.desc }
 
-ent-CarbonDioxideCanisterBroken = разбитая канистра для газа
+ent-CarbonDioxideCanisterBroken = разбитая канистра для газа
+
     .desc = { ent-GasCanisterBrokenBase.desc }
 
-ent-PlasmaCanisterBroken = разбитая канистра для газа
+ent-PlasmaCanisterBroken = разбитая канистра для газа
+
     .desc = { ent-GasCanisterBrokenBase.desc }
 
-ent-TritiumCanisterBroken = разбитая канистра для газа
+ent-TritiumCanisterBroken = разбитая канистра для газа
+
     .desc = { ent-GasCanisterBrokenBase.desc }
 
 ent-WaterVaporCanisterBroken = разбитая канистра водяного пара
     .desc = { ent-GasCanisterBrokenBase.desc }
 
-ent-AmmoniaCanisterBroken = разбитая канистра для газа
+ent-AmmoniaCanisterBroken = разбитая канистра для газа
+
     .desc = { ent-GasCanisterBrokenBase.desc }
 
-ent-NitrousOxideCanisterBroken = разбитая канистра для газа
+ent-NitrousOxideCanisterBroken = разбитая канистра для газа
+
     .desc = { ent-GasCanisterBrokenBase.desc }
 
-ent-FrezonCanisterBroken = разбитая канистра для газа
+ent-FrezonCanisterBroken = разбитая канистра для газа
+
     .desc = { ent-GasCanisterBrokenBase.desc }

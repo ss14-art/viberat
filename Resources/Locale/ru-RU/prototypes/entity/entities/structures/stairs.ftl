@@ -1,31 +1,38 @@
 ent-Stairs = лестница
-    .desc = The greatest invention since rocket-propelled grenades.
+    .desc = Самое большое изобретение со времен ракетных гранат.
     .suffix = стальной
 
-ent-StairStage = ступеньки
+ent-StairStage = ступеньки
+
     .desc = { ent-Stairs.desc }
     .suffix = Стальной, Одна ступень
 
-ent-StairWhite = ступеньки
+ent-StairWhite = ступеньки
+
     .desc = { ent-Stairs.desc }
     .suffix = Белый
 
-ent-StairStageWhite = ступеньки
+ent-StairStageWhite = ступеньки
+
     .desc = { ent-Stairs.desc }
     .suffix = Белый, Одна ступень
 
-ent-StairDark = ступеньки
+ent-StairDark = ступеньки
+
     .desc = { ent-Stairs.desc }
     .suffix = Тёмный
 
-ent-StairStageDark = ступеньки
+ent-StairStageDark = ступеньки
+
     .desc = { ent-Stairs.desc }
     .suffix = Тёмный, Одна ступень
 
-ent-StairWood = ступеньки
+ent-StairWood = ступеньки
+
     .desc = { ent-Stairs.desc }
     .suffix = Деревянный
 
-ent-StairStageWood = ступеньки
+ent-StairStageWood = ступеньки
+
     .desc = { ent-Stairs.desc }
     .suffix = Деревянный, Одна ступень
