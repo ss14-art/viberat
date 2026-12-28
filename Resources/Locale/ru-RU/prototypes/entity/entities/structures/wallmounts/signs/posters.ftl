@@ -1,5 +1,5 @@
 ent-PosterBroken = Разбитый плакат
-    .desc = You can't make out anything from the poster's original print. It's ruined.
+    .desc = Ты не можешь разобрать ничего из оригинального отпечатка плаката.
 
 ent-PosterContrabandFreeTonto = Свободный Тонто
     .desc = Уцелевший фрагмент гораздо большего флага, цвета слились и выцвели со временем.
@@ -50,7 +50,7 @@ ent-PosterContrabandPower = Мощь
     .desc = Плакат, который изображает власть за пределами НаноТрейзен.
 
 ent-PosterContrabandSpaceCube = Космический куб
-    .desc = Ignorant of Nature's Harmonic 6 Side Space Cube Creation, the Spacemen are Dumb, Educated Singularity Stupid and Evil.
+    .desc = Не зная о создании 6-стороннего космического куба природы, космонавты глупы, образованы, глупы и злы.
 
 ent-PosterContrabandCommunistState = Коммунистическое государство
     .desc = Да здравствует Коммунистическая партия!
@@ -153,7 +153,7 @@ ent-PosterContrabandBeachStarYamamoto = Пляжная звезда Ямамот
     .desc = Настенный свиток с изображением старого аниме про плавание, с девушками в узких купальных костюмах. Чем дольше вы смотрите на него, тем больше чувствуете себя виабу.
 
 ent-PosterContrabandHighEffectEngineering = Высокоэффективная инженерия
-    .desc = There are 3 shards and a singularity.  The shards are singing.  The engineers are crying.
+    .desc = Есть 3 осколка и сингулярность. Осколки поют. Инженеры плачут.
 
 ent-PosterContrabandNuclearDeviceInformational = Информация о ядерном оружии
     .desc = На этом плакате изображена старая ядерная бомба, а также полезная информация на случай, если она была запущена. Здесь сказано лечь на пол и начинать плакать.
@@ -279,7 +279,7 @@ ent-PosterLegitPDAAd = Реклама КПК
     .desc = Плакат, рекламирующий новейшие КПК от поставщиков НаноТрейзен.
 
 ent-PosterLegitEnlist = Записаться
-    .desc = Enlist in the Nanotrasen Deathsquadron reserves today!
+    .desc = Запишитесь в резервы эскадрильи смерти Нанотрасен сегодня!
 
 ent-PosterLegitNanomichiAd = Реклама Наномичи
     .desc = Плакат, рекламирующий аудиокассеты бренда Наномичи.
@@ -351,13 +351,13 @@ ent-PosterLegitSafetyMothSSD = Моль-хранитель - Космическ�
     .desc = Этот информационный плакат использует Моль-хранителя™, чтобы рассказать читателям о Космическом Расстройстве Сна (КРС) - состоянии, при котором член экипажа перестаёт реагировать на происходящее. "Бережно относитесь к членам экипажа с КРС! В любой момент они могут проснуться!"
 
 ent-PosterLegitOppenhopper = Оппенхобот
-    .desc = A poster for a long-forgotten movie. It follows a group of tenacious greenhorns from the Grasshopper Sector as they defend against the repeated onslaughts of the infamous nuclear operatives. The tagline reads: "Nukeops will continue until robustness improves."
+    .desc = Плакат для давно забытого фильма следует за группой цепких зелёных рогов из сектора кузнечиков, которые защищаются от повторных натисков печально известных ядерных оперативников. Слоган гласит: «Нукеопс будет продолжаться, пока не улучшится надежность».
 
 ent-PosterLegitTyrone = Путеводитель Тайрона по космосу
     .desc = Плакат, рекламирующий онлайн-курсы по выживанию в космосе. Похоже, перечисленные курсы охватывают всё: от базового использования оборудования станции до таких сложных предметов, как создание бомб или заливание целых коридоров космической смазкой. Отказ от ответственности гласит: "Никогда не бывает НАСТОЛЬКО плохо, и в конце вы даже можете получить тортилью".
 
 ent-PosterLegitHelio = Helio Logistics ad
-    .desc = A poster advertising Helio Logistics and their adorable mascot. The slogan reads 'Come rain or shine, we deliver on time.'
+    .desc = Плакат с рекламой Helio Logistics и их очаровательным талисманом. Слоган гласит: «Приходите, дождь или сияйте, мы доставим вовремя».
 
 ent-PosterLegitBotanyFear = Страх гидропоники
     .desc = Трижды подумайте, прежде чем открывать шлюз гидропоники: там может таиться красная угроза.
@@ -389,7 +389,7 @@ ent-PosterMapPillar = карта Pillar
 ent-PosterMapSaltern = карта Saltern
     .desc = Карта станции Saltern.
 
-ent-PosterMapSplit = карта Split Station
+ent-PosterMapSplit = Сплит станция
     .desc = Карта станции Split.
 
 ent-PosterMapLighthouse = карта Lighthouse
