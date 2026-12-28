@@ -1,8 +1,8 @@
 ent-FakeIDCard = самодельная ID-карта
-    .desc = A questionably fashioned fake ID card, capable of fooling security HUDs and access logs. Unfortunately, it can't store access information.
+    .desc = Сомнительно сфабрикованная поддельная ID-карта, способная обмануть охранные HUD и журналы доступа. К сожалению, она не может хранить информацию о доступе.
 
 ent-FakeIDBase = Импровизированная ID Basecard
-    .desc = A set of components placed on a board that needs soldering.
+    .desc = Набор компонентов, размещенных на доске, которая нуждается в пайке.
 
 ent-FakeIDSoldered = Импровизированная ID-базовая карта
-    .desc = Now you just need to wire up those loose ends.
+    .desc = Теперь тебе нужно просто подключить эти свободные концы.

@@ -1,9 +1,9 @@
 ent-BaseScrap = сдавать
-    .desc = Worthless junk. You could probably get some materials out of it though.
+    .desc = Но, наверное, из него можно извлечь кое-какие материалы.
     .suffix = Сорвать
 
 ent-BaseScrapLarge = сдавать
-    .desc = Worthless junk. You could probably get some materials out of it though.
+    .desc = Но, наверное, из него можно извлечь кое-какие материалы.
     .suffix = Сорвать
 
 ent-ScrapSteel = взорванная куча стали

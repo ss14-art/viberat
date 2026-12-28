@@ -41,7 +41,7 @@ ent-BookHowToKeepStationClean = Как поддерживать чистоту �
     .suffix = { ent-BaseGuidebook.suffix }
 
 ent-BookHowToRockAndStone = Пособие по камням и скалам
-    .desc = Очень подробное руководство по утилизации обломков, написанное Карлом, легендарным космическим шахтёром, который, однако, пропал без вести. Оно вызывает у вас непонятную мысль: rock and stone.
+    .desc = Очень дорогое оборудование, депонирование, обанкротившийся товар, херонкарлм, хероновский космический шахтёр, ху, хула, хула. хуа. хуа, горная порода и камень.
     .suffix = { ent-BaseGuidebook.suffix }
 
 ent-BookMedicalReferenceBook = Медицинский справочник
@@ -64,11 +64,13 @@ ent-BookSpaceLaw = Корпоративный закон
     .desc = Набор правил НаноТрейзен для поддержания закона и порядка на своих космических станциях.
     .suffix = { ent-BaseGuidebook.suffix }
 
-ent-BookRandom = книга
+ent-BookRandom = книга
+
     .desc = Каждая книга уникальна! Что таится в этой?
     .suffix = Случайная обложка
 
-ent-BookRandomStory = книга
+ent-BookRandomStory = книга
+
     .desc = { ent-BookRandom.desc }
     .suffix = Случайная обложка, случайная история
 

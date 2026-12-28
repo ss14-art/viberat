@@ -1,2 +1,2 @@
 ent-BrokenBottle = Разбитая бутылка
-    .desc = In Space Glasgow this is called a conversation starter.
+    .desc = В Космическом Глазго это называется «стартером разговора».
