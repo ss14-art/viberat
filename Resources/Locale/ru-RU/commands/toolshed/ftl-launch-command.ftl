@@ -1,1 +1,1 @@
-command-description-ftlproximity-ftl_launch = Moves the piped grid to the target entity, as FTL arrival would, and returns the grid with whether it worked.
+command-description-ftlproximity-ftl_launch = Переносит трубопроводную сеть к целевому объекту, как это сделал бы прилет FTL, и возвращает сеть, независимо от того, работала ли она.

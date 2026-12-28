@@ -37,7 +37,7 @@ delivery-spam-1 = Ящик для инструментов «Робаст»: с�
         -ИЛИ СО СВИНЦОМ И АСБЕСТОМ, ЕСЛИ ВЫ ПРЕДПОЧИТАЕТЕ ТАК!
         -ДЁШЕВО! ВСЕГО ЛИШЬ ОДИН ОРГАН! ЭТО МЕНЬШЕ, ЧЕМ ДВА ОРГАНА!
         -НЕВАЖНО, ЕСЛИ ОРГАН НЕ ВАШ! НАМ НАСРАТЬ!
-delivery-spam-2 = Reasons to choose Nanotrasen!
+delivery-spam-2 = Причины выбрать Нанотрейлер!
     .desc =         An advertisement for Nanotrasen.
     .content =      {-delivery-header-nanotrasen}
                     {"[head=2]TOP THREE REASONS WHY THE SYNDICATE IS INCOMPETENT[/head]"}
@@ -47,7 +47,7 @@ delivery-spam-2 = Reasons to choose Nanotrasen!
                     THEIR CIVILIANS ARE WEAK TO BULLETS! TRUST ME, WE TRIED! UNLIKE THE NANOTRASEN CIVILIANS, SYNDICATE CIVILIANS DIE FROM A BULLET TO THE SKULL! BULLETS WE HAVE!
                     {"[bold]NUMBER THREE[/bold]"}
                     THEIR LOGO IS HORRIBLE! THEY THINK THEY'RE COOL WITH THEIR LOGO! OOH, LOOK AT ME, I'M SO COOL! OOH, SNAKE THAT'S ALSO AN S! HOW CREATIVE! MY THREE YEAR OLD SON COULD DRAW A BETTER LOGO!
-delivery-spam-3 = Reasons to choose The Syndicate!
+delivery-spam-3 = Причины выбрать Синдикат!
     .desc =         An advertisement for The Syndicate.
     .content =      {-delivery-header-syndicate}
                     {"[head=2]TOP THREE REASONS WHY NANOTRASEN IS INCOMPETENT[/head]"}
@@ -57,9 +57,9 @@ delivery-spam-3 = Reasons to choose The Syndicate!
                     THEIR COMMANDERS? THEY DIE FROM A SINGLE SHOT! NO COOL ARMOR! JUST BANG, DEAD! LAME! OUR COMMANDERS GET COOL HARDSUITS!
                     {"[bold]NUMBER THREE[/bold]"}
                     THEIR MURDER METHODS ARE UNINSPIRED! IT'S JUST GUN! THERE'S NO THROWING PEOPLE INTO DEEP SPACE, NO FEEDING PEOPLE INTO RECYCLERS WITH SAFETY MODE DISENGAGED, NO SLIPPING BOMBS INTO POCKETS! SO BORING!
-delivery-spam-4 = Tired of science blowing up?
+delivery-spam-4 = Надоело, что наука взрывается?
     .desc =         Follow these simple steps to ensure it never happens again!
-    .content =      [head=3]Science will LOVE you for this!!
+    .content = Наука будет любить тебя за это!!!
                     are [bold]YOU[/bold] Tired of your Station's Science Department blowing up withoutdoing any actual science?
                     Well Your in luck![/head]
                     Folow this simple guide, and we'll ensure your Science [italic]Never Works Again![/italic]
@@ -82,7 +82,7 @@ delivery-spam-5 = FREE ALL AXCESS!!
                     {"[bullet/]Note: Payments lodged to the client's station's cargo department amount to roughly $5000 spesos per transaction, not including individual processing fees"}
                     {"[bullet/]Note: We at Gour-Lecksss LMT. are not responsible if your station's HoP forces you to fill out an ACTUAL Free AA form if they find out about this letter"}
                     {"[/color]"}
-delivery-spam-6 = NOTICE FROM NANOTRASN!!
+delivery-spam-6 = Отзывы о Nanotrasn!!!
     .desc =         An official notice from the CEO of Nanotrasn?!
     .content =      [color=red] THIS IS AN OFICAL NOTICE FROM THE HEAD OF [color=blue]NANOTRASN[/color][/color]
                     Dear Sir, Madam, or Other Insignificat station personell
@@ -168,9 +168,9 @@ delivery-spam-11 = Помогите маме и папе!
                     if we do not get this money in 10 days then the govertment will come to take away childhood home and we will be homeless.
                     {"[bold]thank you and we love you,[/bold]"}
                     {"[italic]parents[/italic]"}
-delivery-spam-12 = Join us on the maiden voyage!
+delivery-spam-12 = Присоединяйтесь к нам в первом путешествии!
     .desc =         Advertisement for a relaxing voyage.
-    .content =      [head=2]Join us on the maiden voyage of the...[/head]
+    .content = Присоединяйтесь к нам в первом путешествии по...
                         ░█▀▀░█▀▀░░░█▀▄░█▀▀░█░░░█▀█░█░█░█▀█░█▀▄
                         ░▀▀█░▀▀█░░░█▀▄░█▀▀░█░░░█▀█░▄▀▄░█░█░█▀▄
                         ░▀▀▀░▀▀▀░░░▀░▀░▀▀▀░▀▀▀░▀░▀░▀░▀░▀▀▀░▀░▀
