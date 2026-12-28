@@ -1,4 +1,4 @@
-ent-BaseBorgModule = borg module
+ent-BaseBorgModule = модуль Борг
     .desc = A piece of tech that gives cyborgs new abilities.
 
 ent-ActionBorgSwapModule = Сменить модуль
@@ -37,7 +37,7 @@ ent-BorgModuleTraversal = поперечный модуль борга
 ent-BorgModuleAdvancedTool = продвинутый инструментальный модуль борга
     .desc = Техническая деталь, дающая боргам новые способности.
 
-ent-BorgModuleConstructionMaterialPlaceholder = { ent-BaseItem }
+ent-BorgModuleConstructionMaterialPlaceholder = маркёр стройматериала
 
 ent-BorgModuleConstruction = строительный модуль борга
     .desc = { ent-BaseBorgModule.desc }
@@ -78,10 +78,10 @@ ent-BorgModuleAnomaly = аномальный модуль борга
 ent-BorgModuleService = сервисный модуль борга
     .desc = { ent-BaseBorgModule.desc }
 
-ent-BorgModuleMusique = musique cyborg module
+ent-BorgModuleMusique = модуль киборга
     .desc = { ent-BaseBorgModule.desc }
 
-ent-BorgModuleCooking = cooking cyborg module
+ent-BorgModuleCooking = модуль приготовления киборга
     .desc = { ent-BaseBorgModule.desc }
 
 ent-BorgModuleFoodPlatterPlaceholder = { ent-BaseItem }
@@ -90,7 +90,7 @@ ent-BorgModuleDinnerwarePlaceholder = { ent-BaseItem }
 
 ent-BorgModuleRawIngredientPlaceholder = { ent-BaseItem }
 
-ent-BorgModuleBotany = botany cyborg module
+ent-BorgModuleBotany = ботанический киборг модуль
     .desc = { ent-BaseBorgModule.desc }
 
 ent-BorgModuleSeedProducePlaceholder = { ent-BaseItem }
@@ -104,7 +104,7 @@ ent-BorgModuleAdvancedClowning = продвинутый клоунский мо�
 ent-BorgModuleSyndicateWeapon = оружейный модуль борга
     .desc = { ent-BaseBorgModule.desc }
 
-ent-BorgModuleOperative = operative cyborg module
+ent-BorgModuleOperative = Оперативный киборг-модуль
     .desc = A module that comes with a crowbar, an Emag, an Access Breaker and a syndicate pinpointer.
 
 ent-BorgModuleEsword = модуль борга c двухклинковым энергомечом
@@ -194,8 +194,8 @@ ent-XenoborgModuleEnergySword = модуль ксеноборга с энерг�
 ent-XenoborgModuleBioKinfe = модуль ксеноборга с биоклинком
     .desc = Модуль с бионожом.
 
-ent-XenoborgModuleHypo = nocturine hypo xenoborg module
-    .desc = Module with a self-refilling nocturine hypo.
+ent-XenoborgModuleHypo = Модуль гипоксеноборга
+    .desc = Модуль с самозаполняющейся гипоктурином.
 
 ent-XenoborgModuleChameleonProjector = модуль ксеноборга с маскировочным проектором
     .desc = Модуль с маскировочным проектором.

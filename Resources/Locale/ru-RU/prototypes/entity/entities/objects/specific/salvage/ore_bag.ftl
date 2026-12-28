@@ -1,4 +1,4 @@
-ent-OreBag = ore bag
+ent-OreBag = рудный мешок
     .desc = A robust bag for salvage specialists and miners alike to carry large amounts of ore. Magnetises any nearby ores when attached to a belt.
 
 ent-BorgOreBag = встроенная сумка для руды
