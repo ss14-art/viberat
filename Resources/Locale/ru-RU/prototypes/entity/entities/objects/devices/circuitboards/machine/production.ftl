@@ -26,7 +26,7 @@ ent-AmmoTechFabCircuitboard = патроны Techfab Схемная плата
     .desc = Машинная печатная плата для патронного техфаба.
     .suffix = { ent-BaseMachineCircuitboard.suffix }
 
-ent-MedicalTechFabCircuitboard = Медицинский Techfab Machine Board
+ent-MedicalTechFabCircuitboard = Медицинский центр Techfab Machine Board
     .desc = Машинная печатная плата для медицинского технаря.
     .suffix = { ent-BaseMachineCircuitboard.suffix }
 
@@ -242,7 +242,7 @@ ent-OreProcessorMachineCircuitboard = переработчик руды (маш�
     .suffix = { ent-BaseMachineCircuitboard.suffix }
 
     .desc = Служебная сущность «OreProcessorMachineCircuitboard».
-ent-OreProcessorIndustrialMachineCircuitboard = Промышленный рудный процессор Machine Board
+ent-OreProcessorIndustrialMachineCircuitboard = Промышленный рудный завод Промышленный станкостроитель
     .suffix = { ent-BaseMachineCircuitboard.suffix }
 
     .desc = Служебная сущность «OreProcessorIndustrialMachineCircuitboard».
@@ -302,7 +302,7 @@ ent-CargoTelepadMachineCircuitboard = грузовой телепад (маши�
     .desc = Печатная плата грузового телепада.
     .suffix = { ent-BaseMachineCircuitboard.suffix }
 
-ent-MailTeleporterMachineCircuitboard = Почтовый телепортатор Machine Board
+ent-MailTeleporterMachineCircuitboard = Станция «Machine Board»
     .desc = Машинная печатная плата для почтового телепортера.
     .suffix = { ent-BaseMachineCircuitboard.suffix }
 

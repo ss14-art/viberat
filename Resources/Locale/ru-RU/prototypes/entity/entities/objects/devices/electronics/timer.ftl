@@ -1,5 +1,5 @@
 ent-SignalTimerElectronics = Сигнал таймера электроники
-    .desc = An electronics board used in timer circuitry. Похоже, вы могли бы использовать отвертку, чтобы изменить тип платы.
+    .desc = Электронная плата, используемая в схеме таймера. Схема, система, которая работает наверху, блокировка.
     .suffix = { ent-BaseElectronicsBoard.suffix }
 
 ent-ScreenTimerElectronics = микросхема таймера сигнала с экраном

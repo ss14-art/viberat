@@ -1,7 +1,8 @@
 ent-Holoprojector = проектор голографических знаков
     .desc = Удобный голографический проектор, отображающий табличку уборщика.
 
-ent-HoloprojectorEmpty = проектор голографических знаков
+ent-HoloprojectorEmpty = проектор голографических знаков
+
     .desc = { ent-Holoprojector.desc }
     .suffix = Пустой
 
@@ -16,12 +17,13 @@ ent-HoloprojectorClownBorg = проектор голокожурки
 ent-HolofanProjector = голофановый проектор
     .desc = Остановите суицидальных пассажиров от убийства всех во время чрезвычайных ситуаций.
 
-ent-HolofanProjectorEmpty = атмос голопроектор
+ent-HolofanProjectorEmpty = атмос голопроектор
+
     .desc = { ent-HolofanProjector.desc }
     .suffix = Пустой
 
 ent-HolofanProjectorBorg = интегрированный голофан
-    .desc = Stops idiots from causing more crew harm during atmospheric emergencies. Installed directly into an engineering cyborg, it recharges over time.
+    .desc = Остановит идиотов от причинения большего вреда экипажу во время чрезвычайных ситуаций в атмосфере.Установленный непосредственно в инженерный киборг, он со временем перезаряжается.
 
 ent-HoloprojectorXenoField = Ксеноборгский полевой проектор
     .desc = Инопланетное устройство, проецирующее поля, отклоняющие снаряды.
@@ -29,13 +31,15 @@ ent-HoloprojectorXenoField = Ксеноборгский полевой прое�
 ent-HoloprojectorField = проектор силового поля
     .desc = Создаёт непроходимое силовое поле, через которое ничего не проходит. Нахождение в непосредственной близости может вызвать рак, а может и не вызвать.
 
-ent-HoloprojectorFieldEmpty = проектор силового поля
+ent-HoloprojectorFieldEmpty = проектор силового поля
+
     .desc = { ent-HoloprojectorField.desc }
     .suffix = Пустой
 
 ent-HoloprojectorSecurity = голобарьерный проектор
     .desc = Создает прочный, но хрупкий голографический барьер.
 
-ent-HoloprojectorSecurityEmpty = проектор голобарьера
+ent-HoloprojectorSecurityEmpty = проектор голобарьера
+
     .desc = { ent-HoloprojectorSecurity.desc }
     .suffix = Пустой

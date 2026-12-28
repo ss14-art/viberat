@@ -90,7 +90,7 @@ ent-CommsComputerCircuitboard = коммуникационная консоль 
 ent-SyndicateCommsComputerCircuitboard = коммуникационная консоль Синдиката (консольная плата)
     .desc = Консольная плата для консоли связи Синдиката.
 
-ent-WizardCommsComputerCircuitboard = Компьютерная доска Wizard Communications
+ent-WizardCommsComputerCircuitboard = Компьютерные технологии Wizard Communications
     .desc = Компьютерная печатная плата для консоли связи волшебника.
 
 ent-CentcommCommsComputerCircuitboard = коммуникационная консоль Центрального командования (консольная плата)
