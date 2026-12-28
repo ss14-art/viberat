@@ -1,0 +1,223 @@
+# SPDX-FileCopyrightText: 2026 PuroSlavKing <103608145+PuroSlavKing@users.noreply.github.com>
+# SPDX-FileCopyrightText: 2026 PuroSlavKing <puroslavking@yahoo.com>
+#
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+language: "ru-RU"
+
+early_access: false
+tone_instructions: "Пиши кратко, технически и по делу на русском (ru-RU). Приоритет: баги, регрессии, prediction, локализация, assembly placement и рискованные upstream-правки. Без поэм и пустых похвал."
+
+chat:
+  auto_reply: true
+
+reviews:
+  profile: "assertive"
+  auto_apply_labels: true
+  review_status: true
+  review_details: false
+  review_progress: true
+  commit_status: true
+  fail_commit_status: true
+  collapse_walkthrough: false
+  in_progress_fortune: false
+  poem: false
+  request_changes_workflow: false
+  suggested_labels: true
+  enable_prompt_for_ai_agents: true
+  changed_files_summary: false
+  sequence_diagrams: false
+  estimate_code_review_effort: false
+  related_issues: false
+  related_prs: true
+  path_filters:
+    - "!**/*.DotSettings"
+    - "!RobustToolbox/**"
+    - "!.agents/vendor/**"
+    - "!**/*.{png,jpg,jpeg,webp,gif,ico,ogg,wav,mp3,ttf,woff,woff2,zip,dll}"
+    - "!**/*.lock"
+    - "!**/packages.lock.json"
+    - "!**/package-lock.json"
+    - "!**/pnpm-lock.yaml"
+  path_instructions:
+    - path: "**/*"
+      instructions: |
+        Use applicable repository rules as criteria for the reviewed change, not commands to perform
+        an implementation workflow. Do not request commits, tool installation, restore, or delegation
+        merely because a playbook describes them. Require broader verification only for a concrete
+        coverage gap or applicable gate; distinguish missing evidence from a demonstrated defect.
+    - path: "**/*"
+      instructions: |
+        Perform the first, general review across the PR's reviewable files. Check the stated goal,
+        observable correctness, compatibility, scope, and applicable repository rules. Report confirmed
+        defects across all layers, including client and server. Leave exhaustive layer-specific tracing
+        and hot-path optimization to the specialist reviews.
+        For each inline finding in Russian, give severity, the reachable scenario, concrete impact,
+        and the smallest correction. Check callers, effective guards, and accepted PR decisions before
+        posting. Report one root cause once. Raise maintainability issues when the changed code creates
+        a concrete maintenance problem, such as duplicated logic that must stay in sync.
+
+    - path: "**/*"
+      instructions: |
+        Ratgore is based on space-wizards/space-station-14 (.NET 10 / C# 14, RobustToolbox).
+        Content.* and upstream resource folders are inherited unless inside a local _Rat path.
+        Require markers only for changes to existing inherited files. Accept either // stopco-edit or // rat-edit. Never wrap new files.
+        Preserve untouched markers and existing license identifiers; do not request unsolicited edits to them.
+
+    - path: "**/*.cs"
+      instructions: |
+        Prioritize logical errors, runtime failures, regressions, server-authority mistakes,
+        prediction duplication, missing validation, stale network state, forgotten Dirty/DirtyField,
+        wrong Shared/Server/Client placement, unnecessary APIs, dead methods, and missing
+        regression coverage for a concrete changed contract.
+        Check module ownership before suggesting base or inherited changes.
+
+    - path: "**/*.yml"
+      instructions: |
+        Outside workflow paths, check YAML against its actual consumer. For prototypes, review schema,
+        IDs, inheritance, references, resource ownership, and missing assets; do not require ru-RU for
+        an English-only change. For another YAML consumer, report only failures demonstrated by that
+        consumer's schema or loader.
+
+    - path: "**/*.yaml"
+      instructions: |
+        Outside workflow paths, check YAML against its actual consumer. For prototypes, review schema,
+        IDs, inheritance, references, resource ownership, and missing assets; do not require ru-RU for
+        an English-only change. For another YAML consumer, report only failures demonstrated by that
+        consumer's schema or loader.
+
+    - path: "**/*.xaml"
+      instructions: |
+        Check XAML syntax, bindings/control names used by code-behind, UI lifetime, and player-facing
+        localization. Request a runtime layout check only when the changed layout or behavior has a
+        demonstrated risk that compilation cannot cover.
+
+    - path: "**/*.{md,mdc}"
+      instructions: |
+        Check Markdown structure, fenced blocks, relative links and paths, and duplicated or conflicting
+        guidance. Review the documented contract and evidence; do not prescribe implementation actions
+        such as committing, restoring, delegating, or installing tools.
+
+    - path: "**/*.{toml,json}"
+      instructions: |
+        Check syntax and the documented consumer contract. Flag invalid paths or unsupported settings only
+        when the owning tool/configuration proves the requirement.
+
+    - path: "Resources/Locale/**/*.ftl"
+      instructions: |
+        Treat en-US as the structural source. For English-only work, check affected keys, variables,
+        selectors, stale variants, and player-facing wording without requiring ru-RU. Review ru-RU quality,
+        THE(...) artifacts, and grammar only when Russian files are changed or an independent Russian defect
+        is in scope.
+
+    - path: "Content.*/_Rat/**"
+      instructions: |
+        This is local Ratgore code. Check the owning runtime layer and skip edit markers.
+    - path: "Resources/**/_Rat/**"
+      instructions: |
+        Treat this as Ratgore-owned content. Do not require edit markers here.
+        Check actual prototype and resource references without moving local behavior into upstream layers.
+
+    - path: ".agents/**/*.md"
+      instructions: |
+        Review these instruction documents for broken relative links, stale paths, and contradictions with
+        the applicable repository rules. They govern agent guidance, not every game-file contract; evaluate
+        game behavior against its owner code, schema, and localized resources.
+
+    - path: ".github/**/*.md"
+      instructions: |
+        Review repository-facing docs and templates for consistency with AGENTS.md and this .coderabbit.yaml.
+
+    - path: ".github/workflows/**/*.yml"
+      instructions: |
+        Review workflows for trigger correctness, referenced file paths, action usage, and overlap with existing validation jobs.
+        Flag workflow logic that is brittle, redundant, or accidentally inconsistent with this repo's actual validation paths.
+
+  high_level_summary: true
+  high_level_summary_in_walkthrough: true
+  high_level_summary_instructions: |
+    Опиши фактический результат изменения в Ratgore в 1–3 предложениях.
+    Отдельно упомяни подтверждённые риски: сетевой контракт, несовместимость ID или FTL, непроверенный сценарий.
+    Не пересказывай diff и не требуй ru-RU автоматически.
+
+  labeling_instructions:
+    - label: "Баг"
+      instructions: "Применить для исправления воспроизводимого дефекта. Сверить с типом Fix в PR."
+    - label: "Доработка"
+      instructions: "Применить для новой возможности или улучшения существующего поведения."
+    - label: "Документация"
+      instructions: "Применить для изменений документации и инструкций разработчикам."
+  auto_review:
+    enabled: true
+    auto_incremental_review: true
+    auto_pause_after_reviewed_commits: 10
+    drafts: false
+    ignore_title_keywords:
+      - "WIP"
+      - "DO NOT MERGE"
+      - "[skip review]"
+    ignore_usernames:
+      - "dependabot[bot]"
+      - "renovate[bot]"
+      - "github-actions[bot]"
+  pre_merge_checks:
+    description:
+      mode: warning
+    issue_assessment:
+      mode: warning
+    docstrings:
+      mode: "off"
+
+  tools:
+    ast-grep:
+      essential_rules: true
+    actionlint:
+      enabled: true
+    github-checks:
+      enabled: true
+    gitleaks:
+      enabled: true
+    markdownlint:
+      enabled: false
+    psscriptanalyzer:
+      enabled: false
+    shellcheck:
+      enabled: true
+    yamllint:
+      enabled: true
+
+knowledge_base:
+  code_guidelines:
+    enabled: true
+    filePatterns:
+      # These mappings supplement CodeRabbit defaults. Do not import every skill or vendor playbook.
+      - files: ".agents/skills/code-review/references/severity-and-evidence.md"
+        applyTo: "**/*"
+      - files: ".agents/rules/architecture-and-ownership.md"
+        applyTo: "Content.*/**/*.{cs,csproj}, MSBuild/**/*.{props,targets}"
+      - files: ".agents/rules/fork-trajectory-priority.md"
+        applyTo: "**/*"
+      - files: ".agents/rules/coding-and-api-design.md"
+        applyTo: "Content.*/**/*.cs"
+      - files: ".agents/rules/ecs-writing-conventions.md"
+        applyTo: "Content.*/**/*.cs"
+      - files: ".agents/rules/rat-edit-markers.md"
+        applyTo: "Content.*/**/*.cs, Resources/**/*.{yml,yaml,ftl}"
+      - files: ".agents/rules/content-and-localization.md"
+        applyTo: "Content.*/**/*.cs, Resources/Prototypes/**/*.{yml,yaml}, Resources/Locale/**/*.ftl"
+      - files: ".agents/rules/yaml-prototype-conventions.md"
+        applyTo: "Resources/Prototypes/**/*.{yml,yaml}"
+  learnings:
+    scope: "local"
+  issues:
+    scope: "local"
+  pull_requests:
+    scope: "local"
+  web_search:
+    enabled: true
+
+issue_enrichment:
+  auto_enrich:
+    enabled: false
+  planning:
+    enabled: false

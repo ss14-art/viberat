@@ -1,0 +1,65 @@
+# yaml-language-server: $schema=https://cubic.dev/schema/cubic-repository-config.schema.json
+version: 1
+
+reviews:
+  enabled: false
+  sensitivity: medium
+  check_drafts: false
+  architecture_diagrams: false
+  resolve_threads_when_addressed: false
+  auto_approve_behavior: disabled
+  custom_instructions: |
+    Это третье ревью после CodeRabbit и Devin. Проверяй Content.Client и Content.Shared
+    со стороны клиентских потребителей, включая обработку сетевого контракта.
+    Смежные ресурсы и серверные вызовы используй для проверки клиентского контракта.
+    Применяй AGENTS.md и относящиеся к изменению правила репозитория.
+
+    Ищи регрессии UI и привязок XAML, ошибки жизненного цикла окон и подписок,
+    некорректную обработку входящего состояния, ошибки prediction и повторные
+    визуальные или звуковые эффекты.
+
+    В комментарии к строке PR на русском укажи критичность, достижимый сценарий,
+    последствие и минимальную правку. Проверь потребителей, действующие проверки
+    и обсуждение. Упоминай нарушения поддерживаемости с конкретным последствием.
+    Если та же причина уже описана в PR, не открывай повторную ветку.
+  custom_rules:
+    - name: Производительность клиента
+      description: |
+        Проверяй лишние аллокации, обходы, перестроения UI и повторные вычисления
+        в рендере и покадровых обновлениях. Для Shared сначала покажи частого
+        клиентского потребителя. Обосновывай стоимость частотой вызова, объёмом входа,
+        подсчётом операций или измерением.
+      include:
+        - 'Content.Client/**'
+        - 'Content.Shared/**'
+  ignore:
+    files:
+      - 'RobustToolbox/**'
+      - '.agents/vendor/**'
+      - '**/*.DotSettings'
+      - '**/*.png'
+      - '**/*.jpg'
+      - '**/*.jpeg'
+      - '**/*.webp'
+      - '**/*.gif'
+      - '**/*.ico'
+      - '**/*.ogg'
+      - '**/*.wav'
+      - '**/*.mp3'
+      - '**/*.ttf'
+      - '**/*.woff'
+      - '**/*.woff2'
+      - '**/*.zip'
+      - '**/*.dll'
+      - '**/*.lock'
+      - '**/packages.lock.json'
+      - '**/package-lock.json'
+      - '**/pnpm-lock.yaml'
+
+pr_descriptions:
+  generate: false
+
+issues:
+  auto_fix: 'off'
+  fix_with_cubic_buttons: false
+  pr_comment_fixes: false

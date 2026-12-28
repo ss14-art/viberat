@@ -1,0 +1,235 @@
+{
+  "repo_notes": [
+    {
+      "content": "Document Ratgore (ss14-art/viberat). Verify implementation details against the current checkout. Identify local changes through _Rat directories and stopco-edit or rat-edit markers."
+    }
+  ],
+  "pages": [
+    {
+      "title": "Project Overview",
+      "purpose": "High-level introduction to Ratgore (a fork of Space Station 14): what it is, its architecture, key subsystems, and how to navigate the wiki. Links to all major child sections.",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Getting Started & Repository Layout",
+      "purpose": "How to clone, build, and run the project. Explains the top-level directory structure (Content.Server, Content.Client, Content.Shared, Resources, RobustToolbox submodule, Tools), project files, and the .NET 10 toolchain requirement.",
+      "parent": "Project Overview",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "CI/CD Pipeline & Automation",
+      "purpose": "Covers GitHub Actions workflows: build-test-debug, publish, yaml-linter, validate-rsis, rsi-diff, validate_mapfiles, rat-publish, and the changelog automation scripts. Explains the publish pipeline for multi-platform server/client packages.",
+      "parent": "Project Overview",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Changelog & Credits Systems",
+      "purpose": "Explain Tools/_Rat/changelog, PR description checks, ratlog and the update-credits workflow.",
+      "parent": "Project Overview",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "AI Agent & Developer Tooling",
+      "purpose": "Explain AGENTS.md, .agents skills, .github/AI-REVIEW.md, build tools and developer scripts.",
+      "parent": "Project Overview",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Core Architecture & ECS Framework",
+      "purpose": "Overview of the Entity-Component-System architecture built on RobustToolbox, the client/server/shared project split, IoC dependency injection, and how game state flows through the system. Links to child pages for each major subsystem.",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Client-Server-Shared Split & Networking",
+      "purpose": "Explains the three-assembly model (Content.Client, Content.Server, Content.Shared), AutoNetworkedField/AutoGenerateComponentState patterns, prediction, PVS chunking, and how events are raised across the network boundary.",
+      "parent": "Core Architecture & ECS Framework",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Configuration Variables (CCVars)",
+      "purpose": "Documents the CCVar system: how CVars are declared in CCVars.cs and its partial files (CCVars.Movement.cs, CCVars.Atmos.cs, CCVars.Interface.cs, etc.), how they are read at runtime, and key variables that control game behaviour.",
+      "parent": "Core Architecture & ECS Framework",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Prototype & Data System",
+      "purpose": "Covers the YAML prototype pipeline: how entity prototypes, tags, recipes, and other data files are loaded, validated by the YAMLLinter, and referenced via ProtoId<T>. Includes migration.yml for prototype renames.",
+      "parent": "Core Architecture & ECS Framework",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Interaction, Verbs & Action Systems",
+      "purpose": "Documents SharedInteractionSystem (range checks, use-delay, in-reach validation), the Verb system (context menus, VerbCategory), SharedActionsSystem (action containers, action buttons, UI controller), and the ActionBlocker system.",
+      "parent": "Core Architecture & ECS Framework",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Inventory, Storage & Equipment",
+      "purpose": "Covers SharedStorageSystem (grid-based storage UI, item sizing), InventorySystem (slot equipping/unequipping, templates), HandsSystem, StationSpawningSystem (starting gear pipeline), and the SwitchableEquipModeSystem belt interaction.",
+      "parent": "Core Architecture & ECS Framework",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Round Lifecycle & Game Rules",
+      "purpose": "Overview of how a round starts, runs, and ends: GameTicker state machine, preset selection, map loading, player spawning, antagonist selection, station events, and voting. Links to child pages for each phase.",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "GameTicker & Lobby",
+      "purpose": "Deep dive into GameTicker (RoundFlow, Spawning, GamePreset, Lobby, CVars partial files), GameRunLevel state transitions, map preloading, the LobbyState UI, TickerLobbyStatusEvent synchronization.",
+      "parent": "Round Lifecycle & Game Rules",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Game Presets, Events & Scheduling",
+      "purpose": "Trace game presets, event selection and scheduling from their prototypes to server systems.",
+      "parent": "Round Lifecycle & Game Rules",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Antagonist Rules & Objectives",
+      "purpose": "Covers the AntagSelectionSystem, NukeopsRuleSystem, TraitorRuleSystem, RevolutionaryRuleSystem, ZombieRuleSystem, DragonRuleSystem, objective groups, StealConditionSystem, KillPersonConditionSystem, and playtime requirements.",
+      "parent": "Round Lifecycle & Game Rules",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Station, Jobs & Player Records",
+      "purpose": "Documents StationSystem, StationJobsSystem (job assignment, overflow), StationSpawningSystem, StationRecordsSystem, CriminalRecordsConsoleSystem, CharacterRecordsSystem, ServerPreferencesManager, and the character selection flow.",
+      "parent": "Round Lifecycle & Game Rules",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Voting & Round End",
+      "purpose": "Trace vote handling and round-end state through the server and client UI.",
+      "parent": "Round Lifecycle & Game Rules",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Gameplay Systems",
+      "purpose": "Overview of the core gameplay mechanics shared across all game modes: combat, movement, atmospherics, power, chemistry, and more. Links to child pages for each domain.",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Combat: Weapons, Projectiles & Explosions",
+      "purpose": "Documents SharedGunSystem (ballistic, revolver, chamber-magazine, hitscan), SharedMeleeWeaponSystem, projectile embedding, ReflectSystem (energy sword reflection), ExplosionSystem (tile-flood, grid-map, airtight processing), grenade prototypes, and stun/knockdown mechanics.",
+      "parent": "Gameplay Systems",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Movement, Physics & Doors",
+      "purpose": "Covers SharedMoverController (input relay, friction, jetpack), ClimbSystem, SharedDoorSystem (airlock wires, firelock, bolt wire actions), access reader system, door remote, and the movement speed modifier system.",
+      "parent": "Gameplay Systems",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Atmospherics & Power",
+      "purpose": "Documents the atmosphere simulation (AtmosphereSystem, Monstermos, gas reactions, vent pumps, scrubbers, filters, mixers, AirAlarmSystem, FirelockSystem), power grid (ApcSystem, SMES, substations, generators, cables), gas tanks, canisters.",
+      "parent": "Gameplay Systems",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Chemistry & Medical",
+      "purpose": "Covers the reagent/solution system (SharedSolutionContainerSystem, reactions, metabolism), medicine and toxin prototypes, ChemMasterSystem, ReagentDispenserSystem, HealthAnalyzerSystem, CryoPodSystem, cloning, biomass reclaimer, and the botany/hydroponics system.",
+      "parent": "Gameplay Systems",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    },
+    {
+      "title": "Fabrication & Research",
+      "purpose": "Documents the lathe system (BaseLathe, Autolathe, Protolathe, CircuitImprinter, ExosuitFabricator), LatheRecipePrototype, technology disciplines (Industrial, Arsenal, Experimental), ResearchClient/TechnologyDatabase sync, mech fabrication, and borg module production.",
+      "parent": "Gameplay Systems",
+      "page_notes": [
+        {
+          "content": ""
+        }
+      ]
+    }
+  ]
+}
