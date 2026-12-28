@@ -29,4 +29,4 @@ reagent-desc-juice-tomato = Томаты превращённые в сок. К�
 reagent-name-juice-watermelon = арбузный сок
 reagent-desc-juice-watermelon = Вкусный сок арбуза.
 reagent-name-juice-cherry = вишнёвый сок
-reagent-desc-juice-cherry = Tasty cherry juice, sweet and tangy.
+reagent-desc-juice-cherry = Вкусный вишневый сок, сладкий и танги.
