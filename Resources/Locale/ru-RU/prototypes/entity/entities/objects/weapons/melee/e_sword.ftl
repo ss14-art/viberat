@@ -16,7 +16,7 @@ ent-EnergyCutlass = абордажная энергосабля
     .desc = Экзотическое энергетическое оружие.
 
 ent-EnergySwordDouble = Двухлопастный энергетический меч
-    .desc = Syndicate Command Interns thought that having one blade on the energy sword was not enough. This can be stored in pockets.
+    .desc = Интерны командования синдиката считали, что одного лезвия на энергетическом мече недостаточно. Это можно хранить в карманах.
 
 ent-HyperEutacticBlade = гиперэвтектический клинок
     .desc = Тяжелейший клинок, задуманный, чтобы рассечь саму ткань пространства и времени. Он мгновенно выковывает гиперэвтектическую кристаллическую наноструктуру, которая проходит сквозь большинство известных материалов, как нож сквозь масло.
@@ -26,9 +26,10 @@ ent-CyborgEnergySword = { ent-EnergySword }
     .suffix = Для Боргов
 
 ent-CyborgEnergySwordDouble = { ent-EnergySwordDouble }
-    .desc = Syndicate Command Interns thought that having one blade on the energy sword was not enough. Specially designed for syndicate cyborgs.
+    .desc = Интерны командования синдиката считали, что одного лезвия на энергетическом мече недостаточно. Специально разработан для киборгов синдиката.
     .suffix = Одноручный, для Боргов
 
-ent-EnergyDaggerLoudBlue = энергокинжал
+ent-EnergyDaggerLoudBlue = энергокинжал
+
     .desc = { ent-EnergyDaggerLoud.desc }
     .suffix = Синий

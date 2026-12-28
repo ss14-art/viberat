@@ -1,5 +1,5 @@
 ent-FireAxe = огненный топор
-    .desc = Truly, the weapon of a madman. Who would think to fight fire with an axe?
+    .desc = Воистину, орудие безумца. Кто бы мог подумать, что нужно бороться с огнем топором?
 
 ent-FireAxeFlaming = пожарный топор
     .desc = Зачем бороться с огнём топором, если можно бороться огнём и топором? Теперь с прочной прорезиненной рукоятью!

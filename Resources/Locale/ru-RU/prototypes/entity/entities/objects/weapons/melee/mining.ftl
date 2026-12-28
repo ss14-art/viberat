@@ -1,20 +1,20 @@
 ent-Pickaxe = пикакс
-    .desc = Notched to perfection, for jamming it into rocks.
+    .desc = Доведен до совершенства, за заклинивание его в скалы.
 
 ent-MiningDrill = бурение скважины
-    .desc = Powerful tool used to quickly drill through rocks.
+    .desc = Мощный инструмент, используемый для быстрого бурения через камни.
 
 ent-MiningDrillDiamond = шахтёрский бур с алмазным покрытием
     .desc = Значительно более эффективный шахтёрский бур с алмазным покрытием.
 
 ent-BaseWeaponCrusher = дробилка
-    .desc = An early design of the proto-kinetic accelerator.
+    .desc = Ранняя конструкция протокинетического ускорителя.
 
 ent-WeaponCrusher = { ent-BaseWeaponCrusher }
     .desc = { ent-BaseWeaponCrusher.desc }
 
 ent-WeaponCrusherDagger = кинжал дробилки
-    .desc = A scaled down version of a proto-kinetic crusher. Uses kinetic energy to vibrate the blade at high speeds.
+    .desc = Уменьшенная версия протокинетической дробилки использует кинетическую энергию для вибрации лезвия на высоких скоростях.
 
 ent-WeaponCrusherGlaive = дробилка с застежкой
-    .desc = An early design of the proto-kinetic accelerator, in glaive form. Provides better healing in exchange for less charged damage.
+    .desc = Ранняя конструкция протокинетического ускорителя, в гламурной форме. Обеспечивает лучшее заживление в обмен на меньшее заряженное повреждение.
