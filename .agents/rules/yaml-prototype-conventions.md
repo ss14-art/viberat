@@ -68,7 +68,7 @@ This makes a prototype readable top-down: what every instance has, then what mak
   - type: Item
 ```
 
-`abstract: true` declares intent for an inheriting parent. Do not set textures on an abstract prototype; children inherit.
+`abstract: true` declares intent for an inheriting parent. Shared textures can be set on an abstract prototype for children to inherit.
 
 ## Text fields
 
