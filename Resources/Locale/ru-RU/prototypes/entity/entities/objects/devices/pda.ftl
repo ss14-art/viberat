@@ -1,5 +1,5 @@
 ent-BasePDA = КПК
-    .desc = Personal Data Assistant.
+    .desc = Помощник по персональным данным.
 
 ent-PassengerPDA = КПК ассистента
     .desc = Почему он не серый?
@@ -28,7 +28,7 @@ ent-BotanistPDA = КПК ботаника
 ent-ClownPDA = КПК клоуна
     .desc = Внешность может быть обманчивой.
 
-ent-VisitorClownPDA = { ent-ClownPDA }
+ent-VisitorClownPDA = КПК клоуна
     .desc = { ent-ClownPDA.desc }
     .suffix = Посетитель
 
@@ -38,7 +38,7 @@ ent-MimePDA = КПК мима
 ent-ChaplainPDA = КПК священника
     .desc = КПК, избранный богом.
 
-ent-VisitorChaplainPDA = { ent-ChaplainPDA }
+ent-VisitorChaplainPDA = КПК священника
     .desc = { ent-ChaplainPDA.desc }
     .suffix = Посетитель
 
@@ -57,14 +57,14 @@ ent-BartenderPDA = КПК бармена
 ent-LibrarianPDA = КПК библиотекаря
     .desc = Пахнет книгами.
 
-ent-VisitorLibrarianPDA = { ent-LibrarianPDA }
+ent-VisitorLibrarianPDA = КПК библиотекаря
     .desc = { ent-LibrarianPDA.desc }
     .suffix = Посетитель
 
 ent-LawyerPDA = КПК адвоката
     .desc = Для адвокатов, переманивающих сомнительных клиентов.
 
-ent-VisitorLawyerPDA = { ent-LawyerPDA }
+ent-VisitorLawyerPDA = КПК адвоката
     .desc = { ent-LawyerPDA.desc }
     .suffix = Посетитель
 
@@ -89,7 +89,7 @@ ent-CMOPDA = КПК главного врача
 ent-MedicalPDA = КПК врача
     .desc = Блестящий и стерильный.
 
-ent-VisitorMedicalPDA = { ent-MedicalPDA }
+ent-VisitorMedicalPDA = КПК врача
     .desc = { ent-MedicalPDA.desc }
     .suffix = Посетитель
 
@@ -123,26 +123,26 @@ ent-AdminPDA = КПК админа
 
 ent-DeathsquadPDA = { ent-CentcomPDA }
     .desc = { ent-CentcomPDA.desc }
-    .suffix = Death Squad
+    .suffix = Отряд смерти
 
 ent-MusicianPDA = КПК музыканта
     .desc = Он наполняет вас вдохновением.
 
-ent-VisitorMusicianPDA = { ent-MusicianPDA }
+ent-VisitorMusicianPDA = КПК музыканта
     .desc = { ent-MusicianPDA.desc }
     .suffix = Посетитель
 
-ent-AtmosPDA = atmos PDA
-    .desc = Still smells like plasma.
+ent-AtmosPDA = КПК атмос-техника
+    .desc = Всё ещё пахнет плазмой.
 
 ent-ClearPDA = прозрачный КПК
-    .desc = 99 and 44/100ths percent pure plastic.
+    .desc = 99 и 44/100 процентов чистого пластика.
 
-ent-PrisonerPDA = { ent-ClearPDA }
+ent-PrisonerPDA = прозрачный КПК
     .desc = { ent-ClearPDA.desc }
-    .suffix = Prisoner
+    .suffix = Заключенный
 
-ent-VisitorPDA = { ent-ClearPDA }
+ent-VisitorPDA = прозрачный КПК
     .desc = { ent-ClearPDA.desc }
     .suffix = Посетитель
 
@@ -195,11 +195,11 @@ ent-TramDriverPDA = КПК водителя трамвая
 ent-ReporterPDA = КПК репортёра
     .desc = Пахнет свежеотпечатанной газетой.
 
-ent-ZookeeperPDA = zookeeper PDA
+ent-ZookeeperPDA = Зоохозяин PDA
     .desc = Made with genuine synthetic leather. Crikey!
 
-ent-BoxerPDA = boxer PDA
-    .desc = Float like a butterfly, ringtone like a bee.
+ent-BoxerPDA = боксер PDA
+    .desc = Плавайте как бабочка, звоните как пчела.
 
 ent-DetectivePDA = КПК детектива
     .desc = Пахнет дождём... хлещущим по крышам...
@@ -236,17 +236,17 @@ ent-ChameleonPDA = КПК ассистента
     .desc = Почему он не серый?
     .suffix = Хамелеон
 
-ent-ChameleonAgentPDA = { ent-ChameleonPDA }
+ent-ChameleonAgentPDA = КПК ассистента
     .desc = { ent-ChameleonPDA.desc }
     .suffix = Хамелеон, Agent ID
 
 ent-SyndiCovertPDA = { ent-PassengerPDA }
     .desc = { ent-PassengerPDA.desc }
-    .suffix = Adaptive
+    .suffix = Адаптивный
 
 ent-WizardPDA = КПК мага
     .desc = Вы слышите слабый шепот, доносящийся из него.
 
-ent-ScurretPDA = { ent-ClearPDA }
+ent-ScurretPDA = прозрачный КПК
     .desc = Временный КПК, выдаваемый скюрретам. Ничего толком не делает. Вава!
-    .suffix = Scurret
+    .suffix = Скуррет

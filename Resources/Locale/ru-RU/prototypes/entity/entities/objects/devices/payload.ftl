@@ -1,4 +1,4 @@
-ent-ExplosivePayload = explosive payload
+ent-ExplosivePayload = взрывоопасный груз
 
 ent-ChemicalPayload = химический заряд
     .desc = Химический заряд. Имеется место для двух мензурок. В сочетании с запалом и корпусом может использоваться для запуска химических реакций.

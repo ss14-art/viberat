@@ -1,21 +1,21 @@
-ent-BaseHandheldStationMap = station map
-    .desc = Displays a readout of the current station.
+ent-BaseHandheldStationMap = карта станции
+    .desc = Отображает считывание текущей станции.
 
-ent-HandheldStationMap = { ent-BaseHandheldStationMap }
+ent-HandheldStationMap = портативная карта станции
     .desc = { ent-BaseHandheldStationMap.desc }
     .suffix = Ручной, Заряжен
 
-ent-HandheldStationMapEmpty = { ent-BaseHandheldStationMap }
+ent-HandheldStationMapEmpty = портативная карта станции
     .desc = { ent-BaseHandheldStationMap.desc }
     .suffix = Ручной, Пустой
 
-ent-HandheldStationMapUnpowered = { ent-BaseHandheldStationMap }
+ent-HandheldStationMapUnpowered = портативная карта станции
     .desc = { ent-BaseHandheldStationMap.desc }
     .suffix = Ручной, Не требует питания
 
-ent-HandheldStationMapStatic = { ent-BaseHandheldStationMap }
+ent-HandheldStationMapStatic = портативная карта станции
     .desc = { ent-BaseHandheldStationMap.desc }
-    .suffix = Handheld, Works Off-Station
+    .suffix = Ручной, работает вне станции
 
 ent-HandheldStationMapNukeops = карта целевой станции
     .desc = Показывает схему целевой станции.
