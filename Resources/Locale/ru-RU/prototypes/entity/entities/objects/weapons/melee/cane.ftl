@@ -1,13 +1,13 @@
-ent-Cane = cane
-    .desc = A wooden cane.
+ent-Cane = тростник
+    .desc = Деревянная трость.
 
-ent-CaneBlade = cane blade
-    .desc = A sharp blade with a cane shaped hilt.
+ent-CaneBlade = трость лезвия
+    .desc = Острый клинок с рукояткой в форме трости.
 
-ent-CaneSheath = { ent-Cane }
+ent-CaneSheath = трость
     .desc = { ent-Cane.desc }
     .suffix = Пустой
 
-ent-CaneSheathFilled = { ent-Cane }
+ent-CaneSheathFilled = трость
     .desc = { ent-Cane.desc }
     .suffix = Заполнено

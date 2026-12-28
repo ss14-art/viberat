@@ -1,8 +1,8 @@
-ent-RitualDagger = ritual dagger
+ent-RitualDagger = ритуальный кинжал
     .desc = A strange dagger used by sinister groups for rituals and sacrifices.
 
-ent-EldritchBlade = eldritch blade
-    .desc = A sword humming with unholy energy.
+ent-EldritchBlade = лезвие эльдрича
+    .desc = Меч, напевающий нечистой энергией.
 
-ent-UnholyHalberd = unholy halberd
+ent-UnholyHalberd = нечестивый халберд
     .desc = A poleaxe that seems to be linked to its wielder.
