@@ -1,7 +1,8 @@
-ent-PlastitaniumWindowBase = plastitanium window
+ent-PlastitaniumWindowBase = 
     .desc = Смотри, не заляпай.
 
-ent-PlastitaniumWindowSquareBase = plastitanium window
+
+ent-PlastitaniumWindowSquareBase = Пластитановое окно
 
 ent-PlastitaniumWindowIndestructible = пластитановое окно
     .desc = { ent-PlastitaniumWindowBase.desc }
@@ -10,7 +11,7 @@ ent-PlastitaniumWindowIndestructible = пластитановое окно
 ent-PlastitaniumWindow = пластитановое окно
     .desc = { ent-PlastitaniumWindowBase.desc }
 
-ent-PlastitaniumWindowDiagonalBase = plastitanium window
+ent-PlastitaniumWindowDiagonalBase = Пластитановое окно
     .suffix = По диагонали
 
 ent-PlastitaniumWindowDiagonalIndestructible = пластитановое окно

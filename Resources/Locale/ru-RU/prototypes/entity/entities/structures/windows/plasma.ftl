@@ -1,13 +1,13 @@
-ent-PlasmaWindow = plasma window
-    .desc = { ent-BaseWindowStructure.desc }
+ent-PlasmaWindow = плазменное окно
+    .desc = Смотри не заляпай.
 
-ent-PlasmaWindowDirectional = directional plasma window
-    .desc = Don't smudge up the glass down there.
+ent-PlasmaWindowDirectional = направленное плазменное окно
+    .desc = Смотри, не заляпай.
 
-ent-PlasmaWindowDirectionalCorner = { ent-PlasmaWindowDirectional }
+ent-PlasmaWindowDirectionalCorner = направленное плазменное окно
     .desc = { ent-PlasmaWindowDirectional.desc }
     .suffix = Угол
 
-ent-PlasmaWindowDiagonal = { ent-PlasmaWindow }
+ent-PlasmaWindowDiagonal = плазменное окно
     .desc = { ent-BaseWindowStructure.desc }
     .suffix = По диагонали
