@@ -5,7 +5,7 @@ ent-Cablecuffs = самодельные наручники
     .desc = Домашние наручники, изготовленные из запасных кабелей.
 
 ent-Zipties = шипы
-    .desc = Tough single-use plastic zipties, ideal for restraining rowdy prisoners.
+    .desc = Жесткие одноразовые пластиковые шипы, идеально подходящие для сдерживания шумных заключенных.
 
 ent-ZiptiesBroken = порванные кабельные стяжки
     .desc = Эти кабельные стяжки выглядят так, словно ими пытались стянуть не тот кабель.
@@ -14,12 +14,12 @@ ent-CablecuffsBroken = порванные самодельные наручни�
     .desc = Провода разорваны в нескольких местах и не кажутся пригодными.
 
 ent-ClothingOuterStraightjacket = смирительная рубашка
-    .desc = Used to restrain those who may cause harm to themselves or others.
+    .desc = Они используются для сдерживания тех, кто может причинить вред себе или другим.
 
 ent-Nanostraps = наноловушки
-    .desc = Hi-tech temporary restraints made of nanomachines. Breaks on the wearer taking damage.
+    .desc = Высокотехнологичные временные ограничения, сделанные из наномашин.
     .suffix = Нет деспауна
 
 ent-NanostrapsNinja = { ent-Nanostraps }
-    .desc = Hi-tech temporary restraints made of nanomachines. Breaks on the wearer taking damage.
+    .desc = Высокотехнологичные временные ограничения, сделанные из наномашин.
     .suffix = Время, 60-е

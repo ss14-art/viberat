@@ -1,5 +1,5 @@
 ent-IDCardStandard = удостоверение личности
-    .desc = A card necessary to access various areas aboard the station.
+    .desc = Карта, необходимая для доступа к различным зонам на борту станции.
 
 ent-PassengerIDCard = Пассажирский ID
     .desc = { ent-IDCardStandard.desc }
@@ -153,7 +153,8 @@ ent-AgentIDCard = Пассажирский ID
     .desc = { ent-IDCardStandard.desc }
     .suffix = Агент
 
-ent-NukieAgentIDCard = ID-карта ассистента
+ent-NukieAgentIDCard = ID-карта ассистента
+
     .desc = { ent-IDCardStandard.desc }
     .suffix = Оперативники
 
