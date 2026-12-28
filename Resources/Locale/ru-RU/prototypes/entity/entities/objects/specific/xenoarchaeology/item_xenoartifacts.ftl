@@ -3,15 +3,15 @@ ent-BaseXenoArtifactItem = артефакт
 
 ent-DummyArtifactItem = инопланетный артефакт
     .desc = { ent-BaseXenoArtifactItem.desc }
-    .suffix = Debug
+    .suffix = отладка
 
-ent-ComplexXenoArtifactItem = { ent-BaseXenoArtifactItem }
+ent-ComplexXenoArtifactItem = инопланетный артефакт
     .desc = { ent-BaseXenoArtifactItem.desc }
     .suffix = Сложный
 
 ent-ArtifactFragment = фрагмент артефакта
     .desc = Отломанный кусок артефакта. Возможно, найдя ещё, вы сможете его починить.
 
-ent-ArtifactFragment1 = { ent-ArtifactFragment }
+ent-ArtifactFragment1 = фрагмент артефакта
     .desc = { ent-ArtifactFragment.desc }
     .suffix = Одиночный

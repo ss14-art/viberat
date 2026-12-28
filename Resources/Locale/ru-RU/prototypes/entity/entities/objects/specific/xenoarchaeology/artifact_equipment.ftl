@@ -1,5 +1,5 @@
-ent-CrateArtifactContainer = artifact container
-    .desc = Used to safely contain and move artifacts.
+ent-CrateArtifactContainer = контейнер артефактов
+    .desc = Используется для безопасного хранения и перемещения артефактов.
 
-ent-HandheldArtifactContainer = handheld artifact container
+ent-HandheldArtifactContainer = ручной контейнер артефакта
     .desc = A handheld case used to safely contain and move small artifacts.
