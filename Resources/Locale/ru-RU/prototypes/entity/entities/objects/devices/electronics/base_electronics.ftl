@@ -4,5 +4,7 @@ ent-BaseElectronicsBoard = Базовая электроника
 ent-BaseElectronics = { ent-BaseElectronicsBoard }
     .suffix = { ent-BaseElectronicsBoard.suffix }
 
+    .desc = Служебная сущность «BaseElectronics».
 ent-BaseCheapElectronics = { ent-BaseElectronicsBoard }
     .suffix = { ent-BaseElectronicsBoard.suffix }
+    .desc = Служебная сущность «BaseCheapElectronics».

@@ -11,7 +11,8 @@ ent-DrinkBottleAbsinthe = Джейлбрейк Верте
     .desc = Всего один глоток этого напитка, и вы сразу понимаете, что хорошо проведёте время.
     .suffix = { ent-DrinkBaseEmptyTrash.suffix }
 
-ent-DrinkAbsintheBottleFull = Джейлбрейк Верте
+ent-DrinkAbsintheBottleFull = Джейлбрейк Верте
+
     .desc = { ent-DrinkBottleAbsinthe.desc }
     .suffix = Полный
 
@@ -19,7 +20,8 @@ ent-DrinkBottleAlcoClear = Кюрасао Мисс Синева
     .desc = Фруктовый, удивительно лазурный напиток. Не позволяет выпившему использовать пятую магию.
     .suffix = { ent-DrinkBaseEmptyTrash.suffix }
 
-ent-DrinkBlueCuracaoBottleFull = Кюрасао Мисс Синева
+ent-DrinkBlueCuracaoBottleFull = Кюрасао Мисс Синева
+
     .desc = { ent-DrinkBottleAlcoClear.desc }
     .suffix = Полный
 
@@ -35,7 +37,8 @@ ent-DrinkBottleCognac = бутылка от коньяка
     .desc = Сладкий и крепкий алкогольный напиток, изготовленный путём многократной дистилляции и многолетней выдержки. На этот раз вы можете не кричать "ЩИТКЬЮРИТИ".
     .suffix = { ent-DrinkBaseEmptyTrash.suffix }
 
-ent-DrinkCognacBottleFull = бутылка коньяка
+ent-DrinkCognacBottleFull = бутылка коньяка
+
     .desc = { ent-DrinkBottleCognac.desc }
     .suffix = Полный
 
@@ -47,7 +50,8 @@ ent-DrinkBottleGin = джин Гриффитер
     .desc = Бутылка высококачественного джина, производимого на космической станции Нью-Лондон.
     .suffix = { ent-DrinkBaseEmptyTrash.suffix }
 
-ent-DrinkGinBottleFull = джин Гриффитер
+ent-DrinkGinBottleFull = джин Гриффитер
+
     .desc = { ent-DrinkBottleGin.desc }
     .suffix = Полный
 
@@ -55,7 +59,8 @@ ent-DrinkBottleGildlager = бутылка от гильдлагера
     .desc = 100 пробных шнапсов корицы, сделанных для девочек-алкоголичек на весенних каникулах.
     .suffix = { ent-DrinkBaseEmptyTrash.suffix }
 
-ent-DrinkGildlagerBottleFull = бутылка Гильдлагер
+ent-DrinkGildlagerBottleFull = бутылка Гильдлагер
+
     .desc = { ent-DrinkBottleGildlager.desc }
     .suffix = Полный
 
@@ -63,7 +68,8 @@ ent-DrinkBottleCoffeeLiqueur = бутылка от кофейного ликёр
     .desc = Великолепный вкус кофе без каких-либо его достоинств.
     .suffix = { ent-DrinkBaseEmptyTrash.suffix }
 
-ent-DrinkCoffeeLiqueurBottleFull = бутылка кофейного ликёра
+ent-DrinkCoffeeLiqueurBottleFull = бутылка кофейного ликёра
+
     .desc = { ent-DrinkBottleCoffeeLiqueur.desc }
     .suffix = Полный
 
@@ -75,7 +81,8 @@ ent-DrinkBottlePatron = бутылка Покровитель в художес�
     .desc = Текила с привкусом серебра, которую подают в ночных клубах по всей галактике.
     .suffix = { ent-DrinkBaseEmptyTrash.suffix }
 
-ent-DrinkPatronBottleFull = бутылка Покровитель в художественной обёртке
+ent-DrinkPatronBottleFull = бутылка Покровитель в художественной обёртке
+
     .desc = { ent-DrinkBottlePatron.desc }
     .suffix = Полный
 
@@ -91,7 +98,8 @@ ent-DrinkBottleRum = кубинский пряный ром Капитана П�
     .desc = Это не просто ром, о нет. Это практически ГРИФФ в бутылке.
     .suffix = { ent-DrinkBaseEmptyTrash.suffix }
 
-ent-DrinkRumBottleFull = кубинский пряный ром Капитана Пита
+ent-DrinkRumBottleFull = кубинский пряный ром Капитана Пита
+
     .desc = { ent-DrinkBottleRum.desc }
     .suffix = Полный
 
@@ -99,7 +107,8 @@ ent-DrinkBottleTequila = бутылка текилы Каккаво Гарант
     .desc = Изготовлен из премиальных остатков переработки нефти, чистого талидомида и других высококачественных ингредиентов!
     .suffix = { ent-DrinkBaseEmptyTrash.suffix }
 
-ent-DrinkTequilaBottleFull = бутылка текилы Каккаво Гарантированного Качества
+ent-DrinkTequilaBottleFull = бутылка текилы Каккаво Гарантированного Качества
+
     .desc = { ent-DrinkBottleTequila.desc }
     .suffix = Полный
 
@@ -107,7 +116,8 @@ ent-DrinkBottleVermouth = бутылка вермута Золотой Глаз
     .desc = Сладкая, сладкая сухость!
     .suffix = { ent-DrinkBaseEmptyTrash.suffix }
 
-ent-DrinkVermouthBottleFull = бутылка вермута Золотой Глаз
+ent-DrinkVermouthBottleFull = бутылка вермута Золотой Глаз
+
     .desc = { ent-DrinkBottleVermouth.desc }
     .suffix = Полный
 
@@ -115,7 +125,8 @@ ent-DrinkBottleVodka = бутылка от водки
     .desc = Аах, водка. Напиток и топливо номер один для русских во всей галактике.
     .suffix = { ent-DrinkBaseEmptyTrash.suffix }
 
-ent-DrinkVodkaBottleFull = бутылка водки
+ent-DrinkVodkaBottleFull = бутылка водки
+
     .desc = { ent-DrinkBottleVodka.desc }
     .suffix = Полный
 
@@ -123,7 +134,8 @@ ent-DrinkBottleWhiskey = Особый Запас Дядюшки Гита
     .desc = Односолодовый виски премиум-класса, бережно выдержанный в туннелях ядерного убежища. ТУННЕЛЬНЫЙ ВИСКИ РУЛИТ.
     .suffix = { ent-DrinkBaseEmptyTrash.suffix }
 
-ent-DrinkWhiskeyBottleFull = Особый Запас Дядюшки Гита
+ent-DrinkWhiskeyBottleFull = Особый Запас Дядюшки Гита
+
     .desc = { ent-DrinkBottleWhiskey.desc }
     .suffix = Полный
 
@@ -131,16 +143,19 @@ ent-DrinkBottleWine = вино Особое Двухбородое Борода�
     .desc = Слабая аура беспокойства и страха окружает бутылку.
     .suffix = { ent-DrinkBaseEmptyTrash.suffix }
 
-ent-DrinkWineBottleFull = вино Особое Двухбородое Бородатое
+ent-DrinkWineBottleFull = вино Особое Двухбородое Бородатое
+
     .desc = { ent-DrinkBottleWine.desc }
     .suffix = Полный
 
 ent-DrinkBottleNTCahors = бутылка из-под кагора
     .suffix = { ent-DrinkBaseEmptyTrash.suffix }
 
+    .desc = Служебная сущность «DrinkBottleNTCahors».
 ent-DrinkNTCahorsBottleFull = бутылка кагора
     .suffix = Полный
 
+    .desc = Служебная сущность «DrinkNTCahorsBottleFull».
 ent-DrinkBeerGrowler = бутыль пива
     .desc = Алкогольный напиток, изготовленный из солода, хмеля, дрожжей и воды. Бочонок размера XL.
     .suffix = { ent-DrinkBottleGlassLargeBaseFull.suffix }
@@ -153,7 +168,8 @@ ent-DrinkBottleBeer = пивная бутылка
     .desc = Алкогольный напиток, приготовленный из солодовых зёрен, хмеля, дрожжей и воды.
     .suffix = { ent-DrinkBaseEmptyTrash.suffix }
 
-ent-DrinkBeerBottleFull = бутылка пива
+ent-DrinkBeerBottleFull = бутылка пива
+
     .desc = { ent-DrinkBottleBeer.desc }
     .suffix = Полный
 
@@ -161,7 +177,8 @@ ent-DrinkBottleAle = бутыль Магма-Эль
     .desc = Выбор истинных дворфов.
     .suffix = { ent-DrinkBaseEmptyTrash.suffix }
 
-ent-DrinkAleBottleFull = бутыль Магма-Эль
+ent-DrinkAleBottleFull = бутыль Магма-Эль
+
     .desc = { ent-DrinkBottleAle.desc }
     .suffix = Полный
 

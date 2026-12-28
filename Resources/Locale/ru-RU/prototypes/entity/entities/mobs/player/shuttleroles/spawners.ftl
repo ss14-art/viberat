@@ -101,26 +101,33 @@ ent-VisitorZookeeperSpawner = спавнер посетитель зоотехн
 ent-ChallengeVictimSpawner = спавнер жертва катастрофы
     .suffix = Взвешивание
 
+    .desc = Служебная сущность «ChallengeVictimSpawner».
 ent-ChallengeCargoTechnicianSpawner = спавнер челлендж грузчик
     .suffix = Взвешивание
 
+    .desc = Служебная сущность «ChallengeCargoTechnicianSpawner».
 ent-NTVisitorSpawner = спавнер посетитель НаноТрейзен
 
 ent-NTVisitorSpawner50 = спавнер посетитель НаноТрейзен
     .suffix = 50
 
+    .desc = Служебная сущность «NTVisitorSpawner50».
 ent-NTVisitorSpawner33 = спавнер посетитель НаноТрейзен
     .suffix = 33
 
+    .desc = Служебная сущность «NTVisitorSpawner33».
 ent-NTVisitorSpawner25 = спавнер посетитель НаноТрейзен
     .suffix = 25
 
+    .desc = Служебная сущность «NTVisitorSpawner25».
 ent-NTVisitorSpawner20 = спавнер посетитель НаноТрейзен
     .suffix = 20
 
+    .desc = Служебная сущность «NTVisitorSpawner20».
 ent-NTVisitorSpawner10 = спавнер посетитель НаноТрейзен
     .suffix = 10
 
+    .desc = Служебная сущность «NTVisitorSpawner10».
 ent-SyndieSoldierTeamLeaderSpawner = спавнер синдикат руководитель
 
 ent-SyndieSoldierSpawner = спавнер синдикат солдат
@@ -130,9 +137,11 @@ ent-SyndieVisitorSpawner = спавнер синдикат жертва ката
 ent-PirateScoonerSpawner = спавнер пират член экипажа
     .suffix = шлюпка
 
+    .desc = Служебная сущность «PirateScoonerSpawner».
 ent-PirateCaptainScoonerSpawner = спавнер пират капитан
     .suffix = шлюпка
 
+    .desc = Служебная сущность «PirateCaptainScoonerSpawner».
 ent-VisitorBlackmarketeerSpawner = спавнер посетитель торговец чёрного рынка
 
 ent-CossackSpawner = спавнер казак
