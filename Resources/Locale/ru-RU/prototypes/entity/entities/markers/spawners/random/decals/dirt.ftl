@@ -1,14 +1,14 @@
-ent-DecalSpawnerDirtSingle = { ent-DecalSpawnerBase }
-    .suffix = Dirt, 0 Radius
+ent-DecalSpawnerDirtSingle = спавнер декаль
+    .suffix = Грязь, 0 Радиус
 
-ent-DecalSpawnerDirtNear = { ent-DecalSpawnerBase }
-    .suffix = Dirt, 1.5 Radius
+ent-DecalSpawnerDirtNear = спавнер декаль
+    .suffix = Грязь, 1,5 Радиус
 
-ent-DecalSpawnerDirtWide = { ent-DecalSpawnerBase }
-    .suffix = Dirt, 3 Radius
+ent-DecalSpawnerDirtWide = спавнер декаль
+    .suffix = Грязь, 3 Радиус
 
-ent-DecalSpawnerDirtMonospace = { ent-DecalSpawnerBase }
-    .suffix = Dirt, Monospace, 1 Radius
+ent-DecalSpawnerDirtMonospace = спавнер декаль
+    .suffix = Грязь, Monospace, 1 Радиус
 
-ent-DecalSpawnerBurns = { ent-DecalSpawnerBase }
-    .suffix = Burns, 1 Radius
+ent-DecalSpawnerBurns = спавнер декаль
+    .suffix = Бёрнс, 1 Радиус

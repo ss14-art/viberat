@@ -16,7 +16,7 @@ ent-AtmosFixInstantPlasmaFireMarker = Атмос Маркер Мгновенны
 ent-AtmosFixFreezerMarker = Атмос Маркер Холодильник
     .desc = Меняет температуру на 235K, для морозильной камеры с небольшим пространством для маневрирования.
 
-ent-AtmosFixVoxMarker = { ent-AtmosFixNitrogenMarker }
+ent-AtmosFixVoxMarker = атмосферный маркер (азот)
     .desc = Азот при давлении 101 кПа, 20 °C.
     .suffix = Атмосфера Воксов
 

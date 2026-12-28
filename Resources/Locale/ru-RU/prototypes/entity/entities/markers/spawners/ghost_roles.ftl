@@ -12,29 +12,29 @@ ent-SpawnPointGhostCerberus = спавнер роли призрак
 ent-SpawnPointGhostNukeOperative = Призрачная роль точка нереста
     .suffix = ядерный взрыв
 
-ent-SpawnPointLoneNukeOperative = { ent-BaseAntagSpawner }
+ent-SpawnPointLoneNukeOperative = спавнер роли призрак
 
-ent-SpawnPointNukeopsCommander = { ent-BaseAntagSpawner }
+ent-SpawnPointNukeopsCommander = спавнер роли призрак
 
-ent-SpawnPointNukeopsMedic = { ent-BaseAntagSpawner }
+ent-SpawnPointNukeopsMedic = спавнер роли призрак
 
-ent-SpawnPointNukeopsOperative = { ent-BaseAntagSpawner }
+ent-SpawnPointNukeopsOperative = спавнер роли призрак
 
-ent-SpawnPointGhostDragon = { ent-BaseAntagSpawner }
+ent-SpawnPointGhostDragon = спавнер роли призрак
 
-ent-SpawnPointGhostSpaceNinja = { ent-BaseAntagSpawner }
+ent-SpawnPointGhostSpaceNinja = спавнер роли призрак
 
 ent-SpawnPointGhostSpaceChangeling = { ent-BaseAntagSpawner }
 
-ent-SpawnPointGhostParadoxClone = { ent-BaseAntagSpawner }
+ent-SpawnPointGhostParadoxClone = спавнер роли призрак
 
 ent-SpawnPointGhostDerelictEngineeringCyborg = { ent-BaseAntagSpawner }
 
-ent-SpawnPointGhostDerelictCyborg = { ent-BaseAntagSpawner }
+ent-SpawnPointGhostDerelictCyborg = спавнер роли призрак
 
-ent-SpawnPointGhostRoleMothershipCore = { ent-BaseAntagSpawner }
+ent-SpawnPointGhostRoleMothershipCore = точка появления роли призрака
 
-ent-SpawnPointGhostRoleXenoborg = { ent-BaseAntagSpawner }
+ent-SpawnPointGhostRoleXenoborg = точка появления роли призрака
 
 ent-SpawnPointGhostDerelictJanitorCyborg = { ent-BaseAntagSpawner }
 

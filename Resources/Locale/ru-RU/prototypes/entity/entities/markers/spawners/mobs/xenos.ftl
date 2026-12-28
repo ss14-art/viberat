@@ -20,4 +20,4 @@ ent-SpawnMobXenoSpitter = Ксено Спаунер
     .suffix = Слюнявчик
 
 ent-SpawnMobXenoLonePraetorian = Ксено Спаунер
-    .suffix = Lone Praetorian, Exo Station
+    .suffix = Одинокий преторианец, Exo Station
