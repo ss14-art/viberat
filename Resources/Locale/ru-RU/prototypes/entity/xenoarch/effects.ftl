@@ -11,7 +11,7 @@ ent-XenoArtifactBecomeRainbowLamp = { ent-BaseOneTimeXenoArtifactEffect }
     .desc = Излучает свет, изменяющий свет
 
 ent-XenoArtifactEffectUniversalIntercom = { ent-BaseOneTimeXenoArtifactEffect }
-    .desc = Obtains ability of long-distance communication device
+    .desc = Получает способность устройства связи на большие расстояния
 
 ent-XenoArtifactBecomeRandomInstrument = { ent-BaseOneTimeXenoArtifactEffect }
     .desc = Получает способность музыкального инструмента
@@ -26,7 +26,7 @@ ent-XenoArtifactWandering = { ent-BaseOneTimeXenoArtifactEffect }
     .desc = Начинает двигаться спорадически
 
 ent-XenoArtifactSolutionStorage = { ent-BaseOneTimeXenoArtifactEffect }
-    .desc = Obtains ability of container for chemical solutions
+    .desc = Получение емкости для химических растворов
 
 ent-XenoArtifactSpeedUp = { ent-BaseOneTimeXenoArtifactEffect }
     .desc = Улучшает скорость движения держателя
