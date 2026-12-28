@@ -8,7 +8,7 @@ ent-PonderingOrb = шар размышлений
     .desc = Задумайся чувак... реально.
 
 ent-PonderingOrbWizard = размышляющий о шаре
-    .desc = Ponderous, man... Really ponderous. Magically shows the station's camera network.
+    .desc = Чудесный, мужик... Очень дерзкий. Волшебно показывает сеть камер станции.
     .suffix = Волшебник
 
 ent-Magic9Ball = магический шар № 9

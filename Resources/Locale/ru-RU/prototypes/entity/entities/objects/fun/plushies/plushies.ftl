@@ -26,7 +26,7 @@ ent-PlushieLamp = плюшевая лампа
     .desc = Светящийся друг!
 
 ent-PlushieArachnid = паукообразный плюсги
-    .desc = An adorable stuffed toy that resembles an arachnid. It feels silky..
+    .desc = Очаровательная игрушка, похожая на паукообразную.
 
 ent-PlushieLizard = плюшевый ящер
     .desc = Очаровательная мягкая игрушка, напоминающая ящера. Изготовлена Центком в рамках показательной инициативы по борьбе с дискриминацией по видовому признаку в рабочей среде. "Приветствуйте своих новых коллег как вы приветствуете эту игрушку, с распростёртыми объятиями!".
@@ -37,7 +37,8 @@ ent-PlushieExperiment = экспериментальная плюшка
 ent-PlushieRainbowLizard = радужный плюшевый ящер
     .desc = Очаровательная мягкая игрушка, напоминающая ящера любого цвета. Глядя на неё можно упороться...
 
-ent-PlushieLizardMirrored = плюшевый ящер
+ent-PlushieLizardMirrored = плюшевый ящер
+
     .desc = { ent-PlushieLizard.desc }
     .suffix = Отражённый
 

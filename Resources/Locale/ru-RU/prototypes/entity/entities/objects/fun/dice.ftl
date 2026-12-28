@@ -1,32 +1,33 @@
 ent-PercentileDie = процентная кость
-    .desc = A die with ten sides. Works better for d100 rolls than a golf ball.
+    .desc = Смерч с десятью сторонами лучше подходит для роллов d100, чем мяч для гольфа.
 
 ent-d20Dice = d20
-    .desc = A die with twenty sides. The preferred die to throw at the GM.
+    .desc = Предпочитаю умереть с двадцати сторон, чтобы бросить в ГМ.
 
 ent-d12Dice = d12
-    .desc = A die with twelve sides. There's an air of neglect about it.
+    .desc = Умирание с двенадцатью сторонами, и в этом есть пренебрежение.
 
 ent-d10Dice = d10
-    .desc = A die with ten sides. Useful for percentages.
+    .desc = Умри с десятью сторонами. Полезно для процентов.
 
 ent-d8Dice = d8
-    .desc = A die with eight sides. It feels... lucky.
+    .desc = Смерть с восемью сторонами. Это чувствует себя... удачливым.
 
 ent-d6Dice = d6
-    .desc = A die with six sides. Basic and serviceable.
+    .desc = Умирание с шести сторон. Базовое и исправное.
 
 ent-d6DiceTricked = { ent-d6Dice }
     .desc = { ent-d6Dice.desc }
     .suffix = обманутый
 
 ent-d4Dice = d4
-    .desc = A die with four sides. The nerd's caltrop.
+    .desc = Умереть с четырех сторон.
 
 ent-d2Dice = монета «Орёл или решка»
     .desc = Что-то вроде двусторонней игральной кости. Символизирует противостояние НаноТрейзен и Синдиката.
 
-ent-d2DiceTricked = монета «Орёл или решка»
+ent-d2DiceTricked = монета «Орёл или решка»
+
     .desc = { ent-d2Dice.desc }
     .suffix = обманутый
 

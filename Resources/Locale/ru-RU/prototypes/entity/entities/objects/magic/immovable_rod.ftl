@@ -1,23 +1,28 @@
 ent-ImmovableRod = неподвижный жезл
     .desc = Вы чувствуете, что он голоден. Как правило, это плохой знак.
 
-ent-ImmovableRodDespawn = неподвижный жезл
+ent-ImmovableRodDespawn = неподвижный жезл
+
     .desc = { ent-ImmovableRod.desc }
     .suffix = Деспавн
 
-ent-ImmovableRodSlow = неподвижный жезл
+ent-ImmovableRodSlow = неподвижный жезл
+
     .desc = { ent-ImmovableRod.desc }
     .suffix = Медленный
 
-ent-ImmovableRodKeepTiles = неподвижный жезл
+ent-ImmovableRodKeepTiles = неподвижный жезл
+
     .desc = { ent-ImmovableRod.desc }
     .suffix = Оставляет пол
 
-ent-ImmovableRodWizard = неподвижный жезл
+ent-ImmovableRodWizard = неподвижный жезл
+
     .desc = { ent-ImmovableRod.desc }
     .suffix = Волшебник
 
-ent-ImmovableRodKeepTilesStill = неподвижный жезл
+ent-ImmovableRodKeepTilesStill = неподвижный жезл
+
     .desc = { ent-ImmovableRod.desc }
     .suffix = Оставляет пол, Неподвижный
 
@@ -30,7 +35,7 @@ ent-ImmovableRodShark = Неподвижная акула
     .suffix = { ent-ImmovableRodKeepTilesStill.suffix }
 
 ent-ImmovableRodClown = Неподвижный клоун
-    .desc = Ejected from the neighbouring station one solar system over. Хок!
+    .desc = Выброшена с соседней станции одна солнечная система. Хок!
     .suffix = { ent-ImmovableRodKeepTilesStill.suffix }
 
 ent-ImmovableRodBanana = Неподвижный банан
