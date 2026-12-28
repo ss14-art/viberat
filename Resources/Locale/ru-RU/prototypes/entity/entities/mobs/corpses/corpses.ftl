@@ -1,27 +1,27 @@
-ent-MobRandomServiceCorpse = { ent-SalvageHumanCorpse }
+ent-MobRandomServiceCorpse = неопознанный труп
     .desc = { ent-SalvageHumanCorpse.desc }
     .suffix = Мёртвый, Сервис
 
-ent-MobRandomEngineerCorpse = { ent-SalvageHumanCorpse }
+ent-MobRandomEngineerCorpse = неопознанный труп
     .desc = { ent-SalvageHumanCorpse.desc }
     .suffix = Мёртвый, Инженер
 
-ent-MobRandomCargoCorpse = { ent-SalvageHumanCorpse }
+ent-MobRandomCargoCorpse = неопознанный труп
     .desc = { ent-SalvageHumanCorpse.desc }
     .suffix = Мёртвый, Снабжение
 
-ent-MobRandomMedicCorpse = { ent-SalvageHumanCorpse }
+ent-MobRandomMedicCorpse = неопознанный труп
     .desc = { ent-SalvageHumanCorpse.desc }
     .suffix = Мёртвый, Медик
 
-ent-MobRandomScienceCorpse = { ent-SalvageHumanCorpse }
+ent-MobRandomScienceCorpse = неопознанный труп
     .desc = { ent-SalvageHumanCorpse.desc }
     .suffix = Мёртвый, Учёный
 
-ent-MobRandomSecurityCorpse = { ent-SalvageHumanCorpse }
+ent-MobRandomSecurityCorpse = неопознанный труп
     .desc = { ent-SalvageHumanCorpse.desc }
     .suffix = Мёртвый, Служба Безопасности
 
-ent-MobRandomCommandCorpse = { ent-SalvageHumanCorpse }
+ent-MobRandomCommandCorpse = неопознанный труп
     .desc = { ent-SalvageHumanCorpse.desc }
     .suffix = Мёртвый, Командование

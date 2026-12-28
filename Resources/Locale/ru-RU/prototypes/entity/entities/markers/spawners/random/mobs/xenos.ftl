@@ -1,5 +1,5 @@
 ent-SpawnMobXenoEasy = Ксено Спаунер
-    .suffix = Easy, Random
+    .suffix = Легко, случайность
 
 ent-SpawnMobXenoHard = Ксено Спаунер
-    .suffix = Hard, Random
+    .suffix = Жесткий, случайный

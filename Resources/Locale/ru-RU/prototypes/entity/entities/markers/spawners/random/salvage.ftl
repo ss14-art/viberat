@@ -5,7 +5,7 @@ ent-SalvageLootSpawner = спавнер обломок добыча
 ent-SalvageMobSpawner = спавнер обломок моб
     .suffix = 25
 
-ent-SalvageMobSpawner75 = { ent-SalvageMobSpawner }
+ent-SalvageMobSpawner75 = спавнер обломок моб
     .suffix = 75
 
 ent-SpaceTickSpawner = спавнер космический клещ
