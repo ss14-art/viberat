@@ -13,7 +13,7 @@ namespace Content.IntegrationTests.Tests.Preferences;
 [TestFixture]
 public sealed class LoadoutTests : GameTest
 {
-    [TestPrototypes]
+    [TestPrototypes] // rat-edit: name the test job used by the shared prototype pool
     private const string Prototypes = @"
 - type: playTimeTracker
   id: PlayTimeLoadoutTester
@@ -36,6 +36,7 @@ public sealed class LoadoutTests : GameTest
 
 - type: job
   id: LoadoutTester
+  name: job-name-passenger
   playTimeTracker: PlayTimeLoadoutTester
 ";
 
