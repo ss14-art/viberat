@@ -3,11 +3,11 @@ ent-MobDuckMallard = утка из камбалы
     .suffix = { ent-SimpleMobBase.suffix }
 
 ent-MobDuckWhite = белая утка
-    .desc = Очаровательная белая утка, пушистая и мягкая!
+    .desc = Очаровательная белая уточка, она пушистая и мягкая!
     .suffix = { ent-SimpleMobBase.suffix }
 
 ent-MobDuckBrown = коричневая утка
-    .desc = Очаровательная коричневая утка, пушистая и мягкая!
+    .desc = Очаровательная коричневая уточка, пушистая и мягкая!
     .suffix = { ent-SimpleMobBase.suffix }
 
 ent-FoodEggDuckFertilized = { ent-FoodEgg }

@@ -17,6 +17,6 @@ ent-MobMonkeySyndicateAgentNukeops = { ent-MobBaseMonkey }
     .desc = { ent-MobBaseMonkey.desc }
     .suffix = Ядерные оси
 
-ent-MobGuidebookMonkey = путеводитель обезьян
-    .desc = Надеюсь, полезная обезьяна, чья единственная цель в жизни - нажать на нее. Это считается, что обезьяна дает вам учебник?
+ent-MobGuidebookMonkey = тренировочная обезьяна
+    .desc = Специально обученная обезьяна, чья единственная цель в жизни - чтобы вы кликнули на неё. Можно ли считать, что обезьяна преподала вам урок?
     .suffix = { ent-SimpleMobBase.suffix }

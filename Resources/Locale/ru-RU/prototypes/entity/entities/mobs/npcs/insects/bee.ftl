@@ -3,5 +3,5 @@ ent-MobBee = пчела
     .suffix = { ent-SimpleMobBase.suffix }
 
 ent-MobAngryBee = пчела
-    .desc = Как мила пчела. О нет, это выглядит злым и хочет мою пиццу.
+    .desc = Какая милая пчёлка. О нет, она выглядит злой и хочет мою пиццу.
     .suffix = Злой
