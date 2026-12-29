@@ -7,7 +7,7 @@ changeling-briefing =
     Ты меняешься.
     You are able to utilize and assume the identities of those you consume to evade a grim fate.
 objective-issuer-changeling = [color=#FA2A55]Ульяновская голова[/color]
-changeling-round-end-agent-name = changeling
+changeling-round-end-agent-name = оборотень
 space-changeling-role-greeting =
     You are a changeling, a highly intelligent predator.
     After drifting frozen in space for decades, you find yourself near a space station filled to the brim with juicy crew members.
