@@ -14,11 +14,11 @@ ent-BriefcaseThiefBribingBundleFilled = { ent-BriefcaseBrown }
     .desc = { ent-BriefcaseBase.desc }
     .suffix = Вор, Спесос
 
-ent-BriefcaseWeaponHushpupFilled = Защищенный футляр для хешпапа
+ent-BriefcaseWeaponHushpupFilled = защищённый кейс «Затейника»
     .desc = { ent-BriefcaseWeapon.desc }
     .suffix = { ent-BriefcaseWeaponSmall.suffix }
 
-ent-BriefcaseWeaponC20Filled = защищенный C-20r
+ent-BriefcaseWeaponC20Filled = защищённый кейс C-20r
     .desc = { ent-BriefcaseWeapon.desc }
     .suffix = { ent-BriefcaseWeaponSmall.suffix }
 

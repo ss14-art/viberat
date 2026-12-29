@@ -1,8 +1,8 @@
 ent-CrateSyndicateSurplusBundle = Профицитный ящик синдиката
     .desc = Содержит 50 телекристаллов, состоящих из совершенно случайных элементов Синдиката. Это может быть бесполезный хлам или действительно хорошо.
 
-ent-CrateCybersunJuggernautBundle = Cybersun Juggernaut Pack (альбом)
-    .desc = Содержит все, кроме большого пистолета, чтобы идти по почте.
+ent-CrateCybersunJuggernautBundle = набор джаггернаута Киберсан
+    .desc = Содержит всё, кроме большой пушки для резни.
     .suffix = Заполнено
 
 ent-CrateSyndicateSuperSurplusBundle = Синдикат сверхизбыточный ящик

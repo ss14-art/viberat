@@ -1,25 +1,25 @@
-ent-CrateVendingMachineRestockEngineeringFilled = Корзина для пополнения запасов EngiVend
-    .desc = Содержит коробку для пополнения запасов для EngiVend. Также поддерживается инструмент YouTool.
+ent-CrateVendingMachineRestockEngineeringFilled = ящик пополнения ИнжеМат
+    .desc = Содержит набор пополнения торгомата ИнжеМат. Он же может пополнить торгомат ТвоИнструменты.
     .suffix = { ent-CrateBaseSecure.suffix }
 
-ent-CrateVendingMachineRestockMedicalFilled = ящик для пополнения запасов NanoMed
-    .desc = Содержит коробку пополнения, совместимую с NanoMed и NanoMedPlus.
+ent-CrateVendingMachineRestockMedicalFilled = ящик пополнения НаноМед
+    .desc = Содержит набор пополнения, совместимый с торгоматами НаноМед и НаноМед Плюс.
     .suffix = { ent-CrateBaseSecure.suffix }
 
-ent-CrateVendingMachineRestockChemVendFilled = ChemVend пополняет ящик
-    .desc = Содержит коробку для пополнения запасов для ChemVend.
+ent-CrateVendingMachineRestockChemVendFilled = ящик пополнения ХимкоМат
+    .desc = Содержит набор пополнения торгомата ХимкоМат.
     .suffix = { ent-CrateBaseSecure.suffix }
 
-ent-CrateVendingMachineRestockNutriMaxFilled = NutriMax пополняет ящик
-    .desc = Содержит коробку для пополнения запасов для торгового автомата NutriMax.
+ent-CrateVendingMachineRestockNutriMaxFilled = ящик пополнения БотаМакс
+    .desc = Содержит набор пополнения торгомата БотаМакс.
     .suffix = { ent-CrateBaseSecure.suffix }
 
-ent-CrateVendingMachineRestockSecTechFilled = SecTech пополняет ящик
-    .desc = Содержит коробку для пополнения запасов для торгового автомата SecTech.
+ent-CrateVendingMachineRestockSecTechFilled = ящик пополнения СБТех
+    .desc = Содержит набор пополнения торгомата СБТех.
     .suffix = { ent-CrateBaseSecure.suffix }
 
-ent-CrateVendingMachineRestockSeedsFilled = Мегасеидный ящик для пополнения запасов
-    .desc = Содержит коробку для пополнения запасов для торгового автомата MegaSeed.
+ent-CrateVendingMachineRestockSeedsFilled = ящик пополнения МегаРаздатчик Семян
+    .desc = Содержит набор пополнения торгомата МегаРаздатчик Семян.
     .suffix = { ent-CrateBaseSecure.suffix }
 
 ent-CrateVendingMachineRestockRoboticsFilled = Robotech Deluxe пополняет ящик

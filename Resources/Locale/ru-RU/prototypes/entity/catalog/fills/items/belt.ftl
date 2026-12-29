@@ -38,7 +38,7 @@ ent-ClothingBeltSheathFilled = { ent-ClothingBeltSheath }
     .desc = { ent-ClothingBeltSheath.desc }
     .suffix = Заполнено
 
-ent-ClothingBeltMilitaryWebbingGrenadeFilled = гренадер для грудной клетки
+ent-ClothingBeltMilitaryWebbingGrenadeFilled = тактический жилет гренадёра
     .desc = { ent-ClothingBeltMilitaryWebbing.desc }
     .suffix = Заполнено
 
