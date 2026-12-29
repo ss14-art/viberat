@@ -8,7 +8,7 @@ ent-WeaponLauncherChinaLake = China Lake
 ent-WeaponLauncherHydra = гидра
     .desc = БЛУП... ПШШШШШШ
 
-ent-WeaponLauncherHydraLethal = гидра
+ent-WeaponLauncherHydraLethal = гидра
     .desc = { ent-WeaponLauncherHydra.desc }
     .suffix = хрупкий
 

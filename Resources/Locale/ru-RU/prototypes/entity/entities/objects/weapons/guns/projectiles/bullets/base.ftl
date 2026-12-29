@@ -1,4 +1,4 @@
-ent-BaseBullet = 
+ent-BaseBullet =
     .desc = Если вы можете видеть это, вы, вероятно, мертвы!
 
 
