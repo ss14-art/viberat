@@ -89,35 +89,35 @@ ent-RandomHumanoidClownTroupeBanana = труппа банановых клоун
 ent-RandomHumanoidChallengeVictimCaptain = жертва катастрофы Капитан роль призрака
     .suffix = Взвешивание
 
-    .desc = Служебная сущность «RandomHumanoidChallengeVictimCaptain».
+    .desc = { "" }
 ent-RandomHumanoidChallengeVictimCE = жертва катастрофы СИ роль призрака
     .suffix = Взвешивание
 
-    .desc = Служебная сущность «RandomHumanoidChallengeVictimCE».
+    .desc = { "" }
 ent-RandomHumanoidChallengeVictimCMO = жертва катастрофы ГВ роль призрака
     .suffix = Взвешивание
 
-    .desc = Служебная сущность «RandomHumanoidChallengeVictimCMO».
+    .desc = { "" }
 ent-RandomHumanoidChallengeVictimHOP = жертва катастрофы ГП роль призрака
     .suffix = Взвешивание
 
-    .desc = Служебная сущность «RandomHumanoidChallengeVictimHOP».
+    .desc = { "" }
 ent-RandomHumanoidChallengeVictimHOS = жертва катастрофы ГСБ роль призрака
     .suffix = Взвешивание
 
-    .desc = Служебная сущность «RandomHumanoidChallengeVictimHOS».
+    .desc = { "" }
 ent-RandomHumanoidChallengeVictimRD = жертва катастрофы НР роль призрака
     .suffix = Взвешивание
 
-    .desc = Служебная сущность «RandomHumanoidChallengeVictimRD».
+    .desc = { "" }
 ent-RandomHumanoidChallengeVictimQM = жертва катастрофы КМ роль призрака
     .suffix = Взвешивание
 
-    .desc = Служебная сущность «RandomHumanoidChallengeVictimQM».
+    .desc = { "" }
 ent-RandomHumanoidChallengeCargoTechnician = жертва катастрофы грузчик роль призрака
     .suffix = Взвешивание
 
-    .desc = Служебная сущность «RandomHumanoidChallengeCargoTechnician».
+    .desc = { "" }
 ent-RandomHumanoidSyndieSoldierTeamLeader = Синдикат руководитель роль призрака
 
 ent-RandomHumanoidSyndieSoldier = Синдикат солдат роль призрака
@@ -127,11 +127,11 @@ ent-RandomHumanoidSyndieVisitor = Синдикат жертва катастро
 ent-RandomHumanoidPirateScooner = пират член экипажа роль призрака
     .suffix = шлюпка
 
-    .desc = Служебная сущность «RandomHumanoidPirateScooner».
+    .desc = { "" }
 ent-RandomHumanoidPirateCaptainScooner = пират капитан роль призрака
     .suffix = шлюпка
 
-    .desc = Служебная сущность «RandomHumanoidPirateCaptainScooner».
+    .desc = { "" }
 ent-RandomHumanoidVisitorBlackmarketeer = посетитель торговец чёрного рынка роль призрака
 
 ent-RandomHumanoidCossack = казак роль призрака

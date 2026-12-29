@@ -1,11 +1,11 @@
 ent-MobHumanSyndicateAgentBase = агент Синдиката
     .suffix = База.
 
-    .desc = Служебная сущность «MobHumanSyndicateAgentBase».
+    .desc = { "" }
 ent-MobHumanSyndicateAgent = агент Синдиката
     .suffix = человек, Traitor
 
-    .desc = Служебная сущность «MobHumanSyndicateAgent».
+    .desc = { "" }
 ent-MobHumanSyndicateAgentMedic = Боевой медик синдиката
 
 ent-MobHumanSyndicateAgentSpy = шпионский синдикат
@@ -16,7 +16,7 @@ ent-MobHumanSyndicateAgentNukeops = агент Синдиката
 
     .suffix = человек, Ядерные оси
 
-    .desc = Служебная сущность «MobHumanSyndicateAgentNukeops».
+    .desc = { "" }
 ent-MobHumanNukeOp = Ядерный оперативник
 
 ent-MobHumanLoneNuclearOperative = Одинокий оперативник
