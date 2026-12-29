@@ -4,7 +4,7 @@ ent-Incorporeal =
 ent-MobObserverBase = наблюдатель
     .desc = Бу!
 
-ent-MobObserver = наблюдатель
+ent-MobObserver = наблюдатель
     .desc = { ent-MobObserverBase.desc }
 
 ent-ActionGhostBoo = Бу!

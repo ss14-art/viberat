@@ -34,7 +34,7 @@ ent-MobPurpleSnake = космодром
     .desc = Угрожающая фиолетовая змея из Kepler-283c.
     .suffix = { ent-SimpleSpaceMobBase.suffix }
 
-ent-SolutionVenomPurpleSnake = раствор
+ent-SolutionVenomPurpleSnake = раствор
 
 ent-MobSmallPurpleSnake = космодром
     .desc = Меньшая версия грозной фиолетовой змеи из Kepler-283c.

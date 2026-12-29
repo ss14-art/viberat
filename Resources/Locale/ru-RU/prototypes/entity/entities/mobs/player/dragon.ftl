@@ -1,10 +1,10 @@
 ent-BaseMobDragon = Космический дракон
     .desc = Летающий левиафан, слабо связанный с космическими карпами.
 
-ent-MobDragon = космический дракон
+ent-MobDragon = космический дракон
     .desc = { ent-BaseMobDragon.desc }
 
-ent-MobDragonDungeon = космический дракон
+ent-MobDragonDungeon = космический дракон
     .desc = { ent-BaseMobDragon.desc }
     .suffix = Подземелье
 
