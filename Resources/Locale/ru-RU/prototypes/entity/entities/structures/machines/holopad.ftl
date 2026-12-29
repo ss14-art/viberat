@@ -13,378 +13,378 @@ ent-HolopadBluespace = блюспейс голопад
 
 ent-HolopadHologram = голограмма
 
-ent-HolopadGeneralTools = голопад
+ent-HolopadGeneralTools = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Инструменты
 
-ent-HolopadGeneralCryosleep = голопад
+ent-HolopadGeneralCryosleep = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Криосон
 
-ent-HolopadGeneralTheater = голопад
+ent-HolopadGeneralTheater = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Театр
 
-ent-HolopadGeneralDisposals = голопад
+ent-HolopadGeneralDisposals = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Мусоросброс
 
-ent-HolopadGeneralEVAStorage = голопад
+ent-HolopadGeneralEVAStorage = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Хранилище ЕВА
 
-ent-HolopadGeneralLounge = голопад
+ent-HolopadGeneralLounge = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Зона отдыха
 
-ent-HolopadGeneralArcade = голопад
+ent-HolopadGeneralArcade = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Аркады
 
-ent-HolopadGeneralEvac = голопад
+ent-HolopadGeneralEvac = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Эвак
 
-ent-HolopadGeneralArrivals = голопад
+ent-HolopadGeneralArrivals = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Прибытие
 
-ent-HolopadCommandBridge = голопад
+ent-HolopadCommandBridge = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Мостик
 
-ent-HolopadCommandVault = голопад
+ent-HolopadCommandVault = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Хранилище
 
-ent-HolopadCommandBridgeHallway = голопад
+ent-HolopadCommandBridgeHallway = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Коридор мостика
 
-ent-HolopadCommandMeetingRoom = голопад
+ent-HolopadCommandMeetingRoom = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Комната собраний
 
-ent-HolopadCommandLounge = голопад
+ent-HolopadCommandLounge = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Зона отдыха
 
-ent-HolopadCommandCaptain = голопад
+ent-HolopadCommandCaptain = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Капитан
 
-ent-HolopadCommandHop = голопад
+ent-HolopadCommandHop = голопад
     .desc = { ent-Holopad.desc }
     .suffix = ГП
 
-ent-HolopadCommandCmo = голопад
+ent-HolopadCommandCmo = голопад
     .desc = { ent-Holopad.desc }
     .suffix = ГВ
 
-ent-HolopadCommandQm = голопад
+ent-HolopadCommandQm = голопад
     .desc = { ent-Holopad.desc }
     .suffix = КМ
 
-ent-HolopadCommandCe = голопад
+ent-HolopadCommandCe = голопад
     .desc = { ent-Holopad.desc }
     .suffix = СИ
 
-ent-HolopadCommandRd = голопад
+ent-HolopadCommandRd = голопад
     .desc = { ent-Holopad.desc }
     .suffix = НР
 
-ent-HolopadCommandHos = голопад
+ent-HolopadCommandHos = голопад
     .desc = { ent-Holopad.desc }
     .suffix = ГСБ
 
-ent-HolopadScienceAnomaly = голопад
+ent-HolopadScienceAnomaly = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Аномалистика
 
-ent-HolopadScienceArtifact = голопад
+ent-HolopadScienceArtifact = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Ксеноархеология
 
-ent-HolopadScienceArtifactNorth = голопад
+ent-HolopadScienceArtifactNorth = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Ксеноархеология Север
 
-ent-HolopadScienceArtifactSouth = голопад
+ent-HolopadScienceArtifactSouth = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Ксеноархеология Юг
 
-ent-HolopadScienceRobotics = голопад
+ent-HolopadScienceRobotics = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Робототехника
 
-ent-HolopadScienceRnd = голопад
+ent-HolopadScienceRnd = голопад
     .desc = { ent-Holopad.desc }
     .suffix = РНД
 
-ent-HolopadScienceFront = голопад
+ent-HolopadScienceFront = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Научный Приёмная
 
-ent-HolopadScienceBreakroom = голопад
+ent-HolopadScienceBreakroom = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Научный Комната отдыха
 
-ent-HolopadMedicalMedbay = голопад
+ent-HolopadMedicalMedbay = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Медбей
 
-ent-HolopadMedicalChemistry = голопад
+ent-HolopadMedicalChemistry = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Химия
 
-ent-HolopadMedicalCryopods = голопад
+ent-HolopadMedicalCryopods = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Криоподы
 
-ent-HolopadMedicalMorgue = голопад
+ent-HolopadMedicalMorgue = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Морг
 
-ent-HolopadMedicalSurgery = голопад
+ent-HolopadMedicalSurgery = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Хирургия
 
-ent-HolopadMedicalParamed = голопад
+ent-HolopadMedicalParamed = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Парамедик
 
-ent-HolopadMedicalVirology = голопад
+ent-HolopadMedicalVirology = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Вирусология
 
-ent-HolopadMedicalFront = голопад
+ent-HolopadMedicalFront = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Мед Приёмная
 
-ent-HolopadMedicalBreakroom = голопад
+ent-HolopadMedicalBreakroom = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Мед Комната отдыха
 
-ent-HolopadMedicalClinic = голопад
+ent-HolopadMedicalClinic = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Мед Клииника
 
-ent-HolopadCargoFront = голопад
+ent-HolopadCargoFront = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Снабжение Приёмная
 
-ent-HolopadCargoBay = голопад
+ent-HolopadCargoBay = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Грузовой отсек
 
-ent-HolopadCargoSalvageBay = голопад
+ent-HolopadCargoSalvageBay = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Утилизаторский отсек
 
-ent-HolopadCargoBreakroom = голопад
+ent-HolopadCargoBreakroom = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Снабжение Комната отдыха
 
-ent-HolopadCargoMailroom = голопад
+ent-HolopadCargoMailroom = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Снабжение Почта
 
-ent-HolopadEngineeringAtmosFront = голопад
+ent-HolopadEngineeringAtmosFront = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Атмос Приёмная
 
-ent-HolopadEngineeringAtmosMain = голопад
+ent-HolopadEngineeringAtmosMain = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Атмос Главный
 
-ent-HolopadEngineeringAtmosTeg = голопад
+ent-HolopadEngineeringAtmosTeg = голопад
     .desc = { ent-Holopad.desc }
     .suffix = ТЭГ
 
-ent-HolopadEngineeringStorage = голопад
+ent-HolopadEngineeringStorage = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Инж Склад
 
-ent-HolopadEngineeringBreakroom = голопад
+ent-HolopadEngineeringBreakroom = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Инж Комната отдыха
 
-ent-HolopadEngineeringFront = голопад
+ent-HolopadEngineeringFront = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Инж Приёмная
 
-ent-HolopadEngineeringTelecoms = голопад
+ent-HolopadEngineeringTelecoms = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Телекоммуникации
 
-ent-HolopadEngineeringTechVault = голопад
+ent-HolopadEngineeringTechVault = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Техническое хранилище
 
-ent-HolopadEngineeringAME = голопад
+ent-HolopadEngineeringAME = голопад
     .desc = { ent-Holopad.desc }
     .suffix = ДАМ
 
-ent-HolopadEngineeringPower = голопад
+ent-HolopadEngineeringPower = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Питание
 
-ent-HolopadEngineeringMain = голопад
+ent-HolopadEngineeringMain = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Инж Главный
 
-ent-HolopadSecurityFront = голопад
+ent-HolopadSecurityFront = голопад
     .desc = { ent-Holopad.desc }
     .suffix = СБ Приёмная
 
-ent-HolopadSecurityBrig = голопад
+ent-HolopadSecurityBrig = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Бриг
 
-ent-HolopadSecurityWarden = голопад
+ent-HolopadSecurityWarden = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Смотритель
 
-ent-HolopadSecurityInterrogation = голопад
+ent-HolopadSecurityInterrogation = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Допросная
 
-ent-HolopadSecurityBreakroom = голопад
+ent-HolopadSecurityBreakroom = голопад
     .desc = { ent-Holopad.desc }
     .suffix = СБ Комната отдыха
 
-ent-HolopadSecurityDetective = голопад
+ent-HolopadSecurityDetective = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Детектив
 
-ent-HolopadSecurityPerma = голопад
+ent-HolopadSecurityPerma = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Перма
 
-ent-HolopadSecurityCourtroom = голопад
+ent-HolopadSecurityCourtroom = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Зал суда
 
-ent-HolopadSecurityLawyer = голопад
+ent-HolopadSecurityLawyer = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Адвокат
 
-ent-HolopadSecurityArmory = голопад
+ent-HolopadSecurityArmory = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Оружейная
 
-ent-HolopadSecurityLockerRoom = голопад
+ent-HolopadSecurityLockerRoom = голопад
     .desc = { ent-Holopad.desc }
     .suffix = СБ Раздевалка
 
-ent-HolopadSecurityBrigMed = голопад
+ent-HolopadSecurityBrigMed = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Бригмед
 
-ent-HolopadSecurityEvacCheckpoint = голопад
+ent-HolopadSecurityEvacCheckpoint = голопад
     .desc = { ent-Holopad.desc }
     .suffix = СБ КПП Отбытие
 
-ent-HolopadSecurityArrivalsCheckpoint = голопад
+ent-HolopadSecurityArrivalsCheckpoint = голопад
     .desc = { ent-Holopad.desc }
     .suffix = СБ КПП Прибытие
 
-ent-HolopadServiceJanitor = голопад
+ent-HolopadServiceJanitor = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Уборщик
 
-ent-HolopadServiceBar = голопад
+ent-HolopadServiceBar = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Бар
 
-ent-HolopadServiceKitchen = голопад
+ent-HolopadServiceKitchen = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Кухня
 
-ent-HolopadServiceBotany = голопад
+ent-HolopadServiceBotany = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Гидропоника
 
-ent-HolopadServiceChapel = голопад
+ent-HolopadServiceChapel = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Церковь
 
-ent-HolopadServiceLibrary = голопад
+ent-HolopadServiceLibrary = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Библиотека
 
-ent-HolopadServiceGameRoom = голопад
+ent-HolopadServiceGameRoom = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Игровая комната
 
-ent-HolopadServiceNewsroom = голопад
+ent-HolopadServiceNewsroom = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Новостная
 
-ent-HolopadServiceZookeeper = голопад
+ent-HolopadServiceZookeeper = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Зоотехник
 
-ent-HolopadServiceBoxer = голопад
+ent-HolopadServiceBoxer = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Боксёр
 
-ent-HolopadServiceClown = голопад
+ent-HolopadServiceClown = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Клоун
 
-ent-HolopadServiceMusician = голопад
+ent-HolopadServiceMusician = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Музыкант
 
-ent-HolopadServiceMime = голопад
+ent-HolopadServiceMime = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Мим
 
-ent-HolopadAiCore = голопад
+ent-HolopadAiCore = голопад
     .desc = { ent-Holopad.desc }
     .suffix = ИИ Ядро
 
-ent-HolopadAiMain = голопад
+ent-HolopadAiMain = голопад
     .desc = { ent-Holopad.desc }
     .suffix = ИИ Главный
 
-ent-HolopadAiUpload = голопад
+ent-HolopadAiUpload = голопад
     .desc = { ent-Holopad.desc }
     .suffix = ИИ Загрузка
 
-ent-HolopadAiBackupPower = голопад
+ent-HolopadAiBackupPower = голопад
     .desc = { ent-Holopad.desc }
     .suffix = ИИ Резервное питание
 
-ent-HolopadAiEntrance = голопад
+ent-HolopadAiEntrance = голопад
     .desc = { ent-Holopad.desc }
     .suffix = ИИ Вход
 
-ent-HolopadAiChute = голопад
+ent-HolopadAiChute = голопад
     .desc = { ent-Holopad.desc }
     .suffix = ИИ Транспортный блок
 
-ent-HolopadCargoAts = голопад дальнего действия
+ent-HolopadCargoAts = голопад дальнего действия
     .desc = { ent-HolopadLongRange.desc }
     .suffix = АТС
 
-ent-HolopadCommandBridgeLongRange = голопад дальнего действия
+ent-HolopadCommandBridgeLongRange = голопад дальнего действия
     .desc = { ent-HolopadLongRange.desc }
     .suffix = Станция Мостик
 
-ent-HolopadCargoBayLongRange = голопад дальнего действия
+ent-HolopadCargoBayLongRange = голопад дальнего действия
     .desc = { ent-HolopadLongRange.desc }
     .suffix = Станция Грузовой отсек
 
-ent-HolopadCargoShuttle = голопад дальнего действия
+ent-HolopadCargoShuttle = голопад дальнего действия
     .desc = { ent-HolopadLongRange.desc }
     .suffix = Шаттл снабжения
 
-ent-HolopadCentCommEvacShuttle = голопад дальнего действия
+ent-HolopadCentCommEvacShuttle = голопад дальнего действия
     .desc = { ent-HolopadLongRange.desc }
     .suffix = Эвак шаттл
 
-ent-HolopadServiceClownMime = голопад
+ent-HolopadServiceClownMime = голопад
     .desc = { ent-Holopad.desc }
     .suffix = Клоун/Мим

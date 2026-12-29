@@ -4,7 +4,7 @@ ent-ArcadeBase = аркадный
 ent-SpaceVillainArcade = аркада Космический злодей
     .desc = { ent-ArcadeBase.desc }
 
-ent-SpaceVillainArcadeFilled = аркада Космический злодей
+ent-SpaceVillainArcadeFilled = аркада Космический злодей
     .desc = { ent-ArcadeBase.desc }
     .suffix = Заполнено
 

@@ -1,3 +1,3 @@
 ent-BaseComputer = компьютер
 
-ent-BaseComputerAiAccess = компьютер
+ent-BaseComputerAiAccess = компьютер

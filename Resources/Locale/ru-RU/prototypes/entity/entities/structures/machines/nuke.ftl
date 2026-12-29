@@ -1,7 +1,7 @@
 ent-NuclearBomb = ядерная боеголовка
     .desc = Вам, вероятно, не стоит оставаться здесь, чтобы проверить, запущена ли она.
 
-ent-NuclearBombUnanchored = ядерная боеголовка
+ent-NuclearBombUnanchored = ядерная боеголовка
     .desc = { ent-NuclearBomb.desc }
     .suffix = Не закреплено
 
