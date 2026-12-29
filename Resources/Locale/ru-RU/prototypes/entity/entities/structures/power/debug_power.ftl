@@ -6,15 +6,15 @@ ent-DebugGenerator = генератор
 ent-DebugConsumer = потребитель
     .suffix = Отладка
 
-    .desc = Служебная сущность «DebugConsumer».
+    .desc = { "" }
 ent-DebugBatteryStorage = хранилище батареек
     .suffix = Отладка
 
-    .desc = Служебная сущность «DebugBatteryStorage».
+    .desc = { "" }
 ent-DebugBatteryDischarger = раздатчик батареек
     .suffix = Отладка
 
-    .desc = Служебная сущность «DebugBatteryDischarger».
+    .desc = { "" }
 ent-DebugSMESRecharging = СМЭС
 
     .desc = { ent-BaseSMES.desc }
@@ -37,4 +37,4 @@ ent-DebugAPCRecharging = ЛКП
 
 ent-DebugPowerReceiver = приёмник энергии
     .suffix = Отладка
-    .desc = Служебная сущность «DebugPowerReceiver».
+    .desc = { "" }
