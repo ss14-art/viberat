@@ -51,6 +51,13 @@ class CheckLocaleTest(unittest.TestCase):
             result = subprocess.run(cmd, capture_output=True, text=True)
             return result.returncode, result.stdout + result.stderr
 
+    def test_rejects_translation_artifacts(self):
+        for value in ("ZZ.ZZ.ZZ", "ЗТОКЕН0ЗЗ", "[color= Красный]Текст[/color]", "�"):
+            with self.subTest(value=value):
+                status, output = self.check_locale("label = Text", f"label = {value}")
+                self.assertNotEqual(status, 0)
+                self.assertIn("damaged translation", output)
+
     def test_inherited_editor_suffix_needs_nonblank_translation(self):
         prototypes = {"item.yml": """- type: entity
   id: BaseItem
