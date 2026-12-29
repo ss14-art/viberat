@@ -18,6 +18,8 @@ public sealed class PrototypeUploadTest : GameTest
 - type: entity
   parent: BaseStructure # BaseItem can cause AllItemsHaveSpritesTest to fail
   id: {IdA}
+  components:
+  - type: Tag
 
 - type: entity
   id: {IdB}
@@ -30,7 +32,7 @@ public sealed class PrototypeUploadTest : GameTest
 
 - type: entity
   id: {IdD}
-  parent: {IdC}
+  parent: {IdA}
 ";
 
     [Test]

@@ -69,7 +69,7 @@ public sealed partial class IdCardConsoleWindow : DefaultWindow
             }
 
             _jobPrototypeIds.Add(job.ID);
-            JobPresetOptionButton.AddItem(Loc.GetString(job.Name), _jobPrototypeIds.Count - 1);
+            JobPresetOptionButton.AddItem(job.LocalizedName, _jobPrototypeIds.Count - 1);
         }
 
         SelectAllButton.OnPressed += _ =>
@@ -121,7 +121,7 @@ public sealed partial class IdCardConsoleWindow : DefaultWindow
             return;
         }
 
-        JobTitleLineEdit.Text = Loc.GetString(job.Name);
+        JobTitleLineEdit.Text = job.LocalizedName;
         args.Button.SelectId(args.Id);
 
         SetAllAccess(false);
