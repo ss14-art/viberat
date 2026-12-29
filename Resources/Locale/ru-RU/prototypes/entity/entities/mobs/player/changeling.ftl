@@ -1,7 +1,7 @@
 ent-MobLing = Арист Маклин
     .suffix = не-антаг
 
-    .desc = Служебная сущность «MobLing».
+    .desc = { "" }
 ent-MobHeadSlug = головная боль
     .desc = Маленькое, похожее на слизняка существо с большой, зияющей пастью. Она покрыта толстой слизью.
     .suffix = { ent-SimpleSpaceMobBase.suffix }

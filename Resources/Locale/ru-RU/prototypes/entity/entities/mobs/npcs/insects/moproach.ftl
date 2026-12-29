@@ -1,5 +1,5 @@
-ent-MobMoproach = упрек
-    .desc = У этого маленького мотроха мопсы на ногах! Как мило!
+ent-MobMoproach = швабромоль
+    .desc = У этой маленькой тараканомоли на лапках надеты швабро-ботинки! Как миленько!
     .suffix = { ent-SimpleMobBase.suffix }
 
 ent-SolutionMopMoproach = { ent-Solution }

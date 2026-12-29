@@ -1,20 +1,20 @@
 ent-AdminObserver = наблюдатель администратора
     .desc = { ent-MobObserverBase.desc }
 
-ent-ActionAGhostShowSolar = Интерфейс солнечного контроля
-    .desc = Посмотреть Интерфейс управления солнечной энергией.
+ent-ActionAGhostShowSolar = Интерфейс управления солнечными батареями
+    .desc = Просмотр интерфейса управления солнечными батареями.
 
-ent-ActionAGhostShowCommunications = Интерфейс коммуникаций
-    .desc = Посмотреть коммуникационный интерфейс.
+ent-ActionAGhostShowCommunications = Интерфейс связи
+    .desc = Просмотр интерфейса связи.
 
-ent-ActionAGhostShowRadar = Интерфейс массового сканера
-    .desc = Просмотр интерфейса массового сканера.
+ent-ActionAGhostShowRadar = Интерфейс сканера массы
+    .desc = Просмотр интерфейса сканера массы.
 
-ent-ActionAGhostShowCargo = Интерфейс заказа груза
-    .desc = Посмотреть интерфейс заказа груза.
+ent-ActionAGhostShowCargo = Интерфейс заказа товаров
+    .desc = Просмотр интерфейса заказа товаров.
 
 ent-ActionAGhostShowCrewMonitoring = Интерфейс мониторинга экипажа
     .desc = Просмотр интерфейса мониторинга экипажа.
 
-ent-ActionAGhostShowStationRecords = Интерфейс записей станций
-    .desc = Посмотреть записи станций.
+ent-ActionAGhostShowStationRecords = Интерфейс станционного учёта
+    .desc = Просмотр интерфейса станционного учёта.
