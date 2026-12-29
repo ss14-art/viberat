@@ -6,15 +6,15 @@ ent-WeaponTurretSyndicateDisposable = одноразовая баллистич�
     .desc = { ent-BaseWeaponBallisticTurretIndestructible.desc }
     .suffix = Синдикат, Disposable
 
-ent-WeaponTurretNanoTrasen = баллистическая турель
+ent-WeaponTurretNanoTrasen = баллистическая турель
     .desc = { ent-BaseWeaponBallisticTurretIndestructible.desc }
     .suffix = НаноТрейзен
 
-ent-WeaponTurretHostile = баллистическая турель
+ent-WeaponTurretHostile = баллистическая турель
     .desc = { ent-BaseWeaponBallisticTurretIndestructible.desc }
     .suffix = Враждебная
 
-ent-WeaponTurretAllHostile = баллистическая турель
+ent-WeaponTurretAllHostile = баллистическая турель
     .desc = { ent-BaseWeaponBallisticTurretIndestructible.desc }
     .suffix = Враждебная всем
 

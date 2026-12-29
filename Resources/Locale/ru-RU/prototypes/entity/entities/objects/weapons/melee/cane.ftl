@@ -4,10 +4,10 @@ ent-Cane = тростник
 ent-CaneBlade = трость лезвия
     .desc = Острый клинок с рукояткой в форме трости.
 
-ent-CaneSheath = трость
+ent-CaneSheath = трость
     .desc = { ent-Cane.desc }
     .suffix = Пустой
 
-ent-CaneSheathFilled = трость
+ent-CaneSheathFilled = трость
     .desc = { ent-Cane.desc }
     .suffix = Заполнено
