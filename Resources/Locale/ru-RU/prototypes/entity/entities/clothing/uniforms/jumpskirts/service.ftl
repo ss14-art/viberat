@@ -1,11 +1,11 @@
-ent-ClothingUniformJumpskirtBartender = Униформа бармена
-    .desc = Красивая и аккуратная униформа. Стыдно за бар.
+ent-ClothingUniformJumpskirtBartender = униформа бармена
+    .desc = Красивая и опрятная форма. Жаль только, что про бар этого не скажешь.
 
-ent-ClothingUniformJumpskirtChaplain = юбка капеллана
-    .desc = Это черная юбка, которую часто носят религиозные люди.
+ent-ClothingUniformJumpskirtChaplain = юбка-комбинезон священника
+    .desc = Это чёрная юбка-комбинезон, зачастую носимая религиозными людьми.
 
-ent-ClothingUniformJumpskirtChef = Шеф-повар в форме
-    .desc = Без этого готовить нельзя.
+ent-ClothingUniformJumpskirtChef = униформа шеф-повара
+    .desc = Без неё ничего не приготовить.
 
 ent-ClothingUniformJumpskirtHydroponics = гидропоника юбка для прыжков
     .desc = У него сильный земный запах. Надеюсь, это просто грязно, а не грязно.
@@ -13,44 +13,44 @@ ent-ClothingUniformJumpskirtHydroponics = гидропоника юбка для
 ent-ClothingUniformJumpskirtJanitor = юбка для уборщиков
     .desc = Прыжковая юбка для бедного супа со шваброй.
 
-ent-ClothingUniformJumpskirtMime = юбка для прыжков мима
+ent-ClothingUniformJumpskirtMime = юбка-комбинезон мима
     .desc = ...
 
-ent-ClothingUniformJumpskirtLibrarian = библиотечная юбка
+ent-ClothingUniformJumpskirtLibrarian = юбка-комбинезон библиотекаря
     .desc = Уютный зеленый прыгунчик подходит для куратора книг.
 
-ent-ClothingUniformJumpskirtCurator = разумная юбка
-    .desc = Это разумно. Слишком разумный...
+ent-ClothingUniformJumpskirtCurator = практичная юбка
+    .desc = Она практична. Слишком практична...
 
-ent-ClothingUniformJumpskirtJanimaid = уборная горничная униформа
-    .desc = Для профессионалов, а не для позеров.
+ent-ClothingUniformJumpskirtJanimaid = форма горничной
+    .desc = Для профессионалов, а не позёров.
 
-ent-ClothingUniformJumpskirtJanimaidmini = уборная униформа с мини-юбкой
-    .desc = Элитный сервис, а не конфеты.
+ent-ClothingUniformJumpskirtJanimaidmini = форма горничной с миниюбкой
+    .desc = Элитный сервис, а не просто яркая обёртка.
 
 ent-ClothingUniformJumpskirtMusician = юбка музыканта
-    .desc = Причудливая юбка для музыкально настроенных. Идеально подходит для любого отдыха!
+    .desc = Модная юбка для музыкально настроенных людей. Идеально подойдёт для любого выступления в стиле лаунж!
 
-ent-ClothingUniformJumpskirtPsychologist = психологическая юбка
-    .desc = Я ничего не теряю. Я размещаю вещи в местах, которые позже ускользают от меня.
+ent-ClothingUniformJumpskirtPsychologist = юбка-комбинезон психолога
+    .desc = Я не теряю вещи. Я кладу вещи в места, которые потом ускользают от меня.
 
 ent-ClothingUniformJumpskirtClown = юбка клоуна
-    .desc = Хок!
+    .desc = ХОНК!
 
-ent-ClothingUniformJumpskirtLawyerRed = Красная адвокатская юбка
-    .desc = Яркая красная юбка, которую носят адвокаты и шоу-оффы.
+ent-ClothingUniformJumpskirtLawyerRed = красная адвокатская юбка-костюм
+    .desc = Яркий красный костюм с юбкой, который носят адвокаты и хвастуны.
 
-ent-ClothingUniformJumpskirtLawyerBlue = синяя адвокатская юбка
-    .desc = Яркая синяя юбка, которую носят адвокаты и шоу-оффы.
+ent-ClothingUniformJumpskirtLawyerBlue = синяя адвокатская юбка-костюм
+    .desc = Яркий синий костюм с юбкой, который носят адвокаты и хвастуны.
 
-ent-ClothingUniformJumpskirtLawyerBlack = Черная адвокатская юбка
-    .desc = Тонкая черная юбка, которую носят адвокаты и бандиты.
+ent-ClothingUniformJumpskirtLawyerBlack = чёрная адвокатская юбка-костюм
+    .desc = Изысканный чёрный костюм с юбкой, который носят адвокаты и гангстеры.
 
-ent-ClothingUniformJumpskirtLawyerPurple = Фиолетовый адвокатский костюм
-    .desc = Стильный фиолетовый предмет, который носят адвокаты и показывают людям.
+ent-ClothingUniformJumpskirtLawyerPurple = фиолетовая адвокатская юбка-костюм
+    .desc = Стильный фиолетовый костюм с юбкой, который носят адвокаты и шоумены.
 
-ent-ClothingUniformJumpskirtLawyerGood = Хороший адвокатский костюм
-    .desc = Острая юбка, идеально подходящая для криминального адвоката!
+ent-ClothingUniformJumpskirtLawyerGood = хорошая адвокатская юбка-костюм
+    .desc = Кричащий костюм с юбкой, идеально подходящий УГОЛОВНОМУ адвокату!
 
 ent-ClothingUniformJumpskirtVirtualSinger = Рубашка без рукавов виртуальной певицы
     .desc = Рубашка без рукавов с ярким бирюзовым галстуком и кодом CV01 где-то на ней. Сама конструкция напоминает модный синтезатор.
