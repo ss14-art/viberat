@@ -1,4 +1,4 @@
-ui-options-title = Настройки
+ui-options-title = Игровые настройки
 ui-options-tab-accessibility = Доступность
 ui-options-tab-admin = Админ
 ui-options-tab-graphics = Графика
