@@ -1,24 +1,24 @@
-ent-ToolboxEmergencyFilled = аварийный инструментарий
+ent-ToolboxEmergencyFilled = аварийный ящик для инструментов
     .desc = { ent-ToolboxEmergency.desc }
     .suffix = Заполнено
 
-ent-ToolboxElectricalFilled = электронный инструментарий
+ent-ToolboxElectricalFilled = электротехнический ящик для инструментов
     .desc = { ent-ToolboxElectrical.desc }
     .suffix = Заполнено
 
-ent-ToolboxElectricalTurretFilled = электронный инструментарий
+ent-ToolboxElectricalTurretFilled = электротехнический ящик для инструментов
     .desc = { ent-ToolboxElectricalTurret.desc }
     .suffix = Синдикат, Turret, Заполнено
 
-ent-ToolboxArtisticFilled = Художественный инструментарий
+ent-ToolboxArtisticFilled = художественный ящик для инструментов
     .desc = { ent-ToolboxArtistic.desc }
     .suffix = Заполнено
 
-ent-ToolboxMechanicalFilled = механический инструментарий
+ent-ToolboxMechanicalFilled = технический ящик для инструментов
     .desc = { ent-ToolboxMechanical.desc }
     .suffix = Заполнено
 
-ent-ToolboxMechanicalFilledAllTools = механический инструментарий
+ent-ToolboxMechanicalFilledAllTools = механический ящик для инструментов
     .desc = { ent-ToolboxMechanical.desc }
     .suffix = Заполнено, all tools
 
@@ -26,7 +26,7 @@ ent-ToolboxSyndicateFilled = { ent-ToolboxSyndicate }
     .desc = { ent-ToolboxSyndicate.desc }
     .suffix = Заполнено
 
-ent-ToolboxGoldFilled = золотой инструментарий
+ent-ToolboxGoldFilled = золотой ящик для инструментов
     .desc = { ent-ToolboxGolden.desc }
     .suffix = Заполнено
 

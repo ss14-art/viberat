@@ -1,9 +1,9 @@
 ent-LockerSyndicatePersonalFilled = { ent-LockerSyndicatePersonal }
-    .desc = Это личный склад для оперативного снаряжения.
+    .desc = Это персональное хранилище для оперативного снаряжения.
     .suffix = Nukie, Заполнено
 
 ent-LockerSyndicateWallFilled = { ent-LockerWallSyndicate }
-    .desc = Это личный склад для оперативного снаряжения.
+    .desc = Это персональное хранилище для оперативного снаряжения.
     .suffix = Nukie, Заполнено
 
 ent-ClosetMaintenanceFilledRandom = { ent-ClosetMaintenance }

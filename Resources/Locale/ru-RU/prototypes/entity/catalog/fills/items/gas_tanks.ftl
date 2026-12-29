@@ -34,11 +34,11 @@ ent-AirTankFilled = { ent-AirTank }
     .desc = { ent-AirTank.desc }
     .suffix = Заполнено
 
-ent-NitrogenTankFilled = резервуар для азота
+ent-NitrogenTankFilled = баллон азота
     .desc = { ent-NitrogenTank.desc }
     .suffix = Заполнено
 
-ent-NitrousOxideTankFilled = бак с закисью азота
+ent-NitrousOxideTankFilled = баллон оксида азота
     .desc = { ent-NitrousOxideTank.desc }
     .suffix = Заполнено
 
@@ -62,10 +62,10 @@ ent-MaxCapSmallDouble = { ent-DoubleEmergencyOxygenTank }
     .desc = { ent-DoubleEmergencyOxygenTank.desc }
     .suffix = Макс Кэмп
 
-ent-MaxCapSilly = максимальный предел
+ent-MaxCapSilly = макскап
     .desc = { ent-AirTank.desc }
     .suffix = Макс Кэмп, Impossible
 
-ent-MaxCapBluespace = максимальный предел
+ent-MaxCapBluespace = макскап
     .desc = { ent-AirTank.desc }
     .suffix = Макс Кэмп, Canister

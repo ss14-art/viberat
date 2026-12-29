@@ -22,11 +22,11 @@ ent-ClosetBombFilled = { ent-ClosetBomb }
     .desc = { ent-ClosetBomb.desc }
     .suffix = Заполнено
 
-ent-GunSafeDisabler = безопасное отключение
+ent-GunSafeDisabler = оружейный сейф станнеров
     .desc = { ent-ClosetBase.desc }
     .suffix = { ent-GunSafeBaseSecure.suffix }
 
-ent-GunSafePistolMk58 = Безопасный Mk58
+ent-GunSafePistolMk58 = оружейный сейф MK58
     .desc = { ent-ClosetBase.desc }
     .suffix = { ent-GunSafeBaseSecure.suffix }
 
