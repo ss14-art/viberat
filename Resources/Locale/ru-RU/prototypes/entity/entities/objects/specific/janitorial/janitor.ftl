@@ -1,11 +1,11 @@
 ent-MopItem = швабра
     .desc = Швабра, которую невозможно остановить, viscera cleanup detail ждёт вас.
 
-ent-SolutionMopSmall = раствор
+ent-SolutionMopSmall = раствор
 
-ent-SolutionMopNormal = раствор
+ent-SolutionMopNormal = раствор
 
-ent-SolutionMopLarge = раствор
+ent-SolutionMopLarge = раствор
 
 ent-AdvMopItem = продвинутая швабра
     .desc = Моторизованная швабра с увеличенным резервуаром и возможностью уборки нескольких луж одновременно. Система автоматического противодействия клоунам в комплект не входит.
@@ -13,7 +13,7 @@ ent-AdvMopItem = продвинутая швабра
 ent-WetFloorSign = знак "мокрый пол"
     .desc = Осторожно! Мокрый пол!
 
-ent-WetFloorSignMineExplosive = знак "мокрый пол"
+ent-WetFloorSignMineExplosive = знак "мокрый пол"
     .desc = { ent-WetFloorSign.desc }
     .suffix = Взрывчатка
 

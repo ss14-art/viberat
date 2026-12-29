@@ -28,6 +28,6 @@ ent-BorgMegaSprayBottle = продвинутый внутренний пульв
 
 ent-Vapor = пар
 
-ent-BigVapor = пар
+ent-BigVapor = пар
 
 ent-FlowerVapor = { ent-Vapor }

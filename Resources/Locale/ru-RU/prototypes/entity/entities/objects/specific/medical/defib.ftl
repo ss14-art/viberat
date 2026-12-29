@@ -1,5 +1,5 @@
 ent-BaseDefibrillator = дефибриллятор
-    .desc = CLEAR! Zzzzat!
+    .desc = Разряд! Тр-р-р!
 
 ent-Defibrillator = { ent-BaseDefibrillator }
     .desc = { ent-BaseDefibrillator.desc }

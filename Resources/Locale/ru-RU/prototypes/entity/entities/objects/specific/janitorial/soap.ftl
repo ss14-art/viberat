@@ -1,21 +1,21 @@
 ent-BaseSoap = мыло
 
-ent-Soap = мыло
+ent-Soap = мыло
     .desc = Дешёвый брусок мыла. Не пахнет.
 
-ent-SoapNT = мыло
+ent-SoapNT = мыло
     .desc = Брусок мыла бренда НаноТрейзен. Пахнет плазмой.
 
-ent-SoapDeluxe = мыло
+ent-SoapDeluxe = мыло
     .desc = Брусок мыла престижного бренда Ваффель Ко. Пахнет земляникой.
 
-ent-SoapSyndie = мыло
+ent-SoapSyndie = мыло
     .desc = Не вызывающий доверия кусок мыла. Пахнет страхом.
 
 ent-SoapletSyndie = обмылок
     .desc = Маленький кусочек мыла Синдиката.
 
-ent-SoapHomemade = мыло
+ent-SoapHomemade = мыло
     .desc = Самодельный брусок мыла. Пахнет... уф....
 
 ent-SoapOmega = омега мыло
