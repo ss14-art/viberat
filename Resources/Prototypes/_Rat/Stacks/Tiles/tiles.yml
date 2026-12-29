@@ -9,7 +9,7 @@
   parent: BaseTileStack
   id: FloorTileRatGrayHorizontal
   name: tiles-rat-gray-floor-horizontal
-  icon: _Rat/Tiles/gray_horizontal.png
+  icon: _Rat/Object/Tiles/gray_horizontal.png
   spawn: FloorTileItemRatGrayHorizontal
 
 - type: stack

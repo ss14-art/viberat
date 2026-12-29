@@ -1,12 +1,52 @@
 - type: entity
-  parent: FloorTileItemBase
+  parent: BaseItem
+  id: RatFloorTileItemBase
+  description: These could work as a pretty decent throwing weapon.
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: _Rat/Object/Tiles/tile.rsi
+  - type: Item
+    sprite: Objects/Tiles/tile.rsi
+    size: Normal
+  - type: DamageOtherOnHit
+    damage:
+      types:
+        Blunt: 5
+  - type: Stack
+    count: 1
+  - type: Damageable
+  - type: Injurable
+    damageContainer: Inorganic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 20
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+          params:
+            volume: -8
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+  - type: DamageOnLand
+    damage:
+      types:
+        Blunt: 5
+  - type: GuideHelp
+    guides:
+    - ExpandingRepairingStation
+
+#### GRAY
+- type: entity
+  parent: RatFloorTileItemBase
   id: FloorTileItemRatGrayBase
   name: gray floor tile
   components:
   - type: Sprite
-    scale: 0.5,0.5
-    layers:
-    - texture: _Rat/Tiles/gray_base.png
+    state: gray_base
   - type: Item
     heldPrefix: steel
   - type: FloorTile
@@ -17,14 +57,12 @@
     stackType: FloorTileRatGrayBase
 
 - type: entity
-  parent: FloorTileItemBase
+  parent: RatFloorTileItemBase
   id: FloorTileItemRatGrayHorizontal
   name: gray horizontal-pattern tile
   components:
   - type: Sprite
-    scale: 0.5,0.5
-    layers:
-    - texture: _Rat/Tiles/gray_horizontal.png
+    state: gray_horizontal
   - type: Item
     heldPrefix: steel
   - type: FloorTile
@@ -35,14 +73,12 @@
     stackType: FloorTileRatGrayHorizontal
 
 - type: entity
-  parent: FloorTileItemBase
+  parent: RatFloorTileItemBase
   id: FloorTileItemRatGrayVertical
   name: gray vertical-pattern tile
   components:
   - type: Sprite
-    scale: 0.5,0.5
-    layers:
-    - texture: _Rat/Tiles/gray_vertical.png
+    state: gray_vertical
   - type: Item
     heldPrefix: steel
   - type: FloorTile
@@ -53,14 +89,12 @@
     stackType: FloorTileRatGrayVertical
 
 - type: entity
-  parent: FloorTileItemBase
+  parent: RatFloorTileItemBase
   id: FloorTileItemRatGrayMono
   name: gray mono tile
   components:
   - type: Sprite
-    scale: 0.5,0.5
-    layers:
-    - texture: _Rat/Tiles/gray_mono.png
+    state: gray_mono
   - type: Item
     heldPrefix: steel
   - type: FloorTile
@@ -71,14 +105,12 @@
     stackType: FloorTileRatGrayMono
 
 - type: entity
-  parent: FloorTileItemBase
+  parent: RatFloorTileItemBase
   id: FloorTileItemRatGrayMesh
   name: gray mesh tile
   components:
   - type: Sprite
-    scale: 0.5,0.5
-    layers:
-    - texture: _Rat/Tiles/gray_mesh.png
+    state: gray_mesh
   - type: Item
     heldPrefix: steel
   - type: FloorTile
@@ -89,14 +121,12 @@
     stackType: FloorTileRatGrayMesh
 
 - type: entity
-  parent: FloorTileItemBase
+  parent: RatFloorTileItemBase
   id: FloorTileItemRatGrayVent
   name: gray vent tile
   components:
   - type: Sprite
-    scale: 0.5,0.5
-    layers:
-    - texture: _Rat/Tiles/gray_vent.png
+    state: gray_vent
   - type: Item
     heldPrefix: steel
   - type: FloorTile
@@ -106,15 +136,14 @@
   - type: Stack
     stackType: FloorTileRatGrayVent
 
+#### WHITE
 - type: entity
-  parent: FloorTileItemBase
+  parent: RatFloorTileItemBase
   id: FloorTileItemRatWhiteBase
   name: white floor tile
   components:
   - type: Sprite
-    scale: 0.5,0.5
-    layers:
-    - texture: _Rat/Tiles/white_base.png
+    state: white_base
   - type: Item
     heldPrefix: white
   - type: FloorTile
@@ -125,14 +154,12 @@
     stackType: FloorTileRatWhiteBase
 
 - type: entity
-  parent: FloorTileItemBase
+  parent: RatFloorTileItemBase
   id: FloorTileItemRatWhiteHorizontal
   name: white horizontal-pattern tile
   components:
   - type: Sprite
-    scale: 0.5,0.5
-    layers:
-    - texture: _Rat/Tiles/white_horizontal.png
+    state: white_horizontal
   - type: Item
     heldPrefix: white
   - type: FloorTile
@@ -143,14 +170,12 @@
     stackType: FloorTileRatWhiteHorizontal
 
 - type: entity
-  parent: FloorTileItemBase
+  parent: RatFloorTileItemBase
   id: FloorTileItemRatWhiteVertical
   name: white vertical-pattern tile
   components:
   - type: Sprite
-    scale: 0.5,0.5
-    layers:
-    - texture: _Rat/Tiles/white_vertical.png
+    state: white_vertical
   - type: Item
     heldPrefix: white
   - type: FloorTile
@@ -161,14 +186,12 @@
     stackType: FloorTileRatWhiteVertical
 
 - type: entity
-  parent: FloorTileItemBase
+  parent: RatFloorTileItemBase
   id: FloorTileItemRatWhiteMono
   name: white mono tile
   components:
   - type: Sprite
-    scale: 0.5,0.5
-    layers:
-    - texture: _Rat/Tiles/white_mono.png
+    state: white_mono
   - type: Item
     heldPrefix: white
   - type: FloorTile
@@ -179,14 +202,12 @@
     stackType: FloorTileRatWhiteMono
 
 - type: entity
-  parent: FloorTileItemBase
+  parent: RatFloorTileItemBase
   id: FloorTileItemRatWhiteMesh
   name: white mesh tile
   components:
   - type: Sprite
-    scale: 0.5,0.5
-    layers:
-    - texture: _Rat/Tiles/white_mesh.png
+    state: white_mesh
   - type: Item
     heldPrefix: white
   - type: FloorTile
@@ -197,14 +218,12 @@
     stackType: FloorTileRatWhiteMesh
 
 - type: entity
-  parent: FloorTileItemBase
+  parent: RatFloorTileItemBase
   id: FloorTileItemRatWhiteVent
   name: white vent tile
   components:
   - type: Sprite
-    scale: 0.5,0.5
-    layers:
-    - texture: _Rat/Tiles/white_vent.png
+    state: white_vent
   - type: Item
     heldPrefix: white
   - type: FloorTile
@@ -214,15 +233,14 @@
   - type: Stack
     stackType: FloorTileRatWhiteVent
 
+#### DARK
 - type: entity
-  parent: FloorTileItemBase
+  parent: RatFloorTileItemBase
   id: FloorTileItemRatDarkBase
   name: dark floor tile
   components:
   - type: Sprite
-    scale: 0.5,0.5
-    layers:
-    - texture: _Rat/Tiles/dark_base.png
+    state: dark_base
   - type: Item
     heldPrefix: dark
   - type: FloorTile
@@ -233,14 +251,12 @@
     stackType: FloorTileRatDarkBase
 
 - type: entity
-  parent: FloorTileItemBase
+  parent: RatFloorTileItemBase
   id: FloorTileItemRatDarkHorizontal
   name: dark horizontal-pattern tile
   components:
   - type: Sprite
-    scale: 0.5,0.5
-    layers:
-    - texture: _Rat/Tiles/dark_horizontal.png
+    state: dark_horizontal
   - type: Item
     heldPrefix: dark
   - type: FloorTile
@@ -251,14 +267,12 @@
     stackType: FloorTileRatDarkHorizontal
 
 - type: entity
-  parent: FloorTileItemBase
+  parent: RatFloorTileItemBase
   id: FloorTileItemRatDarkVertical
   name: dark vertical-pattern tile
   components:
   - type: Sprite
-    scale: 0.5,0.5
-    layers:
-    - texture: _Rat/Tiles/dark_vertical.png
+    state: dark_vertical
   - type: Item
     heldPrefix: dark
   - type: FloorTile
@@ -269,14 +283,12 @@
     stackType: FloorTileRatDarkVertical
 
 - type: entity
-  parent: FloorTileItemBase
+  parent: RatFloorTileItemBase
   id: FloorTileItemRatDarkMono
   name: dark mono tile
   components:
   - type: Sprite
-    scale: 0.5,0.5
-    layers:
-    - texture: _Rat/Tiles/dark_mono.png
+    state: dark_mono
   - type: Item
     heldPrefix: dark
   - type: FloorTile
@@ -287,14 +299,12 @@
     stackType: FloorTileRatDarkMono
 
 - type: entity
-  parent: FloorTileItemBase
+  parent: RatFloorTileItemBase
   id: FloorTileItemRatDarkMesh
   name: dark mesh tile
   components:
   - type: Sprite
-    scale: 0.5,0.5
-    layers:
-    - texture: _Rat/Tiles/dark_mesh.png
+    state: dark_mesh
   - type: Item
     heldPrefix: dark
   - type: FloorTile
@@ -305,14 +315,12 @@
     stackType: FloorTileRatDarkMesh
 
 - type: entity
-  parent: FloorTileItemBase
+  parent: RatFloorTileItemBase
   id: FloorTileItemRatDarkVent
   name: dark vent tile
   components:
   - type: Sprite
-    scale: 0.5,0.5
-    layers:
-    - texture: _Rat/Tiles/dark_vent.png
+    state: dark_vent
   - type: Item
     heldPrefix: dark
   - type: FloorTile

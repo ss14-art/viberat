@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "license": "Custom",
+  "copyright": "Created by odlieerr (Discord) | Odleer (Space Station 14). All rights reserved. Author retains full copyright and the unrestricted right to use, modify, and distribute these assets in any project. Unauthorized use, reproduction, or distribution without the author's permission is prohibited.",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "dark_base"
+    },
+    {
+      "name": "dark_horizontal"
+    },
+    {
+      "name": "dark_mesh"
+    },
+    {
+      "name": "dark_mono"
+    },
+    {
+      "name": "dark_vent"
+    },
+    {
+      "name": "dark_vertical"
+    },
+    {
+      "name": "gray_base"
+    },
+    {
+      "name": "gray_horizontal"
+    },
+    {
+      "name": "gray_mesh"
+    },
+    {
+      "name": "gray_mono"
+    },
+    {
+      "name": "gray_vent"
+    },
+    {
+      "name": "gray_vertical"
+    },
+    {
+      "name": "white_base"
+    },
+    {
+      "name": "white_horizontal"
+    },
+    {
+      "name": "white_mesh"
+    },
+    {
+      "name": "white_mono"
+    },
+    {
+      "name": "white_vent"
+    },
+    {
+      "name": "white_vertical"
+    }
+  ]
+}
