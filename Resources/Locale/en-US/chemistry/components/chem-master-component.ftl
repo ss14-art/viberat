@@ -39,3 +39,4 @@ chem-master-window-beaker-empty-text = Beaker Empty
 chem-master-window-beaker-low-text = Not enough solution in beaker
 chem-master-output-source = Packaging source:
 chem-master-no-source = No Source
+chem-master-window-unknown-reagent-text = Unknown reagent

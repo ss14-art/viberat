@@ -560,3 +560,8 @@ entity-effect-guidebook-make-trap-in-container =
         [1] Traps
         *[other] traps
     } Метаболизатор внутри а { $entityname }
+entity-effect-guidebook-disarm =
+    { $chance ->
+        [1] Разоружает
+       *[other] разоружить
+    } цель
