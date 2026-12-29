@@ -10,6 +10,7 @@ namespace Content.IntegrationTests;
 
 public sealed class RussianLocalizationTest : GameTest
 {
+    private static readonly ProtoId<JobPrototype> PassengerJob = "Passenger";
     [SidedDependency(Side.Server)] private ILocalizationManager _localization = null!;
     [SidedDependency(Side.Server)] private IPrototypeManager _prototypes = null!;
 
@@ -25,7 +26,7 @@ public sealed class RussianLocalizationTest : GameTest
     {
         await Server.WaitAssertion(() =>
         {
-            Assert.That(_prototypes.Index<JobPrototype>("Passenger").LocalizedName, Is.EqualTo("Пассажир"));
+            Assert.That(_prototypes.Index(PassengerJob).LocalizedName, Is.EqualTo("Пассажир"));
         });
     }
 
