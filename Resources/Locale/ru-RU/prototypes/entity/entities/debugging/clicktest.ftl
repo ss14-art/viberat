@@ -1,27 +1,27 @@
 ent-ClickTestBase =
     .suffix = Отладка
 
-    .desc = Служебная сущность «ClickTestBase».
+    .desc = { "" }
 ent-ClickTestRotatingCornerVisible = ClickTestRotatingCornerVisible
     .suffix = { ent-ClickTestBase.suffix }
 
-    .desc = Служебная сущность «ClickTestRotatingCornerVisible».
+    .desc = { "" }
 ent-ClickTestRotatingCornerVisibleNoRot = ClickTestRotatingCornerVisibleNoRot
     .suffix = { ent-ClickTestBase.suffix }
 
-    .desc = Служебная сущность «ClickTestRotatingCornerVisibleNoRot».
+    .desc = { "" }
 ent-ClickTestRotatingCornerInvisible = ClickTestRotatingCornerНевидимый
     .suffix = { ent-ClickTestBase.suffix }
 
-    .desc = Служебная сущность «ClickTestRotatingCornerInvisible».
+    .desc = { "" }
 ent-ClickTestRotatingCornerInvisibleNoRot = ClickTestRotatingCornerНевидимыйНот
     .suffix = { ent-ClickTestBase.suffix }
 
-    .desc = Служебная сущность «ClickTestRotatingCornerInvisibleNoRot».
+    .desc = { "" }
 ent-ClickTestFixedCornerVisible = ClickTestFixedCornerVisible
     .suffix = { ent-ClickTestBase.suffix }
 
-    .desc = Служебная сущность «ClickTestFixedCornerVisible».
+    .desc = { "" }
 ent-ClickTestFixedCornerInvisible = ClickTestFixedCornerНевидимый
     .suffix = { ent-ClickTestBase.suffix }
-    .desc = Служебная сущность «ClickTestFixedCornerInvisible».
+    .desc = { "" }

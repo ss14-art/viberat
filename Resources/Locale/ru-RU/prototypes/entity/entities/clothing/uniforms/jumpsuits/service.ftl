@@ -1,26 +1,26 @@
 ent-ClothingUniformJumpsuitBartender = Униформа бармена
     .desc = Красивая и аккуратная униформа. Стыдно за бар.
 
-ent-ClothingUniformJumpsuitJacketMonkey = Обезьянья куртка бармена
-    .desc = Приличный пиджак, для приличной обезьяны.
+ent-ClothingUniformJumpsuitJacketMonkey = обезьянья куртка бармена
+    .desc = Приличная жилетка, для приличной обезьяны.
 
-ent-ClothingUniformJumpsuitBartenderPurple = Униформа пурпурного бармена
+ent-ClothingUniformJumpsuitBartenderPurple = фиолетовая униформа бармена
     .desc = Специальный фиолетовый наряд для подачи напитков.
 
-ent-ClothingUniformJumpsuitChaplain = комбинезон капеллана
-    .desc = Это черный комбинезон, который часто носят религиозные люди.
+ent-ClothingUniformJumpsuitChaplain = комбинезон священника
+    .desc = Это чёрный комбинезон, зачастую носимый религиозными людьми.
 
-ent-ClothingUniformJumpsuitChef = Шеф-повар в форме
-    .desc = Без этого готовить нельзя.
+ent-ClothingUniformJumpsuitChef = униформа шеф-повара
+    .desc = Без этого нельзя готовить.
 
 ent-ClothingUniformJumpsuitClown = костюм клоуна
-    .desc = Хок!
+    .desc = ХОНК!
 
-ent-ClothingUniformJumpsuitClownBanana = Банановый костюм клоуна
+ent-ClothingUniformJumpsuitClownBanana = банановый костюм клоуна
     .desc = { ent-ClothingUniformJumpsuitClown.desc }
 
-ent-ClothingUniformJumpsuitJester = шутливый костюм
-    .desc = Весёлое платье, хорошо подходящее для развлечения твоего хозяина, дядюшки.
+ent-ClothingUniformJumpsuitJester = костюм шута
+    .desc = Весёлый наряд, отлично подходящий для развлечения вашего господина.
 
 ent-ClothingUniformJumpsuitJesterAlt = { ent-ClothingUniformJumpsuitJester }
     .desc = { ent-ClothingUniformJumpsuitJester.desc }
@@ -34,56 +34,56 @@ ent-ClothingUniformJumpsuitJanitor = комбинезон уборщика
 ent-ClothingUniformJumpsuitMime = костюм мима
     .desc = ...
 
-ent-ClothingUniformJumpsuitLibrarian = библиотечный комбинезон
-    .desc = Уютный зеленый прыгунчик подходит для куратора книг.
+ent-ClothingUniformJumpsuitLibrarian = практичный костюм
+    .desc = Он очень... практичный.
 
-ent-ClothingUniformJumpsuitCurator = разумный костюм
-    .desc = Это разумно. Слишком разумный...
+ent-ClothingUniformJumpsuitCurator = практичный костюм
+    .desc = Практично. Слишком практично...
 
-ent-ClothingUniformJumpsuitPsychologist = психологический костюм
-    .desc = Я ничего не теряю. Я размещаю вещи в местах, которые позже ускользают от меня.
+ent-ClothingUniformJumpsuitPsychologist = костюм психолога
+    .desc = Я не теряю вещи. Я кладу вещи в места, которые потом ускользают от меня.
 
 ent-ClothingUniformJumpsuitTramDriver = Комбинезон водителя трамвая
     .desc = Идеально поглажен, для хорошо подготовленных специалистов.
 
-ent-ClothingUniformJumpsuitReporter = костюм репортера
-    .desc = Хороший журналист всю жизнь остается скептиком.
+ent-ClothingUniformJumpsuitReporter = костюм репортёра
+    .desc = Хороший репортёр остаётся скептиком всю свою жизнь.
 
 ent-ClothingUniformJumpsuitSafari = костюм для сафари
-    .desc = Идеально подходит для экскурсии по джунглям.
+    .desc = Идеально для экскурсии по джунглям.
 
-ent-ClothingUniformJumpsuitJournalist = журналистский костюм
-    .desc = Если журналистика хороша, то она противоречива.
+ent-ClothingUniformJumpsuitJournalist = костюм журналиста
+    .desc = Если журналистская работа хороша, она противоречива по своей природе.
 
-ent-ClothingUniformJumpsuitMonasticRobeDark = темная монашеская одежда
-    .desc = Это темная одежда, которую часто носят религиозные люди.
+ent-ClothingUniformJumpsuitMonasticRobeDark = тёмная монашеская ряса
+    .desc = Это тёмная ряса, которую часто носят религиозные люди.
 
-ent-ClothingUniformJumpsuitMonasticRobeLight = Легкая монашеская одежда
-    .desc = Это легкая одежда, которую часто носят религиозные люди.
+ent-ClothingUniformJumpsuitMonasticRobeLight = светлая монашеская ряса
+    .desc = Это светлая ряса, которую часто носят религиозные люди.
 
-ent-ClothingUniformJumpsuitMusician = смокинг музыканта
-    .desc = Причудливый смокинг для музыкально настроенных.  Идеально подходит для любого отдыха!
+ent-ClothingUniformJumpsuitMusician = костюм из карпокожи
+    .desc = Роскошный костюм, сшитый только из лучших чешуек, идеально подойдёт для любого выступления в стиле лаунж!
 
-ent-ClothingUniformJumpsuitCluwne = костюм клана
-    .desc = Проклятый костюм клауна.
+ent-ClothingUniformJumpsuitCluwne = костюм клувеня
+    .desc = Проклятый костюм клувеня.
     .suffix = Несъёмный
 
-ent-ClothingUniformJumpsuitLawyerRed = Красный адвокатский иск
-    .desc = Яркий красный костюм, который носят адвокаты и шоу-оффы.
+ent-ClothingUniformJumpsuitLawyerRed = красный адвокатский костюм
+    .desc = Яркий красный костюм, который носят адвокаты и хвастуны.
 
-ent-ClothingUniformJumpsuitLawyerBlue = Синий адвокат
-    .desc = Яркий синий костюм, который носят адвокаты и шоу-оффы.
+ent-ClothingUniformJumpsuitLawyerBlue = синий адвокатский костюм
+    .desc = Яркий синий костюм, который носят адвокаты и хвастуны.
 
-ent-ClothingUniformJumpsuitLawyerBlack = Черный адвокат
-    .desc = Тонкий черный костюм, который носят адвокаты и бандиты.
+ent-ClothingUniformJumpsuitLawyerBlack = чёрный адвокатский костюм
+    .desc = Изысканный чёрный костюм, который носят адвокаты и гангстеры.
 
-ent-ClothingUniformJumpsuitLawyerPurple = Фиолетовый адвокатский иск
-    .desc = Стильный фиолетовый предмет, который носят адвокаты и показывают людям.
+ent-ClothingUniformJumpsuitLawyerPurple = фиолетовый адвокатский костюм
+    .desc = Стильный фиолетовый костюм, который носят адвокаты и шоумены.
 
-ent-ClothingUniformJumpsuitLawyerGood = Хороший адвокатский иск
-    .desc = Костюм идеально подходит для криминального адвоката!
+ent-ClothingUniformJumpsuitLawyerGood = хороший адвокатский костюм
+    .desc = Кричащий костюм, идеально подходящий УГОЛОВНОМУ адвокату!
 
-ent-ClothingUniformOveralls = комбинезоны
+ent-ClothingUniformOveralls = комбинезон на лямках
     .desc = Отлично подходит для работы на открытом воздухе.
 
 ent-ClothingUniformJumpsuitVirtualIce = Рубашка без рукавов певицы
