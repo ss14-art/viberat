@@ -5,10 +5,10 @@ ent-SpaceHeater = термостат
     .desc = Блюспейс-технологическое устройство, изменяющее локальную температуру. Обычно его называют "термостат".
     .suffix = Незакреплённый
 
-ent-SpaceHeaterAnchored = термостат
+ent-SpaceHeaterAnchored = термостат
     .desc = { ent-SpaceHeater.desc }
     .suffix = Закреплённый
 
-ent-SpaceHeaterEnabled = термостат
+ent-SpaceHeaterEnabled = термостат
     .desc = { ent-SpaceHeater.desc }
     .suffix = Закреплённый, Включён

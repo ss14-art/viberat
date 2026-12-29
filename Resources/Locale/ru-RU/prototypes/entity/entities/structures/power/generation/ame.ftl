@@ -1,7 +1,7 @@
 ent-AmeController = Контроллер AME
     .desc = Это контроллер для антиматерии.
 
-ent-AmeControllerUnanchored = контроллер ДАМ
+ent-AmeControllerUnanchored = контроллер ДАМ
     .desc = { ent-AmeController.desc }
     .suffix = Не закреплено
 

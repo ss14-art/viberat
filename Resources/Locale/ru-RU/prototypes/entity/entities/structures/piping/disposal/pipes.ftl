@@ -18,14 +18,14 @@ ent-DisposalTrunk = ствол утилизационной трубы
 ent-DisposalRouter = маршрутизатор утилизационной трубы
     .desc = Трёхсторонний маршрутизатор. Объекты с совпадающими маркерами уходят в сторону с помощью настраиваемых фильтров.
 
-ent-DisposalRouterFlipped = маршрутизатор утилизационной трубы
+ent-DisposalRouterFlipped = маршрутизатор утилизационной трубы
     .desc = Трёхсторонний маршрутизатор. Объекты с подходящими метками направляет в боковое ответвление.
     .suffix = Перевёрнутый
 
 ent-DisposalJunction = развязка утилизационной трубы
     .desc = Трёхсторонняя развязка. Стрелка указывает на место выхода объектов.
 
-ent-DisposalJunctionFlipped = развязка утилизационной трубы
+ent-DisposalJunctionFlipped = развязка утилизационной трубы
     .desc = Трёхсторонняя развязка. Стрелка указывает на место выхода объектов.
     .suffix = Перевёрнутый
 
@@ -41,14 +41,14 @@ ent-DisposalBend = изгиб утилизационной трубы
 ent-DisposalSignalRouter = сигнальный утилизационный маршрутизатор
     .desc = Трёхсторонний маршрутизатор, управляемый сигналами.
 
-ent-DisposalSignalRouterFlipped = сигнальный утилизационный маршрутизатор
+ent-DisposalSignalRouterFlipped = сигнальный утилизационный маршрутизатор
     .desc = { ent-DisposalSignalRouter.desc }
     .suffix = Перевёрнутый
 
-ent-DisposalRouterWaste = маршрутизатор утилизационной трубы
+ent-DisposalRouterWaste = маршрутизатор утилизационной трубы
     .desc = { ent-DisposalRouter.desc }
     .suffix = Отходы
 
-ent-DisposalRouterFlippedWaste = маршрутизатор утилизационной трубы
+ent-DisposalRouterFlippedWaste = маршрутизатор утилизационной трубы
     .desc = { ent-DisposalRouterFlipped.desc }
     .suffix = Сверху, отходы
