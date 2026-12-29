@@ -14,4 +14,4 @@ ent-CartridgePistolUranium = патрон (.35 Auto урановый)
 
 ent-CartridgePistolSpent = патрон (.35 Auto)
     .suffix = потраченный
-    .desc = Служебная сущность «CartridgePistolSpent».
+    .desc = { "" }
