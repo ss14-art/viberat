@@ -1,11 +1,11 @@
 ent-SpawnVendingMachineRestockFoodDrink = спавнер набор пополнения торгомата
     .suffix = еда или питье
 
-    .desc = Служебная сущность «SpawnVendingMachineRestockFoodDrink».
+    .desc = { "" }
 ent-SpawnVendingMachineRestockFood = спавнер набор пополнения торгомата
     .suffix = пища
 
-    .desc = Служебная сущность «SpawnVendingMachineRestockFood».
+    .desc = { "" }
 ent-SpawnVendingMachineRestockDrink = спавнер набор пополнения торгомата
     .suffix = пить пить
-    .desc = Служебная сущность «SpawnVendingMachineRestockDrink».
+    .desc = { "" }

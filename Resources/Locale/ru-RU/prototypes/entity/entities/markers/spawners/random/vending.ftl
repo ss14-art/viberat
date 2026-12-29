@@ -1,7 +1,7 @@
 ent-RandomVending = спавнер случайный торговый автомат
     .suffix = Любой
 
-    .desc = Служебная сущность «RandomVending».
+    .desc = { "" }
 ent-RandomVendingClothing = спавнер случайный торговый автомат
     .suffix = одежда
-    .desc = Служебная сущность «RandomVendingClothing».
+    .desc = { "" }
