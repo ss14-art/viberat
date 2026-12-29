@@ -1,7 +1,7 @@
 ent-BlastDoor = гермозатвор
     .desc = Защищает и от взрывов, и от огня!
 
-ent-BlastDoorOpen = гермозатвор
+ent-BlastDoorOpen = гермозатвор
     .desc = { ent-BlastDoor.desc }
     .suffix = Открыто
 
@@ -11,7 +11,7 @@ ent-BlastDoorFrame = каркас гермозатвора
 ent-BlastDoorXeno = экзодермическая взрывостойкая дверь
     .desc = Смотри, руку не прищеми!
 
-ent-BlastDoorXenoOpen = экзодермическая взрывостойкая дверь
+ent-BlastDoorXenoOpen = экзодермическая взрывостойкая дверь
     .desc = { ent-BlastDoorXeno.desc }
     .suffix = Открыто
 

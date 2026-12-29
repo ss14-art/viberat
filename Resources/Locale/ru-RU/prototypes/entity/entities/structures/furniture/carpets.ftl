@@ -1,43 +1,43 @@
 ent-CarpetBase = ковер
     .desc = Причудливая пешеходная поверхность.
 
-ent-Carpet = ковёр
+ent-Carpet = ковёр
     .desc = { ent-CarpetBase.desc }
     .suffix = Красный
 
-ent-CarpetBlack = ковёр
+ent-CarpetBlack = ковёр
     .desc = { ent-CarpetBase.desc }
     .suffix = Чёрный
 
-ent-CarpetPink = ковёр
+ent-CarpetPink = ковёр
     .desc = { ent-CarpetBase.desc }
     .suffix = Розовый
 
-ent-CarpetBlue = ковёр
+ent-CarpetBlue = ковёр
     .desc = { ent-CarpetBase.desc }
     .suffix = Синий
 
-ent-CarpetGreen = ковёр
+ent-CarpetGreen = ковёр
     .desc = { ent-CarpetBase.desc }
     .suffix = Зелёный
 
-ent-CarpetOrange = ковёр
+ent-CarpetOrange = ковёр
     .desc = { ent-CarpetBase.desc }
     .suffix = Оранжевый
 
-ent-CarpetSBlue = ковёр
+ent-CarpetSBlue = ковёр
     .desc = { ent-CarpetBase.desc }
     .suffix = Небесно-голубой
 
-ent-CarpetPurple = ковёр
+ent-CarpetPurple = ковёр
     .desc = { ent-CarpetBase.desc }
     .suffix = Фиолетовый
 
-ent-CarpetCyan = ковёр
+ent-CarpetCyan = ковёр
     .desc = { ent-CarpetBase.desc }
     .suffix = Голубой
 
-ent-CarpetWhite = ковёр
+ent-CarpetWhite = ковёр
     .desc = { ent-CarpetBase.desc }
     .suffix = Белый
 
