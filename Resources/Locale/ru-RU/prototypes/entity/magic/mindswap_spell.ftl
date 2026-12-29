@@ -1,2 +1,2 @@
-ent-ActionMindSwap = Обмен разумом
+ent-ActionMindSwap = Перенос разума
     .desc = Обменяйтесь телами с другим человеком!

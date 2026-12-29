@@ -6,16 +6,16 @@ ent-ActivateRune = Руна активации
 
 ent-CollideTimerRune = Руна с временным временем столкновения
 
-ent-ExplosionRune = Руна взрыва
+ent-ExplosionRune = руна взрыва
 
-ent-StunRune = струна
+ent-StunRune = руна оглушения
 
-ent-IgniteRune = воспламеняющаяся руна
+ent-IgniteRune = руна воспламенения
 
-ent-ExplosionTimedRune = Руна, рассчитанная на взрыв
+ent-ExplosionTimedRune = отложенная руна взрыва
 
-ent-ExplosionActivateRune = Взрыв активированной руны
+ent-ExplosionActivateRune = руна активации взрыва
 
-ent-FlashRune = флеш-руна
+ent-FlashRune = руна вспышки
 
-ent-FlashRuneTimer = флеш-руна с временным временем
+ent-FlashRuneTimer = отложенная руна вспышки
