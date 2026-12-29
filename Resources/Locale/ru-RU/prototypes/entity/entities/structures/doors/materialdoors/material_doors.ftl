@@ -1,4 +1,4 @@
-ent-BaseMaterialDoor = 
+ent-BaseMaterialDoor =
     .desc = Дверь, куда она ведёт?
 
 
