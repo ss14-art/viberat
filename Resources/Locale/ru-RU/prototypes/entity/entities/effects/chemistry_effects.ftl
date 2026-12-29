@@ -2,7 +2,7 @@ ent-Smoke = дым
 
 ent-TearGasSmoke = слезоточивый газ
 
-ent-TearGasSmokeWhite = слезоточивый газ
+ent-TearGasSmokeWhite = слезоточивый газ
 
 ent-WizardSmoke = дым
 

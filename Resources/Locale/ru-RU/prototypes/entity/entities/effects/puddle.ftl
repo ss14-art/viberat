@@ -1,40 +1,40 @@
-ent-PuddleSmear = лужа
+ent-PuddleSmear = лужа
     .desc = { ent-Puddle.desc }
     .suffix = Мазня
 
-ent-PuddleVomit = лужа
+ent-PuddleVomit = лужа
     .desc = { ent-Puddle.desc }
     .suffix = Рвота
 
-ent-PuddleEgg = лужа
+ent-PuddleEgg = лужа
     .desc = { ent-Puddle.desc }
     .suffix = Яйцо
 
-ent-PuddleTomato = лужа
+ent-PuddleTomato = лужа
     .desc = { ent-Puddle.desc }
     .suffix = Помидор
 
-ent-PuddleBloodSmall = лужа
+ent-PuddleBloodSmall = лужа
     .desc = { ent-Puddle.desc }
     .suffix = Кровь (5u)
 
-ent-PuddleBlood = лужа
+ent-PuddleBlood = лужа
     .desc = { ent-Puddle.desc }
     .suffix = Кровь (30u)
 
-ent-PuddleFluorosulfuricAcidSmall = лужа
+ent-PuddleFluorosulfuricAcidSmall = лужа
     .desc = { ent-Puddle.desc }
     .suffix = Фторсульфурная кислота (5u)
 
-ent-PuddleFluorosulfuricAcid = лужа
+ent-PuddleFluorosulfuricAcid = лужа
     .desc = { ent-Puddle.desc }
     .suffix = Фторсульфурная кислота (15u)
 
-ent-PuddleWatermelon = лужа
+ent-PuddleWatermelon = лужа
     .desc = { ent-Puddle.desc }
     .suffix = Арбуз
 
-ent-PuddleFlour = лужа
+ent-PuddleFlour = лужа
     .desc = { ent-Puddle.desc }
     .suffix = Мука
 
