@@ -1,59 +1,59 @@
-ent-CrateNPCBee = ящик с пчелами
-    .desc = Клетка, содержащая рой из восьми пчел.
+ent-CrateNPCBee = ящик с пчёлами
+    .desc = Ящик, содержащий рой из восьми пчёл.
 
-ent-CrateNPCButterflies = ящик бабочек
+ent-CrateNPCButterflies = ящик с бабочками
     .desc = Ящик, содержащий пять бабочек.
 
-ent-CrateNPCCat = ящик для кошек
-    .desc = ящик, содержащий одну кошку.
+ent-CrateNPCCat = ящик с кошкой
+    .desc = Ящик, содержащий одну кошку.
 
-ent-CrateNPCChicken = куриный ящик
-    .desc = Картошка, содержащая четыре полностью выращенных цыплят.
+ent-CrateNPCChicken = ящик кур
+    .desc = Ящик, содержащий четыре взрослые курицы.
 
-ent-CrateNPCCrab = крабовый ящик
-    .desc = Клетка, содержащая трех огромных крабов.
+ent-CrateNPCCrab = ящик крабов
+    .desc = Ящик, содержащий трёх крупных крабов.
 
-ent-CrateNPCDuck = утиный ящик
-    .desc = Коробка, содержащая шесть полностью выращенных уток.
+ent-CrateNPCDuck = ящик уток
+    .desc = Ящик, содержащий шесть взрослых уток.
 
 ent-CrateNPCCorgi = ящик корги
-    .desc = ящик, содержащий один корги.
+    .desc = Ящик, содержащий одного корги.
 
-ent-CrateNPCPuppyCorgi = щенок Corgi Crate
-    .desc = ящик, содержащий один щенок корги. Awww.
+ent-CrateNPCPuppyCorgi = ящик с щенком корги
+    .desc = Ящик, содержащий одного щенка корги.
 
-ent-CrateNPCCow = коровий ящик
-    .desc = Коробка, содержащая одну корову.
+ent-CrateNPCCow = ящик с коровой
+    .desc = Ящик, содержащий одну корову.
 
-ent-CrateNPCGoat = козий ящик
-    .desc = Клетка, содержащая одну козу.
+ent-CrateNPCGoat = ящик с козой
+    .desc = Ящик, содержащий одну козу.
 
-ent-CrateNPCGoose = гусиный ящик
-    .desc = ящик, содержащий двух гусей.
+ent-CrateNPCGoose = ящик гусей
+    .desc = Ящик, содержащий двух гусей.
 
-ent-CrateNPCGorilla = ящик гориллы
-    .desc = ящик, содержащий одну гориллу.
+ent-CrateNPCGorilla = ящик с гориллой
+    .desc = Ящик, содержащий одну гориллу.
 
-ent-CrateNPCMonkeyCube = ящик с кубом обезьяны
-    .desc = ящик, содержащий одну коробку с кубиками обезьян.
+ent-CrateNPCMonkeyCube = ящик обезьяньих кубиков
+    .desc = Ящик, содержащий коробку обезьяньих кубиков.
 
-ent-CrateNPCKoboldCube = кубический ящик
-    .desc = Коробка, содержащая одну коробку кубиков кобольда.
+ent-CrateNPCKoboldCube = ящик кобольдовых кубиков
+    .desc = Ящик, содержащий коробку кобольдовых кубиков.
 
-ent-CrateNPCMouse = мышиный ящик
-    .desc = ящик, содержащий пять мышей.
+ent-CrateNPCMouse = ящик мышей
+    .desc = Ящик, содержащий пять мышей.
 
-ent-CrateNPCParrot = ящик для попугаев
-    .desc = ящик, содержащий трех попугаев.
+ent-CrateNPCParrot = ящик попугаев
+    .desc = Ящик, содержащий трёх попугаев.
 
-ent-CrateNPCPenguin = ящик для пингвинов
-    .desc = Клетка с двумя пингвинами.
+ent-CrateNPCPenguin = ящик пингвинов
+    .desc = Ящик, содержащий двух пингвинов.
 
-ent-CrateNPCPig = ящик для свиней
-    .desc = ящик, содержащий одну свинью.
+ent-CrateNPCPig = ящик со свиньёй
+    .desc = Ящик, содержащий одну свинью.
 
-ent-CrateNPCSnake = змеиный ящик
-    .desc = ящик, содержащий трех змей.
+ent-CrateNPCSnake = ящик змей
+    .desc = Ящик, содержащий трёх змей.
 
 ent-CrateNPCHamster = хомячья клетка
     .desc = Клетка, содержащая одного хомяка.
@@ -63,14 +63,14 @@ ent-CrateNPCHamlet = { ent-CrateRodentCage }
     .desc = { ent-BaseCrate.desc }
     .suffix = Гамлет
 
-ent-CrateNPCLizard = ящик с ящерицами
-    .desc = ящик, содержащий ящерицу.
+ent-CrateNPCLizard = ящик с ящерицей
+    .desc = Ящик, содержащий одну ящерицу.
 
-ent-CrateNPCKangaroo = ящик кенгуру
-    .desc = ящик, содержащий кенгуру.
+ent-CrateNPCKangaroo = ящик с кенгуру
+    .desc = Ящик, содержащий одного кенгуру.
 
-ent-CrateNPCMothroach = ящик с мотрохами
-    .desc = Ящик, содержащий четыре мотрохеи.
+ent-CrateNPCMothroach = ящик таракамолей
+    .desc = Ящик, содержащий четырёх таракамолей.
 
-ent-CrateNPCSheep = овечьи ящики
-    .desc = Коробка, содержащая одну овцу.
+ent-CrateNPCSheep = ящик с овцами
+    .desc = В ящике одна овца.

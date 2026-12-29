@@ -1,26 +1,26 @@
-ent-CrateMaterialGlass = ящик со стеклянным листом
-    .desc = 90 листов стекла, упакованных с осторожностью.
+ent-CrateMaterialGlass = ящик стекла
+    .desc = 90 единиц стекла, упакованных с заботой.
 
-ent-CrateMaterialSteel = стальной листовой ящик
-    .desc = 90 листов стали.
+ent-CrateMaterialSteel = ящик стали
+    .desc = 90 единиц стали.
 
-ent-CrateMaterialCloth = ящик для одежды
-    .desc = 90 кусочков ткани.
+ent-CrateMaterialCloth = ящик ткани
+    .desc = 90 единиц ткани.
 
-ent-CrateMaterialPlastic = пластиковый ящик
-    .desc = 90 листов пластика.
+ent-CrateMaterialPlastic = ящик пластика
+    .desc = 90 единиц пластика.
 
 ent-CrateMaterialWood = деревянный ящик
     .desc = Куча деревянных досок.
 
-ent-CrateMaterialBrass = латунный ящик
-    .desc = 90 листов латуни.
+ent-CrateMaterialBrass = ящик латуни
+    .desc = 90 единиц латуни.
 
-ent-CrateMaterialPlasteel = гипсовый ящик
-    .desc = 30 листов пластилина.
+ent-CrateMaterialPlasteel = ящик пластали
+    .desc = 30 единиц пластали.
 
-ent-CrateMaterialPlasma = твердый плазменный ящик
-    .desc = 30 листов плазмы.
+ent-CrateMaterialPlasma = ящик твёрдой плазмы
+    .desc = 30 единиц плазмы.
     .suffix = { ent-CrateBaseSecure.suffix }
 
 ent-CrateMaterialGold = золотой ящик
@@ -29,17 +29,17 @@ ent-CrateMaterialGold = золотой ящик
 ent-CrateMaterialSilver = серебряный ящик
     .desc = 30 слитков серебра.
 
-ent-CrateMaterialCardboard = картонный ящик
+ent-CrateMaterialCardboard = ящик картона
     .desc = 90 штук картона.
 
-ent-CrateMaterialPaper = бумажный ящик
+ent-CrateMaterialPaper = ящик бумаги
     .desc = 90 листов бумаги.
 
-ent-CrateMaterialRandom = избыточные материалы
-    .desc = Излишки материалов откуда-то.
+ent-CrateMaterialRandom = излишки материалов
+    .desc = Откуда-то взятые излишки материалов.
 
-ent-CrateMaterialSilo = материал силосного ящика
-    .desc = Пакет, включающий все материалы для создания материала силоса.
+ent-CrateMaterialSilo = ящик материалов сило
+    .desc = Пакет, включающий все материалы для сило.
 
-ent-CrateMaterialBasicResource = базовый ящик листа
+ent-CrateMaterialBasicResource = ящик с базовыми листами
     .desc = 30 листов стали, стекла и пластика.
