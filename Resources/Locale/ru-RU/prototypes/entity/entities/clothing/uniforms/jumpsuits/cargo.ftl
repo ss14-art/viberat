@@ -1,11 +1,11 @@
 ent-ClothingUniformJumpsuitCargo = грузовой технический комбинезон
     .desc = Прочный комбинезон, выданный членам грузового отделения.
 
-ent-ClothingUniformJumpsuitSalvageSpecialist = Комбинезон специалиста по спасению
-    .desc = Это быстрый комбинезон с крепким набором комбинезонов. Это очень грязно.
+ent-ClothingUniformJumpsuitSalvageSpecialist = комбинезон специалиста по утилизации
+    .desc = Удобный прочный комбинезон. Очень грязный.
 
 ent-ClothingUniformJumpsuitQM = комбинезон квартирмейстера
-    .desc = Что Браун может сделать для тебя?
+    .desc = Что Браун может сделать для вас?
 
 ent-ClothingUniformJumpsuitQMTurtleneck = водолазка квартирмейстера
     .desc = Острая водолазка сделана для выносливой рабочей среды снабжения.

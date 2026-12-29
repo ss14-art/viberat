@@ -1,16 +1,16 @@
-ent-ClothingUniformJumpsuitDeathSquad = Униформа эскадрона смерти
-    .desc = Передовой бронированный комбинезон, используемый спецназом в спецоперациях.
+ent-ClothingUniformJumpsuitDeathSquad = униформа Эскадрона смерти
+    .desc = Усовершенствованный бронированный комбинезон, используемый спецподразделениями при проведении специальных операций.
 
-ent-ClothingUniformJumpsuitCentcomAgent = Комбинезон агента CentComm
-    .desc = Костюм, который носила юридическая команда CentComm. Пахнет сожженным кофе.
+ent-ClothingUniformJumpsuitCentcomAgent = комбинезон агента ЦК
+    .desc = Костюм, который носят юристы Центрального Командования. Пахнет подгоревшим кофе.
 
-ent-ClothingUniformJumpsuitCentcomOfficial = Комбинезон официального представителя CentComm
-    .desc = Это комбинезон, который носят чиновники CentComm.
+ent-ClothingUniformJumpsuitCentcomOfficial = костюм офицера ЦК
+    .desc = Это комбинезон, который носят офицеры Центрального Командования высшего звена.
 
-ent-ClothingUniformJumpsuitCentcomOfficer = Костюм офицера ЦентКомма
-    .desc = Это комбинезон, который носят офицеры Центкомма.
+ent-ClothingUniformJumpsuitCentcomOfficer = водолазка ЦК
+    .desc = Повседневная, но элегантная водолазка зелёного цвета, используемая офицерами Центрального Командования. От неё веет алоэ.
 
-ent-ClothingUniformJumpsuitCentcomFormal = Центральное командование формальное
+ent-ClothingUniformJumpsuitCentcomFormal = торжественный костюм ЦК
     .desc = Костюм для особых случаев.
 
 ent-ClothingUniformJumpsuitERTChaplain = Униформа капеллана ЭРТ
