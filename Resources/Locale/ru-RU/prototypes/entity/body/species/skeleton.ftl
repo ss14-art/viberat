@@ -8,39 +8,39 @@ ent-OrganSkeletonPerson =
 ent-OrganSkeletonPersonTorso = { ent-OrganBaseTorso }
     .suffix = { ent-OrganSkeletonPerson.suffix }
 
-    .desc = Служебная сущность «OrganSkeletonPersonTorso».
+    .desc = { "" }
 ent-OrganSkeletonPersonHead = { ent-OrganBaseHead }
     .suffix = { ent-OrganSkeletonPerson.suffix }
 
-    .desc = Служебная сущность «OrganSkeletonPersonHead».
+    .desc = { "" }
 ent-OrganSkeletonPersonArmLeft = { ent-OrganBaseArmLeft }
     .suffix = { ent-OrganSkeletonPerson.suffix }
 
-    .desc = Служебная сущность «OrganSkeletonPersonArmLeft».
+    .desc = { "" }
 ent-OrganSkeletonPersonArmRight = { ent-OrganBaseArmRight }
     .suffix = { ent-OrganSkeletonPerson.suffix }
 
-    .desc = Служебная сущность «OrganSkeletonPersonArmRight».
+    .desc = { "" }
 ent-OrganSkeletonPersonHandLeft = { ent-OrganBaseHandLeft }
     .suffix = { ent-OrganSkeletonPerson.suffix }
 
-    .desc = Служебная сущность «OrganSkeletonPersonHandLeft».
+    .desc = { "" }
 ent-OrganSkeletonPersonHandRight = { ent-OrganBaseHandRight }
     .suffix = { ent-OrganSkeletonPerson.suffix }
 
-    .desc = Служебная сущность «OrganSkeletonPersonHandRight».
+    .desc = { "" }
 ent-OrganSkeletonPersonLegLeft = { ent-OrganBaseLegLeft }
     .suffix = { ent-OrganSkeletonPerson.suffix }
 
-    .desc = Служебная сущность «OrganSkeletonPersonLegLeft».
+    .desc = { "" }
 ent-OrganSkeletonPersonLegRight = { ent-OrganBaseLegRight }
     .suffix = { ent-OrganSkeletonPerson.suffix }
 
-    .desc = Служебная сущность «OrganSkeletonPersonLegRight».
+    .desc = { "" }
 ent-OrganSkeletonPersonFootLeft = { ent-OrganBaseFootLeft }
     .suffix = { ent-OrganSkeletonPerson.suffix }
 
-    .desc = Служебная сущность «OrganSkeletonPersonFootLeft».
+    .desc = { "" }
 ent-OrganSkeletonPersonFootRight = { ent-OrganBaseFootRight }
     .suffix = { ent-OrganSkeletonPerson.suffix }
-    .desc = Служебная сущность «OrganSkeletonPersonFootRight».
+    .desc = { "" }

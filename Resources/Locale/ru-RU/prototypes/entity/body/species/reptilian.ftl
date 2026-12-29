@@ -1,4 +1,4 @@
-ent-AppearanceReptilian = появление рептилий
+ent-AppearanceReptilian = внешность ящеролюда
 
 ent-MobReptilian = Арист Макскейлз
 
@@ -8,79 +8,79 @@ ent-OrganReptilian =
 ent-OrganReptilianTorso = { ent-OrganBaseTorso }
     .suffix = { ent-OrganReptilian.suffix }
 
-    .desc = Служебная сущность «OrganReptilianTorso».
+    .desc = { "" }
 ent-OrganReptilianHead = { ent-OrganBaseHead }
     .suffix = { ent-OrganReptilian.suffix }
 
-    .desc = Служебная сущность «OrganReptilianHead».
+    .desc = { "" }
 ent-OrganReptilianArmLeft = { ent-OrganBaseArmLeft }
     .suffix = { ent-OrganReptilian.suffix }
 
-    .desc = Служебная сущность «OrganReptilianArmLeft».
+    .desc = { "" }
 ent-OrganReptilianArmRight = { ent-OrganBaseArmRight }
     .suffix = { ent-OrganReptilian.suffix }
 
-    .desc = Служебная сущность «OrganReptilianArmRight».
+    .desc = { "" }
 ent-OrganReptilianHandLeft = { ent-OrganBaseHandLeft }
     .suffix = { ent-OrganReptilian.suffix }
 
-    .desc = Служебная сущность «OrganReptilianHandLeft».
+    .desc = { "" }
 ent-OrganReptilianHandRight = { ent-OrganBaseHandRight }
     .suffix = { ent-OrganReptilian.suffix }
 
-    .desc = Служебная сущность «OrganReptilianHandRight».
+    .desc = { "" }
 ent-OrganReptilianLegLeft = { ent-OrganBaseLegLeft }
     .suffix = { ent-OrganReptilian.suffix }
 
-    .desc = Служебная сущность «OrganReptilianLegLeft».
+    .desc = { "" }
 ent-OrganReptilianLegRight = { ent-OrganBaseLegRight }
     .suffix = { ent-OrganReptilian.suffix }
 
-    .desc = Служебная сущность «OrganReptilianLegRight».
+    .desc = { "" }
 ent-OrganReptilianFootLeft = { ent-OrganBaseFootLeft }
     .suffix = { ent-OrganReptilian.suffix }
 
-    .desc = Служебная сущность «OrganReptilianFootLeft».
+    .desc = { "" }
 ent-OrganReptilianFootRight = { ent-OrganBaseFootRight }
     .suffix = { ent-OrganReptilian.suffix }
 
-    .desc = Служебная сущность «OrganReptilianFootRight».
+    .desc = { "" }
 ent-OrganReptilianBrain = { ent-OrganBaseBrain }
     .suffix = { ent-OrganReptilian.suffix }
 
-    .desc = Служебная сущность «OrganReptilianBrain».
+    .desc = { "" }
 ent-OrganReptilianEyes = { ent-OrganBaseEyes }
     .suffix = { ent-OrganReptilian.suffix }
 
-    .desc = Служебная сущность «OrganReptilianEyes».
+    .desc = { "" }
 ent-OrganReptilianTongue = { ent-OrganBaseTongue }
     .suffix = { ent-OrganReptilian.suffix }
 
-    .desc = Служебная сущность «OrganReptilianTongue».
+    .desc = { "" }
 ent-OrganReptilianAppendix = { ent-OrganBaseAppendix }
     .suffix = { ent-OrganReptilian.suffix }
 
-    .desc = Служебная сущность «OrganReptilianAppendix».
+    .desc = { "" }
 ent-OrganReptilianEars = { ent-OrganBaseEars }
     .suffix = { ent-OrganReptilian.suffix }
 
-    .desc = Служебная сущность «OrganReptilianEars».
+    .desc = { "" }
 ent-OrganReptilianLungs = { ent-OrganBaseLungs }
     .suffix = { ent-OrganReptilian.suffix }
 
-    .desc = Служебная сущность «OrganReptilianLungs».
+    .desc = { "" }
 ent-OrganReptilianHeart = { ent-OrganBaseHeart }
     .suffix = { ent-OrganReptilian.suffix }
 
-    .desc = Служебная сущность «OrganReptilianHeart».
+    .desc = { "" }
 ent-OrganReptilianStomach = { ent-OrganBaseStomach }
     .suffix = { ent-OrganReptilian.suffix }
 
-    .desc = Служебная сущность «OrganReptilianStomach».
+    .desc = { "" }
 ent-OrganReptilianLiver = { ent-OrganBaseLiver }
     .suffix = { ent-OrganReptilian.suffix }
 
-    .desc = Служебная сущность «OrganReptilianLiver».
+    .desc = { "" }
 ent-OrganReptilianKidneys = { ent-OrganBaseKidneys }
     .suffix = { ent-OrganReptilian.suffix }
-    .desc = Служебная сущность «OrganReptilianKidneys».
+    .desc = { "" }

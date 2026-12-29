@@ -8,79 +8,79 @@ ent-OrganVulpkanin =
 ent-OrganVulpkaninTorso = { ent-OrganBaseTorso }
     .suffix = { ent-OrganVulpkanin.suffix }
 
-    .desc = Служебная сущность «OrganVulpkaninTorso».
+    .desc = { "" }
 ent-OrganVulpkaninHead = { ent-OrganBaseHead }
     .suffix = { ent-OrganVulpkanin.suffix }
 
-    .desc = Служебная сущность «OrganVulpkaninHead».
+    .desc = { "" }
 ent-OrganVulpkaninArmLeft = { ent-OrganBaseArmLeft }
     .suffix = { ent-OrganVulpkanin.suffix }
 
-    .desc = Служебная сущность «OrganVulpkaninArmLeft».
+    .desc = { "" }
 ent-OrganVulpkaninArmRight = { ent-OrganBaseArmRight }
     .suffix = { ent-OrganVulpkanin.suffix }
 
-    .desc = Служебная сущность «OrganVulpkaninArmRight».
+    .desc = { "" }
 ent-OrganVulpkaninHandLeft = { ent-OrganBaseHandLeft }
     .suffix = { ent-OrganVulpkanin.suffix }
 
-    .desc = Служебная сущность «OrganVulpkaninHandLeft».
+    .desc = { "" }
 ent-OrganVulpkaninHandRight = { ent-OrganBaseHandRight }
     .suffix = { ent-OrganVulpkanin.suffix }
 
-    .desc = Служебная сущность «OrganVulpkaninHandRight».
+    .desc = { "" }
 ent-OrganVulpkaninLegLeft = { ent-OrganBaseLegLeft }
     .suffix = { ent-OrganVulpkanin.suffix }
 
-    .desc = Служебная сущность «OrganVulpkaninLegLeft».
+    .desc = { "" }
 ent-OrganVulpkaninLegRight = { ent-OrganBaseLegRight }
     .suffix = { ent-OrganVulpkanin.suffix }
 
-    .desc = Служебная сущность «OrganVulpkaninLegRight».
+    .desc = { "" }
 ent-OrganVulpkaninFootLeft = { ent-OrganBaseFootLeft }
     .suffix = { ent-OrganVulpkanin.suffix }
 
-    .desc = Служебная сущность «OrganVulpkaninFootLeft».
+    .desc = { "" }
 ent-OrganVulpkaninFootRight = { ent-OrganBaseFootRight }
     .suffix = { ent-OrganVulpkanin.suffix }
 
-    .desc = Служебная сущность «OrganVulpkaninFootRight».
+    .desc = { "" }
 ent-OrganVulpkaninBrain = { ent-OrganBaseBrain }
     .suffix = { ent-OrganVulpkanin.suffix }
 
-    .desc = Служебная сущность «OrganVulpkaninBrain».
+    .desc = { "" }
 ent-OrganVulpkaninEyes = { ent-OrganBaseEyes }
     .suffix = { ent-OrganVulpkanin.suffix }
 
-    .desc = Служебная сущность «OrganVulpkaninEyes».
+    .desc = { "" }
 ent-OrganVulpkaninTongue = { ent-OrganBaseTongue }
     .suffix = { ent-OrganVulpkanin.suffix }
 
-    .desc = Служебная сущность «OrganVulpkaninTongue».
+    .desc = { "" }
 ent-OrganVulpkaninAppendix = { ent-OrganBaseAppendix }
     .suffix = { ent-OrganVulpkanin.suffix }
 
-    .desc = Служебная сущность «OrganVulpkaninAppendix».
+    .desc = { "" }
 ent-OrganVulpkaninEars = { ent-OrganBaseEars }
     .suffix = { ent-OrganVulpkanin.suffix }
 
-    .desc = Служебная сущность «OrganVulpkaninEars».
+    .desc = { "" }
 ent-OrganVulpkaninLungs = { ent-OrganBaseLungs }
     .suffix = { ent-OrganVulpkanin.suffix }
 
-    .desc = Служебная сущность «OrganVulpkaninLungs».
+    .desc = { "" }
 ent-OrganVulpkaninHeart = { ent-OrganBaseHeart }
     .suffix = { ent-OrganVulpkanin.suffix }
 
-    .desc = Служебная сущность «OrganVulpkaninHeart».
+    .desc = { "" }
 ent-OrganVulpkaninStomach = { ent-OrganBaseStomach }
     .suffix = { ent-OrganVulpkanin.suffix }
 
-    .desc = Служебная сущность «OrganVulpkaninStomach».
+    .desc = { "" }
 ent-OrganVulpkaninLiver = { ent-OrganBaseLiver }
     .suffix = { ent-OrganVulpkanin.suffix }
 
-    .desc = Служебная сущность «OrganVulpkaninLiver».
+    .desc = { "" }
 ent-OrganVulpkaninKidneys = { ent-OrganBaseKidneys }
     .suffix = { ent-OrganVulpkanin.suffix }
-    .desc = Служебная сущность «OrganVulpkaninKidneys».
+    .desc = { "" }
