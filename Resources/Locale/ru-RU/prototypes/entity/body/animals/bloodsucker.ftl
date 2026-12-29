@@ -4,11 +4,11 @@ ent-OrganBloodsucker =
 ent-OrganBloodsuckerStomach = { ent-OrganBaseStomach }
     .suffix = { ent-OrganBloodsucker.suffix }
 
-    .desc = Служебная сущность «OrganBloodsuckerStomach».
+    .desc = { "" }
 ent-OrganBloodsuckerLiver = { ent-OrganBaseLiver }
     .suffix = { ent-OrganBloodsucker.suffix }
 
-    .desc = Служебная сущность «OrganBloodsuckerLiver».
+    .desc = { "" }
 ent-OrganBloodsuckerHeart = { ent-OrganBaseHeart }
     .suffix = { ent-OrganBloodsucker.suffix }
-    .desc = Служебная сущность «OrganBloodsuckerHeart».
+    .desc = { "" }

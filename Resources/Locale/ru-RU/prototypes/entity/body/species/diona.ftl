@@ -8,71 +8,71 @@ ent-OrganDiona =
 ent-OrganDionaTorso = { ent-OrganBaseTorso }
     .suffix = { ent-OrganDiona.suffix }
 
-    .desc = Служебная сущность «OrganDionaTorso».
+    .desc = { "" }
 ent-OrganDionaHead = { ent-OrganBaseHead }
     .suffix = { ent-OrganDiona.suffix }
 
-    .desc = Служебная сущность «OrganDionaHead».
+    .desc = { "" }
 ent-OrganDionaArmLeft = { ent-OrganBaseArmLeft }
     .suffix = { ent-OrganDiona.suffix }
 
-    .desc = Служебная сущность «OrganDionaArmLeft».
+    .desc = { "" }
 ent-OrganDionaArmRight = { ent-OrganBaseArmRight }
     .suffix = { ent-OrganDiona.suffix }
 
-    .desc = Служебная сущность «OrganDionaArmRight».
+    .desc = { "" }
 ent-OrganDionaHandLeft = { ent-OrganBaseHandLeft }
     .suffix = { ent-OrganDiona.suffix }
 
-    .desc = Служебная сущность «OrganDionaHandLeft».
+    .desc = { "" }
 ent-OrganDionaHandRight = { ent-OrganBaseHandRight }
     .suffix = { ent-OrganDiona.suffix }
 
-    .desc = Служебная сущность «OrganDionaHandRight».
+    .desc = { "" }
 ent-OrganDionaLegLeft = { ent-OrganBaseLegLeft }
     .suffix = { ent-OrganDiona.suffix }
 
-    .desc = Служебная сущность «OrganDionaLegLeft».
+    .desc = { "" }
 ent-OrganDionaLegRight = { ent-OrganBaseLegRight }
     .suffix = { ent-OrganDiona.suffix }
 
-    .desc = Служебная сущность «OrganDionaLegRight».
+    .desc = { "" }
 ent-OrganDionaFootLeft = { ent-OrganBaseFootLeft }
     .suffix = { ent-OrganDiona.suffix }
 
-    .desc = Служебная сущность «OrganDionaFootLeft».
+    .desc = { "" }
 ent-OrganDionaFootRight = { ent-OrganBaseFootRight }
     .suffix = { ent-OrganDiona.suffix }
 
-    .desc = Служебная сущность «OrganDionaFootRight».
+    .desc = { "" }
 ent-OrganDionaBrain = { ent-OrganBaseBrain }
     .suffix = { ent-OrganDiona.suffix }
 
-    .desc = Служебная сущность «OrganDionaBrain».
+    .desc = { "" }
 ent-OrganDionaEyes = { ent-OrganBaseEyes }
     .suffix = { ent-OrganDiona.suffix }
 
-    .desc = Служебная сущность «OrganDionaEyes».
+    .desc = { "" }
 ent-OrganDionaLungs = { ent-OrganBaseLungs }
     .suffix = { ent-OrganDiona.suffix }
 
-    .desc = Служебная сущность «OrganDionaLungs».
+    .desc = { "" }
 ent-OrganDionaStomach = { ent-OrganBaseStomach }
     .suffix = { ent-OrganDiona.suffix }
 
-    .desc = Служебная сущность «OrganDionaStomach».
+    .desc = { "" }
 ent-OrganDionaBrainNymphing = { ent-OrganBaseBrain }
     .suffix = Диона, Nymphing
 
-    .desc = Служебная сущность «OrganDionaBrainNymphing».
+    .desc = { "" }
 ent-OrganDionaLungsNymphing = { ent-OrganBaseLungs }
     .suffix = Диона, Nymphing
 
-    .desc = Служебная сущность «OrganDionaLungsNymphing».
+    .desc = { "" }
 ent-OrganDionaStomachNymphing = { ent-OrganBaseStomach }
     .suffix = Диона, Nymphing
 
-    .desc = Служебная сущность «OrganDionaStomachNymphing».
+    .desc = { "" }
 ent-OrganDionaNymphBrain = { ent-MobDionaNymph }
     .desc = { ent-MobDionaNymph.desc }
     .suffix = мозг

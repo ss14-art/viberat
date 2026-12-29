@@ -1,5 +1,5 @@
 ent-OrganRuminantStomach = { ent-OrganBaseStomach }
     .suffix = срочный
 
-    .desc = Служебная сущность «OrganRuminantStomach».
+    .desc = { "" }
 ent-SolutionStomachRuminant = { ent-Solution }

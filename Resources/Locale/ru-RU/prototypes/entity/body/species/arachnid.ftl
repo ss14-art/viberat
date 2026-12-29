@@ -1,4 +1,4 @@
-ent-AppearanceArachnid = появление паукообразных
+ent-AppearanceArachnid = внешность арахнида
 
 ent-MobArachnid = Арист Маквебс
 
@@ -8,79 +8,79 @@ ent-OrganArachnid =
 ent-OrganArachnidTorso = { ent-OrganBaseTorso }
     .suffix = { ent-OrganArachnid.suffix }
 
-    .desc = Служебная сущность «OrganArachnidTorso».
+    .desc = { "" }
 ent-OrganArachnidHead = { ent-OrganBaseHead }
     .suffix = { ent-OrganArachnid.suffix }
 
-    .desc = Служебная сущность «OrganArachnidHead».
+    .desc = { "" }
 ent-OrganArachnidArmLeft = { ent-OrganBaseArmLeft }
     .suffix = { ent-OrganArachnid.suffix }
 
-    .desc = Служебная сущность «OrganArachnidArmLeft».
+    .desc = { "" }
 ent-OrganArachnidArmRight = { ent-OrganBaseArmRight }
     .suffix = { ent-OrganArachnid.suffix }
 
-    .desc = Служебная сущность «OrganArachnidArmRight».
+    .desc = { "" }
 ent-OrganArachnidHandLeft = { ent-OrganBaseHandLeft }
     .suffix = { ent-OrganArachnid.suffix }
 
-    .desc = Служебная сущность «OrganArachnidHandLeft».
+    .desc = { "" }
 ent-OrganArachnidHandRight = { ent-OrganBaseHandRight }
     .suffix = { ent-OrganArachnid.suffix }
 
-    .desc = Служебная сущность «OrganArachnidHandRight».
+    .desc = { "" }
 ent-OrganArachnidLegLeft = { ent-OrganBaseLegLeft }
     .suffix = { ent-OrganArachnid.suffix }
 
-    .desc = Служебная сущность «OrganArachnidLegLeft».
+    .desc = { "" }
 ent-OrganArachnidLegRight = { ent-OrganBaseLegRight }
     .suffix = { ent-OrganArachnid.suffix }
 
-    .desc = Служебная сущность «OrganArachnidLegRight».
+    .desc = { "" }
 ent-OrganArachnidFootLeft = { ent-OrganBaseFootLeft }
     .suffix = { ent-OrganArachnid.suffix }
 
-    .desc = Служебная сущность «OrganArachnidFootLeft».
+    .desc = { "" }
 ent-OrganArachnidFootRight = { ent-OrganBaseFootRight }
     .suffix = { ent-OrganArachnid.suffix }
 
-    .desc = Служебная сущность «OrganArachnidFootRight».
+    .desc = { "" }
 ent-OrganArachnidBrain = { ent-OrganBaseBrain }
     .suffix = { ent-OrganArachnid.suffix }
 
-    .desc = Служебная сущность «OrganArachnidBrain».
+    .desc = { "" }
 ent-OrganArachnidEyes = { ent-OrganBaseEyes }
     .suffix = { ent-OrganArachnid.suffix }
 
-    .desc = Служебная сущность «OrganArachnidEyes».
+    .desc = { "" }
 ent-OrganArachnidTongue = { ent-OrganBaseTongue }
     .suffix = { ent-OrganArachnid.suffix }
 
-    .desc = Служебная сущность «OrganArachnidTongue».
+    .desc = { "" }
 ent-OrganArachnidAppendix = { ent-OrganBaseAppendix }
     .suffix = { ent-OrganArachnid.suffix }
 
-    .desc = Служебная сущность «OrganArachnidAppendix».
+    .desc = { "" }
 ent-OrganArachnidEars = { ent-OrganBaseEars }
     .suffix = { ent-OrganArachnid.suffix }
 
-    .desc = Служебная сущность «OrganArachnidEars».
+    .desc = { "" }
 ent-OrganArachnidLungs = { ent-OrganBaseLungs }
     .suffix = { ent-OrganArachnid.suffix }
 
-    .desc = Служебная сущность «OrganArachnidLungs».
+    .desc = { "" }
 ent-OrganArachnidHeart = { ent-OrganBaseHeart }
     .suffix = { ent-OrganArachnid.suffix }
 
-    .desc = Служебная сущность «OrganArachnidHeart».
+    .desc = { "" }
 ent-OrganArachnidStomach = { ent-OrganBaseStomach }
     .suffix = { ent-OrganArachnid.suffix }
 
-    .desc = Служебная сущность «OrganArachnidStomach».
+    .desc = { "" }
 ent-OrganArachnidLiver = { ent-OrganBaseLiver }
     .suffix = { ent-OrganArachnid.suffix }
 
-    .desc = Служебная сущность «OrganArachnidLiver».
+    .desc = { "" }
 ent-OrganArachnidKidneys = { ent-OrganBaseKidneys }
     .suffix = { ent-OrganArachnid.suffix }
-    .desc = Служебная сущность «OrganArachnidKidneys».
+    .desc = { "" }
