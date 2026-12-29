@@ -1,2 +1,2 @@
-ent-ClothingBackpackSyndicateRaidBundle = Область рейдов синдиката
-    .desc = Содержит прочный налетный бронекостюм Синдиката.
+ent-ClothingBackpackSyndicateRaidBundle = комплект рейдерского костюма Синдиката
+    .desc = Содержит прочный рейдерский костюм Синдиката.

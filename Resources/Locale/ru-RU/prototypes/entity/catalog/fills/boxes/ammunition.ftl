@@ -1,5 +1,5 @@
-ent-BoxMagazine = Коробка журналов
-    .desc = Коробка, полная журналов.
+ent-BoxMagazine = коробка магазинов
+    .desc = Полная коробка магазинов.
 
 ent-BoxMagazinePistolCaselessRifle = Коробка из 0,25 бесхитростных журналов
     .desc = Коробка, полная .25 бесхитростных журналов.
@@ -7,47 +7,47 @@ ent-BoxMagazinePistolCaselessRifle = Коробка из 0,25 бесхитрос
 ent-BoxMagazinePistolCaselessRiflePractice = Коробка из .25 бесхитростных (практических) журналов
     .desc = Коробка, полная 25-ти журналов о безделушках.
 
-ent-BoxMagazineLightRifle = Коробка из .30 винтовочных журналов
-    .desc = Коробка, полная .30 оружейных журналов.
+ent-BoxMagazineLightRifle = коробка винтовочных магазинов (.30)
+    .desc = Коробка винтовочных магазинов под патроны .30.
 
-ent-BoxMagazineLightRiflePractice = коробка из .30 винтовочных (практических) журналов
-    .desc = Коробка, полная .30 винтовочных (практических) журналов.
+ent-BoxMagazineLightRiflePractice = коробка винтовочных магазинов (.30, учебные)
+    .desc = Коробка винтовочных магазинов с учебными патронами .30.
 
-ent-BoxMagazinePistolSubMachineGunTopMounted = Коробка автожурналов WT550 .35
-    .desc = Коробка, полная автожурналов WT550.35.
+ent-BoxMagazinePistolSubMachineGunTopMounted = коробка магазинов WT550 (.35 Auto)
+    .desc = Коробка магазинов WT550 под патроны .35 Auto.
 
-ent-BoxMagazinePistol = Коробка пистолета .35 Автожурналы
-    .desc = Коробка, полная пистолетов .35.
+ent-BoxMagazinePistol = коробка пистолетных магазинов (.35 Auto)
+    .desc = Коробка пистолетных магазинов под патроны .35 Auto.
 
-ent-BoxMagazinePistolPractice = Коробка пистолета .35 Auto (практика)
+ent-BoxMagazinePistolPractice = коробка пистолетных магазинов (.35 Auto, учебные)
     .desc = Коробка, полная журналов.
 
-ent-BoxMagazinePistolHighCapacity = коробка из пистолета-автомата .35
-    .desc = Коробка, полная пистолета-пулемета .35.
+ent-BoxMagazinePistolHighCapacity = коробка магазинов автоматического пистолета (.35 Auto)
+    .desc = Коробка магазинов автоматического пистолета под патроны .35 Auto.
 
-ent-BoxMagazinePistolHighCapacityPractice = коробка из пистолета-автомата .35 (практика) журналы
-    .desc = Коробка, полная автоматов .35 Auto (практика) журналов.
+ent-BoxMagazinePistolHighCapacityPractice = коробка магазинов автоматического пистолета (.35 Auto, учебные)
+    .desc = Коробка магазинов автоматического пистолета с учебными патронами .35 Auto.
 
-ent-BoxMagazinePistolSubMachineGun = Коробка автожурналов SMG .35
-    .desc = Коробка, полная журналов SMG .35.
+ent-BoxMagazinePistolSubMachineGun = коробка магазинов пистолета-пулемёта (.35 Auto)
+    .desc = Коробка магазинов пистолета-пулемёта под патроны .35 Auto.
 
-ent-BoxMagazinePistolSubMachineGunPractice = Коробка журналов SMG .35 Auto (практика)
-    .desc = Коробка, полная журналов SMG .35 Auto (практика).
+ent-BoxMagazinePistolSubMachineGunPractice = коробка магазинов пистолета-пулемёта (.35 Auto, учебные)
+    .desc = Коробка магазинов пистолета-пулемёта с учебными патронами .35 Auto.
 
-ent-BoxMagazineShotgun = коробка (.50 pellet) барабанов
-    .desc = Коробка, полная (.50 pellet) барабанов.
+ent-BoxMagazineShotgun = коробка барабанов (.50 дробь)
+    .desc = Полная коробка барабанов с патронами .50 дробь.
 
-ent-BoxMagazineShotgunBeanbag = коробка (.50 beanbag) с боеприпасами
-    .desc = Коробка с патронами (.50 beanbag).
+ent-BoxMagazineShotgunBeanbag = коробка барабанов (.50 травматические)
+    .desc = Полная коробка барабанов с патронами .50 травматические.
 
-ent-BoxMagazineShotgunSlug = коробка (.50 Slug) барабанов
-    .desc = Коробка, полная (.50 слизняков) барабанов.
+ent-BoxMagazineShotgunSlug = коробка барабанов (.50 пуля)
+    .desc = Полная коробка барабанов с патронами .50 пуля.
 
-ent-BoxMagazineShotgunIncendiary = коробка (.50 зажигательных барабанов)
-    .desc = Коробка, полная (.50 зажигательных) барабанов.
+ent-BoxMagazineShotgunIncendiary = коробка барабанов (.50 зажигательные)
+    .desc = Полная коробка барабанов с патронами .50 зажигательные.
 
-ent-BoxMagazineRifle = Коробка .20 оружейных журналов
-    .desc = Коробка, полная .20 оружейных журналов.
+ent-BoxMagazineRifle = коробка винтовочных магазинов (.20)
+    .desc = Коробка винтовочных магазинов под патроны .20.
 
-ent-BoxMagazineRiflePractice = Коробка .20 винтовочных (практических) журналов
-    .desc = Коробка, полная .20 винтовочных (практических) журналов.
+ent-BoxMagazineRiflePractice = коробка винтовочных магазинов (.20, учебные)
+    .desc = Коробка винтовочных магазинов с учебными патронами .20.
