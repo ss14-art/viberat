@@ -4,6 +4,7 @@ using Robust.Shared.Localization;
 using Robust.Shared;
 using Content.Client.Options.UI;
 using Content.Shared.Roles;
+using Content.Shared.Localizations;
 using Robust.Shared.Prototypes;
 
 namespace Content.IntegrationTests;
@@ -19,6 +20,17 @@ public sealed class RussianLocalizationTest : GameTest
     {
         Assert.That(_localization.DefaultCulture?.Name, Is.EqualTo("ru-RU"));
         Assert.That(_localization.GetString("generic-confirm"), Is.EqualTo("Подтвердить"));
+    }
+
+    [Test]
+    public async Task DisplayTextAcceptsIdsAndLiterals()
+    {
+        await Server.WaitAssertion(() =>
+        {
+            Assert.That(LocalizedText.Get("generic-confirm"), Is.EqualTo("Подтвердить"));
+            Assert.That(LocalizedText.Get("Готовый текст"), Is.EqualTo("Готовый текст"));
+            Assert.That(LocalizedText.Get(null), Is.Empty);
+        });
     }
 
     [Test]
