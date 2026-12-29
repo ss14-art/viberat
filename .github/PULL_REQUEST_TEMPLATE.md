@@ -19,7 +19,7 @@
 
 ## Лицензионное соглашение
 <!-- Отметку ставит автор PR после ознакомления с лицензионным соглашением Ratgore. -->
-- [ ] Я прочитал(а) и принимаю условия [Contributor License Agreement](https://github.com/ss14-art/vibegore/blob/master/CLA.TXT).
+- [ ] Я прочитал(а) и принимаю условия [Contributor License Agreement](https://github.com/ss14-art/viberat/blob/main/CLA.TXT).
 
 **Изменения**
 <!-- Только для изменений, заметных игрокам. Отметьте ровно один пункт из Feature, Fix и Tweak в разделе «Тип PR». Раскомментируйте нужные записи и удалите лишние. Категории: add, remove, tweak, fix.
