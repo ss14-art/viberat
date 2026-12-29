@@ -1,32 +1,32 @@
-ent-EvidenceMarker = 
+ent-EvidenceMarker =
     .desc = Пронумерованный жёлтый маркер, полезный для обозначения улик на месте преступления.
 
 
-ent-EvidenceMarkerOne = маркер улик
+ent-EvidenceMarkerOne = маркер улик
     .desc = { ent-EvidenceMarker.desc }
 
-ent-EvidenceMarkerTwo = маркер улик
+ent-EvidenceMarkerTwo = маркер улик
     .desc = { ent-EvidenceMarker.desc }
 
-ent-EvidenceMarkerThree = маркер улик
+ent-EvidenceMarkerThree = маркер улик
     .desc = { ent-EvidenceMarker.desc }
 
-ent-EvidenceMarkerFour = маркер улик
+ent-EvidenceMarkerFour = маркер улик
     .desc = { ent-EvidenceMarker.desc }
 
-ent-EvidenceMarkerFive = маркер улик
+ent-EvidenceMarkerFive = маркер улик
     .desc = { ent-EvidenceMarker.desc }
 
-ent-EvidenceMarkerSix = маркер улик
+ent-EvidenceMarkerSix = маркер улик
     .desc = { ent-EvidenceMarker.desc }
 
-ent-EvidenceMarkerSeven = маркер улик
+ent-EvidenceMarkerSeven = маркер улик
     .desc = { ent-EvidenceMarker.desc }
 
-ent-EvidenceMarkerEight = маркер улик
+ent-EvidenceMarkerEight = маркер улик
     .desc = { ent-EvidenceMarker.desc }
 
-ent-EvidenceMarkerNine = маркер улик
+ent-EvidenceMarkerNine = маркер улик
     .desc = { ent-EvidenceMarker.desc }
 
 ent-BoxEvidenceMarkers = коробка маркеров улик
