@@ -1,11 +1,11 @@
 ent-RandomCableHVSpawner = спавнер ВВ-кабель
     .suffix = 50%
 
-    .desc = Служебная сущность «RandomCableHVSpawner».
+    .desc = { "" }
 ent-RandomCableMVSpawner = спавнер СВ-кабель
     .suffix = 50%
 
-    .desc = Служебная сущность «RandomCableMVSpawner».
+    .desc = { "" }
 ent-RandomCableApcExtensionSpawner = спавнер НВ-кабель
     .suffix = 50%
-    .desc = Служебная сущность «RandomCableApcExtensionSpawner».
+    .desc = { "" }
