@@ -29,9 +29,9 @@ ent-SpectralLocatorUnpowered = спектральный локатор
     .desc = Похоже, это модифицированный локатор аномалий. Выглядит очень старым.
     .suffix = Не требует питания
 
-ent-SpectralLocator = спектральный локатор
+ent-SpectralLocator = спектральный локатор
     .desc = { ent-SpectralLocatorUnpowered.desc }
 
-ent-SpectralLocatorEmpty = спектральный локатор
+ent-SpectralLocatorEmpty = спектральный локатор
     .desc = { ent-SpectralLocatorUnpowered.desc }
     .suffix = Пустой

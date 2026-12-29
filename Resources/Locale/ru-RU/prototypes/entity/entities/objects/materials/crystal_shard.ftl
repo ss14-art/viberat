@@ -1,4 +1,4 @@
-ent-ShardCrystalBase = 
+ent-ShardCrystalBase =
     .desc = Небольшой кусочек кристалла.
 
 

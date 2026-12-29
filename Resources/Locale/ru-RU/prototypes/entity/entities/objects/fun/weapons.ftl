@@ -7,7 +7,7 @@ ent-WeaponRifleFoam = Астро-Ас Сила Пенопласта
 ent-RevolverCapGun = игрушечный пистолет
     .desc = Выглядит почти как настоящий! От 8 лет и старше.
 
-ent-RevolverCapGunFake = игрушечный пистолет
+ent-RevolverCapGunFake = игрушечный пистолет
     .desc = { ent-RevolverCapGun.desc }
     .suffix = Боевой
 
