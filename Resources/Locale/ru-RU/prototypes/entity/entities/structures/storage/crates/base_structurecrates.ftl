@@ -4,7 +4,7 @@ ent-BaseCrate = ящик
 ent-CrateGeneric = { ent-BaseCrate }
     .desc = { ent-BaseCrate.desc }
 
-ent-CrateBaseWeldable = ящик
+ent-CrateBaseWeldable = ящик
     .desc = { ent-BaseCrate.desc }
 
 ent-CrateBaseSecure = { ent-BaseCrate }
