@@ -21,7 +21,7 @@ public sealed class StationJobsTest : GameTest
     private const string StationMapId = "FooStation";
     private const string SecondStationMapId = "BarStation";
 
-    [TestPrototypes]
+    [TestPrototypes] // rat-edit: name the two test jobs displayed by the lobby
     private const string Prototypes = $@"
 - type: playTimeTracker
   id: PlayTimeDummyAssistant
@@ -122,10 +122,12 @@ public sealed class StationJobsTest : GameTest
 
 - type: job
   id: TCaptain
+  name: job-name-captain
   playTimeTracker: PlayTimeDummyCaptain
 
 - type: job
   id: TChaplain
+  name: job-name-chaplain
   playTimeTracker: PlayTimeDummyChaplain
 ";
 
