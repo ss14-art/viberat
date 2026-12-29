@@ -1,2 +1,2 @@
-ent-ActionConfigureMeleeSpeech = Обсуждение Battlecry
-    .desc = Установите пользовательский боевой клич, когда вы атакуете!
+ent-ActionConfigureMeleeSpeech = Установить боевой клич
+    .desc = Установите собственный боевой клич во время атаки!

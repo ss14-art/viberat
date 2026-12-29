@@ -1,20 +1,20 @@
-ent-ActionRevertPolymorph = Обратно
-    .desc = Вернитесь к своей первоначальной форме.
+ent-ActionRevertPolymorph = Вернуться
+    .desc = Вернитесь в свою изначальную форму.
 
 ent-ActionRevertPolymorphConfirm = { ent-ActionRevertPolymorph }
     .desc = { ent-ActionRevertPolymorph.desc }
 
-ent-ActionPolymorphWizardSpider = Полимморф паука
-    .desc = Полиморфизируйте себя в паука.
+ent-ActionPolymorphWizardSpider = Форма паука
+    .desc = Превращает вас в паука.
 
 ent-ActionPolymorphWizardRod = Родовая форма
     .desc = КЛЭНГ!
 
-ent-ActionPolymorphJaunt = Эфирный Джаунт
-    .desc = Расплавьтесь в Эфирном Плане для быстрого бегства!
+ent-ActionPolymorphJaunt = Эфирный рывок
+    .desc = Растворитесь в Эфирной плоскости чтобы быстро сбежать!
 
-ent-ActionPolymorphJauntII = Эфирный Джаунт II
-    .desc = Расплавьтесь в Эфирном Плане для еще более быстрого бегства!
+ent-ActionPolymorphJauntII = Эфирный рывок II
+    .desc = Растворитесь в Эфирной плоскости, чтобы сбежать ещё быстрее!
 
-ent-ActionPolymorphJauntIII = Эфирный Джаунт III
-    .desc = Вы уже осязаемы?
+ent-ActionPolymorphJauntIII = Эфирный рывок III
+    .desc = Вы вообще осязаемы?
