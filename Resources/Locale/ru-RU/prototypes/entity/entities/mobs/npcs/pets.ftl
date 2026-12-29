@@ -78,7 +78,7 @@ ent-MobHamsterHamlet = Гамлет
     .desc = Сварливый, милый и пушистый хомяк.
     .suffix = { ent-SimpleMobBase.suffix }
 
-ent-MobHamsterHamletSlippery = Гамлет
+ent-MobHamsterHamletSlippery = Гамлет
     .desc = { ent-MobHamsterHamlet.desc }
     .suffix = скользкий
 
