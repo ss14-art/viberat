@@ -9,4 +9,3 @@ ent-FrenchHornInstrument = валторна
 
 ent-EuphoniumInstrument = эуфониум
     .desc = Детская туба? Баритон? Что бы это ни было, это довольно крутое переплетение труб.
-

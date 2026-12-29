@@ -43,6 +43,6 @@ ent-CrayonPurple = фиолетовый мелок
 ent-CrayonBoxEmpty = коробка для мелков
     .desc = Это коробка с мелками.
 
-ent-CrayonBox = коробка для мелков
+ent-CrayonBox = коробка для мелков
     .desc = { ent-CrayonBoxEmpty.desc }
     .suffix = Заполнено

@@ -1,18 +1,18 @@
 ent-Dart = дротик
     .desc = Лёгкий метательный дротик для игры в дартс. Не попадите в глаз!
 
-ent-SolutionDart = раствор
+ent-SolutionDart = раствор
 
-ent-DartBlue = дротик
+ent-DartBlue = дротик
     .desc = { ent-Dart.desc }
 
-ent-DartPurple = дротик
+ent-DartPurple = дротик
     .desc = { ent-Dart.desc }
 
-ent-DartYellow = дротик
+ent-DartYellow = дротик
     .desc = { ent-Dart.desc }
 
-ent-HypoDart = дротик
+ent-HypoDart = дротик
     .desc = { ent-Dart.desc }
     .suffix = Гиподротик
 
