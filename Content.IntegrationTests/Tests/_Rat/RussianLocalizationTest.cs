@@ -54,6 +54,10 @@ public sealed class RussianLocalizationTest : GameTest
             {
                 Client.CfgMan.SetCVar(CVars.LocCultureName, "en-US");
                 menu.ReloadLocalization();
+                Assert.That(loc.GetString("generic-confirm"), Is.EqualTo("Confirm"));
+                Assert.That(loc.GetString("portable-generator-ui-power-switch"), Is.EqualTo("Power switch:"));
+                Assert.That(loc.GetString("liar-word-15-2"), Is.EqualTo("is"));
+                Assert.That(LocalizedText.Get("Display text"), Is.EqualTo("Display text"));
                 Assert.That(menu.Title, Is.EqualTo(loc.GetString("ui-options-title")));
                 Assert.That(menu.Title, Is.Not.EqualTo(initial));
                 Client.CfgMan.SetCVar(CVars.LocCultureName, "invalid-culture");
@@ -64,6 +68,9 @@ public sealed class RussianLocalizationTest : GameTest
                 Client.CfgMan.SetCVar(CVars.LocCultureName, "ru-RU");
             }
             menu.ReloadLocalization();
+            Assert.That(loc.GetString("generic-confirm"), Is.EqualTo("Подтвердить"));
+            Assert.That(loc.GetString("portable-generator-ui-power-switch"), Is.EqualTo("Выключатель питания:"));
+            Assert.That(loc.GetString("liar-word-15-2"), Is.EqualTo("ни один"));
             Assert.That(menu.Title, Is.EqualTo(initial));
         });
     }
