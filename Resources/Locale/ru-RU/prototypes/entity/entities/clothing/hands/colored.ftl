@@ -37,6 +37,6 @@ ent-ClothingHandsGlovesColorYellow = изолированные перчатки
 ent-ClothingHandsGlovesColorYellowBudget = бюджетные изолированные перчатки
     .desc = Эти перчатки - дешевые подделки желанных - никак это не может закончиться плохо.
 
-ent-ClothingHandsGlovesConducting = изолированные перчатки
+ent-ClothingHandsGlovesConducting = изолированные перчатки
     .desc = { ent-ClothingHandsGlovesColorYellow.desc }
     .suffix = Проводящий

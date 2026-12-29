@@ -43,7 +43,7 @@ ent-ClothingHeadHatHoodIan = капюшон Иана
 ent-ClothingHeadHatHoodCarp = капюшон карпа
     .desc = Грубый капюшон, украшенный пластиковыми зубами космического карпа.
 
-ent-ClothingHeadHelmetHardsuitCarp = капюшон карпа
+ent-ClothingHeadHelmetHardsuitCarp = капюшон карпа
     .desc = { ent-ClothingHeadHatHoodCarp.desc }
 
 ent-ClothingHeadHatHoodMoth = маска моли
