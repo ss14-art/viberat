@@ -1,7 +1,7 @@
 ent-BaseMobCarp = космический карамель
     .desc = Это космический карп.
 
-ent-MobCarp = космический карп
+ent-MobCarp = космический карп
     .desc = { ent-BaseMobCarp.desc }
     .suffix = { ent-SimpleSpaceMobBase.suffix }
 
@@ -17,7 +17,7 @@ ent-MobCarpRainbow = радужный карп
     .desc = Ух ты, какая блестящая рыбка!
     .suffix = { ent-SimpleSpaceMobBase.suffix }
 
-ent-MobCarpSalvage = космический карп
+ent-MobCarpSalvage = космический карп
     .desc = { ent-BaseMobCarp.desc }
     .suffix = Правила утилизации
 
@@ -25,7 +25,7 @@ ent-MobCarpDragon = космический карп
     .desc = { ent-BaseMobCarp.desc }
     .suffix = ВыводокДракона
 
-ent-MobCarpDungeon = космический карп
+ent-MobCarpDungeon = космический карп
     .desc = { ent-BaseMobCarp.desc }
     .suffix = Подземелье
 
@@ -33,10 +33,10 @@ ent-MobShark = акула-майн
     .desc = Опасная акула из черного бесконечного пространства, которая любит пить кровь.
     .suffix = { ent-SimpleSpaceMobBase.suffix }
 
-ent-MobSharkSalvage = карпоакула
+ent-MobSharkSalvage = карпоакула
     .desc = { ent-MobShark.desc }
     .suffix = Правила утилизации
 
-ent-MobSharkDragon = космическая акула
+ent-MobSharkDragon = космическая акула
     .desc = { ent-MobShark.desc }
     .suffix = Драконье потомство
