@@ -1,4 +1,4 @@
-ent-AppearanceDwarf = карликовый внешний вид
+ent-AppearanceDwarf = внешность дворфа
 
 ent-MobDwarf = Дворф Урист МакХэндс
 
@@ -11,55 +11,55 @@ ent-OrganDwarfAppearance =
 ent-OrganDwarfTorso = { ent-OrganBaseTorso }
     .suffix = { ent-OrganHuman.suffix }
 
-    .desc = Служебная сущность «OrganDwarfTorso».
+    .desc = { "" }
 ent-OrganDwarfHead = { ent-OrganBaseHead }
     .suffix = { ent-OrganHuman.suffix }
 
-    .desc = Служебная сущность «OrganDwarfHead».
+    .desc = { "" }
 ent-OrganDwarfArmLeft = { ent-OrganBaseArmLeft }
     .suffix = { ent-OrganHuman.suffix }
 
-    .desc = Служебная сущность «OrganDwarfArmLeft».
+    .desc = { "" }
 ent-OrganDwarfArmRight = { ent-OrganBaseArmRight }
     .suffix = { ent-OrganHuman.suffix }
 
-    .desc = Служебная сущность «OrganDwarfArmRight».
+    .desc = { "" }
 ent-OrganDwarfHandRight = { ent-OrganBaseHandRight }
     .suffix = { ent-OrganHuman.suffix }
 
-    .desc = Служебная сущность «OrganDwarfHandRight».
+    .desc = { "" }
 ent-OrganDwarfHandLeft = { ent-OrganBaseHandLeft }
     .suffix = { ent-OrganHuman.suffix }
 
-    .desc = Служебная сущность «OrganDwarfHandLeft».
+    .desc = { "" }
 ent-OrganDwarfLegLeft = { ent-OrganBaseLegLeft }
     .suffix = { ent-OrganHuman.suffix }
 
-    .desc = Служебная сущность «OrganDwarfLegLeft».
+    .desc = { "" }
 ent-OrganDwarfLegRight = { ent-OrganBaseLegRight }
     .suffix = { ent-OrganHuman.suffix }
 
-    .desc = Служебная сущность «OrganDwarfLegRight».
+    .desc = { "" }
 ent-OrganDwarfFootLeft = { ent-OrganBaseFootLeft }
     .suffix = { ent-OrganHuman.suffix }
 
-    .desc = Служебная сущность «OrganDwarfFootLeft».
+    .desc = { "" }
 ent-OrganDwarfFootRight = { ent-OrganBaseFootRight }
     .suffix = { ent-OrganHuman.suffix }
 
-    .desc = Служебная сущность «OrganDwarfFootRight».
+    .desc = { "" }
 ent-OrganDwarfEyes = { ent-OrganBaseEyes }
     .suffix = { ent-OrganHuman.suffix }
 
-    .desc = Служебная сущность «OrganDwarfEyes».
+    .desc = { "" }
 ent-OrganDwarfStomach = { ent-OrganBaseOrganic }
     .suffix = { ent-OrganDwarf.suffix }
 
-    .desc = Служебная сущность «OrganDwarfStomach».
+    .desc = { "" }
 ent-OrganDwarfLiver = { ent-OrganBaseOrganic }
     .suffix = { ent-OrganDwarf.suffix }
 
-    .desc = Служебная сущность «OrganDwarfLiver».
+    .desc = { "" }
 ent-OrganDwarfHeart = { ent-OrganBaseOrganic }
     .suffix = { ent-OrganDwarf.suffix }
-    .desc = Служебная сущность «OrganDwarfHeart».
+    .desc = { "" }

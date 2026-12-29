@@ -1,4 +1,4 @@
-ent-AppearanceMoth = появление мотылька
+ent-AppearanceMoth = внешность мотылька
 
 ent-MobMoth = Арист Макфлафф
 
@@ -8,79 +8,79 @@ ent-OrganMoth =
 ent-OrganMothTorso = { ent-OrganBaseTorso }
     .suffix = { ent-OrganMoth.suffix }
 
-    .desc = Служебная сущность «OrganMothTorso».
+    .desc = { "" }
 ent-OrganMothHead = { ent-OrganBaseHead }
     .suffix = { ent-OrganMoth.suffix }
 
-    .desc = Служебная сущность «OrganMothHead».
+    .desc = { "" }
 ent-OrganMothArmLeft = { ent-OrganBaseArmLeft }
     .suffix = { ent-OrganMoth.suffix }
 
-    .desc = Служебная сущность «OrganMothArmLeft».
+    .desc = { "" }
 ent-OrganMothArmRight = { ent-OrganBaseArmRight }
     .suffix = { ent-OrganMoth.suffix }
 
-    .desc = Служебная сущность «OrganMothArmRight».
+    .desc = { "" }
 ent-OrganMothHandLeft = { ent-OrganBaseHandLeft }
     .suffix = { ent-OrganMoth.suffix }
 
-    .desc = Служебная сущность «OrganMothHandLeft».
+    .desc = { "" }
 ent-OrganMothHandRight = { ent-OrganBaseHandRight }
     .suffix = { ent-OrganMoth.suffix }
 
-    .desc = Служебная сущность «OrganMothHandRight».
+    .desc = { "" }
 ent-OrganMothLegLeft = { ent-OrganBaseLegLeft }
     .suffix = { ent-OrganMoth.suffix }
 
-    .desc = Служебная сущность «OrganMothLegLeft».
+    .desc = { "" }
 ent-OrganMothLegRight = { ent-OrganBaseLegRight }
     .suffix = { ent-OrganMoth.suffix }
 
-    .desc = Служебная сущность «OrganMothLegRight».
+    .desc = { "" }
 ent-OrganMothFootLeft = { ent-OrganBaseFootLeft }
     .suffix = { ent-OrganMoth.suffix }
 
-    .desc = Служебная сущность «OrganMothFootLeft».
+    .desc = { "" }
 ent-OrganMothFootRight = { ent-OrganBaseFootRight }
     .suffix = { ent-OrganMoth.suffix }
 
-    .desc = Служебная сущность «OrganMothFootRight».
+    .desc = { "" }
 ent-OrganMothBrain = { ent-OrganBaseBrain }
     .suffix = { ent-OrganMoth.suffix }
 
-    .desc = Служебная сущность «OrganMothBrain».
+    .desc = { "" }
 ent-OrganMothEyes = { ent-OrganBaseEyes }
     .suffix = { ent-OrganMoth.suffix }
 
-    .desc = Служебная сущность «OrganMothEyes».
+    .desc = { "" }
 ent-OrganMothTongue = { ent-OrganBaseTongue }
     .suffix = { ent-OrganMoth.suffix }
 
-    .desc = Служебная сущность «OrganMothTongue».
+    .desc = { "" }
 ent-OrganMothAppendix = { ent-OrganBaseAppendix }
     .suffix = { ent-OrganMoth.suffix }
 
-    .desc = Служебная сущность «OrganMothAppendix».
+    .desc = { "" }
 ent-OrganMothEars = { ent-OrganBaseEars }
     .suffix = { ent-OrganMoth.suffix }
 
-    .desc = Служебная сущность «OrganMothEars».
+    .desc = { "" }
 ent-OrganMothLungs = { ent-OrganBaseLungs }
     .suffix = { ent-OrganMoth.suffix }
 
-    .desc = Служебная сущность «OrganMothLungs».
+    .desc = { "" }
 ent-OrganMothHeart = { ent-OrganBaseHeart }
     .suffix = { ent-OrganMoth.suffix }
 
-    .desc = Служебная сущность «OrganMothHeart».
+    .desc = { "" }
 ent-OrganMothStomach = { ent-OrganBaseStomach }
     .suffix = { ent-OrganMoth.suffix }
 
-    .desc = Служебная сущность «OrganMothStomach».
+    .desc = { "" }
 ent-OrganMothLiver = { ent-OrganBaseLiver }
     .suffix = { ent-OrganMoth.suffix }
 
-    .desc = Служебная сущность «OrganMothLiver».
+    .desc = { "" }
 ent-OrganMothKidneys = { ent-OrganBaseKidneys }
     .suffix = { ent-OrganMoth.suffix }
-    .desc = Служебная сущность «OrganMothKidneys».
+    .desc = { "" }

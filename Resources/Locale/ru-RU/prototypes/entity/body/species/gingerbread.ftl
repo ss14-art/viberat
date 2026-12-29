@@ -1,4 +1,4 @@
-ent-AppearanceGingerbread = внешний вид пряника
+ent-AppearanceGingerbread = внешность хлебоголового
 
 ent-MobGingerbread = Арист Маккуки
 
@@ -8,41 +8,41 @@ ent-OrganGingerbread =
 ent-OrganGingerbreadTorso = { ent-OrganBaseTorso }
     .suffix = { ent-OrganGingerbread.suffix }
 
-    .desc = Служебная сущность «OrganGingerbreadTorso».
+    .desc = { "" }
 ent-OrganGingerbreadHead = { ent-OrganBaseHead }
     .suffix = { ent-OrganGingerbread.suffix }
 
-    .desc = Служебная сущность «OrganGingerbreadHead».
+    .desc = { "" }
 ent-OrganGingerbreadArmLeft = { ent-OrganBaseArmLeft }
     .suffix = { ent-OrganGingerbread.suffix }
 
-    .desc = Служебная сущность «OrganGingerbreadArmLeft».
+    .desc = { "" }
 ent-OrganGingerbreadArmRight = { ent-OrganBaseArmRight }
     .suffix = { ent-OrganGingerbread.suffix }
 
-    .desc = Служебная сущность «OrganGingerbreadArmRight».
+    .desc = { "" }
 ent-OrganGingerbreadHandLeft = { ent-OrganBaseHandLeft }
     .suffix = { ent-OrganGingerbread.suffix }
 
-    .desc = Служебная сущность «OrganGingerbreadHandLeft».
+    .desc = { "" }
 ent-OrganGingerbreadHandRight = { ent-OrganBaseHandRight }
     .suffix = { ent-OrganGingerbread.suffix }
 
-    .desc = Служебная сущность «OrganGingerbreadHandRight».
+    .desc = { "" }
 ent-OrganGingerbreadLegLeft = { ent-OrganBaseLegLeft }
     .suffix = { ent-OrganGingerbread.suffix }
 
-    .desc = Служебная сущность «OrganGingerbreadLegLeft».
+    .desc = { "" }
 ent-OrganGingerbreadLegRight = { ent-OrganBaseLegRight }
     .suffix = { ent-OrganGingerbread.suffix }
 
-    .desc = Служебная сущность «OrganGingerbreadLegRight».
+    .desc = { "" }
 ent-OrganGingerbreadFootLeft = { ent-OrganBaseFootLeft }
     .suffix = { ent-OrganGingerbread.suffix }
 
-    .desc = Служебная сущность «OrganGingerbreadFootLeft».
+    .desc = { "" }
 ent-OrganGingerbreadFootRight = { ent-OrganBaseFootRight }
     .suffix = { ent-OrganGingerbread.suffix }
 
-    .desc = Служебная сущность «OrganGingerbreadFootRight».
-ent-MobGingerbreadAI = рыжий человек
+    .desc = { "" }
+ent-MobGingerbreadAI = пряничный человечек
