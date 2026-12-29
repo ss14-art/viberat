@@ -3,19 +3,19 @@ ent-BaseAntagSpawner = Призрачная роль точка нереста
 ent-SpawnPointGhostRatKing = спавнер роли призрак
     .suffix = крысиный король
 
-    .desc = Служебная сущность «SpawnPointGhostRatKing».
+    .desc = { "" }
 ent-SpawnPointGhostRemilia = спавнер роли призрак
     .suffix = Ремилия
 
-    .desc = Служебная сущность «SpawnPointGhostRemilia».
+    .desc = { "" }
 ent-SpawnPointGhostCerberus = спавнер роли призрак
     .suffix = цербер
 
-    .desc = Служебная сущность «SpawnPointGhostCerberus».
+    .desc = { "" }
 ent-SpawnPointGhostNukeOperative = Призрачная роль точка нереста
     .suffix = ядерный взрыв
 
-    .desc = Служебная сущность «SpawnPointGhostNukeOperative».
+    .desc = { "" }
 ent-SpawnPointLoneNukeOperative = спавнер роли призрак
 
 
@@ -60,4 +60,4 @@ ent-SpawnPointGhostDerelictSyndicateAssaultCyborg = { ent-BaseAntagSpawner }
 
 ent-SpawnPointGhostWizard = спавнер роли призрак
     .suffix = волшебник
-    .desc = Служебная сущность «SpawnPointGhostWizard».
+    .desc = { "" }
