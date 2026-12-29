@@ -1,19 +1,19 @@
 ent-LootSpawnerSecurityBasic = спавнер лут СБ
     .suffix = Гир, просто.
 
-    .desc = Служебная сущность «LootSpawnerSecurityBasic».
+    .desc = { "" }
 ent-LootSpawnerSecurity = спавнер лут СБ
     .suffix = Гир, лучше
 
-    .desc = Служебная сущность «LootSpawnerSecurity».
+    .desc = { "" }
 ent-LootSpawnerArmory = спавнер лут оружейная
     .suffix = Стволы, Броня
 
-    .desc = Служебная сущность «LootSpawnerArmory».
+    .desc = { "" }
 ent-LootSpawnerArmoryGunsOnly = спавнер лут оружейная
     .suffix = Стволы
 
-    .desc = Служебная сущность «LootSpawnerArmoryGunsOnly».
+    .desc = { "" }
 ent-LootSpawnerArmoryArmorOnly = спавнер лут оружейная
     .suffix = Броня
-    .desc = Служебная сущность «LootSpawnerArmoryArmorOnly».
+    .desc = { "" }

@@ -2,8 +2,8 @@ ent-DecalSpawnerBloodSplatters = спавнер декаль
 
     .suffix = Кровавые брызги, следы
 
-    .desc = Служебная сущность «DecalSpawnerBloodSplatters».
+    .desc = { "" }
 ent-DecalSpawnerGraffiti = спавнер декаль
 
     .suffix = граффити
-    .desc = Служебная сущность «DecalSpawnerGraffiti».
+    .desc = { "" }
