@@ -5,7 +5,7 @@ cmd-grant_connect_bypass-help = Usage: grant_connect_bypass <user> [duration min
     They will be able to join regardless of whitelist, panic bunker, or player cap.
 cmd-grant_connect_bypass-arg-user = <пользователь>
 cmd-grant_connect_bypass-arg-duration = [время в минутах]
-cmd-grant_connect_bypass-invalid-args = Expected 1 or 2 arguments
+cmd-grant_connect_bypass-invalid-args = Ожидается 1 или 2 аргумента.
 cmd-grant_connect_bypass-unknown-user = Пользователь «{ $user }» не найден.
 cmd-grant_connect_bypass-invalid-duration = Недопустимая длительность: «{ $duration }».
 cmd-grant_connect_bypass-success = Пользователю «{ $user }» разрешено подключаться без проверок.

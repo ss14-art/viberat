@@ -15,6 +15,6 @@ command-description-organ-is =
 command-description-organ-of_type =
     Оставляет только органы указанного типа.
 command-description-organ-swap =
-    Swap two organs from different bodies.
+    Меняет местами два органа из разных тел.
 command-description-organ-swap_type =
-    Swap two organs from different bodies of a given type.
+    Меняет местами два органа указанного типа из разных тел.

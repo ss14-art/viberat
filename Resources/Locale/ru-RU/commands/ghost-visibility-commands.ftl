@@ -1,2 +1,2 @@
-cmd-toggleghostvisibility-desc = Toggles ghost visibility between modes.
+cmd-toggleghostvisibility-desc = Переключает режим видимости призраков.
 cmd-toggleghostvisibility-help = Использование: Toggleghostvisibility
