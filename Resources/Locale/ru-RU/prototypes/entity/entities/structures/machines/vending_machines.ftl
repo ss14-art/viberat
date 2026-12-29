@@ -36,7 +36,7 @@ ent-VendingMachineCoffee = Лучшие горячие напитки Солне
 ent-VendingMachineCola = Прохладительные напитки Робаст
     .desc = Автомат прохладительных напитков, предоставленный компанией Робаст Индастрис.
 
-ent-VendingMachineColaBlack = Прохладительные напитки Робаст
+ent-VendingMachineColaBlack = Прохладительные напитки Робаст
     .desc = { ent-VendingMachineCola.desc }
     .suffix = Чёрный
 
@@ -46,7 +46,7 @@ ent-VendingMachineColaRed = торгомат Спейс Кола
 ent-VendingMachineSpaceUp = торгомат Спейс-Ап!
     .desc = Почувствуйте настоящий взрыв вкусов.
 
-ent-VendingMachineSoda = Прохладительные напитки Робаст
+ent-VendingMachineSoda = Прохладительные напитки Робаст
     .desc = { ent-VendingMachineCola.desc }
     .suffix = Газировка
 
@@ -93,7 +93,7 @@ ent-VendingMachineSeedsUnlocked = МегаРаздатчик Семян
     .desc = Для тех случаев, когда семена нужны срочно. Лучший ассортимент семян на станции!
     .suffix = Разблокированный
 
-ent-VendingMachineSeeds = МегаРаздатчик Семян
+ent-VendingMachineSeeds = МегаРаздатчик Семян
     .desc = { ent-VendingMachineSeedsUnlocked.desc }
     .suffix = Гидропоника
 
@@ -103,19 +103,19 @@ ent-VendingMachineSnack = Гетмор Шоколад
 ent-VendingMachineSustenance = тюремный торгомат
     .desc = Торговый автомат, который реализует продукты питания, как того требует раздел 47-C Соглашения об этическом обращении с заключёнными NT.
 
-ent-VendingMachineSnackBlue = Гетмор Шоколад
+ent-VendingMachineSnackBlue = Гетмор Шоколад
     .desc = { ent-VendingMachineSnack.desc }
     .suffix = Синий
 
-ent-VendingMachineSnackOrange = Гетмор Шоколад
+ent-VendingMachineSnackOrange = Гетмор Шоколад
     .desc = { ent-VendingMachineSnack.desc }
     .suffix = Оранжевый
 
-ent-VendingMachineSnackGreen = Гетмор Шоколад
+ent-VendingMachineSnackGreen = Гетмор Шоколад
     .desc = { ent-VendingMachineSnack.desc }
     .suffix = Зелёный
 
-ent-VendingMachineSnackTeal = Гетмор Шоколад
+ent-VendingMachineSnackTeal = Гетмор Шоколад
     .desc = { ent-VendingMachineSnack.desc }
     .suffix = Сине-зелёный
 

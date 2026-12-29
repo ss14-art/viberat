@@ -82,6 +82,6 @@ ent-GasRecyclerAlt2 = регенератор газа
 ent-HeatExchanger = радиатор
     .desc = Переносит тепло между трубой и окружающей средой.
 
-ent-HeatExchangerBend = радиатор
+ent-HeatExchangerBend = радиатор
     .desc = { ent-HeatExchanger.desc }
     .suffix = Угол
