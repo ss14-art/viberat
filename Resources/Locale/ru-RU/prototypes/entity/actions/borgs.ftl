@@ -1,6 +1,6 @@
-ent-ActionViewLaws = Посмотреть Законы
-    .desc = Посмотрите законы, которым вы должны следовать.
+ent-ActionViewLaws = Просмотреть законы
+    .desc = Просмотреть законы, которым вы должны следовать.
 
-ent-ActionSelectBorgType = Выберите тип киборга
+ent-ActionSelectBorgType = Выбрать тип борга
 
 ent-ActionDumpStorage = Сброс хранения

@@ -1,4 +1,4 @@
-guide-entry-ss14 = Станция и смены
+guide-entry-ss14 = Станции и смены
 guide-entry-engineering = Инженерное дело
 guide-entry-construction = Строительство
 guide-entry-expandingrepairingstation = Расширение и починка станции
@@ -97,7 +97,7 @@ guide-entry-criminal-records = Криминальные записи
 guide-entry-command = Командование
 guide-entry-service = Сервис
 guide-entry-civilian = Гражданские должности
-guide-entry-newplayer = Впервые в игре?
+guide-entry-newplayer = Новичок? Вам сюда!
 guide-entry-charactercreation = Создание персонажа
 guide-entry-species = Виды
 guide-entry-yourfirstcharacter = Ваш первый персонаж
