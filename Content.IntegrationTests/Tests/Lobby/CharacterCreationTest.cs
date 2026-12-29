@@ -40,7 +40,7 @@ public sealed class CharacterCreationTest : GameTest
         HumanoidCharacterProfile profile = null!;
         await Client.WaitPost(() =>
         {
-            profile = HumanoidCharacterProfile.Random();
+            profile = HumanoidCharacterProfile.Random().WithName("Иван Петров");
             _cPrefManager.CreateCharacter(profile);
         });
         await RunTicksSync(5);
@@ -66,7 +66,7 @@ public sealed class CharacterCreationTest : GameTest
 
         await Client.WaitAssertion(() =>
         {
-            profile = HumanoidCharacterProfile.Random();
+            profile = HumanoidCharacterProfile.Random().WithName("Анна Волкова");
             _cPrefManager.CreateCharacter(profile);
         });
         await RunTicksSync(5);
