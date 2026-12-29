@@ -94,8 +94,8 @@ ent-ScrapTube = разбитая пробирка с образцами
     .desc = Стеклянная трубка, содержащая какой-то редкий образец. Или, по крайней мере, раньше содержала. Сейчас там осталось совсем немного.
     .suffix = { ent-BaseScrap.suffix }
 
-ent-ScrapGeneratorPlasmaLeaking = leaking P.A.C.M.A.N. генератор
-    .desc = An old looking P.A.C.M.A.N. generator whos plasma tanks started leaking.
+ent-ScrapGeneratorPlasmaLeaking = протекающий генератор П.А.К.М.А.Н.
+    .desc = Старый на вид генератор П.А.К.М.А.Н., чей плазменный бак начал протекать.
     .suffix = { ent-BaseScrapLarge.suffix }
 
 ent-ScrapGeneratorPlasma = старый генератор П.А.К.М.А.Н.

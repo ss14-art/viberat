@@ -4,7 +4,7 @@ ent-LandMineKick = кикающая мина
 
     .suffix = вооруженный
 
-    .desc = Служебная сущность «LandMineKick».
+    .desc = { "" }
 ent-LandMineModularUnarmed = модульная мина
     .desc = Этот плохиш может скрывать в себе множество опасностей. Или велосипедный клаксон.
 
@@ -18,4 +18,4 @@ ent-LandMineExplosiveUnarmed = взрывная мина
 ent-LandMineExplosive = взрывная мина
 
     .suffix = вооруженный
-    .desc = Служебная сущность «LandMineExplosive».
+    .desc = { "" }

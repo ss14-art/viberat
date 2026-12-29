@@ -151,11 +151,11 @@ ent-DrinkWineBottleFull = вино Особое Двухбородое Боро�
 ent-DrinkBottleNTCahors = бутылка из-под кагора
     .suffix = { ent-DrinkBaseEmptyTrash.suffix }
 
-    .desc = Служебная сущность «DrinkBottleNTCahors».
+    .desc = { "" }
 ent-DrinkNTCahorsBottleFull = бутылка кагора
     .suffix = Полный
 
-    .desc = Служебная сущность «DrinkNTCahorsBottleFull».
+    .desc = { "" }
 ent-DrinkBeerGrowler = бутыль пива
     .desc = Алкогольный напиток, изготовленный из солода, хмеля, дрожжей и воды. Бочонок размера XL.
     .suffix = { ent-DrinkBottleGlassLargeBaseFull.suffix }

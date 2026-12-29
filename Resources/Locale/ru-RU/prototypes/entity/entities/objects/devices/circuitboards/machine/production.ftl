@@ -33,7 +33,7 @@ ent-MedicalTechFabCircuitboard = Медицинский центр Techfab Machi
 ent-CircuitImprinterMachineCircuitboard = принтер плат (машинная плата)
     .suffix = { ent-BaseMachineCircuitboard.suffix }
 
-    .desc = Служебная сущность «CircuitImprinterMachineCircuitboard».
+    .desc = { "" }
 ent-CircuitImprinterHyperConvectionMachineCircuitboard = Гиперконвекционная схема импринтера
     .desc = Машинная печатная плата для гиперконвекционной схемы Imprinter.
     .suffix = { ent-BaseMachineCircuitboard.suffix }
@@ -41,7 +41,7 @@ ent-CircuitImprinterHyperConvectionMachineCircuitboard = Гиперконвек�
 ent-ExosuitFabricatorMachineCircuitboard = фабрикатор экзокостюмов (машинная плата)
     .suffix = { ent-BaseMachineCircuitboard.suffix }
 
-    .desc = Служебная сущность «ExosuitFabricatorMachineCircuitboard».
+    .desc = { "" }
 ent-ResearchAndDevelopmentServerMachineCircuitboard = сервер РНД (машинная плата)
     .desc = Машинная плата для сервера РНД.
     .suffix = { ent-BaseMachineCircuitboard.suffix }
@@ -53,15 +53,15 @@ ent-BiogeneratorMachineCircuitboard = биогенератор (машинная
 ent-UniformPrinterMachineCircuitboard = принтер униформы (машинная плата)
     .suffix = { ent-BaseMachineCircuitboard.suffix }
 
-    .desc = Служебная сущность «UniformPrinterMachineCircuitboard».
+    .desc = { "" }
 ent-VaccinatorMachineCircuitboard = вакцинатор (машинная плата)
     .suffix = { ent-BaseMachineCircuitboard.suffix }
 
-    .desc = Служебная сущность «VaccinatorMachineCircuitboard».
+    .desc = { "" }
 ent-DiagnoserMachineCircuitboard = диагностировщик заболеваний (машинная плата)
     .suffix = { ent-BaseMachineCircuitboard.suffix }
 
-    .desc = Служебная сущность «DiagnoserMachineCircuitboard».
+    .desc = { "" }
 ent-ArtifactAnalyzerMachineCircuitboard = анализатор артефактов (машинная плата)
     .desc = Печатная плата для анализатора артефактов.
     .suffix = { ent-BaseMachineCircuitboard.suffix }
@@ -189,27 +189,27 @@ ent-SubstationMachineCircuitboard = подстанция (машинная пл�
 ent-DawInstrumentMachineCircuitboard = цифровая звуковая рабочая станция (машинная плата)
     .suffix = { ent-BaseMachineCircuitboard.suffix }
 
-    .desc = Служебная сущность «DawInstrumentMachineCircuitboard».
+    .desc = { "" }
 ent-PortableGeneratorPacmanMachineCircuitboard = портативный генератор П.А.К.М.А.Н. (машинная плата)
     .suffix = { ent-BaseMachineCircuitboard.suffix }
 
-    .desc = Служебная сущность «PortableGeneratorPacmanMachineCircuitboard».
+    .desc = { "" }
 ent-ThrusterMachineCircuitboard = ракетный двигатель (машинная плата)
     .suffix = { ent-BaseMachineCircuitboard.suffix }
 
-    .desc = Служебная сущность «ThrusterMachineCircuitboard».
+    .desc = { "" }
 ent-GyroscopeMachineCircuitboard = гироскоп (машинная плата)
     .suffix = { ent-BaseMachineCircuitboard.suffix }
 
-    .desc = Служебная сущность «GyroscopeMachineCircuitboard».
+    .desc = { "" }
 ent-PortableGeneratorSuperPacmanMachineCircuitboard = портативный генератор С.У.П.Е.Р.П.А.К.М.А.Н. (машинная плата)
     .suffix = { ent-BaseMachineCircuitboard.suffix }
 
-    .desc = Служебная сущность «PortableGeneratorSuperPacmanMachineCircuitboard».
+    .desc = { "" }
 ent-PortableGeneratorJrPacmanMachineCircuitboard = портативный генератор М.И.Н.И.П.А.К.М.А.Н. (машинная плата)
     .suffix = { ent-BaseMachineCircuitboard.suffix }
 
-    .desc = Служебная сущность «PortableGeneratorJrPacmanMachineCircuitboard».
+    .desc = { "" }
 ent-ReagentGrinderMachineCircuitboard = измельчитель реагентов (машинная плата)
     .desc = Печатная плата измельчителя реагентов.
     .suffix = { ent-BaseMachineCircuitboard.suffix }
@@ -225,7 +225,7 @@ ent-ElectricGrillMachineCircuitboard = электрогриль (машинна�
 ent-StasisBedMachineCircuitboard = стазисная кровать (машинная плата)
     .suffix = { ent-BaseMachineCircuitboard.suffix }
 
-    .desc = Служебная сущность «StasisBedMachineCircuitboard».
+    .desc = { "" }
 ent-ElectrolysisUnitMachineCircuitboard = электролизная установка (машинная плата)
     .desc = Печатная плата для электролизной установки.
     .suffix = { ent-BaseMachineCircuitboard.suffix }
@@ -237,39 +237,39 @@ ent-CentrifugeMachineCircuitboard = настольная центрифуга (�
 ent-MaterialSiloMachineCircuitboard = сило (машинная плата)
     .suffix = { ent-BaseMachineCircuitboard.suffix }
 
-    .desc = Служебная сущность «MaterialSiloMachineCircuitboard».
+    .desc = { "" }
 ent-OreProcessorMachineCircuitboard = переработчик руды (машинная плата)
     .suffix = { ent-BaseMachineCircuitboard.suffix }
 
-    .desc = Служебная сущность «OreProcessorMachineCircuitboard».
+    .desc = { "" }
 ent-OreProcessorIndustrialMachineCircuitboard = Промышленный рудный завод Промышленный станкостроитель
     .suffix = { ent-BaseMachineCircuitboard.suffix }
 
-    .desc = Служебная сущность «OreProcessorIndustrialMachineCircuitboard».
+    .desc = { "" }
 ent-SheetifierMachineCircuitboard = лист-мастер 2000 (машинная плата)
     .suffix = { ent-BaseMachineCircuitboard.suffix }
 
-    .desc = Служебная сущность «SheetifierMachineCircuitboard».
+    .desc = { "" }
 ent-MicrowaveMachineCircuitboard = микроволновка (машинная плата)
     .suffix = { ent-BaseMachineCircuitboard.suffix }
 
-    .desc = Служебная сущность «MicrowaveMachineCircuitboard».
+    .desc = { "" }
 ent-SyndicateMicrowaveMachineCircuitboard = микроволновка Донк Ко. (машинная плата)
     .suffix = { ent-BaseMachineCircuitboard.suffix }
 
-    .desc = Служебная сущность «SyndicateMicrowaveMachineCircuitboard».
+    .desc = { "" }
 ent-FatExtractorMachineCircuitboard = экстрактор жира (машинная плата)
     .suffix = { ent-BaseMachineCircuitboard.suffix }
 
-    .desc = Служебная сущность «FatExtractorMachineCircuitboard».
+    .desc = { "" }
 ent-FlatpackerMachineCircuitboard = Упаковщик 1001 (машинная плата)
     .suffix = { ent-BaseMachineCircuitboard.suffix }
 
-    .desc = Служебная сущность «FlatpackerMachineCircuitboard».
+    .desc = { "" }
 ent-EmitterCircuitboard = эмиттер (машинная плата)
     .suffix = { ent-BaseMachineCircuitboard.suffix }
 
-    .desc = Служебная сущность «EmitterCircuitboard».
+    .desc = { "" }
 ent-SurveillanceCameraRouterCircuitboard = маршрутизатор камер наблюдения (машинная плата)
     .desc = Печатная плата маршрутизатора камер наблюдения.
     .suffix = { ent-BaseMachineCircuitboard.suffix }
@@ -329,7 +329,7 @@ ent-StationAnchorCircuitboard = станционный якорь (машинн�
 ent-ReagentGrinderIndustrialMachineCircuitboard = промышленный измельчитель реагентов (машинная плата)
     .suffix = { ent-BaseMachineCircuitboard.suffix }
 
-    .desc = Служебная сущность «ReagentGrinderIndustrialMachineCircuitboard».
+    .desc = { "" }
 ent-JukeboxCircuitBoard = музыкальный автомат (машинная плата)
     .desc = Печатная плата для музыкального автомата.
     .suffix = { ent-BaseMachineCircuitboard.suffix }
@@ -337,7 +337,7 @@ ent-JukeboxCircuitBoard = музыкальный автомат (машинна�
 ent-CutterMachineCircuitboard = резательный станок (машинная плата)
     .suffix = { ent-BaseMachineCircuitboard.suffix }
 
-    .desc = Служебная сущность «CutterMachineCircuitboard».
+    .desc = { "" }
 ent-SmartFridgeCircuitboard = умный холодильник (машинная плата)
     .desc = Печатная плата умного холодильника.
     .suffix = { ent-BaseMachineCircuitboard.suffix }
