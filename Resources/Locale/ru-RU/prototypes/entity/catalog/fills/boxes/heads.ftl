@@ -1,4 +1,4 @@
-ent-BoxCaptainCircuitboards = мостовая цепь
+ent-BoxCaptainCircuitboards = коробка плат для мостика
     .desc = { ent-ToteBase.desc }
 
 ent-BoxCECircuitboards = инженерный контурный тот
@@ -10,16 +10,16 @@ ent-BoxCMOCircuitboards = медицинский контурный байт
 ent-BoxHoPCircuitboards = начальник отдела кадрового контура
     .desc = { ent-ToteBase.desc }
 
-ent-BoxHoPStamps = начальник почтового ящика персонала
+ent-BoxHoPStamps = коробка печатей главы персонала
     .desc = { ent-BoxStamps.desc }
 
-ent-BoxHoSCircuitboards = схема безопасности
+ent-BoxHoSCircuitboards = коробка плат службы безопасности
     .desc = { ent-ToteBase.desc }
 
 ent-BoxQMCircuitboards = грузовой контурный байт
     .desc = { ent-ToteBase.desc }
 
-ent-BoxQMStamps = штамп-коробка квартермейстера
+ent-BoxQMStamps = коробка печатей квартирмейстера
     .desc = { ent-BoxStamps.desc }
 
 ent-BoxRDCircuitboards = Научный контурный тост
