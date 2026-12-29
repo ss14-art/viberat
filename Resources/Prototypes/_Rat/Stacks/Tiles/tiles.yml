@@ -1,0 +1,125 @@
+- type: stack
+  parent: BaseTileStack
+  id: FloorTileRatGrayBase
+  name: tiles-rat-gray-floor-base
+  icon: _Rat/Tiles/gray_base.png
+  spawn: FloorTileItemRatGrayBase
+
+- type: stack
+  parent: BaseTileStack
+  id: FloorTileRatGrayHorizontal
+  name: tiles-rat-gray-floor-horizontal
+  icon: _Rat/Tiles/gray_horizontal.png
+  spawn: FloorTileItemRatGrayHorizontal
+
+- type: stack
+  parent: BaseTileStack
+  id: FloorTileRatGrayVertical
+  name: tiles-rat-gray-floor-vertical
+  icon: _Rat/Tiles/gray_vertical.png
+  spawn: FloorTileItemRatGrayVertical
+
+- type: stack
+  parent: BaseTileStack
+  id: FloorTileRatGrayMono
+  name: tiles-rat-gray-floor-mono
+  icon: _Rat/Tiles/gray_mono.png
+  spawn: FloorTileItemRatGrayMono
+
+- type: stack
+  parent: BaseTileStack
+  id: FloorTileRatGrayMesh
+  name: tiles-rat-gray-floor-mesh
+  icon: _Rat/Tiles/gray_mesh.png
+  spawn: FloorTileItemRatGrayMesh
+
+- type: stack
+  parent: BaseTileStack
+  id: FloorTileRatGrayVent
+  name: tiles-rat-gray-floor-vent
+  icon: _Rat/Tiles/gray_vent.png
+  spawn: FloorTileItemRatGrayVent
+
+- type: stack
+  parent: BaseTileStack
+  id: FloorTileRatWhiteBase
+  name: tiles-rat-white-floor-base
+  icon: _Rat/Tiles/white_base.png
+  spawn: FloorTileItemRatWhiteBase
+
+- type: stack
+  parent: BaseTileStack
+  id: FloorTileRatWhiteHorizontal
+  name: tiles-rat-white-floor-horizontal
+  icon: _Rat/Tiles/white_horizontal.png
+  spawn: FloorTileItemRatWhiteHorizontal
+
+- type: stack
+  parent: BaseTileStack
+  id: FloorTileRatWhiteVertical
+  name: tiles-rat-white-floor-vertical
+  icon: _Rat/Tiles/white_vertical.png
+  spawn: FloorTileItemRatWhiteVertical
+
+- type: stack
+  parent: BaseTileStack
+  id: FloorTileRatWhiteMono
+  name: tiles-rat-white-floor-mono
+  icon: _Rat/Tiles/white_mono.png
+  spawn: FloorTileItemRatWhiteMono
+
+- type: stack
+  parent: BaseTileStack
+  id: FloorTileRatWhiteMesh
+  name: tiles-rat-white-floor-mesh
+  icon: _Rat/Tiles/white_mesh.png
+  spawn: FloorTileItemRatWhiteMesh
+
+- type: stack
+  parent: BaseTileStack
+  id: FloorTileRatWhiteVent
+  name: tiles-rat-white-floor-vent
+  icon: _Rat/Tiles/white_vent.png
+  spawn: FloorTileItemRatWhiteVent
+
+- type: stack
+  parent: BaseTileStack
+  id: FloorTileRatDarkBase
+  name: tiles-rat-dark-floor-base
+  icon: _Rat/Tiles/dark_base.png
+  spawn: FloorTileItemRatDarkBase
+
+- type: stack
+  parent: BaseTileStack
+  id: FloorTileRatDarkHorizontal
+  name: tiles-rat-dark-floor-horizontal
+  icon: _Rat/Tiles/dark_horizontal.png
+  spawn: FloorTileItemRatDarkHorizontal
+
+- type: stack
+  parent: BaseTileStack
+  id: FloorTileRatDarkVertical
+  name: tiles-rat-dark-floor-vertical
+  icon: _Rat/Tiles/dark_vertical.png
+  spawn: FloorTileItemRatDarkVertical
+
+- type: stack
+  parent: BaseTileStack
+  id: FloorTileRatDarkMono
+  name: tiles-rat-dark-floor-mono
+  icon: _Rat/Tiles/dark_mono.png
+  spawn: FloorTileItemRatDarkMono
+
+- type: stack
+  parent: BaseTileStack
+  id: FloorTileRatDarkMesh
+  name: tiles-rat-dark-floor-mesh
+  icon: _Rat/Tiles/dark_mesh.png
+  spawn: FloorTileItemRatDarkMesh
+
+- type: stack
+  parent: BaseTileStack
+  id: FloorTileRatDarkVent
+  name: tiles-rat-dark-floor-vent
+  icon: _Rat/Tiles/dark_vent.png
+  spawn: FloorTileItemRatDarkVent

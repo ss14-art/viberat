@@ -1,0 +1,323 @@
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemRatGrayBase
+  name: gray floor tile
+  components:
+  - type: Sprite
+    scale: 0.5,0.5
+    layers:
+    - texture: _Rat/Tiles/gray_base.png
+  - type: Item
+    heldPrefix: steel
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorRatGrayBase
+  - type: Stack
+    stackType: FloorTileRatGrayBase
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemRatGrayHorizontal
+  name: gray horizontal-pattern tile
+  components:
+  - type: Sprite
+    scale: 0.5,0.5
+    layers:
+    - texture: _Rat/Tiles/gray_horizontal.png
+  - type: Item
+    heldPrefix: steel
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorRatGrayHorizontal
+  - type: Stack
+    stackType: FloorTileRatGrayHorizontal
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemRatGrayVertical
+  name: gray vertical-pattern tile
+  components:
+  - type: Sprite
+    scale: 0.5,0.5
+    layers:
+    - texture: _Rat/Tiles/gray_vertical.png
+  - type: Item
+    heldPrefix: steel
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorRatGrayVertical
+  - type: Stack
+    stackType: FloorTileRatGrayVertical
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemRatGrayMono
+  name: gray mono tile
+  components:
+  - type: Sprite
+    scale: 0.5,0.5
+    layers:
+    - texture: _Rat/Tiles/gray_mono.png
+  - type: Item
+    heldPrefix: steel
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorRatGrayMono
+  - type: Stack
+    stackType: FloorTileRatGrayMono
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemRatGrayMesh
+  name: gray mesh tile
+  components:
+  - type: Sprite
+    scale: 0.5,0.5
+    layers:
+    - texture: _Rat/Tiles/gray_mesh.png
+  - type: Item
+    heldPrefix: steel
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorRatGrayMesh
+  - type: Stack
+    stackType: FloorTileRatGrayMesh
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemRatGrayVent
+  name: gray vent tile
+  components:
+  - type: Sprite
+    scale: 0.5,0.5
+    layers:
+    - texture: _Rat/Tiles/gray_vent.png
+  - type: Item
+    heldPrefix: steel
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorRatGrayVent
+  - type: Stack
+    stackType: FloorTileRatGrayVent
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemRatWhiteBase
+  name: white floor tile
+  components:
+  - type: Sprite
+    scale: 0.5,0.5
+    layers:
+    - texture: _Rat/Tiles/white_base.png
+  - type: Item
+    heldPrefix: white
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorRatWhiteBase
+  - type: Stack
+    stackType: FloorTileRatWhiteBase
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemRatWhiteHorizontal
+  name: white horizontal-pattern tile
+  components:
+  - type: Sprite
+    scale: 0.5,0.5
+    layers:
+    - texture: _Rat/Tiles/white_horizontal.png
+  - type: Item
+    heldPrefix: white
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorRatWhiteHorizontal
+  - type: Stack
+    stackType: FloorTileRatWhiteHorizontal
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemRatWhiteVertical
+  name: white vertical-pattern tile
+  components:
+  - type: Sprite
+    scale: 0.5,0.5
+    layers:
+    - texture: _Rat/Tiles/white_vertical.png
+  - type: Item
+    heldPrefix: white
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorRatWhiteVertical
+  - type: Stack
+    stackType: FloorTileRatWhiteVertical
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemRatWhiteMono
+  name: white mono tile
+  components:
+  - type: Sprite
+    scale: 0.5,0.5
+    layers:
+    - texture: _Rat/Tiles/white_mono.png
+  - type: Item
+    heldPrefix: white
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorRatWhiteMono
+  - type: Stack
+    stackType: FloorTileRatWhiteMono
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemRatWhiteMesh
+  name: white mesh tile
+  components:
+  - type: Sprite
+    scale: 0.5,0.5
+    layers:
+    - texture: _Rat/Tiles/white_mesh.png
+  - type: Item
+    heldPrefix: white
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorRatWhiteMesh
+  - type: Stack
+    stackType: FloorTileRatWhiteMesh
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemRatWhiteVent
+  name: white vent tile
+  components:
+  - type: Sprite
+    scale: 0.5,0.5
+    layers:
+    - texture: _Rat/Tiles/white_vent.png
+  - type: Item
+    heldPrefix: white
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorRatWhiteVent
+  - type: Stack
+    stackType: FloorTileRatWhiteVent
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemRatDarkBase
+  name: dark floor tile
+  components:
+  - type: Sprite
+    scale: 0.5,0.5
+    layers:
+    - texture: _Rat/Tiles/dark_base.png
+  - type: Item
+    heldPrefix: dark
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorRatDarkBase
+  - type: Stack
+    stackType: FloorTileRatDarkBase
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemRatDarkHorizontal
+  name: dark horizontal-pattern tile
+  components:
+  - type: Sprite
+    scale: 0.5,0.5
+    layers:
+    - texture: _Rat/Tiles/dark_horizontal.png
+  - type: Item
+    heldPrefix: dark
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorRatDarkHorizontal
+  - type: Stack
+    stackType: FloorTileRatDarkHorizontal
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemRatDarkVertical
+  name: dark vertical-pattern tile
+  components:
+  - type: Sprite
+    scale: 0.5,0.5
+    layers:
+    - texture: _Rat/Tiles/dark_vertical.png
+  - type: Item
+    heldPrefix: dark
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorRatDarkVertical
+  - type: Stack
+    stackType: FloorTileRatDarkVertical
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemRatDarkMono
+  name: dark mono tile
+  components:
+  - type: Sprite
+    scale: 0.5,0.5
+    layers:
+    - texture: _Rat/Tiles/dark_mono.png
+  - type: Item
+    heldPrefix: dark
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorRatDarkMono
+  - type: Stack
+    stackType: FloorTileRatDarkMono
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemRatDarkMesh
+  name: dark mesh tile
+  components:
+  - type: Sprite
+    scale: 0.5,0.5
+    layers:
+    - texture: _Rat/Tiles/dark_mesh.png
+  - type: Item
+    heldPrefix: dark
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorRatDarkMesh
+  - type: Stack
+    stackType: FloorTileRatDarkMesh
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemRatDarkVent
+  name: dark vent tile
+  components:
+  - type: Sprite
+    scale: 0.5,0.5
+    layers:
+    - texture: _Rat/Tiles/dark_vent.png
+  - type: Item
+    heldPrefix: dark
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorRatDarkVent
+  - type: Stack
+    stackType: FloorTileRatDarkVent
