@@ -1,18 +1,18 @@
 ent-ShadowBasaltOne = тенекамень
     .desc = Светящиеся разломы в реальности. Это нормально, наверное.
 
-ent-ShadowBasaltTwo = тенекамень
+ent-ShadowBasaltTwo = тенекамень
     .desc = { ent-ShadowBasaltOne.desc }
 
-ent-ShadowBasaltThree = тенекамень
+ent-ShadowBasaltThree = тенекамень
     .desc = { ent-ShadowBasaltOne.desc }
 
-ent-ShadowBasaltFour = тенекамень
+ent-ShadowBasaltFour = тенекамень
     .desc = { ent-ShadowBasaltOne.desc }
 
-ent-ShadowBasaltFive = тенекамень
+ent-ShadowBasaltFive = тенекамень
     .desc = { ent-ShadowBasaltOne.desc }
 
-ent-ShadowBasaltRandom = тенекамень
+ent-ShadowBasaltRandom = тенекамень
     .desc = { ent-ShadowBasaltOne.desc }
     .suffix = Случайный

@@ -348,7 +348,13 @@ def catalog(root, *, english=False, logical_prefix=Path()):
         if not path.is_file():
             continue
         rel = logical_prefix / path.relative_to(root)
-        for node in parsed_entries(parser, path.read_text(encoding="utf-8-sig"), english=english):
+        text = path.read_text(encoding="utf-8-sig")
+        if not english:
+            for number, line in enumerate(text.splitlines(), 1):
+                value = line.partition("=")[2] if not line.startswith((" ", "\t")) else line
+                if re.search(r"(?i)(?:token|токен)\d|(?:z\.?){4,}|\ufffd|\[color=\s*[а-яё]", value):
+                    syntax.append(f"{rel}:{number}: damaged translation or color tag")
+        for node in parsed_entries(parser, text, english=english):
             if isinstance(node, ast.Junk):
                 syntax.extend(f"{rel}: {error.code} {error.message}" for error in node.annotations)
             if not isinstance(node, (ast.Message, ast.Term)):
@@ -456,6 +462,7 @@ def main():
     # message. Do not let it satisfy a reference from another FTL pattern.
     ru_only = ru_fields - en_fields
     yaml_backed = set()
+    all_sources = {}
     prototype_names, prototype_descriptions, prototype_suffixes = {}, {}, {}
     prototype_root = args.root / "Resources" / "Prototypes"
     check_names = args.require_prototype_names or args.prototype_name_report
@@ -483,9 +490,13 @@ def main():
     # Map rendering asks for descriptions of technical spawners even when the
     # prototype has no description field. Keep those explicit Russian fallbacks
     # visible to the runtime without treating them as accidental extra keys.
+    entity_keys = {
+        values.get("localizationId", f"ent-{entity_id}")
+        for entity_id, values in all_sources.items()
+    }
     runtime_desc = {
         field for field in ru_only
-        if field.startswith("ent-") and field.endswith(".desc")
+        if field.startswith("ent-") and field.endswith(".desc") and field[:-5] in entity_keys
     }
     stale = sorted(ru_only - yaml_backed - runtime_desc)
     yaml_variables = [f"{field}: YAML source supplies no variables"
