@@ -91,4 +91,3 @@ public sealed partial class AccessibilityTab : Control
     }
     // rat-edit end
 }
-
