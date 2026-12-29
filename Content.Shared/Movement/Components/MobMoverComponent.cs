@@ -48,7 +48,7 @@ namespace Content.Shared.Movement.Components
             {
                 if (MathHelper.CloseToPercent(GrabRange, value)) return;
                 GrabRange = value;
-                Dirty();
+                IoCManager.Resolve<IEntityManager>().Dirty(Owner, this); // rat-edit: Space-Toolbox removed Component.Dirty()
             }
         }
 
@@ -60,7 +60,7 @@ namespace Content.Shared.Movement.Components
             {
                 if (MathHelper.CloseToPercent(PushStrength, value)) return;
                 PushStrength = value;
-                Dirty();
+                IoCManager.Resolve<IEntityManager>().Dirty(Owner, this); // rat-edit: Space-Toolbox removed Component.Dirty()
             }
         }
     }
