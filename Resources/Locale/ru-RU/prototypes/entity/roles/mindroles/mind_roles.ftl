@@ -31,7 +31,7 @@ ent-MindRoleGhostRoleTeamAntagonist = Роль призрака (Командн�
 ent-MindRoleGhostRoleTeamAntagonistFlock = Роль призрака (Командный антагонист)
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleJob = Роль работа
+ent-MindRoleJob = Роль сотрудника
     .desc = { ent-BaseMindRole.desc }
 
 ent-MindRoleSiliconBrain = Роль мозг борга

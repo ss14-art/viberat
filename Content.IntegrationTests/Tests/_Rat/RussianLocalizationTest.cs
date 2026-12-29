@@ -3,6 +3,7 @@ using Content.IntegrationTests.Fixtures.Attributes;
 using Robust.Shared.Localization;
 using Robust.Shared;
 using Content.Client.Options.UI;
+using Content.Shared.Roles;
 
 namespace Content.IntegrationTests;
 
@@ -15,6 +16,12 @@ public sealed class RussianLocalizationTest : GameTest
     {
         Assert.That(_localization.DefaultCulture?.Name, Is.EqualTo("ru-RU"));
         Assert.That(_localization.GetString("generic-confirm"), Is.EqualTo("Подтвердить"));
+    }
+
+    [Test]
+    public void EmptyJobNameDoesNotRequestLocalization()
+    {
+        Assert.That(new JobPrototype().LocalizedName, Is.Empty);
     }
 
     [Test]
