@@ -1,46 +1,46 @@
-ent-CrateEngineeringAMEShielding = Упакованный ящик реактора антиматерии
-    .desc = 9 частей для основного корпуса реактора антиматерии или для расширения существующего.
+ent-CrateEngineeringAMEShielding = ящик компонентов ДАМ
+    .desc = 9 частей для создания нового или расширения существующего двигателя антиматерии.
     .suffix = { ent-CrateBaseSecure.suffix }
 
-ent-CrateEngineeringAMEJar = ящик для хранения антиматерии
+ent-CrateEngineeringAMEJar = ящик антиматериевого топлива
     .desc = 3 банки антивещества, для заправки реактора антивещества.
     .suffix = { ent-CrateBaseSecure.suffix }
 
-ent-CrateEngineeringAMEControl = блок управления антиматерией
-    .desc = Блок управления реактором антиматерии.
+ent-CrateEngineeringAMEControl = ящик с контроллером управления ДАМ
+    .desc = Управляющий компьютер ДАМ.
     .suffix = { ent-CrateBaseSecure.suffix }
 
-ent-CrateEngineeringSingularityEmitter = ящик для излучателей
-    .desc = Излучатель, лучше всего используемый для двигателей сингулярности.
+ent-CrateEngineeringSingularityEmitter = ящик с эмиттером
+    .desc = Эмиттер, используемый в сингулярном двигателе.
     .suffix = { ent-CrateBaseSecure.suffix }
 
-ent-CrateEngineeringSingularityCollector = ящик коллектора излучения
-    .desc = Коллектор излучения, лучше всего используемый для двигателей сингулярности. Плазма включена.
+ent-CrateEngineeringSingularityCollector = ящик с коллектором радиации
+    .desc = Коллектор для радиации, используемый в сингулярном двигателе. Плазма входит в комплект.
     .suffix = { ent-CrateBaseSecure.suffix }
 
-ent-CrateEngineeringSingularityContainment = ящик генератора поля сдерживания
-    .desc = Генератор поля сдерживания, держит сингуло в подчинении.
+ent-CrateEngineeringSingularityContainment = ящик с генератором сдерживающего поля
+    .desc = Генератор сдерживающего поля, удерживает сингулярность под контролем.
     .suffix = { ent-CrateBaseSecure.suffix }
 
-ent-CrateEngineeringSingularityGenerator = генератор сингулярности
-    .desc = Генератор сингулярности, мать зверя.
+ent-CrateEngineeringSingularityGenerator = ящик с генератором сингулярности
+    .desc = Генератор сингулярности, матерь монстра.
     .suffix = { ent-CrateBaseSecure.suffix }
 
-ent-CrateEngineeringParticleAccelerator = ящик для досок ПА
-    .desc = Сложный для установки, но вознаграждающий как хуй. Содержит платы для всех компонентов ускорителя частиц.
+ent-CrateEngineeringParticleAccelerator = ящик с ускорителем частиц
+    .desc = Сложная в настройке, но чертовски полезная.
     .suffix = { ent-CrateBaseSecure.suffix }
 
-ent-CrateEngineeringSolar = ящик солнечной сборки
-    .desc = Комплект с солнечными пакетами и стеклом для строительства десяти солнечных панелей.
+ent-CrateEngineeringSolar = ящик сборных солнечных панелей
+    .desc = Набор с упаковками и стеклом для строительства десяти солнечных панелей.
 
-ent-CrateEngineeringTeslaGenerator = ящик генератора тесла
-    .desc = Генератор Тесла. Боже, спаси тебя.
+ent-CrateEngineeringTeslaGenerator = ящик с генератором Теслы
+    .desc = Генератор Теслы. Храни вас Господь.
     .suffix = { ent-CrateBaseSecure.suffix }
 
-ent-CrateEngineeringTeslaCoil = ящик с катушкой тесла
-    .desc = Катушка Тесла. Притягивает молнии и генерирует из них энергию.
+ent-CrateEngineeringTeslaCoil = ящик с катушкой Теслы
+    .desc = Катушка Теслы. Притягивает молнии и вырабатывает из них энергию.
     .suffix = { ent-CrateBaseSecure.suffix }
 
-ent-CrateEngineeringTeslaGroundingRod = стержневой ящик для заземления теслы
-    .desc = Заземляющий стержень, лучше всего для молниезащиты.
+ent-CrateEngineeringTeslaGroundingRod = ящик с заземляющим стержнем Теслы
+    .desc = Заземляющий стержень, идеален для защиты от молний.
     .suffix = { ent-CrateBaseSecure.suffix }

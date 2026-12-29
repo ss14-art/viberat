@@ -1,50 +1,50 @@
-ent-CrateEngineeringGear = ящик инженерного снаряжения
-    .desc = Различные инженерные части.
+ent-CrateEngineeringGear = ящик инженерного оборудования
+    .desc = Различные инженерные компоненты.
 
-ent-CrateEngineeringToolbox = ящик для инструментов
-    .desc = Два механических и два электрических ящика.
+ent-CrateEngineeringToolbox = ящик ящиков для инструментов
+    .desc = Два обычных и два электромонтажных ящика для инструментов.
 
-ent-CrateEngineeringCableLV = LV кабельный ящик
-    .desc = 3 катушки кабелей LV.
+ent-CrateEngineeringCableLV = ящик кабеля НВ
+    .desc = 3 мотка низковольтного кабеля.
 
-ent-CrateEngineeringCableMV = кабельный ящик MV
-    .desc = 3 катушки кабелей MV.
+ent-CrateEngineeringCableMV = ящик кабеля СВ
+    .desc = 3 мотка средневольтного кабеля.
 
-ent-CrateEngineeringCableHV = HV кабельный ящик
-    .desc = 3 катушки кабелей HV.
+ent-CrateEngineeringCableHV = ящик кабеля ВВ
+    .desc = 3 мотка высоковольтного кабеля.
 
-ent-CrateEngineeringFoamGrenade = герметичный гранатовый ящик
-    .desc = 5 металлических герметичных гранат.
+ent-CrateEngineeringFoamGrenade = ящик герметизирующих гранат
+    .desc = 5 гранат с металлопенным герметиком.
     .suffix = { ent-CrateBaseSecure.suffix }
 
-ent-CrateEngineeringCableBulk = кабельная коробка
-    .desc = 2 катушки для каждого типа кабеля.
+ent-CrateEngineeringCableBulk = ящик кабеля различного вольтажа
+    .desc = 2 мотка кабеля каждого типа.
 
-ent-CrateEngineeringElectricalSupplies = ящик электроснабжения
-    .desc = NT не несет ответственности за любые внутренние конфликты на рабочем месте, связанные с изолированными перчатками, включенными в эти ящики.
+ent-CrateEngineeringElectricalSupplies = ящик электромонтажного снаряжения
+    .desc = NT не несёт ответственности за любые рабочие конфликты, связанные с изолированными перчатками, входящими в комплект этих ящиков.
 
-ent-CrateEngineeringStationBeaconBundle = станция маяковый связок
-    .desc = Каталог, содержащий 5 сборок маяковых станций для изменения карты станции.
+ent-CrateEngineeringStationBeaconBundle = набор станционных маяков
+    .desc = Ящик, содержащий 5 корпусов станционных маяков для модификации карты станции.
 
-ent-CrateAirlockKit = комплект для воздушного замка
-    .desc = Комплект для строительства 6 шлюзов, не включает инструменты.
+ent-CrateAirlockKit = ящик компонентов шлюза
+    .desc = Набор для строительства 6 воздушных шлюзов, инструменты в комплект не входят.
 
-ent-CrateRCDAmmo = ящик для сжатого вещества
+ent-CrateRCDAmmo = ящик зарядов РСУ
     .desc = Содержит три картриджа из сжатого вещества.
 
-ent-CrateRCD = ящик КОД
-    .desc = ящик, содержащий одно быстрое строительное устройство.
+ent-CrateRCD = ящик РСУ
+    .desc = Ящик, содержащий одно ручное строительное устройство.
     .suffix = { ent-CrateBaseSecure.suffix }
 
-ent-CrateParticleDecelerators = Частичные замедлители ящика
+ent-CrateParticleDecelerators = ящик с замедлителями частиц
     .desc = Ячейка, содержащая 3 декелятора частиц.
     .suffix = { ent-CrateBaseSecure.suffix }
 
-ent-CrateEngineeringSpaceHeater = космический нагреватель
-    .desc = Содержит космический нагреватель для климат-контроля.
+ent-CrateEngineeringSpaceHeater = ящик с термостатом
+    .desc = Содержит термостат для климат-контроля.
 
-ent-CrateTechBoardRandom = избыточные доски
-    .desc = Излишки досок откуда-то.
+ent-CrateTechBoardRandom = излишки плат
+    .desc = Откуда-то взятые излишки плат.
 
-ent-CrateAirGrenade = ящик с воздушными гранатами
-    .desc = Коробка с 3 воздушными гранатами.
+ent-CrateAirGrenade = ящик воздушных гранат
+    .desc = Ящик, содержащий 3 воздушные гранаты.
