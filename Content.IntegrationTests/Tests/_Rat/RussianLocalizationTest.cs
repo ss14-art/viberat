@@ -4,12 +4,14 @@ using Robust.Shared.Localization;
 using Robust.Shared;
 using Content.Client.Options.UI;
 using Content.Shared.Roles;
+using Robust.Shared.Prototypes;
 
 namespace Content.IntegrationTests;
 
 public sealed class RussianLocalizationTest : GameTest
 {
     [SidedDependency(Side.Server)] private ILocalizationManager _localization = null!;
+    [SidedDependency(Side.Server)] private IPrototypeManager _prototypes = null!;
 
     [Test]
     public void UsesRussianByDefault()
@@ -19,9 +21,9 @@ public sealed class RussianLocalizationTest : GameTest
     }
 
     [Test]
-    public void EmptyJobNameDoesNotRequestLocalization()
+    public void JobNameIsLocalized()
     {
-        Assert.That(new JobPrototype().LocalizedName, Is.Empty);
+        Assert.That(_prototypes.Index<JobPrototype>("Passenger").LocalizedName, Is.EqualTo("Пассажир"));
     }
 
     [Test]
