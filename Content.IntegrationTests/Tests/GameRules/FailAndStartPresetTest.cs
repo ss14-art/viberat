@@ -117,7 +117,7 @@ public sealed class FailAndStartPresetTest : GameTest
         }
 
         // Clear the preset override
-        _sTicker.SetGamePreset((GamePresetPrototype?)null);
+        await Server.WaitPost(() => _sTicker.SetGamePreset((GamePresetPrototype?)null));
     }
 }
 
