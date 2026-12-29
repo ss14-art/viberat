@@ -1,31 +1,31 @@
 ent-SpawnMobXenoBurrower = Ксено Спаунер
     .suffix = Злоумышленник
 
-    .desc = Служебная сущность «SpawnMobXenoBurrower».
+    .desc = { "" }
 ent-SpawnMobXenoDrone = Ксено Спаунер
     .suffix = Дрон
 
-    .desc = Служебная сущность «SpawnMobXenoDrone».
+    .desc = { "" }
 ent-SpawnMobXenoPraetorian = Ксено Спаунер
     .suffix = преторианец
 
-    .desc = Служебная сущность «SpawnMobXenoPraetorian».
+    .desc = { "" }
 ent-SpawnMobXenoQueen = Ксено Спаунер
     .suffix = Королева
 
-    .desc = Служебная сущность «SpawnMobXenoQueen».
+    .desc = { "" }
 ent-SpawnMobXenoRavager = Ксено Спаунер
     .suffix = Опустошитель
 
-    .desc = Служебная сущность «SpawnMobXenoRavager».
+    .desc = { "" }
 ent-SpawnMobXenoRunner = Ксено Спаунер
     .suffix = бегун
 
-    .desc = Служебная сущность «SpawnMobXenoRunner».
+    .desc = { "" }
 ent-SpawnMobXenoSpitter = Ксено Спаунер
     .suffix = Слюнявчик
 
-    .desc = Служебная сущность «SpawnMobXenoSpitter».
+    .desc = { "" }
 ent-SpawnMobXenoLonePraetorian = Ксено Спаунер
     .suffix = Исполнительный директор, Exo Station
-    .desc = Служебная сущность «SpawnMobXenoLonePraetorian».
+    .desc = { "" }

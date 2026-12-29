@@ -6,187 +6,187 @@ ent-SpawnPointObserver = спавнер наблюдатели
 ent-SpawnPointLatejoin = спавн позднее присоединение
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointLatejoin».
+    .desc = { "" }
 ent-SpawnPointAnyJob = точка появления любой должности
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointAnyJob».
+    .desc = { "" }
 ent-SpawnPointQuartermaster = квартирмейстер
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointQuartermaster».
+    .desc = { "" }
 ent-SpawnPointCargoTechnician = грузчик
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointCargoTechnician».
+    .desc = { "" }
 ent-SpawnPointSalvageSpecialist = утилизатор
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointSalvageSpecialist».
+    .desc = { "" }
 ent-SpawnPointPassenger = ассистент
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointPassenger».
+    .desc = { "" }
 ent-SpawnPointTechnicalAssistant = технический ассистент
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointTechnicalAssistant».
+    .desc = { "" }
 ent-SpawnPointMedicalIntern = интерн
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointMedicalIntern».
+    .desc = { "" }
 ent-SpawnPointSecurityCadet = кадет СБ
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointSecurityCadet».
+    .desc = { "" }
 ent-SpawnPointResearchAssistant = научный ассистент
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointResearchAssistant».
+    .desc = { "" }
 ent-SpawnPointServiceWorker = сервисный работник
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointServiceWorker».
+    .desc = { "" }
 ent-SpawnPointBartender = бармен
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointBartender».
+    .desc = { "" }
 ent-SpawnPointChef = шеф-повар
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointChef».
+    .desc = { "" }
 ent-SpawnPointBotanist = ботаник
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointBotanist».
+    .desc = { "" }
 ent-SpawnPointClown = клоун
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointClown».
+    .desc = { "" }
 ent-SpawnPointMime = мим
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointMime».
+    .desc = { "" }
 ent-SpawnPointChaplain = священник
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointChaplain».
+    .desc = { "" }
 ent-SpawnPointLibrarian = библиотекарь
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointLibrarian».
+    .desc = { "" }
 ent-SpawnPointLawyer = адвокат
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointLawyer».
+    .desc = { "" }
 ent-SpawnPointJanitor = уборщик
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointJanitor».
+    .desc = { "" }
 ent-SpawnPointMusician = музыкант
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointMusician».
+    .desc = { "" }
 ent-SpawnPointBorg = борг
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointBorg».
+    .desc = { "" }
 ent-SpawnPointCaptain = капитан
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointCaptain».
+    .desc = { "" }
 ent-SpawnPointHeadOfPersonnel = глава персонала
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointHeadOfPersonnel».
+    .desc = { "" }
 ent-SpawnPointChiefEngineer = старший инженер
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointChiefEngineer».
+    .desc = { "" }
 ent-SpawnPointStationEngineer = инженер
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointStationEngineer».
+    .desc = { "" }
 ent-SpawnPointAtmos = атмосферный техник
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointAtmos».
+    .desc = { "" }
 ent-SpawnPointChiefMedicalOfficer = главный врач
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointChiefMedicalOfficer».
+    .desc = { "" }
 ent-SpawnPointMedicalDoctor = врач
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointMedicalDoctor».
+    .desc = { "" }
 ent-SpawnPointParamedic = парамедик
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointParamedic».
+    .desc = { "" }
 ent-SpawnPointChemist = химик
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointChemist».
+    .desc = { "" }
 ent-SpawnPointResearchDirector = научный руководитель
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointResearchDirector».
+    .desc = { "" }
 ent-SpawnPointScientist = учёный
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointScientist».
+    .desc = { "" }
 ent-SpawnPointHeadOfSecurity = глава службы безопасности
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointHeadOfSecurity».
+    .desc = { "" }
 ent-SpawnPointWarden = смотритель
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointWarden».
+    .desc = { "" }
 ent-SpawnPointSecurityOfficer = офицер СБ
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointSecurityOfficer».
+    .desc = { "" }
 ent-SpawnPointDetective = детектив
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointDetective».
+    .desc = { "" }
 ent-SpawnPointBrigmedic = бригмедик
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointBrigmedic».
+    .desc = { "" }
 ent-SpawnPointERTLeader = лидер ОБР
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointERTLeader».
+    .desc = { "" }
 ent-SpawnPointERTChaplain = священник ОБР
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointERTChaplain».
+    .desc = { "" }
 ent-SpawnPointERTEngineer = инженер ОБР
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointERTEngineer».
+    .desc = { "" }
 ent-SpawnPointERTMedical = медик ОБР
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointERTMedical».
+    .desc = { "" }
 ent-SpawnPointERTSecurity = офицер безопасности ОБР
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointERTSecurity».
+    .desc = { "" }
 ent-SpawnPointERTJanitor = уборщик ОБР
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointERTJanitor».
+    .desc = { "" }
 ent-SpawnPointReporter = репортёр
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointReporter».
+    .desc = { "" }
 ent-SpawnPointPsychologist = психолог
     .suffix = { ent-SpawnPointJobBase.suffix }
 
-    .desc = Служебная сущность «SpawnPointPsychologist».
+    .desc = { "" }
 ent-SpawnPointTramDriver = водитель трамвая
     .suffix = { ent-SpawnPointJobBase.suffix }
-    .desc = Служебная сущность «SpawnPointTramDriver».
+    .desc = { "" }

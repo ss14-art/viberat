@@ -7,7 +7,7 @@ ent-SpawnMobBehonker = спавнер бехонкера
 ent-SpawnMobBoxingKangaroo = спавнер кенгуру-боксёр
     .suffix = враждебный
 
-    .desc = Служебная сущность «SpawnMobBoxingKangaroo».
+    .desc = { "" }
 ent-SpawnMobHellspawn = спавнер адского отродья
 
 ent-SpawnMobKangaroo = спавнер космический кенгуру

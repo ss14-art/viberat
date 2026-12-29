@@ -1,87 +1,87 @@
 ent-SpawnMobAlexander = спавнер свиньи Александра
     .suffix = Шеф-повар Пет
 
-    .desc = Служебная сущность «SpawnMobAlexander».
+    .desc = { "" }
 ent-SpawnMobBandito = спавнер хорька Бандито
     .suffix = RD Pet
 
-    .desc = Служебная сущность «SpawnMobBandito».
+    .desc = { "" }
 ent-SpawnMobCat = спавнер кота
     .suffix = CMO Pet
 
-    .desc = Служебная сущность «SpawnMobCat».
+    .desc = { "" }
 ent-SpawnMobCatBingus = спавнер кота Бингуса
     .suffix = CMO Pet
 
-    .desc = Служебная сущность «SpawnMobCatBingus».
+    .desc = { "" }
 ent-SpawnMobCatException = спавнер кота Эксепшена
     .suffix = CMO Pet
 
-    .desc = Служебная сущность «SpawnMobCatException».
+    .desc = { "" }
 ent-SpawnMobCatFloppa = спавнер каракала Шлёпы
     .suffix = CMO Pet
 
-    .desc = Служебная сущность «SpawnMobCatFloppa».
+    .desc = { "" }
 ent-SpawnMobCatRuntime = спавнер кота Рантайма
     .suffix = CMO Pet
 
-    .desc = Служебная сущность «SpawnMobCatRuntime».
+    .desc = { "" }
 ent-SpawnMobCorgi = спавнер корги
     .suffix = Петт Хоппер
 
-    .desc = Служебная сущность «SpawnMobCorgi».
+    .desc = { "" }
 ent-SpawnMobCorgiMouse = спавнер мыши разработчика
     .suffix = Dev Map Pet, Админ
 
-    .desc = Служебная сущность «SpawnMobCorgiMouse».
+    .desc = { "" }
 ent-SpawnMobCrabAtmos = спавнер краба Тропико
     .suffix = Атмос Пет
 
-    .desc = Служебная сущность «SpawnMobCrabAtmos».
+    .desc = { "" }
 ent-SpawnMobFoxRenault = спавнер лисы Алисы
     .suffix = Капитан Пэт
 
-    .desc = Служебная сущность «SpawnMobFoxRenault».
+    .desc = { "" }
 ent-SpawnMobMcGriff = спавнер пса МакГриффа
     .suffix = Страж Пет
 
-    .desc = Служебная сущность «SpawnMobMcGriff».
+    .desc = { "" }
 ent-SpawnMobHamsterHamlet = спавнер хомяка Гамлета
     .suffix = Мост Пет (Crate)
 
-    .desc = Служебная сущность «SpawnMobHamsterHamlet».
+    .desc = { "" }
 ent-SpawnMobKangarooWillow = спавнер кенгуру Уиллоу
     .suffix = Боксер Пет
 
-    .desc = Служебная сущность «SpawnMobKangarooWillow».
+    .desc = { "" }
 ent-SpawnMobMonkeyPunpun = спавнер обезьяны Пун Пуна
     .suffix = Бармен Пет
 
-    .desc = Служебная сущность «SpawnMobMonkeyPunpun».
+    .desc = { "" }
 ent-SpawnMobPollyParrot = спавнер Полли
     .suffix = CE Pet
 
-    .desc = Служебная сущность «SpawnMobPollyParrot».
+    .desc = { "" }
 ent-SpawnMobPossumMorty = спавнер опоссума Морти
     .suffix = Морг Петт
 
-    .desc = Служебная сущность «SpawnMobPossumMorty».
+    .desc = { "" }
 ent-SpawnMobRaccoonMorticia = спавнер енота Мортиши
     .suffix = QM Петт
 
-    .desc = Служебная сущность «SpawnMobRaccoonMorticia».
+    .desc = { "" }
 ent-SpawnMobShiva = спавнер паука Шивы
     .suffix = Охранный питомец
 
-    .desc = Служебная сущность «SpawnMobShiva».
+    .desc = { "" }
 ent-SpawnMobSlothPaperwork = спавнер ленивца Пэйперворка
     .suffix = Библиотекарь Пет
 
-    .desc = Служебная сущность «SpawnMobSlothPaperwork».
+    .desc = { "" }
 ent-SpawnMobSmile = спавнер слайма Смайла
     .suffix = Наука Петти
 
-    .desc = Служебная сущность «SpawnMobSmile».
+    .desc = { "" }
 ent-SpawnMobWalter = спавнер пса Уолтера
     .suffix = Химия Пётр
-    .desc = Служебная сущность «SpawnMobWalter».
+    .desc = { "" }
