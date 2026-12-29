@@ -1,46 +1,46 @@
 ent-BaseMindRole = Роль разума
     .desc = Сущность роли разума
 
-ent-MindRoleObserver = Роль наблюдателя
+ent-MindRoleObserver = Роль наблюдатель
     .desc = { ent-BaseMindRole.desc }
 
 ent-MindRoleGhostRoleNeutral = Роль призрака
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleGhostRoleFamiliar = Призрачная роль (Familiar)
+ent-MindRoleGhostRoleFamiliar = Роль призрака (Фамильяр)
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleGhostRoleFreeAgent = Призрачная роль (Free Agent)
+ent-MindRoleGhostRoleFreeAgent = Роль призрака (Свободный агент)
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleGhostRoleFreeAgentHarmless = Призрачная роль (Free Agent)
+ent-MindRoleGhostRoleFreeAgentHarmless = Роль призрака (Свободный агент)
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleGhostRoleSilicon = Роль призрака (Силикон)
+ent-MindRoleGhostRoleSilicon = Роль призрака (Синтетик)
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleGhostRoleSiliconAntagonist = Роль призрака (Силиконовый антагонист)
+ent-MindRoleGhostRoleSiliconAntagonist = Роль призрака (Синтетик антагонист)
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleGhostRoleSoloAntagonist = Роль призрака (соло-антагонист)
+ent-MindRoleGhostRoleSoloAntagonist = Роль призрака (Соло-антагонист)
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleGhostRoleTeamAntagonist = Призрачная роль (командный антагонист)
+ent-MindRoleGhostRoleTeamAntagonist = Роль призрака (Командный антагонист)
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleGhostRoleTeamAntagonistFlock = Призрачная роль (командный антагонист)
+ent-MindRoleGhostRoleTeamAntagonistFlock = Роль призрака (Командный антагонист)
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleJob = Роль работы
+ent-MindRoleJob = Роль работа
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleSiliconBrain = Роль мозга боргов
+ent-MindRoleSiliconBrain = Роль мозг борга
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleSubvertedSilicon = Силиконовая роль
+ent-MindRoleSubvertedSilicon = Роль дефектный синтетик
     .desc = Сущность роли разума
 
-ent-MindRoleDragon = Роль дракона
+ent-MindRoleDragon = Роль дракон
     .desc = { ent-BaseMindRole.desc }
 
 ent-MindRoleNinja = Космический ниндзя
@@ -52,13 +52,13 @@ ent-MindRoleParadoxClone = Парадоксальные клоны
 ent-MindRoleNukeops = Оперативная роль Nukeops
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleNukeopsMedic = Роль нукеопов в медицине
+ent-MindRoleNukeopsMedic = Роль медик ядерных оперативников
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleNukeopsCommander = Роль командира Nukeops
+ent-MindRoleNukeopsCommander = Роль командир ядерных оперативников
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleLoneops = Оперативная роль Loneops
+ent-MindRoleLoneops = Роль одиночного ядерного оперативника
     .desc = { ent-BaseMindRole.desc }
 
 ent-MindRoleNukeopsReinforcement = Роль ядерного оружия
@@ -67,7 +67,7 @@ ent-MindRoleNukeopsReinforcement = Роль ядерного оружия
 ent-MindRoleHeadRevolutionary = Революционная роль главы
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleRevolutionary = Революционная роль
+ent-MindRoleRevolutionary = Роль революционер
     .desc = { ent-BaseMindRole.desc }
 
 ent-MindRoleSurvivor = Роль выжившего
@@ -79,22 +79,22 @@ ent-MindRoleThief = Роль вора
 ent-MindRoleTraitor = Роль предателя
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleTraitorSleeper = Спящий агент Роль
+ent-MindRoleTraitorSleeper = Роль спящий агент
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleTraitorReinforcement = Роль синдиката в укреплении
+ent-MindRoleTraitorReinforcement = Роль подкрепление Синдикат
     .desc = { ent-BaseMindRole.desc }
 
 ent-MindRoleWizard = Роль волшебника
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleMothershipCore = Главная роль Mothership
+ent-MindRoleMothershipCore = Роль ядра корабля-матки
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleXenoborg = Роль Ксеноборга
+ent-MindRoleXenoborg = Роль ксеноборга
     .desc = { ent-BaseMindRole.desc }
 
-ent-MindRoleInitialInfected = Первоначальная инфицированная роль
+ent-MindRoleInitialInfected = Роль нулевой пациент
     .desc = { ent-BaseMindRole.desc }
 
 ent-MindRoleZombie = Роль зомби
