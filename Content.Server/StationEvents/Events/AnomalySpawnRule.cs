@@ -17,14 +17,12 @@ public sealed partial class AnomalySpawnRule : StationEventSystem<AnomalySpawnRu
 
     protected override void Added(Entity<AnomalySpawnRuleComponent, GameRuleComponent> ent, ref GameRuleAddedEvent args)
     {
-        if (!TryComp<StationEventComponent>(ent, out var stationEvent))
+        if (!HasComp<StationEventComponent>(ent)) // rat-edit
             return;
 
         var str = Loc.GetString("anomaly-spawn-event-announcement",
             ("sighting", Loc.GetString($"anomaly-spawn-sighting-{RobustRandom.Next(1, 6)}")));
-        stationEvent.StartAnnouncement = str;
-
-        base.Added(ent, ref args);
+        AnnounceAdded(ent, ref args, str); // rat-edit
     }
 
     protected override void Started(Entity<AnomalySpawnRuleComponent, GameRuleComponent> ent, ref GameRuleStartedEvent args)

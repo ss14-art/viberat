@@ -51534,7 +51534,7 @@ entities:
       parent: 2
       pos: 68.5,-34.5
     - type: NavMapBeacon
-      defaultText: Mini-Armory
+      text: Mini-Armory # // rat-edit
   - uid: 18100
     components:
     - type: Transform
@@ -51681,21 +51681,21 @@ entities:
       parent: 2
       pos: -46.5,-77.5
     - type: NavMapBeacon
-      defaultText: SW Escape Pod
+      text: SW Escape Pod # // rat-edit
   - uid: 16256
     components:
     - type: Transform
       parent: 2
       pos: -46.5,-13.5
     - type: NavMapBeacon
-      defaultText: NW Escape Pod
+      text: NW Escape Pod # // rat-edit
   - uid: 16678
     components:
     - type: Transform
       parent: 2
       pos: -5.5,-78.5
     - type: NavMapBeacon
-      defaultText: Southern Escape Pods
+      text: Southern Escape Pods # // rat-edit
 - proto: DefaultStationBeaconEvac
   entities:
   - uid: 16254
@@ -51781,7 +51781,7 @@ entities:
       parent: 2
       pos: 46.5,-17.5
     - type: NavMapBeacon
-      defaultText: Genpop
+      defaultText: station-beacon-genpop # // rat-edit
 - proto: DefaultStationBeaconPowerBank
   entities:
   - uid: 16248
@@ -51895,49 +51895,49 @@ entities:
       parent: 2
       pos: 34.5,-94.5
     - type: NavMapBeacon
-      defaultText: Cargo Telecoms
+      text: Cargo Telecoms # // rat-edit
   - uid: 2987
     components:
     - type: Transform
       parent: 2
       pos: 6.5,-24.5
     - type: NavMapBeacon
-      defaultText: Medical Telecoms
+      text: Medical Telecoms # // rat-edit
   - uid: 7294
     components:
     - type: Transform
       parent: 2
       pos: -25.5,-21.5
     - type: NavMapBeacon
-      defaultText: Science Telecoms
+      text: Science Telecoms # // rat-edit
   - uid: 13820
     components:
     - type: Transform
       parent: 2
       pos: 20.5,-61.5
     - type: NavMapBeacon
-      defaultText: Service Telecoms
+      text: Service Telecoms # // rat-edit
   - uid: 14253
     components:
     - type: Transform
       parent: 2
       pos: -45.5,-37.5
     - type: NavMapBeacon
-      defaultText: Command Telecoms
+      text: Command Telecoms # // rat-edit
   - uid: 15245
     components:
     - type: Transform
       parent: 2
       pos: -33.5,-45.5
     - type: NavMapBeacon
-      defaultText: Common Telecoms
+      text: Common Telecoms # // rat-edit
   - uid: 18114
     components:
     - type: Transform
       parent: 2
       pos: 52.5,-28.5
     - type: NavMapBeacon
-      defaultText: Security Telecoms
+      text: Security Telecoms # // rat-edit
 - proto: DefaultStationBeaconTheater
   entities:
   - uid: 16236
@@ -51946,7 +51946,7 @@ entities:
       parent: 2
       pos: -60.5,-62.5
     - type: NavMapBeacon
-      defaultText: Clown & Mime Room
+      text: Clown & Mime Room # // rat-edit
       color: '#9FED58FF'
   - uid: 16255
     components:
@@ -51954,7 +51954,7 @@ entities:
       parent: 2
       pos: -32.5,-23.5
     - type: NavMapBeacon
-      defaultText: Reporter
+      defaultText: station-beacon-reporter # // rat-edit
       color: '#9FED58FF'
 - proto: DefaultStationBeaconToolRoom
   entities:

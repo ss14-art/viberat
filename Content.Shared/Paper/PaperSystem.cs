@@ -53,7 +53,7 @@ public sealed partial class PaperSystem : EntitySystem
     {
         if (!string.IsNullOrEmpty(entity.Comp.Content))
         {
-            SetContent(entity, Loc.GetString(entity.Comp.Content));
+            SetContent(entity, Loc.TryGetString(entity.Comp.Content, out var text) ? text : entity.Comp.Content); // rat-edit: mapped papers may contain literal text
         }
     }
 

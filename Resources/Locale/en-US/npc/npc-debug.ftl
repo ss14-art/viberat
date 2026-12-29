@@ -9,3 +9,6 @@ npc-debug-overlay-window-path-polygons-checkbox = Polygons
 npc-debug-overlay-window-path-neighbors-checkbox = Neighbors
 npc-debug-overlay-window-path-route-costs-checkbox = Route costs
 npc-debug-overlay-window-path-routes-checkbox = Routes
+
+# // rat-edit: preserve the debug NPC's spoken line.
+npc-debug-random-less-speech = fuck!

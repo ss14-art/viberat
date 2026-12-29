@@ -30,7 +30,13 @@ public abstract partial class StationEventSystem<T> : GameRuleSystem<T> where T 
     }
 
     /// <inheritdoc/>
+    // rat-edit start
     protected override void Added(Entity<T, GameRuleComponent> ent, ref GameRuleAddedEvent args)
+        => AnnounceAdded(ent, ref args, null);
+
+    // Derived events can supply an already formatted announcement without overwriting the prototype key.
+    protected void AnnounceAdded(Entity<T, GameRuleComponent> ent, ref GameRuleAddedEvent args, string? announcement)
+    // rat-edit end
     {
         base.Added(ent, ref args);
 
@@ -42,8 +48,12 @@ public abstract partial class StationEventSystem<T> : GameRuleSystem<T> where T 
         // we don't want to send to players who aren't in game (i.e. in the lobby)
         Filter allPlayersInGame = Filter.Empty().AddWhere(GameTicker.UserHasJoinedGame);
 
-        if (stationEvent.StartAnnouncement != null)
-            ChatSystem.DispatchFilteredAnnouncement(allPlayersInGame, Loc.GetString(stationEvent.StartAnnouncement), playSound: false, colorOverride: stationEvent.StartAnnouncementColor);
+        // rat-edit start
+        if (announcement == null && stationEvent.StartAnnouncement != null)
+            announcement = Loc.GetString(stationEvent.StartAnnouncement);
+        if (announcement != null)
+            ChatSystem.DispatchFilteredAnnouncement(allPlayersInGame, announcement, playSound: false, colorOverride: stationEvent.StartAnnouncementColor);
+        // rat-edit end
 
         Audio.PlayGlobal(stationEvent.StartAudio, allPlayersInGame, true);
     }

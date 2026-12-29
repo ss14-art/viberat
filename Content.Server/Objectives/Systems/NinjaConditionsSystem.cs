@@ -19,6 +19,7 @@ public sealed partial class NinjaConditionsSystem : EntitySystem
     [Dependency] private NumberObjectiveSystem _number = default!;
     [Dependency] private IRobustRandom _random = default!;
     [Dependency] private SharedRoleSystem _roles = default!;
+    [Dependency] private WarpPointSystem _warps = default!; // rat-edit
 
     public override void Initialize()
     {
@@ -70,7 +71,7 @@ public sealed partial class NinjaConditionsSystem : EntitySystem
         }
         else
         {
-            title = Loc.GetString("objective-condition-spider-charge-title", ("location", Loc.GetString(warp.Location)));
+            title = Loc.GetString("objective-condition-spider-charge-title", ("location", _warps.GetDisplayLocation(comp.Target.Value, warp))); // rat-edit
         }
         _metaData.SetEntityName(uid, title, args.Meta);
     }

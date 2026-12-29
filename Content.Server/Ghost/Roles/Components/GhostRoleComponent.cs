@@ -34,7 +34,7 @@ public sealed partial class GhostRoleComponent : Component
     [Access(typeof(GhostRoleSystem), Other = AccessPermissions.ReadWriteExecute)] // FIXME Friends
     public string RoleName
     {
-        get => Loc.GetString(_roleName);
+        get => Loc.TryGetString(_roleName, out var text) ? text : _roleName; // rat-edit: runtime roles can supply display text
         set
         {
             _roleName = value;
@@ -46,7 +46,7 @@ public sealed partial class GhostRoleComponent : Component
     [Access(typeof(GhostRoleSystem), Other = AccessPermissions.ReadWriteExecute)] // FIXME Friends
     public string RoleDescription
     {
-        get => Loc.GetString(_roleDescription);
+        get => Loc.TryGetString(_roleDescription, out var text) ? text : _roleDescription; // rat-edit: runtime roles can supply display text
         set
         {
             _roleDescription = value;
@@ -105,4 +105,3 @@ public sealed partial class GhostRoleComponent : Component
     [Access(typeof(GhostRoleSystem), Other = AccessPermissions.ReadWriteExecute)] // also FIXME Friends
     public ProtoId<JobPrototype>? JobProto = null;
 }
-
