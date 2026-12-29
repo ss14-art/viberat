@@ -1,4 +1,4 @@
-ent-BaseCurtains = 
+ent-BaseCurtains =
     .desc = Скрывают то, что не должны видеть другие.
 
 
