@@ -79,7 +79,7 @@ public sealed partial class TeleportLocationsSystem : SharedTeleportLocationsSys
 
                 continue;
 
-            ent.Comp.AvailableWarps.Add(new TeleportPoint(Loc.GetString(warpPointComp.Location), GetNetEntity(warpEnt)));
+            ent.Comp.AvailableWarps.Add(new TeleportPoint(Content.Shared.Localizations.LocalizedText.Get(warpPointComp.Location), GetNetEntity(warpEnt)));
         }
 
         Dirty(ent);
