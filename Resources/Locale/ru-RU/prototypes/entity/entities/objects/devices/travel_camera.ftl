@@ -3,16 +3,16 @@ ent-TravelCamera = дорожная камера
 
 ent-BasePhotograph = фотография
 
-ent-PhotographBlack = фотография
+ent-PhotographBlack = фотография
 
-ent-PhotographRed = фотография
+ent-PhotographRed = фотография
 
-ent-PhotographBlue = фотография
+ent-PhotographBlue = фотография
 
-ent-PhotographGreen = фотография
+ent-PhotographGreen = фотография
 
-ent-PhotographYellow = фотография
+ent-PhotographYellow = фотография
 
-ent-PhotographPurple = фотография
+ent-PhotographPurple = фотография
 
-ent-PhotographRainbow = фотография
+ent-PhotographRainbow = фотография
