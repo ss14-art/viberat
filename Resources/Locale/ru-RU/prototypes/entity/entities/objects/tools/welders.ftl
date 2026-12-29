@@ -1,12 +1,12 @@
 ent-Welder = сварочный аппарат
     .desc = Плавит всё что угодно, пока заправлен. Не забывайте о защите глаз!
 
-ent-SolutionToolWelder = раствор
+ent-SolutionToolWelder = раствор
 
 ent-WelderIndustrial = промышленный сварочный аппарат
     .desc = Промышленный сварочный аппарат с увеличенным более чем вдвое запасом топлива.
 
-ent-SolutionToolWelderIndsutrial = раствор
+ent-SolutionToolWelderIndsutrial = раствор
 
 ent-WelderIndustrialAdvanced = продвинутый промышленный сварочный аппарат
     .desc = Продвинутый промышленный сварочный аппарат с увеличенным более чем вдвое запасом топлива и более мощным пламенем.
@@ -14,14 +14,14 @@ ent-WelderIndustrialAdvanced = продвинутый промышленный �
 ent-WelderExperimental = экспериментальный сварочный аппарат
     .desc = Экспериментальный сварочный аппарат, способный самостоятельно вырабатывать топливо, менее вреден для глаз.
 
-ent-SolutionToolWelderExperimental = раствор
+ent-SolutionToolWelderExperimental = раствор
 
 ent-WelderMini = аварийный сварочный аппарат
     .desc = Миниатюрный сварочный аппарат, используемый во время чрезвычайных ситуаций.
 
-ent-SolutionToolWelderMiniEmergency = раствор
+ent-SolutionToolWelderMiniEmergency = раствор
 
-ent-SolutionToolWelderMini = раствор
+ent-SolutionToolWelderMini = раствор
 
 ent-RefuelingWelder = самозаполняющийся сварочный аппарат
     .desc = Медленный сварочный аппарат, который постепенно пополняет запас топлива сам.
