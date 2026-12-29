@@ -10,7 +10,7 @@ ent-FloraRockSolid = { ent-BaseRock }
 ent-FloraStalagmite = сталагмит
     .desc = Природные каменные шипы.
 
-ent-FloraGreyStalagmite = сталагмит
+ent-FloraGreyStalagmite = сталагмит
     .desc = { ent-FloraStalagmite.desc }
 
 ent-FloraTree = дерево
