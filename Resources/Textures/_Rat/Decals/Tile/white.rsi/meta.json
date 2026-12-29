@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "license": "Custom",
+  "copyright": "Created by odlieerr (Discord) | Odleer (Space Station 14). All rights reserved. Author retains full copyright and the unrestricted right to use, modify, and distribute these assets in any project. Unauthorized use, reproduction, or distribution without the author's permission is prohibited.",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "corner_ne"
+    },
+    {
+      "name": "corner_nw"
+    },
+    {
+      "name": "corner_se"
+    },
+    {
+      "name": "corner_small_ne"
+    },
+    {
+      "name": "corner_small_nw"
+    },
+    {
+      "name": "corner_small_se"
+    },
+    {
+      "name": "corner_small_sw"
+    },
+    {
+      "name": "corner_sw"
+    },
+    {
+      "name": "full"
+    },
+    {
+      "name": "line_e"
+    },
+    {
+      "name": "line_n"
+    },
+    {
+      "name": "line_s"
+    },
+    {
+      "name": "line_w"
+    }
+  ]
+}

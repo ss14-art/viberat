@@ -1,0 +1,21 @@
+- files:
+  - dark_base.png
+  - dark_horizontal.png
+  - dark_mesh.png
+  - dark_mono.png
+  - dark_vent.png
+  - dark_vertical.png
+  - gray_base.png
+  - gray_horizontal.png
+  - gray_mesh.png
+  - gray_mono.png
+  - gray_vent.png
+  - gray_vertical.png
+  - white_base.png
+  - white_horizontal.png
+  - white_mesh.png
+  - white_mono.png
+  - white_vent.png
+  - white_vertical.png
+  license: "Custom"
+  copyright: "Created by odlieerr (Discord) | Odleer (GitHub). All rights reserved. Author retains full copyright and the unrestricted right to use, modify, and distribute these assets in any project. Unauthorized use, reproduction, or distribution without the author's permission is prohibited."

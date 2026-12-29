@@ -1,0 +1,233 @@
+# Outline
+- type: decal
+  id: RatOverlaysOutlineBox
+  tags: ["station", "markings"]
+  defaultCustomColor: true
+  sprite:
+    sprite: _Rat/Decals/Overlays/outline.rsi
+    state: box
+
+- type: decal
+  id: RatOverlaysOutlineCornerNE
+  tags: ["station", "markings"]
+  defaultCustomColor: true
+  sprite:
+    sprite: _Rat/Decals/Overlays/outline.rsi
+    state: corner_ne
+
+- type: decal
+  id: RatOverlaysOutlineCornerNW
+  tags: ["station", "markings"]
+  defaultCustomColor: true
+  sprite:
+    sprite: _Rat/Decals/Overlays/outline.rsi
+    state: corner_nw
+
+- type: decal
+  id: RatOverlaysOutlineCornerSE
+  tags: ["station", "markings"]
+  defaultCustomColor: true
+  sprite:
+    sprite: _Rat/Decals/Overlays/outline.rsi
+    state: corner_se
+
+- type: decal
+  id: RatOverlaysOutlineCornerSW
+  tags: ["station", "markings"]
+  defaultCustomColor: true
+  sprite:
+    sprite: _Rat/Decals/Overlays/outline.rsi
+    state: corner_sw
+
+- type: decal
+  id: RatOverlaysOutlineEndE
+  tags: ["station", "markings"]
+  defaultCustomColor: true
+  sprite:
+    sprite: _Rat/Decals/Overlays/outline.rsi
+    state: end_e
+
+- type: decal
+  id: RatOverlaysOutlineEndN
+  tags: ["station", "markings"]
+  defaultCustomColor: true
+  sprite:
+    sprite: _Rat/Decals/Overlays/outline.rsi
+    state: end_n
+
+- type: decal
+  id: RatOverlaysOutlineEndS
+  tags: ["station", "markings"]
+  defaultCustomColor: true
+  sprite:
+    sprite: _Rat/Decals/Overlays/outline.rsi
+    state: end_s
+
+- type: decal
+  id: RatOverlaysOutlineEndW
+  tags: ["station", "markings"]
+  defaultCustomColor: true
+  sprite:
+    sprite: _Rat/Decals/Overlays/outline.rsi
+    state: end_w
+
+- type: decal
+  id: RatOverlaysOutlineInnerNE
+  tags: ["station", "markings"]
+  defaultCustomColor: true
+  sprite:
+    sprite: _Rat/Decals/Overlays/outline.rsi
+    state: inner_ne
+
+- type: decal
+  id: RatOverlaysOutlineInnerNW
+  tags: ["station", "markings"]
+  defaultCustomColor: true
+  sprite:
+    sprite: _Rat/Decals/Overlays/outline.rsi
+    state: inner_nw
+
+- type: decal
+  id: RatOverlaysOutlineInnerSE
+  tags: ["station", "markings"]
+  defaultCustomColor: true
+  sprite:
+    sprite: _Rat/Decals/Overlays/outline.rsi
+    state: inner_se
+
+- type: decal
+  id: RatOverlaysOutlineInnerSW
+  tags: ["station", "markings"]
+  defaultCustomColor: true
+  sprite:
+    sprite: _Rat/Decals/Overlays/outline.rsi
+    state: inner_sw
+
+- type: decal
+  id: RatOverlaysOutlineLineE
+  tags: ["station", "markings"]
+  defaultCustomColor: true
+  sprite:
+    sprite: _Rat/Decals/Overlays/outline.rsi
+    state: line_e
+
+- type: decal
+  id: RatOverlaysOutlineLineN
+  tags: ["station", "markings"]
+  defaultCustomColor: true
+  sprite:
+    sprite: _Rat/Decals/Overlays/outline.rsi
+    state: line_n
+
+- type: decal
+  id: RatOverlaysOutlineLineS
+  tags: ["station", "markings"]
+  defaultCustomColor: true
+  sprite:
+    sprite: _Rat/Decals/Overlays/outline.rsi
+    state: line_s
+
+- type: decal
+  id: RatOverlaysOutlineLineW
+  tags: ["station", "markings"]
+  defaultCustomColor: true
+  sprite:
+    sprite: _Rat/Decals/Overlays/outline.rsi
+    state: line_w
+
+# Inline
+- type: decal
+  id: RatOverlaysInlineCornerNE
+  tags: ["station", "markings"]
+  defaultCustomColor: true
+  sprite:
+    sprite: _Rat/Decals/Overlays/inline.rsi
+    state: corner_ne
+
+- type: decal
+  id: RatOverlaysInlineCornerNW
+  tags: ["station", "markings"]
+  defaultCustomColor: true
+  sprite:
+    sprite: _Rat/Decals/Overlays/inline.rsi
+    state: corner_nw
+
+- type: decal
+  id: RatOverlaysInlineCornerSE
+  tags: ["station", "markings"]
+  defaultCustomColor: true
+  sprite:
+    sprite: _Rat/Decals/Overlays/inline.rsi
+    state: corner_se
+
+- type: decal
+  id: RatOverlaysInlineCornerSW
+  tags: ["station", "markings"]
+  defaultCustomColor: true
+  sprite:
+    sprite: _Rat/Decals/Overlays/inline.rsi
+    state: corner_sw
+
+- type: decal
+  id: RatOverlaysInlineInnerNE
+  tags: ["station", "markings"]
+  defaultCustomColor: true
+  sprite:
+    sprite: _Rat/Decals/Overlays/inline.rsi
+    state: inner_ne
+
+- type: decal
+  id: RatOverlaysInlineInnerNW
+  tags: ["station", "markings"]
+  defaultCustomColor: true
+  sprite:
+    sprite: _Rat/Decals/Overlays/inline.rsi
+    state: inner_nw
+
+- type: decal
+  id: RatOverlaysInlineInnerSE
+  tags: ["station", "markings"]
+  defaultCustomColor: true
+  sprite:
+    sprite: _Rat/Decals/Overlays/inline.rsi
+    state: inner_se
+
+- type: decal
+  id: RatOverlaysInlineInnerSW
+  tags: ["station", "markings"]
+  defaultCustomColor: true
+  sprite:
+    sprite: _Rat/Decals/Overlays/inline.rsi
+    state: inner_sw
+
+- type: decal
+  id: RatOverlaysInlineLineE
+  tags: ["station", "markings"]
+  defaultCustomColor: true
+  sprite:
+    sprite: _Rat/Decals/Overlays/inline.rsi
+    state: line_e
+
+- type: decal
+  id: RatOverlaysInlineLineN
+  tags: ["station", "markings"]
+  defaultCustomColor: true
+  sprite:
+    sprite: _Rat/Decals/Overlays/inline.rsi
+    state: line_n
+
+- type: decal
+  id: RatOverlaysInlineLineS
+  tags: ["station", "markings"]
+  defaultCustomColor: true
+  sprite:
+    sprite: _Rat/Decals/Overlays/inline.rsi
+    state: line_s
+
+- type: decal
+  id: RatOverlaysInlineLineW
+  tags: ["station", "markings"]
+  defaultCustomColor: true
+  sprite:
+    sprite: _Rat/Decals/Overlays/inline.rsi
+    state: line_w

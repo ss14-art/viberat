@@ -1,0 +1,254 @@
+# Dark Vent
+- type: decal
+  id: RatVentDarkVentCornerNE
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/dark-vent.rsi
+    state: corner_ne
+
+- type: decal
+  id: RatVentDarkVentCornerNW
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/dark-vent.rsi
+    state: corner_nw
+
+- type: decal
+  id: RatVentDarkVentCornerSE
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/dark-vent.rsi
+    state: corner_se
+
+- type: decal
+  id: RatVentDarkVentCornerSW
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/dark-vent.rsi
+    state: corner_sw
+
+- type: decal
+  id: RatVentDarkVentCornerSmallNE
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/dark-vent.rsi
+    state: corner_small_ne
+
+- type: decal
+  id: RatVentDarkVentCornerSmallNW
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/dark-vent.rsi
+    state: corner_small_nw
+
+- type: decal
+  id: RatVentDarkVentCornerSmallSE
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/dark-vent.rsi
+    state: corner_small_se
+
+- type: decal
+  id: RatVentDarkVentCornerSmallSW
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/dark-vent.rsi
+    state: corner_small_sw
+
+- type: decal
+  id: RatVentDarkVentLineE
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/dark-vent.rsi
+    state: line_e
+
+- type: decal
+  id: RatVentDarkVentLineN
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/dark-vent.rsi
+    state: line_n
+
+- type: decal
+  id: RatVentDarkVentLineS
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/dark-vent.rsi
+    state: line_s
+
+- type: decal
+  id: RatVentDarkVentLineW
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/dark-vent.rsi
+    state: line_w
+
+# Gray Vent
+- type: decal
+  id: RatVentGrayVentCornerNE
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/gray-vent.rsi
+    state: corner_ne
+
+- type: decal
+  id: RatVentGrayVentCornerNW
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/gray-vent.rsi
+    state: corner_nw
+
+- type: decal
+  id: RatVentGrayVentCornerSE
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/gray-vent.rsi
+    state: corner_se
+
+- type: decal
+  id: RatVentGrayVentCornerSW
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/gray-vent.rsi
+    state: corner_sw
+
+- type: decal
+  id: RatVentGrayVentCornerSmallNE
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/gray-vent.rsi
+    state: corner_small_ne
+
+- type: decal
+  id: RatVentGrayVentCornerSmallNW
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/gray-vent.rsi
+    state: corner_small_nw
+
+- type: decal
+  id: RatVentGrayVentCornerSmallSE
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/gray-vent.rsi
+    state: corner_small_se
+
+- type: decal
+  id: RatVentGrayVentCornerSmallSW
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/gray-vent.rsi
+    state: corner_small_sw
+
+- type: decal
+  id: RatVentGrayVentLineE
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/gray-vent.rsi
+    state: line_e
+
+- type: decal
+  id: RatVentGrayVentLineN
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/gray-vent.rsi
+    state: line_n
+
+- type: decal
+  id: RatVentGrayVentLineS
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/gray-vent.rsi
+    state: line_s
+
+- type: decal
+  id: RatVentGrayVentLineW
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/gray-vent.rsi
+    state: line_w
+
+# White Vent
+- type: decal
+  id: RatVentWhiteVentCornerNE
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/white-vent.rsi
+    state: corner_ne
+
+- type: decal
+  id: RatVentWhiteVentCornerNW
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/white-vent.rsi
+    state: corner_nw
+
+- type: decal
+  id: RatVentWhiteVentCornerSE
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/white-vent.rsi
+    state: corner_se
+
+- type: decal
+  id: RatVentWhiteVentCornerSW
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/white-vent.rsi
+    state: corner_sw
+
+- type: decal
+  id: RatVentWhiteVentCornerSmallNE
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/white-vent.rsi
+    state: corner_small_ne
+
+- type: decal
+  id: RatVentWhiteVentCornerSmallNW
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/white-vent.rsi
+    state: corner_small_nw
+
+- type: decal
+  id: RatVentWhiteVentCornerSmallSE
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/white-vent.rsi
+    state: corner_small_se
+
+- type: decal
+  id: RatVentWhiteVentCornerSmallSW
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/white-vent.rsi
+    state: corner_small_sw
+
+- type: decal
+  id: RatVentWhiteVentLineE
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/white-vent.rsi
+    state: line_e
+
+- type: decal
+  id: RatVentWhiteVentLineN
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/white-vent.rsi
+    state: line_n
+
+- type: decal
+  id: RatVentWhiteVentLineS
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/white-vent.rsi
+    state: line_s
+
+- type: decal
+  id: RatVentWhiteVentLineW
+  tags: ["station", "markings"]
+  sprite:
+    sprite: _Rat/Decals/Vent/white-vent.rsi
+    state: line_w

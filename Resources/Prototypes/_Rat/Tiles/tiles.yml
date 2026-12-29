@@ -1,0 +1,164 @@
+#### GRAY
+- type: tile
+  id: FloorRatGrayBase
+  parent: BaseStationTile
+  name: tiles-rat-gray-floor-base
+  sprite: /Textures/_Rat/Tiles/gray_base.png
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemRatGrayBase
+
+- type: tile
+  id: FloorRatGrayHorizontal
+  parent: BaseStationTile
+  name: tiles-rat-gray-floor-horizontal
+  sprite: /Textures/_Rat/Tiles/gray_horizontal.png
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemRatGrayHorizontal
+
+- type: tile
+  id: FloorRatGrayVertical
+  parent: BaseStationTile
+  name: tiles-rat-gray-floor-vertical
+  sprite: /Textures/_Rat/Tiles/gray_vertical.png
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemRatGrayVertical
+
+- type: tile
+  id: FloorRatGrayMono
+  parent: BaseStationTile
+  name: tiles-rat-gray-floor-mono
+  sprite: /Textures/_Rat/Tiles/gray_mono.png
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemRatGrayMono
+
+- type: tile
+  id: FloorRatGrayMesh
+  parent: BaseStationTile
+  name: tiles-rat-gray-floor-mesh
+  sprite: /Textures/_Rat/Tiles/gray_mesh.png
+  footstepSounds:
+    collection: FootstepHull
+  itemDrop: FloorTileItemRatGrayMesh
+
+- type: tile
+  id: FloorRatGrayVent
+  parent: BaseStationTile
+  name: tiles-rat-gray-floor-vent
+  sprite: /Textures/_Rat/Tiles/gray_vent.png
+  footstepSounds:
+    collection: FootstepHull
+  itemDrop: FloorTileItemRatGrayVent
+
+#### WHITE
+- type: tile
+  id: FloorRatWhiteBase
+  parent: BaseStationTile
+  name: tiles-rat-white-floor-base
+  sprite: /Textures/_Rat/Tiles/white_base.png
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemRatWhiteBase
+
+- type: tile
+  id: FloorRatWhiteHorizontal
+  parent: BaseStationTile
+  name: tiles-rat-white-floor-horizontal
+  sprite: /Textures/_Rat/Tiles/white_horizontal.png
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemRatWhiteHorizontal
+
+- type: tile
+  id: FloorRatWhiteVertical
+  parent: BaseStationTile
+  name: tiles-rat-white-floor-vertical
+  sprite: /Textures/_Rat/Tiles/white_vertical.png
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemRatWhiteVertical
+
+- type: tile
+  id: FloorRatWhiteMono
+  parent: BaseStationTile
+  name: tiles-rat-white-floor-mono
+  sprite: /Textures/_Rat/Tiles/white_mono.png
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemRatWhiteMono
+
+- type: tile
+  id: FloorRatWhiteMesh
+  parent: BaseStationTile
+  name: tiles-rat-white-floor-mesh
+  sprite: /Textures/_Rat/Tiles/white_mesh.png
+  footstepSounds:
+    collection: FootstepHull
+  itemDrop: FloorTileItemRatWhiteMesh
+
+- type: tile
+  id: FloorRatWhiteVent
+  parent: BaseStationTile
+  name: tiles-rat-white-floor-vent
+  sprite: /Textures/_Rat/Tiles/white_vent.png
+  footstepSounds:
+    collection: FootstepHull
+  itemDrop: FloorTileItemRatWhiteVent
+
+#### DARK
+- type: tile
+  id: FloorRatDarkBase
+  parent: BaseStationTile
+  name: tiles-rat-dark-floor-base
+  sprite: /Textures/_Rat/Tiles/dark_base.png
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemRatDarkBase
+
+- type: tile
+  id: FloorRatDarkHorizontal
+  parent: BaseStationTile
+  name: tiles-rat-dark-floor-horizontal
+  sprite: /Textures/_Rat/Tiles/dark_horizontal.png
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemRatDarkHorizontal
+
+- type: tile
+  id: FloorRatDarkVertical
+  parent: BaseStationTile
+  name: tiles-rat-dark-floor-vertical
+  sprite: /Textures/_Rat/Tiles/dark_vertical.png
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemRatDarkVertical
+
+- type: tile
+  id: FloorRatDarkMono
+  parent: BaseStationTile
+  name: tiles-rat-dark-floor-mono
+  sprite: /Textures/_Rat/Tiles/dark_mono.png
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemRatDarkMono
+
+- type: tile
+  id: FloorRatDarkMesh
+  parent: BaseStationTile
+  name: tiles-rat-dark-floor-mesh
+  sprite: /Textures/_Rat/Tiles/dark_mesh.png
+  footstepSounds:
+    collection: FootstepHull
+  itemDrop: FloorTileItemRatDarkMesh
+
+- type: tile
+  id: FloorRatDarkVent
+  parent: BaseStationTile
+  name: tiles-rat-dark-floor-vent
+  sprite: /Textures/_Rat/Tiles/dark_vent.png
+  footstepSounds:
+    collection: FootstepHull
+  itemDrop: FloorTileItemRatDarkVent

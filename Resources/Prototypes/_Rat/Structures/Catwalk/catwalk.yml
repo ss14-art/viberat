@@ -1,0 +1,46 @@
+# TODO move this to tiles once tile smoothing is supported
+- type: entity
+  parent: Catwalk
+  id: RatCatwalkDark
+  name: catwalk
+  description: A catwalk for easier EVA maneuvering and cable placement.
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    sprite: _Rat/Structures/Catwalk/dark.rsi
+    drawdepth: FloorTiles
+  - type: Icon
+    sprite: _Rat/Structures/Catwalk/dark.rsi
+    state: catwalk_preview
+
+- type: entity
+  parent: Catwalk
+  id: RatCatwalkGray
+  name: catwalk
+  description: A catwalk for easier EVA maneuvering and cable placement.
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    sprite: _Rat/Structures/Catwalk/gray.rsi
+    drawdepth: FloorTiles
+  - type: Icon
+    sprite: _Rat/Structures/Catwalk/gray.rsi
+    state: catwalk_preview
+
+
+- type: entity
+  parent: Catwalk
+  id: RatCatwalkWhite
+  name: catwalk
+  description: A catwalk for easier EVA maneuvering and cable placement.
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    sprite: _Rat/Structures/Catwalk/white.rsi
+    drawdepth: FloorTiles
+  - type: Icon
+    sprite: _Rat/Structures/Catwalk/white.rsi
+    state: catwalk_preview
