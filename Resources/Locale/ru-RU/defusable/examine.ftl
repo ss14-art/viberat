@@ -7,6 +7,6 @@ defusable-examine-live = { CAPITALIZE($name) } [color=red]тикает[/color]. 
 defusable-examine-live-display-off = { CAPITALIZE($name) } [color=red]тикает[/color] и таймер, похоже, выключен.
 defusable-examine-inactive = { CAPITALIZE($name) } [color=lime]неактивна[/color], но её ещё можно взвести.
 defusable-examine-bolts = Болты { $down ->
-    [true] [color= красный]ЗЗТОКЕН0ЗЗ
-   *[false] [color= зелёный], зелёный
+    [true] [color=red]опущены[/color]
+   *[false] [color=green]подняты[/color]
 }.

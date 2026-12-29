@@ -77,10 +77,10 @@ wanted-list-initiator-label = [color=darkgray]Инициатор:[/color] [color
 wanted-list-unknown-initiator-label = неизвестный инициатор
 wanted-list-status-label = [color=darkgray]статус:[/color] {$status ->
         [suspected] [color=yellow]suspected[/color]
-        [wanted] [color= Красный - Желанный [/color]
+        [wanted] [color=red]в розыске[/color]
         [detained] [color=#b18644]detained[/color]
-        [paroled] [color= Зеленый]паролированный[/color]
-        [discharged] [color= Зеленый [разряженный [/color]]
+        [paroled] [color=green]освобождён условно-досрочно[/color]
+        [discharged] [color=green]освобождён[/color]
         [hostile] [color=darkred]hostile[/color]
         [eliminated] [color=gray]eliminated[/color]
         *[other] none
