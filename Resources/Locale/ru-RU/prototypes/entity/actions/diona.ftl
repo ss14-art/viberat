@@ -1,5 +1,5 @@
-ent-DionaGibAction = Собирайся!
+ent-DionaGibAction = Развалить себя!
     .desc = Разделён на 3 нимфы.
 
-ent-DionaReformAction = Реформа
-    .desc = Реформы в целом в Дионе.
+ent-DionaReformAction = Переформироваться
+    .desc = Переформироваться в цельную диону.

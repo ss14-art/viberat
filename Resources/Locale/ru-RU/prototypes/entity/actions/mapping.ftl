@@ -1,1 +1,1 @@
-ent-ActionMappingEraser = Уничтожение сущности
+ent-ActionMappingEraser = Удалить объект
