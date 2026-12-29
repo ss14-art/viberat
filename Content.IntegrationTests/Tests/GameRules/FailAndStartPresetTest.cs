@@ -66,6 +66,33 @@ public sealed class FailAndStartPresetTest : GameTest
 
     [SidedDependency(Side.Server)] private ServerGameTicker _sTicker = default!;
 
+    [Test]
+    [Description("Starts a fallback preset and resolves its localized title rather than its prototype ID.")]
+    [EnsureCVar(Side.Server, typeof(CCVars), nameof(CCVars.GridFill), true)]
+    [EnsureCVar(Side.Server, typeof(CCVars), nameof(CCVars.GameLobbyFallbackEnabled), true)]
+    [EnsureCVar(Side.Server, typeof(CCVars), nameof(CCVars.GameLobbyFallbackPreset), TestPreset)]
+    [EnsureCVar(Side.Server, typeof(CCVars), nameof(CCVars.GameLobbyDefaultPreset), TestPreset)]
+    public async Task StartFallbackPresetTest()
+    {
+        await Pair.WaitClientCommand("toggleready True");
+        Assert.That(_sTicker.PlayerGameStatuses[Client.User!.Value], Is.EqualTo(PlayerGameStatus.ReadyToPlay));
+
+        // The ten-player rule must cancel with only one player ready. The fallback can start.
+        await Pair.WaitCommand($"setgamepreset {TestPresetTenPlayers} 9999");
+        await Pair.WaitCommand("startround");
+        await RunTicksSync(10);
+
+        using (Assert.EnterMultipleScope())
+        {
+            Assert.That(_sTicker.RunLevel, Is.EqualTo(GameRunLevel.InRound));
+            Assert.That(_sTicker.CurrentPreset?.ID, Is.EqualTo(TestPreset));
+            Assert.That(_sTicker.PlayerGameStatuses[Client.User!.Value], Is.EqualTo(PlayerGameStatus.JoinedGame));
+            Assert.That(CEntMan.EntityExists(Client.AttachedEntity), Is.True);
+        }
+
+        await Server.WaitPost(() => _sTicker.SetGamePreset((GamePresetPrototype?)null));
+    }
+
     /// <summary>
     /// Test that a nuke ops gamemode can start after failing to start once.
     /// </summary>
