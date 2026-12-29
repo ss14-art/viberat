@@ -1,19 +1,19 @@
 ent-MaintenanceFluffSpawner = спавнер добыча тех туннели
     .suffix = Одежда Fluff +
 
-    .desc = Служебная сущность «MaintenanceFluffSpawner».
+    .desc = { "" }
 ent-MaintenanceToolSpawner = спавнер добыча тех туннели
     .suffix = Инструменты + Cells + Mats
 
-    .desc = Служебная сущность «MaintenanceToolSpawner».
+    .desc = { "" }
 ent-MaintenanceWeaponSpawner = спавнер добыча тех туннели
     .suffix = Оружие Scrap+
 
-    .desc = Служебная сущность «MaintenanceWeaponSpawner».
+    .desc = { "" }
 ent-MaintenancePlantSpawner = спавнер добыча тех туннели
     .suffix = Растения
 
-    .desc = Служебная сущность «MaintenancePlantSpawner».
+    .desc = { "" }
 ent-MaintenanceInsulsSpawner = спавнер добыча тех туннели
     .suffix = Инсулы, безопасные
-    .desc = Служебная сущность «MaintenanceInsulsSpawner».
+    .desc = { "" }

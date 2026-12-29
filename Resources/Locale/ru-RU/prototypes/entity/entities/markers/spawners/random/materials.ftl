@@ -1,15 +1,15 @@
 ent-LootSpawnerMaterials = спавнер материалы
     .suffix = Строительные материалы
 
-    .desc = Служебная сущность «LootSpawnerMaterials».
+    .desc = { "" }
 ent-LootSpawnerMaterialsSupplementary = спавнер материалы
     .suffix = Дополнительные материалы
 
-    .desc = Служебная сущность «LootSpawnerMaterialsSupplementary».
+    .desc = { "" }
 ent-LootSpawnerMaterialsHighValueConstruction = спавнер дорогостоящие материалы
     .suffix = Строительные материалы
 
-    .desc = Служебная сущность «LootSpawnerMaterialsHighValueConstruction».
+    .desc = { "" }
 ent-LootSpawnerMaterialsHighValue = спавнер дорогостоящие материалы
 
 ent-LootSpawnerMaterialsSurplus = спавнер запас материалов

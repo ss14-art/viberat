@@ -1,7 +1,7 @@
 ent-SpawnMobXenoEasy = Ксено Спаунер
     .suffix = Легко, случайность
 
-    .desc = Служебная сущность «SpawnMobXenoEasy».
+    .desc = { "" }
 ent-SpawnMobXenoHard = Ксено Спаунер
     .suffix = Жесткий, случайный
-    .desc = Служебная сущность «SpawnMobXenoHard».
+    .desc = { "" }
