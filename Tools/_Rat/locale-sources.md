@@ -1,9 +1,13 @@
 # Russian localization
 
 The localization uses matching entries from [ArcaneSS14/arcane-new](https://github.com/ArcaneSS14/arcane-new/commit/0fdc4001d11677b25d17875fd5c94f51f184a762).
-English messages were matched by path, key and source text. Entity matching also checks
+English messages were matched by key and source text. Entity matching also checks
 the declared name, description, suffix and parents. Additional translations and adaptations
 are specific to this build.
+
+To preview matching entries from a local Arcane checkout, run
+`python Tools/_Rat/localize/import_matching.py <checkout>`. Add `--apply` to update
+eligible values. Ambiguous definitions, partial overrides and markup are skipped.
 
 The [localization port](https://github.com/ArcaneSS14/arcane-new/commit/fade3eb765f8ecd411d9382f77ed565adc99bed0)
 credits Space Syndicate at `417cf6346d1a8d25c479b8628fed903c16cebcef` and Arcane

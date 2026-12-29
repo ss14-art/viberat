@@ -396,6 +396,14 @@ ent-FluentOnly =
         self.assertNotEqual(status, 0, output)
         self.assertIn("Russian reference cycles: 1", output)
 
+    def test_generated_placeholder_is_rejected(self):
+        status, output = self.check_locale(
+            "ent-Fixture = Предмет",
+            'ent-Fixture = Предмет\n    .desc = Служебная сущность «Fixture».',
+        )
+        self.assertNotEqual(status, 0)
+        self.assertIn("damaged translation", output)
+
     def test_incomplete_coverage_and_english_comment_tolerance(self):
         en = "#Legacy comment\na = Hello\nb = World"
         status, output = self.check_locale(en, "a = Привет", require_complete=False)
