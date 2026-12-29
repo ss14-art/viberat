@@ -18,6 +18,7 @@ public sealed partial class TeleportLocationsSystem : SharedTeleportLocationsSys
     [Dependency] private ChatSystem _chat = default!;
     [Dependency] private SharedPopupSystem _popup = default!;
     [Dependency] private EntityWhitelistSystem _whitelist = default!;
+    [Dependency] private WarpPointSystem _warps = default!; // rat-edit
 
     public override void Initialize()
     {
@@ -79,7 +80,7 @@ public sealed partial class TeleportLocationsSystem : SharedTeleportLocationsSys
 
                 continue;
 
-            ent.Comp.AvailableWarps.Add(new TeleportPoint(Loc.GetString(warpPointComp.Location), GetNetEntity(warpEnt)));
+            ent.Comp.AvailableWarps.Add(new TeleportPoint(_warps.GetDisplayLocation(warpEnt, warpPointComp), GetNetEntity(warpEnt))); // rat-edit
         }
 
         Dirty(ent);

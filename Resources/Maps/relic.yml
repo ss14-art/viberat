@@ -22967,14 +22967,14 @@ entities:
       parent: 2
       pos: 33.5,60.5
     - type: NavMapBeacon
-      defaultText: Air Tunnel
+      text: Air Tunnel # // rat-edit
   - uid: 7740
     components:
     - type: Transform
       parent: 2
       pos: 21.5,51.5
     - type: NavMapBeacon
-      defaultText: AI Foyer
+      text: AI Foyer # // rat-edit
 - proto: DefaultStationBeaconAICore
   entities:
   - uid: 7738
@@ -23025,7 +23025,7 @@ entities:
       parent: 2
       pos: 63.5,31.5
     - type: NavMapBeacon
-      defaultText: Control Room
+      text: Control Room # // rat-edit
 - proto: DefaultStationBeaconCaptainsQuarters
   entities:
   - uid: 7752
@@ -23034,7 +23034,7 @@ entities:
       parent: 2
       pos: 57.5,22.5
     - type: NavMapBeacon
-      defaultText: Secure Storage
+      text: Secure Storage # // rat-edit
 - proto: DefaultStationBeaconChapel
   entities:
   - uid: 7756
@@ -23057,7 +23057,7 @@ entities:
       parent: 2
       pos: 59.5,17.5
     - type: NavMapBeacon
-      defaultText: Assembly Room
+      text: Assembly Room # // rat-edit
 - proto: DefaultStationBeaconDorms
   entities:
   - uid: 7761
@@ -23066,7 +23066,7 @@ entities:
       parent: 2
       pos: 7.5,-0.5
     - type: NavMapBeacon
-      defaultText: Crew Sleeping Area
+      text: Crew Sleeping Area # // rat-edit
 - proto: DefaultStationBeaconEngineering
   entities:
   - uid: 7607
@@ -23087,7 +23087,7 @@ entities:
       parent: 2
       pos: 47.5,-15.5
     - type: NavMapBeacon
-      defaultText: Observation
+      text: Observation # // rat-edit
 - proto: DefaultStationBeaconEVAStorage
   entities:
   - uid: 7763
@@ -23145,7 +23145,7 @@ entities:
       parent: 2
       pos: 9.5,-6.5
     - type: NavMapBeacon
-      defaultText: Security (West)
+      text: Security (West) # // rat-edit
 - proto: DefaultStationBeaconSolars
   entities:
   - uid: 7741
@@ -23154,14 +23154,14 @@ entities:
       parent: 2
       pos: 58.5,67.5
     - type: NavMapBeacon
-      defaultText: Solars North
+      text: Solars North # // rat-edit
   - uid: 7742
     components:
     - type: Transform
       parent: 2
       pos: -3.5,-10.5
     - type: NavMapBeacon
-      defaultText: Solars South
+      text: Solars South # // rat-edit
 - proto: DefaultStationBeaconTEG
   entities:
   - uid: 7778

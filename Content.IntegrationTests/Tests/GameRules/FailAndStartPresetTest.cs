@@ -15,14 +15,14 @@ public sealed class FailAndStartPresetTest : GameTest
     private const string TestPreset = "TestPreset";
     private const string TestPresetTenPlayers = "TestPresetTenPlayers";
 
-    [TestPrototypes]
+    [TestPrototypes] // rat-edit: use the real title/description keys for these nukeops fixtures
     private const string Prototypes = $@"
 - type: gamePreset
   id: {TestPreset}
   alias:
     - nukeops
-  name: Test Preset
-  description: """"
+  name: nukeops-title
+  description: nukeops-description
   showInVote: false
   rules:
   - TestRule
@@ -31,8 +31,8 @@ public sealed class FailAndStartPresetTest : GameTest
   id: {TestPresetTenPlayers}
   alias:
     - nukeops
-  name: Test Preset 10 players
-  description: """"
+  name: nukeops-title
+  description: nukeops-description
   showInVote: false
   rules:
   - TestRuleTenPlayers

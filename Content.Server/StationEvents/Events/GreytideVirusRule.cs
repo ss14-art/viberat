@@ -31,7 +31,7 @@ public sealed partial class GreytideVirusRule : StationEventSystem<GreytideVirus
 
     protected override void Added(Entity<GreytideVirusRuleComponent, GameRuleComponent> ent, ref GameRuleAddedEvent args)
     {
-        if (!TryComp<StationEventComponent>(ent, out var stationEvent))
+        if (!HasComp<StationEventComponent>(ent)) // rat-edit
             return;
 
         var virusComp = ent.Comp1;
@@ -40,8 +40,10 @@ public sealed partial class GreytideVirusRule : StationEventSystem<GreytideVirus
         virusComp.Severity ??= virusComp.SeverityRange.Next(_random);
         virusComp.Severity = Math.Min(virusComp.Severity.Value, virusComp.AccessGroups.Count);
 
-        stationEvent.StartAnnouncement = Loc.GetString("station-event-greytide-virus-start-announcement", ("severity", virusComp.Severity.Value));
-        base.Added(ent, ref args);
+        // rat-edit start
+        var announcement = Loc.GetString("station-event-greytide-virus-start-announcement", ("severity", virusComp.Severity.Value));
+        AnnounceAdded(ent, ref args, announcement);
+        // rat-edit end
     }
     protected override void Started(Entity<GreytideVirusRuleComponent, GameRuleComponent> ent, ref GameRuleStartedEvent args)
     {

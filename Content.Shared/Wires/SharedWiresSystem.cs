@@ -93,7 +93,7 @@ public abstract partial class SharedWiresSystem : EntitySystem
                     args.PushMarkup(Loc.GetString(component.ExamineTextOpen));
 
                 if (TryComp<WiresPanelSecurityComponent>(uid, out var wiresPanelSecurity) &&
-                    wiresPanelSecurity.Examine != null)
+                    !string.IsNullOrEmpty(wiresPanelSecurity.Examine)) // rat-edit: an empty examine hint is optional
                 {
                     args.PushMarkup(Loc.GetString(wiresPanelSecurity.Examine));
                 }
