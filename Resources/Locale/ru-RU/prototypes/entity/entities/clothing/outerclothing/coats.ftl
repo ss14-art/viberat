@@ -7,7 +7,7 @@ ent-ClothingOuterCoatDetective = бронированный тренч дете�
 ent-ClothingOuterCoatDetectiveLoadoutGrey = бронированный нуарный тренч
     .desc = Ах, ваш верный тренчкот. Пара прорех тут и там придают ему более соответствующий детективу вид. По крайней мере, так вы сказали себе, когда узнали, что починка обойдется вам в 200 кредитов.
 
-ent-ClothingOuterCoatDetectiveLoadout = бронированный тренч детектива
+ent-ClothingOuterCoatDetectiveLoadout = бронированный тренч детектива
     .desc = { ent-ClothingOuterCoatDetective.desc }
 
 ent-ClothingOuterCoatGentle = аккуратное пальто
@@ -19,7 +19,7 @@ ent-ClothingOuterCoatHoSTrench = тренч главы службы безопа
 ent-ClothingOuterCoatJensen = пальто Дженсена
     .desc = Пальто Дженсена.
 
-ent-ClothingOuterCoatJensenSyndie = пальто Дженсена
+ent-ClothingOuterCoatJensenSyndie = пальто Дженсена
     .desc = { ent-ClothingOuterCoatJensen.desc }
     .suffix = Синди
 

@@ -2,7 +2,7 @@ ent-ClothingMaskGasChameleon = противогаз
     .desc = Закрывающая лицо маска, которую можно подключить к дыхательному баллону.
     .suffix = Хамелеон
 
-ent-ClothingMaskGasVoiceChameleon = противогаз
+ent-ClothingMaskGasVoiceChameleon = противогаз
     .desc = { ent-ClothingMaskGasChameleon.desc }
     .suffix = Голосовая маска, Хамелеон
 

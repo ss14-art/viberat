@@ -37,7 +37,7 @@ ent-ClothingHeadHatFancyCrown = причудливая корона
 ent-ClothingHeadHatCatEars = кошачьи ушки
     .desc = НЯ!
 
-ent-ClothingHeadHatCatEarsValid = кошачьи ушки
+ent-ClothingHeadHatCatEarsValid = кошачьи ушки
     .desc = { ent-ClothingHeadHatCatEars.desc }
     .suffix = Valid, НЕ МАППИТЬ!
 

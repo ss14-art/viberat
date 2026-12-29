@@ -1,7 +1,7 @@
 ent-ClothingOuterArmorBase = бронежилет
     .desc = Стандартный бронежилет типа I, который обеспечивает достойную защиту от большинства видов повреждений.
 
-ent-ClothingOuterArmorBasic = бронежилет
+ent-ClothingOuterArmorBasic = бронежилет
     .desc = { ent-ClothingOuterArmorBase.desc }
 
 ent-ClothingOuterArmorBasicSlim = бронежилет
