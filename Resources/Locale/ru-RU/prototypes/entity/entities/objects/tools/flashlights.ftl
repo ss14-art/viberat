@@ -4,6 +4,6 @@ ent-FlashlightLantern = фонарик
 ent-FlashlightSeclite = секлит
     .desc = Сильный фонарик, используемый охраной.
 
-ent-EmptyFlashlightLantern = фонарик
+ent-EmptyFlashlightLantern = фонарик
     .desc = { ent-FlashlightLantern.desc }
     .suffix = Пустой

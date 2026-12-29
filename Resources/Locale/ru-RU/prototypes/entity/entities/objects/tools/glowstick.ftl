@@ -1,4 +1,4 @@
-ent-GlowstickBase = 
+ent-GlowstickBase =
     .desc = Полезен для неразберихи и экстренных случаев.
 
 
