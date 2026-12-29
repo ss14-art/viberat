@@ -1,7 +1,7 @@
 ent-FoodTinBase = олово
     .desc = Олово чего-то, плотно запечатанное.
 
-ent-FoodTinBaseTrash = 
+ent-FoodTinBaseTrash =
     .desc = Пустая консервная банка. Из неё можно получить немного металла.
 
 
@@ -14,7 +14,7 @@ ent-FoodTinPeachesTrash = консервированные персики
 ent-FoodTinPeachesMaint = техтуннельные персики
     .desc = { ent-FoodTinPeaches.desc }
 
-ent-FoodTinPeachesMaintOpen = техтуннельные персики
+ent-FoodTinPeachesMaintOpen = техтуннельные персики
     .desc = { ent-FoodTinPeaches.desc }
     .suffix = Открыто
 

@@ -7,7 +7,7 @@ ent-FoodPlateTrash = разбитая тарелка
 ent-FoodPlateSmall = маленькая тарелка
     .desc = Маленькая тарелка. Хрупкая.
 
-ent-FoodPlateSmallTrash = разбитая тарелка
+ent-FoodPlateSmallTrash = разбитая тарелка
     .desc = { ent-FoodPlateTrash.desc }
 
 ent-FoodPlatePlastic = большая пластиковая тарелка

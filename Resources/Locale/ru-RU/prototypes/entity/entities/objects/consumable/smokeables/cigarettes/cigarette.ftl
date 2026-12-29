@@ -5,7 +5,7 @@ ent-SoakedCigarette = сигарета
     .desc = Скрутка с табаком и никотином, пропитанная какими-то химикатами.
     .suffix = Пропитанная
 
-ent-CigaretteSpent = сигарета
+ent-CigaretteSpent = сигарета
     .desc = { ent-Cigarette.desc }
     .suffix = Окурок
 
