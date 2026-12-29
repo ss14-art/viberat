@@ -4,7 +4,7 @@ ent-CrateGenericSteel = стальной ящик
 ent-CratePlastic = пластиковый ящик
     .desc = { ent-BaseCrate.desc }
 
-ent-CrateFreezer = охладитель
+ent-CrateFreezer = холодильник
     .desc = { ent-BaseCrate.desc }
 
 ent-CrateHydroponics = гидропонный ящик

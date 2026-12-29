@@ -38,7 +38,7 @@ ent-LockerFreezerBase = охладитель
     .desc = { ent-ClosetBase.desc }
     .suffix = Без доступа
 
-ent-LockerFreezer = охладитель
+ent-LockerFreezer = холодильник
     .desc = { ent-ClosetBase.desc }
     .suffix = Кухня, Закрыт
 
