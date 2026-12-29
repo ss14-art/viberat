@@ -38,4 +38,3 @@ ent-DawInstrument = цифровая звуковая рабочая станц�
 
 ent-BigDrumsInstrument = ударная установка
     .desc = Ба-дум-тсс!
-

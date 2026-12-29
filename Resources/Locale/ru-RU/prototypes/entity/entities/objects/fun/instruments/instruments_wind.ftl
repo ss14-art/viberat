@@ -21,4 +21,3 @@ ent-OcarinaInstrument = окарина
 
 ent-BagpipeInstrument = волынка
     .desc = Прекрасно сочетается с килтом.
-

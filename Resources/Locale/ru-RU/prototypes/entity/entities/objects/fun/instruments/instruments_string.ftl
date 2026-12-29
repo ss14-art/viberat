@@ -28,4 +28,3 @@ ent-ViolaInstrument = альт
 
 ent-CelloInstrument = виолончель
     .desc = Пижоны называют такие chell'ями.
-

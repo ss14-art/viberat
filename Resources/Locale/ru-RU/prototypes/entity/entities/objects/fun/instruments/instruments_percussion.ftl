@@ -15,4 +15,3 @@ ent-WoodblockInstrument = деревянная коробочка
 
 ent-ReverseCymbalsInstrument = реверс-цимбалы
     .desc = Вы уверены, что держите их правильно?
-

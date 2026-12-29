@@ -16,10 +16,10 @@ ent-PushHorn = толкающий клаксон
 ent-BaseWhistle = свисток
     .desc = Кто-то забыл выключить чайник?
 
-ent-Whistle = свисток
+ent-Whistle = свисток
     .desc = { ent-BaseWhistle.desc }
 
-ent-SecurityWhistle = свисток
+ent-SecurityWhistle = свисток
     .desc = От его звука становится страшно.
 
 ent-SyndicateWhistle = траншейный свисток
