@@ -1,4 +1,13 @@
 Name: Ratlog
 Order: 4
 AdminOnly: false
-Entries: []
+Entries:
+- author: AL-S
+  changes:
+  - type: Add
+    message: Добавлен русский язык для интерфейса, предметов и руководства.
+  - type: Add
+    message: Язык интерфейса можно сменить в настройках без перезапуска игры.
+  id: 1
+  time: '2026-12-29T11:54:51Z'
+  url: https://github.com/ss14-art/viberat/pull/4
