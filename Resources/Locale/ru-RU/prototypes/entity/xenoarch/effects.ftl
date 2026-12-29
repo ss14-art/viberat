@@ -5,55 +5,55 @@ ent-BaseOneTimeXenoArtifactEffect = одноразовый эффект
     .desc = неизвестный
 
 ent-XenoArtifactBecomeLamp = { ent-BaseOneTimeXenoArtifactEffect }
-    .desc = Излучает странный свет
+    .desc = Излучает странный свет.
 
 ent-XenoArtifactBecomeRainbowLamp = { ent-BaseOneTimeXenoArtifactEffect }
-    .desc = Излучает свет, изменяющий свет
+    .desc = Излучает свет, меняющий цвет.
 
 ent-XenoArtifactEffectUniversalIntercom = { ent-BaseOneTimeXenoArtifactEffect }
-    .desc = Получает способность устройства связи на большие расстояния
+    .desc = Получает способности устройства дальней связи
 
 ent-XenoArtifactBecomeRandomInstrument = { ent-BaseOneTimeXenoArtifactEffect }
-    .desc = Получает способность музыкального инструмента
+    .desc = Получает способности музыкального инструмента
 
 ent-XenoArtifactStorage = { ent-BaseOneTimeXenoArtifactEffect }
-    .desc = Получает способность скрытого хранения
+    .desc = Получает способности скрытого хранилища
 
 ent-XenoArtifactPhasing = { ent-BaseOneTimeXenoArtifactEffect }
-    .desc = Становится поэтапным
+    .desc = Становится фазированным
 
 ent-XenoArtifactWandering = { ent-BaseOneTimeXenoArtifactEffect }
-    .desc = Начинает двигаться спорадически
+    .desc = Начинает двигаться рывками
 
 ent-XenoArtifactSolutionStorage = { ent-BaseOneTimeXenoArtifactEffect }
-    .desc = Получение емкости для химических растворов
+    .desc = Получает способности контейнера для химических веществ
 
 ent-XenoArtifactSpeedUp = { ent-BaseOneTimeXenoArtifactEffect }
-    .desc = Улучшает скорость движения держателя
+    .desc = Повышает скорость движения держателя
 
 ent-XenoArtifactDrill = { ent-BaseOneTimeXenoArtifactEffect }
-    .desc = Получить способность дрели
+    .desc = Получает способности бура
 
 ent-XenoArtifactGenerateEnergy = { ent-BaseOneTimeXenoArtifactEffect }
-    .desc = Производит власть
+    .desc = Производит электричество
 
 ent-XenoArtifactGun = { ent-BaseOneTimeXenoArtifactEffect }
-    .desc = Получить способность огнестрельного оружия
+    .desc = Получает способности огнестрельного оружия
 
 ent-XenoArtifactGhost = { ent-BaseOneTimeXenoArtifactEffect }
     .desc = Становится разумным
 
 ent-XenoArtifactOmnitool = { ent-BaseOneTimeXenoArtifactEffect }
-    .desc = Получает способность омнитоола
+    .desc = Получает способности омнитула
 
 ent-XenoArtifactEffectBadFeeling = { ent-BaseXenoArtifactEffect }
-    .desc = Трансляция возвышенного послания
+    .desc = Передаёт возвышенное послание
 
 ent-XenoArtifactEffectGoodFeeling = { ent-BaseXenoArtifactEffect }
-    .desc = Трансляция возвышенного послания
+    .desc = Передаёт возвышенное послание
 
 ent-XenoArtifactEffectJunkSpawn = { ent-BaseXenoArtifactEffect }
-    .desc = Создать перерабатываемый мусор
+    .desc = Создание перерабатываемого хлама
 
 ent-XenoArtifactEffectLightFlicker = { ent-BaseXenoArtifactEffect }
     .desc = Незначительные электромагнитные помехи
@@ -65,82 +65,82 @@ ent-XenoArtifactFloraSpawn = { ent-BaseXenoArtifactEffect }
     .desc = Производит флору
 
 ent-XenoArtifactChemicalPuddle = { ent-BaseXenoArtifactEffect }
-    .desc = Производит лужу химической смеси
+    .desc = Производит лужи с химическими смесями
 
 ent-XenoArtifactThrowThingsAround = { ent-BaseXenoArtifactEffect }
-    .desc = Незначительная взрывчатка
+    .desc = Небольшой импульс
 
 ent-XenoArtifactColdWave = { ent-BaseXenoArtifactEffect }
-    .desc = Охлаждение окружающего газа
+    .desc = Охлаждает окружающий газ
 
 ent-XenoArtifactHeatWave = { ent-BaseXenoArtifactEffect }
-    .desc = Огромное нагревание окружающего газа
+    .desc = Значительно нагревает окружающий газ
 
 ent-XenoArtifactFoamMild = { ent-BaseXenoArtifactEffect }
     .desc = Производит химическую пену
 
 ent-XenoArtifactRandomInstrumentSpawn = { ent-BaseXenoArtifactEffect }
-    .desc = Создает музыкальный инструмент
+    .desc = Создаёт музыкальный инструмент
 
 ent-XenoArtifactMonkeySpawn = { ent-BaseXenoArtifactEffect }
-    .desc = Создает примат
+    .desc = Создаёт примата
 
 ent-XenoArtifactRadioactive = { ent-BaseOneTimeXenoArtifactEffect }
-    .desc = Становится слегка радиоактивным
+    .desc = Становится умеренно радиоактивным
 
 ent-XenoArtifactChargeBattery = { ent-BaseXenoArtifactEffect }
-    .desc = Заряжайте батареи
+    .desc = Заряжает батареи
 
 ent-XenoArtifactKnock = { ent-BaseXenoArtifactEffect }
-    .desc = Мягкая электромагнитная интерференция
+    .desc = Умеренные электромагнитные помехи
 
 ent-XenoArtifactMagnet = { ent-BaseOneTimeXenoArtifactEffect }
-    .desc = Создайте небольшую гравитацию
+    .desc = Создание маленького гравитационного колодца
 
 ent-XenoArtifactMagnetNegative = { ent-BaseOneTimeXenoArtifactEffect }
-    .desc = Создайте небольшую гравитацию
+    .desc = Создание маленького гравитационного колодца
 
 ent-XenoArtifactStealth = { ent-BaseOneTimeXenoArtifactEffect }
-    .desc = Создать световые интерференции
+    .desc = Создание световых помех
 
 ent-XenoArtifactRareMaterialSpawnSilver = { ent-BaseXenoArtifactEffect }
-    .desc = Создавать редкие материалы
+    .desc = Создание редких материалов
 
 ent-XenoArtifactRareMaterialSpawnPlasma = { ent-BaseXenoArtifactEffect }
-    .desc = Создать плазму
+    .desc = Создание плазмы
 
 ent-XenoArtifactRareMaterialSpawnGold = { ent-BaseXenoArtifactEffect }
-    .desc = Создаем золото
+    .desc = Создание золота
 
 ent-XenoArtifactRareMaterialSpawnUranium = { ent-BaseXenoArtifactEffect }
-    .desc = Создать уран
+    .desc = Создание урана
 
 ent-XenoArtifactAngryCarpSpawn = { ent-BaseXenoArtifactEffect }
-    .desc = Создать враждебной рыбы
+    .desc = Создание враждебных рыб
 
 ent-XenoArtifactFaunaSpawn = { ent-BaseXenoArtifactEffect }
-    .desc = Создаем дружную фауну
+    .desc = Создание дружественной фауны
 
 ent-XenoArtifactHostileFaunaSpawn = { ent-BaseXenoArtifactEffect }
-    .desc = Создать враждебную фауну
+    .desc = Порождает враждебную фауну.
 
 ent-XenoArtifactCashSpawn = { ent-BaseXenoArtifactEffect }
-    .desc = Создавайте деньги
+    .desc = Создание денег
 
 ent-XenoArtifactShatterWindows = { ent-BaseXenoArtifactEffect }
-    .desc = Разбивайте окна
+    .desc = Поломка окон
 
 ent-XenoArtifactFoamGood = { ent-BaseXenoArtifactEffect }
-    .desc = Создает волну полезной пены
+    .desc = Создаёт волну полезной пены
 
 ent-XenoArtifactFoamDangerous = { ent-BaseXenoArtifactEffect }
-    .desc = Создает волну вредной пены
+    .desc = Создаёт волну вредящей пены
 
 ent-XenoArtifactPuddleRare = { ent-BaseXenoArtifactEffect }
-    .desc = Создает лужу полезных химических веществ
+    .desc = Создаёт лужу полезных химикатов
 
 ent-XenoArtifactAnomalySpawn = { ent-BaseOneTimeXenoArtifactEffect }
-    .desc = Создает аномалию
+    .desc = Создаёт аномалию
 
 ent-XenoArtifactIgnite = { ent-BaseXenoArtifactEffect }
     .desc = Пирокинезис
@@ -152,37 +152,37 @@ ent-XenoArtifactEmp = { ent-BaseXenoArtifactEffect }
     .desc = Опасные электромагнитные помехи
 
 ent-XenoArtifactPolyMonkey = { ent-BaseXenoArtifactEffect }
-    .desc = Временно переделать плоть в мех
+    .desc = Временное превращение плоти в мех
 
 ent-XenoArtifactPolyLizard = { ent-BaseXenoArtifactEffect }
-    .desc = Временно переформатировать плоть в масштаб
+    .desc = Временное превращение плоти в чешую
 
 ent-XenoArtifactPolyLuminous = { ent-BaseXenoArtifactEffect }
-    .desc = Временно переделать плоть на свет
+    .desc = Временное превращение плоти в свет
 
 ent-XenoArtifactRadioactiveStrong = { ent-BaseOneTimeXenoArtifactEffect }
-    .desc = Становится высокорадиоактивным
+    .desc = Становится сильно радиоактивным
 
 ent-XenoArtifactMaterialSpawnGlass = { ent-BaseXenoArtifactEffect }
-    .desc = Создать стекло
+    .desc = Создание стекла
 
 ent-XenoArtifactMaterialSpawnSteel = { ent-BaseXenoArtifactEffect }
-    .desc = Создать сталь
+    .desc = Создание стали
 
 ent-XenoArtifactMaterialSpawnPlastic = { ent-BaseXenoArtifactEffect }
-    .desc = Создать пластик
+    .desc = Создание пластика
 
 ent-XenoArtifactPortal = { ent-BaseXenoArtifactEffect }
-    .desc = Создать короткоживущий портал Bluespace
+    .desc = Создание кратковременного блюспейс портала
 
 ent-XenoArtifactArtifactSpawn = { ent-BaseXenoArtifactEffect }
-    .desc = Создать артефакт
+    .desc = Создание артефакта
 
 ent-XenoArtifactShuffle = { ent-BaseXenoArtifactEffect }
-    .desc = Переключайтесь на места живых существ
+    .desc = Смена положения разумных существ
 
 ent-XenoArtifactHealAll = { ent-BaseXenoArtifactEffect }
-    .desc = Чудесное исцеление
+    .desc = Чудесное исцеление.
 
 ent-XenoArtifactTesla = { ent-BaseOneTimeXenoArtifactEffect }
     .desc = Массовое уничтожение
@@ -191,25 +191,25 @@ ent-XenoArtifactSingularity = { ent-BaseOneTimeXenoArtifactEffect }
     .desc = Неизбежная гибель
 
 ent-XenoArtifactExplosionScary = { ent-BaseOneTimeXenoArtifactEffect }
-    .desc = Маломасштабная высокоскоростная ядерная реакция
+    .desc = Мелкомасштабная высокоскоростная ядерная реакция
 
 ent-XenoArtifactBoom = { ent-BaseOneTimeXenoArtifactEffect }
     .desc = Взрыв
 
 ent-XenoArtifactEffectCreationGasPlasma = { ent-BaseXenoArtifactEffect }
-    .desc = Вытесняет плазму
+    .desc = Выброс плазмы
 
 ent-XenoArtifactEffectCreationGasTritium = { ent-BaseXenoArtifactEffect }
-    .desc = Изгоняет тритий
+    .desc = Выброс трития
 
 ent-XenoArtifactEffectCreationGasAmmonia = { ent-BaseXenoArtifactEffect }
-    .desc = Изгоняет аммиак
+    .desc = Выброс аммиака
 
 ent-XenoArtifactEffectCreationGasFrezon = { ent-BaseXenoArtifactEffect }
-    .desc = Изгнание Фрезон
+    .desc = Выброс фрезона
 
 ent-XenoArtifactEffectCreationGasNitrousOxide = { ent-BaseXenoArtifactEffect }
-    .desc = Изгоняет закись азота
+    .desc = Выброс оксида азота
 
 ent-XenoArtifactEffectCreationGasCarbonDioxide = { ent-BaseXenoArtifactEffect }
-    .desc = Вытесняет углекислый газ
+    .desc = Выброс диоксида углерода

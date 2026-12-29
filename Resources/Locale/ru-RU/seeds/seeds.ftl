@@ -72,6 +72,6 @@ seeds-capfruit-name = пистофрукт
 seeds-cherry-name = вишня
 seeds-anomaly-berry-name = аномальные ягоды
 seeds-bloonion-name = лук-летун
-seeds-sunflower-name = подсолнечник
+seeds-sunflower-name = подсолнух
 seeds-solarflower-name = солярка
 seeds-shadowflower-name = теневой цветок

@@ -1,16 +1,16 @@
 ent-BaseXenoArtifactTrigger = неизвестный
 
-ent-TriggerMusic = Гармонические звуковые вибрации
+ent-TriggerMusic = гармонические звуковые колебания
 
-ent-TriggerHeat = Газ высокой температуры
+ent-TriggerHeat = газ высокой температуры
 
-ent-TriggerCold = Низкая температура газа
+ent-TriggerCold = газ низкой температуры
 
-ent-TriggerNoOxygen = Безкислородная среда
+ent-TriggerNoOxygen = среда без кислорода
 
 ent-TriggerWater = вода
 
-ent-TriggerCO2 = Диоксид углерода
+ent-TriggerCO2 = углекислый газ
 
 ent-TriggerPlasma = Нетвердая плазма
 
@@ -18,60 +18,60 @@ ent-TriggerTritium = тритий
 
 ent-TriggerAmmonia = аммиак
 
-ent-TriggerN2O = Закись азота
+ent-TriggerN2O = закись азота
 
-ent-TriggerFrezon = Фрезон
+ent-TriggerFrezon = фрезон
 
-ent-TriggerRadiation = Ионоизлучение
+ent-TriggerRadiation = излучение тяжёлых ионов
 
-ent-TriggerPressureHigh = Высокое давление
+ent-TriggerPressureHigh = высокое давление
 
-ent-TriggerPressureLow = Низкое давление
+ent-TriggerPressureLow = низкое давление
 
-ent-TriggerExamine = Внимательная проверка
+ent-TriggerExamine = внимательный осмотр
 
-ent-TriggerBruteDamage = Физический ущерб
+ent-TriggerBruteDamage = механические повреждения
 
-ent-TriggerInteraction = Физическое взаимодействие
+ent-TriggerInteraction = физическое взаимодействие
 
-ent-TriggerWrenching = ужесточение
+ent-TriggerWrenching = воздействие гаечным ключом
 
-ent-TriggerPrying = похотливый
+ent-TriggerPrying = воздействие ломом
 
-ent-TriggerScrewing = Винт
+ent-TriggerScrewing = воздействие отвёрткой
 
-ent-TriggerPulsing = пульсирующий
+ent-TriggerPulsing = воздействие мультитулом
 
-ent-TriggerTimer = Регулярная самоактивация
+ent-TriggerTimer = периодическая самоактивация
 
 ent-TriggerBlood = кровь
 
-ent-TriggerDeath = Смерть
+ent-TriggerDeath = смерть
 
-ent-TriggerMagnet = Магнитные волны
+ent-TriggerMagnet = магнитное поле
 
-ent-TriggerConsumeMoney = Подкуп
+ent-TriggerConsumeMoney = подкуп
 
-ent-TriggerConsumeKnowledge = Познание
+ent-TriggerConsumeKnowledge = поглощение знаний
 
-ent-TriggerConsumeCarbs = Углеводосодержащий прием
+ent-TriggerConsumeCarbs = поглощение углеводов
 
-ent-TriggerConsumeMeat = Потребление белка
+ent-TriggerConsumeMeat = поглощение белка
 
-ent-TriggerConsumeProduce = Здоровый продукт потребление
+ent-TriggerConsumeProduce = поглощение овощей и фруктов
 
-ent-TriggerInteractStamp = Бюрократическое одобрение
+ent-TriggerInteractStamp = бюрократическое одобрение
 
-ent-TriggerInteractShock = Электрический шок
+ent-TriggerInteractShock = удар током
 
-ent-TriggerAttackParticleEngine = Сингулярность-эффектирующие частицы
+ent-TriggerAttackParticleEngine = попадание частиц ускорителя
 
-ent-TriggerAttackParticleAnomaly = Аномалия, затрагивающая частицы
+ent-TriggerAttackParticleAnomaly = попадание аномальных частиц
 
-ent-TriggerAttackStaminaDamage = Органическое истощение
+ent-TriggerAttackStaminaDamage = истощение организма
 
-ent-TriggerAttackLaser = Высокоинтенсивные фотонные воздействия
+ent-TriggerAttackLaser = попадание фотонов высокой интенсивности
 
-ent-TriggerMicrowave = Микроволновое излучение
+ent-TriggerMicrowave = микроволновое излучение
 
-ent-TriggerThrow = быть брошенным
+ent-TriggerThrow = приземление после броска
