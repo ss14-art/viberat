@@ -21,9 +21,12 @@ public sealed class RussianLocalizationTest : GameTest
     }
 
     [Test]
-    public void JobNameIsLocalized()
+    public async Task JobNameIsLocalized()
     {
-        Assert.That(_prototypes.Index<JobPrototype>("Passenger").LocalizedName, Is.EqualTo("Пассажир"));
+        await Server.WaitAssertion(() =>
+        {
+            Assert.That(_prototypes.Index<JobPrototype>("Passenger").LocalizedName, Is.EqualTo("Пассажир"));
+        });
     }
 
     [Test]
