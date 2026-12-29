@@ -212,7 +212,7 @@ ent-PosterLegitBuild = Строй!
 ent-PosterLegitBlessThisSpess = Боже отсек храни
     .desc = Плакат, благославляющий этот отсек.
 
-ent-PosterLegitScience = Научный отдел
+ent-PosterLegitScience = Наука
     .desc = Плакат с изображением атома.
 
 ent-PosterLegitIan = Иан

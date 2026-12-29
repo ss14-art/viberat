@@ -1,25 +1,25 @@
 ent-CollideFloorTrapSpawn = напольная ловушка
 
-ent-FloorTrapExplosion = взрывоопасная площадка
+ent-FloorTrapExplosion = взрывная напольная ловушка
 
-ent-FloorTrapEMP = Ловушка для пола
+ent-FloorTrapEMP = напольная ловушка ЭМИ
 
 ent-SpawnFloorTrapCarp = { ent-CollideFloorTrapSpawn }
     .suffix = Карп
 
-    .desc = Служебная сущность «SpawnFloorTrapCarp».
+    .desc = { "" }
 ent-SpawnFloorTrapBear = { ent-CollideFloorTrapSpawn }
     .suffix = Медведь
 
-    .desc = Служебная сущность «SpawnFloorTrapBear».
+    .desc = { "" }
 ent-SpawnFloorTrapKangaroo = { ent-CollideFloorTrapSpawn }
     .suffix = Кенгуру
 
-    .desc = Служебная сущность «SpawnFloorTrapKangaroo».
+    .desc = { "" }
 ent-SpawnFloorTrapXenoDrone = { ent-CollideFloorTrapSpawn }
     .suffix = Xeno. Drone
 
-    .desc = Служебная сущность «SpawnFloorTrapXenoDrone».
+    .desc = { "" }
 ent-SpawnFloorTrapXenoBurrower = { ent-CollideFloorTrapSpawn }
     .suffix = Xeno. Burrower
-    .desc = Служебная сущность «SpawnFloorTrapXenoBurrower».
+    .desc = { "" }

@@ -1,8 +1,8 @@
 ent-WheatPlants = пшеничный стебель
 
-ent-MeatWheatPlants = стебель из мяса пшеницы
+ent-MeatWheatPlants = стебель мясницы
 
-ent-OatPlants = овсяной стебель
+ent-OatPlants = стебель овса
 
 ent-BananaPlants = банановый сорт
 
@@ -10,19 +10,19 @@ ent-MimanaPlants = растение мимана
 
 ent-CarrotPlants = морковь
 
-ent-LaughinPeaPlants = смех горох
+ent-LaughinPeaPlants = смешной горошек
 
 ent-LemonPlants = лимонное дерево
 
 ent-LemoonPlants = лимонное дерево
 
-ent-LimePlants = дерево лайма
+ent-LimePlants = лаймовое дерево
 
 ent-OrangePlants = апельсиновое дерево
 
-ent-ExtradimensionalOrangePlants = экстрамерное апельсиновое дерево
+ent-ExtradimensionalOrangePlants = внепространственное апельсиновое дерево
 
-ent-PineapplePlants = ананасовое растение
+ent-PineapplePlants = растение ананаса
 
 ent-PotatoPlants = картофель
 
@@ -48,11 +48,11 @@ ent-EggplantPlants = баклажаны
 
 ent-CabbagePlants = капуста
 
-ent-GarlicPlants = голова чеснока
+ent-GarlicPlants = головка чеснока
 
 ent-ApplePlants = яблоня
 
-ent-GoldenApplePlants = Золотое яблоневое дерево
+ent-GoldenApplePlants = золотая яблоня
 
 ent-CornPlants = ухо кукурузы
 
@@ -80,7 +80,7 @@ ent-ChillyPlants = холодный перец
 
 ent-PoppyPlants = мак
 
-ent-LilyPlants = Лили
+ent-LilyPlants = лилия
 
 ent-AloePlants = алоэ
 
@@ -88,37 +88,37 @@ ent-AloeIgnisPlants = алоэ иньис
 
 ent-DragonTailPlants = Драконий хвост
 
-ent-LingzhiPlants = лингжи
+ent-LingzhiPlants = линчжи
 
-ent-AmbrosiaVulgarisPlants = Амброзия вульгарная
+ent-AmbrosiaVulgarisPlants = амброзия вульгарис
 
-ent-AmbrosiaDeusPlants = Амброзия deus
+ent-AmbrosiaDeusPlants = амброзия деус
 
-ent-GalaxythistlePlants = галактический
+ent-GalaxythistlePlants = галакточертополох
 
-ent-GlasstlePlants = стекло
+ent-GlasstlePlants = стеклополох
 
-ent-FlyAmanitaPlants = летать на аманите
+ent-FlyAmanitaPlants = мухомор
 
-ent-GatfruitPlants = дерево гетфрута
+ent-GatfruitPlants = дерево гатфрукта
 
-ent-FakeCapfruitPlants = дерево кафрута
+ent-FakeCapfruitPlants = дерево пистофрукта
 
-ent-RealCapfruitPlants = дерево кафрута
+ent-RealCapfruitPlants = дерево пистофрукта
 
-ent-RicePlants = рисовый стебель
+ent-RicePlants = стебель риса
 
-ent-SoybeanPlants = соевое растение
+ent-SoybeanPlants = соя
 
-ent-SpacemansTrumpetPlants = трубный завод космонавта
+ent-SpacemansTrumpetPlants = космонавтская труба
 
-ent-KoibeanPlants = койбский завод
+ent-KoibeanPlants = растение коибобов
 
-ent-GrapePlants = виноградный завод
+ent-GrapePlants = виноградная лоза
 
-ent-WatermelonPlants = арбузная лоза
+ent-WatermelonPlants = арбузная плеть
 
-ent-HolymelonPlants = виноградная лоза
+ent-HolymelonPlants = плеть святого арбуза
 
 ent-CocoaPlants = растение какао
 
@@ -126,23 +126,23 @@ ent-BerryPlants = ягодный куст
 
 ent-BungoPlants = бунго-растение
 
-ent-PeaPlants = гороховая лоза
+ent-PeaPlants = побег гороха
 
-ent-WorldPeaPlants = Мировая гороховая лоза
+ent-WorldPeaPlants = побег гороха мира
 
 ent-PumpkinPlants = тыквенный
 
 ent-BluePumpkinPlants = голубая тыква
 
-ent-CottonPlants = хлопковый завод
+ent-CottonPlants = хлопчатник
 
 ent-PyrottonPlants = растение пироттон
 
-ent-CherryPlants = вишневое дерево
+ent-CherryPlants = вишнёвое дерево
 
-ent-AnomalyBerryPlants = аномалия ягод
+ent-AnomalyBerryPlants = куст аномальных ягод
 
-ent-BloonionPlants = лампа для лупения
+ent-BloonionPlants = луковица лука-летуна
 
 ent-SunflowerPlants = подсолнечник
 
