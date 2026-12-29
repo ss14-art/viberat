@@ -1,47 +1,47 @@
-ent-ClothingUniformJumpskirtBlackElegantDress = черное элегантное платье
-    .desc = Элегантное платье с красивым луком.
+ent-ClothingUniformJumpskirtBlackElegantDress = элегантное чёрное платье
+    .desc = Элегантное платье с красивым бантом.
 
-ent-ClothingUniformJumpskirtRedElegantDress = Красное элегантное платье
-    .desc = Элегантное платье с красивым луком.
+ent-ClothingUniformJumpskirtRedElegantDress = элегантное красное платье
+    .desc = Элегантное платье с красивым бантом.
 
-ent-ClothingUniformJumpskirtGreenElegantDress = Зеленое элегантное платье
-    .desc = Элегантное платье с красивым луком.
+ent-ClothingUniformJumpskirtGreenElegantDress = элегантное зелёное платье
+    .desc = Элегантное платье с красивым бантом.
 
-ent-ClothingUniformJumpskirtBlueElegantDress = синее элегантное платье
-    .desc = Элегантное платье с красивым луком.
+ent-ClothingUniformJumpskirtBlueElegantDress = элегантное синее платье
+    .desc = Элегантное платье с красивым бантом.
 
-ent-ClothingUniformJumpskirtPurpleElegantDress = фиолетовое элегантное платье
-    .desc = Элегантное платье с красивым луком.
+ent-ClothingUniformJumpskirtPurpleElegantDress = элегантное фиолетовое платье
+    .desc = Элегантное платье с красивым бантом.
 
-ent-ClothingUniformJumpskirtCyanStripedDress = голубое полосатое платье
+ent-ClothingUniformJumpskirtCyanStripedDress = полосатое голубое платье
     .desc = Милое полосатое платье.
 
-ent-ClothingUniformJumpskirtRedStripedDress = красное полосатое платье
+ent-ClothingUniformJumpskirtRedStripedDress = полосатое красное платье
     .desc = Милое полосатое платье.
 
-ent-ClothingUniformJumpskirtGreenStripedDress = Зеленое полосатое платье
+ent-ClothingUniformJumpskirtGreenStripedDress = полосатое зелёное платье
     .desc = Милое полосатое платье.
 
-ent-ClothingUniformJumpskirtPinkStripedDress = розовое полосатое платье
+ent-ClothingUniformJumpskirtPinkStripedDress = полосатое розовое платье
     .desc = Милое полосатое платье.
 
-ent-ClothingUniformJumpskirtOrangeStripedDress = Оранжевое полосатое платье
+ent-ClothingUniformJumpskirtOrangeStripedDress = полосатое оранжевое платье
     .desc = Милое полосатое платье.
 
-ent-ClothingUniformJumpskirtPurpleTurtleneckDress = пурпурное платье из черепахи
-    .desc = Платье Turtleneck с уникальным дизайном.
+ent-ClothingUniformJumpskirtPurpleTurtleneckDress = фиолетовое платье-водолазка
+    .desc = Платье-водолазка с уникальным дизайном.
 
-ent-ClothingUniformJumpskirtRedTurtleneckDress = красное платье-черепаха
-    .desc = Платье Turtleneck с уникальным дизайном.
+ent-ClothingUniformJumpskirtRedTurtleneckDress = красное платье-водолазка
+    .desc = Платье-водолазка с уникальным дизайном.
 
-ent-ClothingUniformJumpskirtGreenTurtleneckDress = зеленое платье-черепаха
-    .desc = Платье Turtleneck с уникальным дизайном.
+ent-ClothingUniformJumpskirtGreenTurtleneckDress = зелёное платье-водолазка
+    .desc = Платье-водолазка с уникальным дизайном.
 
-ent-ClothingUniformJumpskirtBlueTurtleneckDress = Голубое платье из водолазки
-    .desc = Платье Turtleneck с уникальным дизайном.
+ent-ClothingUniformJumpskirtBlueTurtleneckDress = синее платье-водолазка
+    .desc = Платье-водолазка с уникальным дизайном.
 
-ent-ClothingUniformJumpskirtYellowTurtleneckDress = желтое платье-черепаха
-    .desc = Платье Turtleneck с уникальным дизайном.
+ent-ClothingUniformJumpskirtYellowTurtleneckDress = жёлтое платье-водолазка
+    .desc = Платье-водолазка с уникальным дизайном.
 
-ent-ClothingUniformJumpskirtYellowOldDress = Старое желтое платье
-    .desc = Классическое западное платье.
+ent-ClothingUniformJumpskirtYellowOldDress = старое жёлтое платье
+    .desc = Классическое платье в стиле вестерн.

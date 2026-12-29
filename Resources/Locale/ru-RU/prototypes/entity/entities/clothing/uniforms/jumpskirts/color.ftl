@@ -1,50 +1,50 @@
-ent-ClothingUniformJumpskirtColorWhite = белая юбка
-    .desc = Обычная белая юбка без маркировки ранга.
+ent-ClothingUniformJumpskirtColorWhite = белая юбка-комбинезон
+    .desc = Обычная белая юбка-комбинезон без знаков различия.
 
-ent-ClothingUniformJumpskirtColorGrey = серая юбка
-    .desc = Вкусная серая юбка, которая напоминает вам о старых добрых временах.
+ent-ClothingUniformJumpskirtColorGrey = серая юбка-комбинезон
+    .desc = Серая юбка-комбинезон, напоминающая вам о старых добрых временах.
 
-ent-ClothingUniformJumpskirtColorBlack = черная юбка
-    .desc = Обычная черная юбка без маркировки ранга.
+ent-ClothingUniformJumpskirtColorBlack = чёрная юбка-комбинезон
+    .desc = Обычная чёрная юбка-комбинезон без знаков различия.
 
-ent-ClothingUniformJumpskirtColorBlue = синяя юбка
-    .desc = Обычная синяя юбка без маркировки ранга.
+ent-ClothingUniformJumpskirtColorBlue = синяя юбка-комбинезон
+    .desc = Обычная синяя юбка-комбинезон без знаков различия.
 
-ent-ClothingUniformJumpskirtColorDarkBlue = темно-синяя юбка для прыжков
-    .desc = Обычная темно-синяя юбка без маркировки ранга.
+ent-ClothingUniformJumpskirtColorDarkBlue = тёмно-синяя юбка-комбинезон
+    .desc = Обычная тёмно-синяя юбка-комбинезон без знаков различия.
 
-ent-ClothingUniformJumpskirtColorTeal = юбка для прыжков
-    .desc = Обычная юбка для прыжков с тилом без разметки ранга.
+ent-ClothingUniformJumpskirtColorTeal = аквамариновая юбка-комбинезон
+    .desc = Обычная аквамариновая юбка-комбинезон без знаков различия.
 
-ent-ClothingUniformJumpskirtColorGreen = зеленая юбка
-    .desc = Обычная зеленая юбка без маркировки ранга.
+ent-ClothingUniformJumpskirtColorGreen = зелёная юбка-комбинезон
+    .desc = Обычная зелёная юбка-комбинезон без знаков различия.
 
-ent-ClothingUniformJumpskirtColorDarkGreen = темно-зеленая юбка
-    .desc = Обычная темно-зеленая юбка без маркировки ранга.
+ent-ClothingUniformJumpskirtColorDarkGreen = тёмно-зелёная юбка-комбинезон
+    .desc = Обычная тёмно-зелёная юбка-комбинезон без знаков различия.
 
-ent-ClothingUniformJumpskirtColorOrange = Оранжевая юбка
-    .desc = Не надевайте это рядом с параноидальными охранниками.
+ent-ClothingUniformJumpskirtColorOrange = оранжевая юбка-комбинезон
+    .desc = Не носите её рядом с параноидальными сотрудниками службы безопасности.
 
-ent-ClothingUniformJumpskirtColorPink = розовая юбка
+ent-ClothingUniformJumpskirtColorPink = розовая юбка-комбинезон
     .desc = Просто глядя на это, вы чувствуете [italic]сказочный[/italic].
 
-ent-ClothingUniformJumpskirtColorRed = красная юбка
-    .desc = Обычная красная юбка без маркировки ранга.
+ent-ClothingUniformJumpskirtColorRed = красная юбка-комбинезон
+    .desc = Обычная красная юбка-комбинезон без знаков различия.
 
-ent-ClothingUniformJumpskirtColorYellow = желтая юбка
-    .desc = Обычная желтая юбка без маркировки ранга.
+ent-ClothingUniformJumpskirtColorYellow = жёлтая юбка-комбинезон
+    .desc = Обычная жёлтая юбка-комбинезон без знаков различия.
 
-ent-ClothingUniformJumpskirtColorPurple = фиолетовая юбка
-    .desc = Обычная светло-фиолетовая юбка без маркировки ранга.
+ent-ClothingUniformJumpskirtColorPurple = фиолетовая юбка-комбинезон
+    .desc = Обычная фиолетовая юбка-комбинезон без знаков различия.
 
-ent-ClothingUniformJumpskirtColorLightBrown = светло-коричневая юбка
-    .desc = Обычная светло-коричневая юбка без маркировки ранга.
+ent-ClothingUniformJumpskirtColorLightBrown = светло-коричневая юбка-комбинезон
+    .desc = Обычная светло-коричневая юбка-комбинезон без знаков различия.
 
-ent-ClothingUniformJumpskirtColorBrown = коричневая юбка
-    .desc = Обычная коричневая юбка без разметки ранга.
+ent-ClothingUniformJumpskirtColorBrown = коричневая юбка-комбинезон
+    .desc = Обычная коричневая юбка-комбинезон без знаков различия.
 
-ent-ClothingUniformJumpskirtColorMaroon = юбка для прыжков с маруном
-    .desc = Обычная бордовая юбка без маркировки ранга.
+ent-ClothingUniformJumpskirtColorMaroon = бордовая юбка-комбинезон
+    .desc = Обычная бордовая юбка-комбинезон без знаков различия.
 
-ent-ClothingUniformJumpskirtColorRainbow = юбка для прыжков радуги
-    .desc = Многоцветная юбка!
+ent-ClothingUniformJumpskirtColorRainbow = радужная юбка-комбинезон
+    .desc = Разноцветная юбка-комбинезон!
