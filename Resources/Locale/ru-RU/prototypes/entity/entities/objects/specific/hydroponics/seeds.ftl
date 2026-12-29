@@ -173,7 +173,7 @@ ent-AnomalyBerrySeeds = пакет семян (аномальные ягоды)
 
 ent-BloonionSeeds = пакет семян (лук-летун)
 
-ent-SunflowerSeeds = пакет семян подсолнечника
+ent-SunflowerSeeds = пакет семян (подсолнух)
 
 ent-SolarflowerSeeds = Пакет семян подсолнечника
 

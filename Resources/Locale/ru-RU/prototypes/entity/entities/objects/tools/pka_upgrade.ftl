@@ -1,11 +1,11 @@
 ent-BasePKAUpgrade = Модкит PKA
     .desc = Модкит для протокинетического ускорителя.
 
-ent-PKAUpgradeDamage = Модкит PKA (ущерб)
+ent-PKAUpgradeDamage = набор улучшения протокинетики (урон)
     .desc = { ent-BasePKAUpgrade.desc }
 
-ent-PKAUpgradeRange = Модкит PKA (диапазон)
+ent-PKAUpgradeRange = набор улучшения протокинетики (дальность)
     .desc = { ent-BasePKAUpgrade.desc }
 
-ent-PKAUpgradeFireRate = Модкит PKA (коэффициент пожаротушения)
+ent-PKAUpgradeFireRate = набор улучшения протокинетики (скорострельность)
     .desc = { ent-BasePKAUpgrade.desc }

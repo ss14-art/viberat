@@ -3,7 +3,7 @@ ent-BaseMagazineBoxLightRifle = Боекомплект (.30 винтовка)
 ent-MagazineBoxLightRifleBig = Боекомплект (.30 винтовка)
     .suffix = Большой
 
-    .desc = Служебная сущность «MagazineBoxLightRifleBig».
+    .desc = { "" }
 ent-MagazineBoxLightRifle = коробка патронов (.30 винтовочные)
     .desc = Картонная коробка для стандартных винтовочных патронов .30.
 

@@ -5,7 +5,7 @@ ent-TrashBananaPeelExplosive = банановая кожура
 
     .suffix = взрывчатый
 
-    .desc = Служебная сущность «TrashBananaPeelExplosive».
+    .desc = { "" }
 ent-TrashBananaPeelExplosiveUnarmed = банан
     .desc = Что-то в этом банане не так.
     .suffix = Не активирован

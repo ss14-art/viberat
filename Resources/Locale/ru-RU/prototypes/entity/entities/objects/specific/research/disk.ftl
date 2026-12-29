@@ -16,32 +16,32 @@ ent-TechnologyDisk = технологический диск
 ent-TechnologyDiskT1 = { ent-TechnologyDisk }
     .suffix = Уровень 1
 
-    .desc = Служебная сущность «TechnologyDiskT1».
+    .desc = { "" }
 ent-TechnologyDiskT2 = { ent-TechnologyDisk }
     .suffix = Уровень 2
 
-    .desc = Служебная сущность «TechnologyDiskT2».
+    .desc = { "" }
 ent-TechnologyDiskT3 = { ent-TechnologyDisk }
     .suffix = Уровень 3
 
-    .desc = Служебная сущность «TechnologyDiskT3».
+    .desc = { "" }
 ent-TechnologyDiskIndustrial = { ent-TechnologyDisk }
     .suffix = промышленный
 
-    .desc = Служебная сущность «TechnologyDiskIndustrial».
+    .desc = { "" }
 ent-TechnologyDiskArsenal = { ent-TechnologyDisk }
     .suffix = Арсенал
 
-    .desc = Служебная сущность «TechnologyDiskArsenal».
+    .desc = { "" }
 ent-TechnologyDiskExperimental = { ent-TechnologyDisk }
     .suffix = экспериментальный
 
-    .desc = Служебная сущность «TechnologyDiskExperimental».
+    .desc = { "" }
 ent-TechnologyDiskCivilianServices = { ent-TechnologyDisk }
     .suffix = Гражданские службы
 
-    .desc = Служебная сущность «TechnologyDiskCivilianServices».
+    .desc = { "" }
 ent-TechnologyDiskRare = технологический диск
 
     .suffix = редкость.
-    .desc = Служебная сущность «TechnologyDiskRare».
+    .desc = { "" }
