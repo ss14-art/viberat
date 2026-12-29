@@ -23,17 +23,14 @@ public sealed partial class CargoGiftsRule : StationEventSystem<CargoGiftsRuleCo
 
     protected override void Added(Entity<CargoGiftsRuleComponent, GameRuleComponent> rule, ref GameRuleAddedEvent args)
     {
-        if (!TryComp<StationEventComponent>(rule, out var stationEvent))
+        if (!HasComp<StationEventComponent>(rule)) // rat-edit
             return;
 
-        // TODO: One must question, why we're saving it to this component and forcing each system to TryComp twice instead of just calling a method other than "Added"
         // TODO: Also realistically this should be called on "Started" not added...
         // TODO: Second PR energy...
         var str = Loc.GetString(rule.Comp1.Announce,
             ("sender", Loc.GetString(rule.Comp1.Sender)), ("description", Loc.GetString(rule.Comp1.Description)), ("dest", Loc.GetString(rule.Comp1.Dest)));
-        stationEvent.StartAnnouncement = str;
-
-        base.Added(rule, ref args);
+        AnnounceAdded(rule, ref args, str); // rat-edit
     }
 
     /// <summary>

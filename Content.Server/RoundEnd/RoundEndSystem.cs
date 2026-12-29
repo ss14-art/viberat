@@ -338,13 +338,13 @@ namespace Content.Server.RoundEnd
                     if (IsRoundEndRequested())
                     {
                         _chatSystem.DispatchGlobalAnnouncement(Loc.GetString(textAnnounce),
-                            Content.Shared.Localizations.LocalizedText.Get(sender),
+                            Loc.GetString(sender),
                             colorOverride: Color.Gold);
                     }
                     else
                     {
                         RequestRoundEnd(time, checkCooldown: false, text: textCall,
-                            name: Content.Shared.Localizations.LocalizedText.Get(sender));
+                            name: sender); // rat-edit: RequestRoundEnd localizes the sender key
                     }
                     break;
             }

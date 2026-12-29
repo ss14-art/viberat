@@ -1,7 +1,6 @@
 using Robust.Shared.Timing;
 using Content.Shared.Chat;
 using Content.Shared.Dataset;
-using Content.Shared.Random.Helpers;
 using JetBrains.Annotations;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
@@ -54,7 +53,7 @@ public sealed partial class SpeakOperator : HTNOperator
             case LocalizedSetSpeakOperatorSpeech localizedDataSet:
                 if (!_proto.TryIndex(localizedDataSet.LineSet, out var speechSet))
                     return HTNOperatorStatus.Failed;
-                speechLocId = _random.Pick(speechSet);
+                speechLocId = _random.Pick(speechSet.Values); // rat-edit: pick the key; localize it once below
                 break;
             case SingleSpeakOperatorSpeech single:
                 speechLocId = single.Line;

@@ -50,9 +50,11 @@ public sealed partial class VentHordeRule : StationEventSystem<VentHordeRuleComp
             // Format the announcement with the location, if the string doesn't have them it'll still work fine
             // time is not said on purpose to keep the players on their toes.
             // also because we cannot tell the end time inside of Added().
-            stationEventComp.StartAnnouncement =
-                Loc.GetString(stationEventComp.StartAnnouncement,
-                    ("location", nearestBeacon));
+            // rat-edit start
+            var announcement = Loc.GetString(stationEventComp.StartAnnouncement, ("location", nearestBeacon));
+            AnnounceAdded(ent, ref args, announcement);
+            return;
+            // rat-edit end
         }
 
         base.Added(ent, ref args);

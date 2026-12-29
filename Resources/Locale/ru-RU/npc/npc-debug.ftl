@@ -7,3 +7,4 @@ npc-debug-overlay-window-path-polygons-checkbox = Полигоны
 npc-debug-overlay-window-path-neighbors-checkbox = Соседние узлы
 npc-debug-overlay-window-path-route-costs-checkbox = Стоимость маршрутов
 npc-debug-overlay-window-path-routes-checkbox = Маршруты
+npc-debug-random-less-speech = Блядь!

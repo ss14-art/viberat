@@ -52,7 +52,7 @@ public sealed class AutoInternalsTests : GameTest
         });
     }
 
-    [TestPrototypes]
+    [TestPrototypes] // rat-edit: name the test job used by the shared prototype pool
     private const string Prototypes = $@"
 - type: playTimeTracker
   id: PlayTimeInternalsDummy
@@ -65,6 +65,7 @@ public sealed class AutoInternalsTests : GameTest
 
 - type: job
   id: {TestInternalsDummy}
+  name: job-name-passenger
   playTimeTracker: PlayTimeInternalsDummy
   startingGear: InternalsDummyGear
 

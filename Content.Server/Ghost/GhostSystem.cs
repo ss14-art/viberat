@@ -55,6 +55,7 @@ namespace Content.Server.Ghost
         [Dependency] private SharedEyeSystem _eye = default!;
         [Dependency] private FollowerSystem _followerSystem = default!;
         [Dependency] private JobSystem _jobs = default!;
+        [Dependency] private WarpPointSystem _warps = default!; // rat-edit
         [Dependency] private EntityLookupSystem _lookup = default!;
         [Dependency] private MindSystem _minds = default!;
         [Dependency] private MobStateSystem _mobState = default!;
@@ -433,7 +434,7 @@ namespace Content.Server.Ghost
 
             while (allQuery.MoveNext(out var uid, out var warp))
             {
-                yield return new GhostWarp(GetNetEntity(uid), warp.Location == null ? Name(uid) : Loc.GetString(warp.Location), true);
+                yield return new GhostWarp(GetNetEntity(uid), _warps.GetDisplayLocation(uid, warp), true); // rat-edit
             }
         }
 

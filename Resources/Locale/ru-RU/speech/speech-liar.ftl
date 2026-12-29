@@ -31,6 +31,7 @@ liar-word-14 = не хочу
 liar-word-14-2 = не желаю
 liar-word-replacement-14 = хочу
 liar-word-15 = никто
+liar-word-15-2 = ни один
 liar-word-replacement-15 = кто-то
 liar-word-16 = кто-то
 liar-word-16-2 = кое-кто

@@ -86,4 +86,4 @@
       - !type:HTNPrimitiveTask
         operator: !type:SpeakOperator
           speech: !type:SingleSpeakOperatorSpeech
-            line: "fuck!"
+            line: npc-debug-random-less-speech # // rat-edit

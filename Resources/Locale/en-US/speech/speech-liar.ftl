@@ -45,6 +45,7 @@ liar-word-14-2 = wasn't
 liar-word-replacement-14 = was
 
 liar-word-15 = is
+liar-word-15-2 = is
 liar-word-replacement-15 = isn't
 
 liar-word-16 = isnt
