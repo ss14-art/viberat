@@ -37,7 +37,7 @@ ent-MobFrog = лягушка
 ent-MobParrotBase = попугай
     .desc = Проникает в ваш домен, шпионит за вами, и каким-то образом все еще остается крутым домашним животным.
 
-ent-MobParrot = попугай
+ent-MobParrot = попугай
     .desc = { ent-MobParrotBase.desc }
     .suffix = { ent-SimpleMobBase.suffix }
 
@@ -120,7 +120,7 @@ ent-MobDionaNymph = Диона Нимфа
     .desc = Это как кошка, только... Ветвь-ярус.
     .suffix = { ent-SimpleMobBase.suffix }
 
-ent-MobDionaNymphAccent = нимфа дионы
+ent-MobDionaNymphAccent = нимфа дионы
     .desc = { ent-MobDionaNymph.desc }
     .suffix = Акцент
 

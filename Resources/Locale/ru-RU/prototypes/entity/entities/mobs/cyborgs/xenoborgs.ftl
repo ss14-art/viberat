@@ -14,18 +14,18 @@ ent-XenoborgStealth = невидимый ксеноборг
     .desc = Гибрид машины и человека, стремящийся к самовоспроизведению. Они любят извлекать мозги и вставлять их в новые шасси ксеноборгов, чтобы пополнять свою армию. Это скрытый тип. Его броня переливается на свету, как никакой другой материал, который вы видели.
     .suffix = С мозгом
 
-ent-XenoborgEngiPrinted = инженерный ксеноборг
+ent-XenoborgEngiPrinted = инженерный ксеноборг
     .desc = { ent-XenoborgEngi.desc }
     .suffix = Без мозга
 
-ent-XenoborgHeavyPrinted = тяжёлый ксеноборг
+ent-XenoborgHeavyPrinted = тяжёлый ксеноборг
     .desc = { ent-XenoborgHeavy.desc }
     .suffix = Без мозга
 
-ent-XenoborgScoutPrinted = разведчик ксеноборг
+ent-XenoborgScoutPrinted = разведчик ксеноборг
     .desc = { ent-XenoborgScout.desc }
     .suffix = Без мозга
 
-ent-XenoborgStealthPrinted = невидимый ксеноборг
+ent-XenoborgStealthPrinted = невидимый ксеноборг
     .desc = { ent-XenoborgStealth.desc }
     .suffix = Без мозга
