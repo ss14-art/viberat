@@ -4,11 +4,11 @@ ent-ClothingUniformJumpsuitCaptain = капитанский комбинезон
 ent-ClothingUniformJumpsuitHoP = Руководитель комбинезона
     .desc = Довольно мягко и безобидно. Идеально для того, чтобы исчезнуть с лица Вселенной.
 
-ent-ClothingUniformJumpsuitCommandGeneric = Командный комбинезон
-    .desc = Общий комбинезон командного цвета, не связанный с каким-либо конкретным отделом.
+ent-ClothingUniformJumpsuitCommandGeneric = комбинезон командования
+    .desc = Универсальный комбинезон цвета командования, не связанный с каким-либо конкретным отделом.
 
-ent-ClothingUniformJumpsuitNanotrasen = комбинезон нанотрасена
-    .desc = Величественный синий комбинезон, представляющий NanoTrasen.
+ent-ClothingUniformJumpsuitNanotrasen = комбинезон НаноТрейзен
+    .desc = Статный синий комбинезон представителя НаноТрейзен.
 
-ent-ClothingUniformJumpsuitCapFormal = Официальный костюм капитана
+ent-ClothingUniformJumpsuitCapFormal = торжественный костюм капитана
     .desc = Костюм для особых случаев.
