@@ -1,8 +1,8 @@
 battery-status-charge = Заряд: [color=#5E7C16]{ $percent }[/color] %
 battery-status-switchable-state =
     { $state ->
-        [on] [color= Зеленый Bклзтокен0ZZ
-        [off] [color= Красный - ЁлкЗТОКЕН0ЗЗ
+        [on] [color=green]Вкл.[/color]
+        [off] [color=red]Выкл.[/color]
        *[other] Неизвестно
     }
 battery-status-state = Статус: { $state }
@@ -11,8 +11,8 @@ charge-status-recharge = Перезарядка: [color=yellow]{ $seconds }с[/c
 tank-pressure-status = Давл.: [color=orange]{ $pressure } кПа[/color]
 tank-status-switchable-state =
     { $state ->
-        [open] [color= Красный]ОткрытцТОКЕН0ZZ
-        [closed] [color= ]Зеленый]Закрызтокен0ЗЗ
+        [open] [color=red]Открыт[/color]
+        [closed] [color=green]Закрыт[/color]
        *[other] Неизвестно
     }
 tank-status-state = Клапан: { $state }

@@ -480,8 +480,8 @@ entity-effect-guidebook-plant-attribute =
         [1] Изменяет
        *[other] изменить
     } { $attribute } на { $positive ->
-        [false] [color= красный { $amount }ZTOKEN1ZZ
-       *[true] [color= Зеленый { $amount }ZTOKEN1ZZ
+        [false] [color=red]{ $amount }[/color]
+       *[true] [color=green]{ $amount }[/color]
     }
 entity-effect-guidebook-plant-cryoxadone =
     { $chance ->
