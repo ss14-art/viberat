@@ -352,7 +352,7 @@ def catalog(root, *, english=False, logical_prefix=Path()):
         if not english:
             for number, line in enumerate(text.splitlines(), 1):
                 value = line.partition("=")[2] if not line.startswith((" ", "\t")) else line
-                if re.search(r"(?i)(?:token|токен)\d|(?:z\.?){4,}|\ufffd|\[color=\s*[а-яё]|Служебная сущность «", value):
+                if re.search(r"(?i)(?:token|токен)\d|(?:z\.?){4,}|[\ufffd\u2047]|\[color=\s*[а-яё]|Служебная сущность «", value):
                     syntax.append(f"{rel}:{number}: damaged translation or color tag")
         for node in parsed_entries(parser, text, english=english):
             if isinstance(node, ast.Junk):

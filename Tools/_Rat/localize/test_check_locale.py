@@ -404,6 +404,11 @@ ent-FluentOnly =
         self.assertNotEqual(status, 0)
         self.assertIn("damaged translation", output)
 
+    def test_double_question_mark_is_rejected(self):
+        status, output = self.check_locale("label = Text", "label = Text \u2047")
+        self.assertNotEqual(status, 0)
+        self.assertIn("damaged translation", output)
+
     def test_incomplete_coverage_and_english_comment_tolerance(self):
         en = "#Legacy comment\na = Hello\nb = World"
         status, output = self.check_locale(en, "a = Привет", require_complete=False)

@@ -16,6 +16,11 @@ The language switch adapts [Arcane PR 99](https://github.com/ArcaneSS14/arcane-n
 by AL-S ([source](https://github.com/ArcaneSS14/arcane-new/commit/0f6c5668614d967179fde85f1d8927bc0693961c)).
 The localization workflow and Fluent checks are adapted from
 [ss14-art/ss14-core](https://github.com/ss14-art/ss14-core/commit/eebd06f6307ce0a07f2b2fb644ee88805e104100).
+The mobster accent uses the Russian variants from
+[Space Syndicate PR 2141](https://github.com/space-syndicate/space-station-14/pull/2141)
+by lzk228, reformatted in
+[72e8d723](https://github.com/space-syndicate/space-station-14/commit/72e8d7231033f4791cbf965e2053557ff59a933a)
+by MetalSage. Other accent substitutions are adapted for Russian speech.
 
 See [AGPL-3.0-or-later](../../LICENSE/LICENSE-AGPLv3.TXT) for Arcane contributions
 and [MIT](../../LICENSE/LICENSE-MIT.TXT) for MIT-licensed upstream material.
