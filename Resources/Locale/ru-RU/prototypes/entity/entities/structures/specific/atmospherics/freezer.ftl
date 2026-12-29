@@ -1,7 +1,7 @@
 ent-AirSensorFreezerBase =
     .suffix = Морозильная атмосфера
 
-ent-AirSensorFreezer = сенсор воздуха
+ent-AirSensorFreezer = сенсор воздуха
     .desc = { ent-AirSensor.desc }
     .suffix = { ent-AirSensorFreezerBase.suffix }
 
@@ -29,6 +29,6 @@ ent-GasVentScrubberFreezerAlt2 = скруббер
     .desc = Оснащён клапаном и насосом.
     .suffix = Морозильная атмосфера
 
-ent-AirAlarmFreezer = воздушная сигнализация
+ent-AirAlarmFreezer = воздушная сигнализация
     .desc = { ent-AirAlarm.desc }
     .suffix = Атмосфера холодильника, авто-режим отключён

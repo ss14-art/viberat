@@ -1,4 +1,4 @@
-ent-BaseThruster = 
+ent-BaseThruster =
     .desc = Ускоритель, позволяющий шаттлу передвигаться.
 
 
