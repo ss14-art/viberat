@@ -41,7 +41,7 @@ public sealed partial class ServerGameTicker
         if (!startAttempt.Cancelled)
             return true;
 
-        var presetTitle = CurrentPreset != null ? Loc.GetString(CurrentPreset.ModeTitle) : string.Empty;
+        var presetTitle = CurrentPreset != null ? Content.Shared.Localizations.LocalizedText.Get(CurrentPreset.ModeTitle) : string.Empty;
 
         void FailedPresetRestart()
         {

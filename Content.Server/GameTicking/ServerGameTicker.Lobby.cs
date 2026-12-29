@@ -75,8 +75,8 @@ public sealed partial class ServerGameTicker
                                 Loc.GetString("game-ticker-no-map-selected"));
         }
 
-        var gmTitle = (Decoy == null) ? Loc.GetString(preset.ModeTitle) : Loc.GetString(Decoy.ModeTitle);
-        var desc = (Decoy == null) ? Loc.GetString(preset.Description) : Loc.GetString(Decoy.Description);
+        var gmTitle = Content.Shared.Localizations.LocalizedText.Get((Decoy ?? preset).ModeTitle);
+        var desc = Content.Shared.Localizations.LocalizedText.Get((Decoy ?? preset).Description);
         return Loc.GetString(
             RunLevel == GameRunLevel.PreRoundLobby
                 ? "game-ticker-get-info-preround-text"

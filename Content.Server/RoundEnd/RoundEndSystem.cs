@@ -203,7 +203,7 @@ namespace Content.Server.RoundEnd
             _chatSystem.DispatchGlobalAnnouncement(Loc.GetString(text,
                 ("time", time),
                 ("units", Loc.GetString(units))),
-                Loc.GetString(name),
+                Content.Shared.Localizations.LocalizedText.Get(name),
                 false,
                 null,
                 Color.Gold);
@@ -338,13 +338,13 @@ namespace Content.Server.RoundEnd
                     if (IsRoundEndRequested())
                     {
                         _chatSystem.DispatchGlobalAnnouncement(Loc.GetString(textAnnounce),
-                            Loc.GetString(sender),
+                            Content.Shared.Localizations.LocalizedText.Get(sender),
                             colorOverride: Color.Gold);
                     }
                     else
                     {
                         RequestRoundEnd(time, checkCooldown: false, text: textCall,
-                            name: Loc.GetString(sender));
+                            name: Content.Shared.Localizations.LocalizedText.Get(sender));
                     }
                     break;
             }

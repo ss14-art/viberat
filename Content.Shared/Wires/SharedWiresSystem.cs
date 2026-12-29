@@ -85,17 +85,17 @@ public abstract partial class SharedWiresSystem : EntitySystem
             if (!component.Open)
             {
                 if (!string.IsNullOrEmpty(component.ExamineTextClosed))
-                    args.PushMarkup(Loc.GetString(component.ExamineTextClosed));
+                    args.PushMarkup(Content.Shared.Localizations.LocalizedText.Get(component.ExamineTextClosed.Value));
             }
             else
             {
                 if (!string.IsNullOrEmpty(component.ExamineTextOpen))
-                    args.PushMarkup(Loc.GetString(component.ExamineTextOpen));
+                    args.PushMarkup(Content.Shared.Localizations.LocalizedText.Get(component.ExamineTextOpen.Value));
 
                 if (TryComp<WiresPanelSecurityComponent>(uid, out var wiresPanelSecurity) &&
                     wiresPanelSecurity.Examine != null)
                 {
-                    args.PushMarkup(Loc.GetString(wiresPanelSecurity.Examine));
+                    args.PushMarkup(Content.Shared.Localizations.LocalizedText.Get(wiresPanelSecurity.Examine));
                 }
             }
         }
