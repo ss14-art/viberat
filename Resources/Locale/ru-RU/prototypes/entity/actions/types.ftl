@@ -1,110 +1,110 @@
-ent-ActionScream = Крик
-    .desc = АААААААААААААААААААААААААААААА
+ent-ActionScream = Крикнуть
+    .desc = ААААААААААААААААААААААААА
 
-ent-ActionTurnUndead = Повернись нежитью
-    .desc = Поддайтесь своей инфекции и станьте зомби.
+ent-ActionTurnUndead = Обратиться в зомби
+    .desc = Поддайтесь заражению и превратитесь в зомби.
 
-ent-ActionToggleLight = Переключать свет
-    .desc = Включи и выключи свет.
+ent-ActionToggleLight = Переключить фонарь
+    .desc = Включает или выключает фонарь.
 
-ent-ActionOpenStorageImplant = Имплантат хранения Toggle
-    .desc = Открывает или закрывает имплантат, встроенный под кожу.
+ent-ActionOpenStorageImplant = Переключить имплант Хранилище
+    .desc = Открывает или закрывает доступ к хранилищу, спрятанному под вашей кожей.
 
-ent-ActionActivateMicroBomb = Активировать микробомбу
-    .desc = Активирует внутреннюю микробомбу, полностью уничтожая вас и ваше оборудование.
+ent-ActionActivateMicroBomb = Активировать имплант Микробомба
+    .desc = Активирует вживлённую микробомбу, полностью уничтожая вас и ваше снаряжение.
 
-ent-ActionActivateDeathAcidifier = Активировать Death-Acidifier
-    .desc = Активируете свой смертельный успокаиватель, полностью расплавляя вас и ваше оборудование.
+ent-ActionActivateDeathAcidifier = Активировать имплант Посмертный растворитель
+    .desc = Активирует вживлённый запас кислоты, полностью растворяя вас и ваше снаряжение.
 
-ent-ActionActivateFreedomImplant = Break Free
-    .desc = Активация имплантата свободы освободит вас от любых ограничений рук.
+ent-ActionActivateFreedomImplant = Активировать имплант Свобода
+    .desc = Освобождает вас от наручников и других ограничителей.
 
-ent-ActionOpenUplinkImplant = Открыть ссылку
-    .desc = Открывает синдикат Uplink, встроенный под кожу
+ent-ActionOpenUplinkImplant = Открыть аплинк
+    .desc = Открывает аплинк Синдиката, скрытый под вашей кожей.
 
-ent-ActionActivateEmpImplant = Активировать EMP
-    .desc = Ускорение небольшого импульса EMP вокруг вас
+ent-ActionActivateEmpImplant = Активировать ЭМИ
+    .desc = Вызывает небольшой ЭМ импульс вокруг вас.
 
-ent-ActionActivateScramImplant = Скрэм!
-    .desc = Случайно телепортирует вас на большое расстояние.
+ent-ActionActivateScramImplant = УДРАТЬ!
+    .desc = Случайным образом телепортирует вас на большое расстояние.
 
-ent-ActionActivateDnaScramblerImplant = Скремблированная ДНК
-    .desc = Случайно меняет свое имя и внешность.
+ent-ActionActivateDnaScramblerImplant = Перемешать ДНК
+    .desc = Меняет ваше имя и внешность случайным образом.
 
-ent-ActionToggleSuitPiece = Костюм для переодевания
-    .desc = Не забудьте оборудовать важные части вашего костюма, прежде чем приступить к действиям.
+ent-ActionToggleSuitPiece = Переключить элементы костюма
+    .desc = Не забудьте экипировать важные части костюма, прежде чем приступать к действиям.
 
 ent-ActionCombatModeToggle = [color=red]Боевой режим[/color]
-    .desc = Войдите в боевой режим
+    .desc = Войти в боевой режим
 
 ent-ActionCombatModeToggleOff = { ent-ActionCombatModeToggle }
     .desc = { ent-ActionCombatModeToggle.desc }
 
-ent-ActionChangeVoiceMask = Назови имя
-    .desc = Меняйте имя, которое другие слышат, на другое.
+ent-ActionChangeVoiceMask = Изменить имя
+    .desc = Измените имя, которое все слышат, на другое.
 
-ent-ActionShootWater = Опрыскивайте воду!
-    .desc = Налейте воду своим врагам.
+ent-ActionShootWater = Брызнуть водой!
+    .desc = Окатывает противников струёй воды.
 
-ent-ActionVendingThrow = Раздать пункт
-    .desc = Случайно выдайте товар из своего запаса.
+ent-ActionVendingThrow = Выдать предмет
+    .desc = Выдаёт случайный предмет из вашего инвентаря.
 
-ent-ActionToggleBlock = блокировать
-    .desc = Поднимите или опустите щит.
+ent-ActionToggleBlock = Блокирование
+    .desc = Поднимите или опустите свой щит.
 
-ent-ActionClearNetworkLinkOverlays = Чистые оверлеи сетевых ссылок
-    .desc = Чистые наложения сетевых ссылок.
+ent-ActionClearNetworkLinkOverlays = Очистить оверлей сетевых соединений
+    .desc = Очищает оверлей сетевых соединений.
 
-ent-ActionAnimalLayEgg = Яйцо глина
-    .desc = Используйте голод, чтобы отложить яйцо.
+ent-ActionAnimalLayEgg = Отложить яйцо
+    .desc = Использует голод, чтобы отложить яйцо.
 
-ent-ActionSleep = спать
-    .desc = Иди спать.
+ent-ActionSleep = Спать
+    .desc = Лечь спать.
 
-ent-ActionWake = проснуться
-    .desc = Хватит спать.
+ent-ActionWake = Проснуться
+    .desc = Перестать спать.
 
-ent-ActionActivateHonkImplant = Хонк
-    .desc = Активирует гудящий имплантат, который будет производить фирменный звук клоуна.
+ent-ActionActivateHonkImplant = Хонк!
+    .desc = Активирует ваш хонк-имплант, который будет издавать фирменный звук клоуна.
 
-ent-ActionFireStarter = воспламенять
-    .desc = Враги в радиусе вокруг вас.
+ent-ActionFireStarter = Поджечь
+    .desc = Поджигает противников в радиусе вокруг вас.
 
-ent-ActionToggleEyes = Открытые/закрытые глаза
-    .desc = Закройте глаза, чтобы защитить своих пиперов, или откройте глаза, чтобы насладиться красивыми огнями.
+ent-ActionToggleEyes = Открыть/закрыть глаза
+    .desc = Закройте глаза, чтобы защитить их, или откройте, чтобы насладиться яркими цветами.
 
-ent-ActionToggleWagging = Виляющий хвост
-    .desc = Начните или прекратите вилять хвостом.
+ent-ActionToggleWagging = Махать хвостом
+    .desc = Начать/перестать махать хвостом.
 
 ent-FakeMindShieldToggleAction = [color=green]Фальшивый Mindshield[/color]
-    .desc = Включите/выключите передачу поддельного имплантата Mindshield
+    .desc = Переключить трансляцию фальшивого Щита разума
 
 ent-ActionToggleParamedicSiren = Парамедик Сирена / Paramedic Siren
     .desc = Переключает сирену фельдшера и выключает.
 
-ent-ActionToggleNightVision = Объединить ночное видение
-    .desc = Включает и выключает ночное видение.
+ent-ActionToggleNightVision = Переключить ночное зрение
+    .desc = Включает или выключает ночное зрение.
 
 ent-ActionToggleWaggingVulpkanin = { ent-ActionToggleWagging }
     .desc = { ent-ActionToggleWagging.desc }
 
-ent-ActionGravityJump = прыгать
-    .desc = Активируя передовую двигательную установку, вы продвигаетесь на короткое расстояние в направлении вашего взгляда.
+ent-ActionGravityJump = Прыгнуть
+    .desc = Активирует продвинутую систему ускорения, перемещает вас на короткое расстояние в направлении взгляда.
 
-ent-ActionJumpBoost = Усиление прыжка
+ent-ActionJumpBoost = Прыжок с ускорением
     .desc = { ent-ActionGravityJump.desc }
 
-ent-ActionVulpkaninGravityJump = скачок
-    .desc = Используйте свои проворные ноги, чтобы прыгнуть на короткое расстояние. Будьте осторожны, чтобы не наткнуться на что-нибудь!
+ent-ActionVulpkaninGravityJump = Прыжок
+    .desc = Прыгните на небольшое расстояние. Смотрите, не врежьтесь!
 
-ent-ActionToggleRootable = корневой
-    .desc = Начните или прекратите укореняться на полу.
+ent-ActionToggleRootable = Пустить корни
+    .desc = Позволяет укорениться в полу или освободиться.
 
-ent-ActionChameleonController = Контрольная одежда
-    .desc = Смените весь свой костюм быстро!
+ent-ActionChameleonController = Изменить одежду
+    .desc = Быстро смените свой внешний вид!
 
-ent-ActionIntrinsicStore = магазин
-    .desc = Открывает магазин
+ent-ActionIntrinsicStore = Магазин
+    .desc = Открывает магазин.
 
 ent-ActionOpenVendingMachineInterface = UI Toggle
     .desc = Выберите бесплатные подарки из своего инвентаря!

@@ -1,2 +1,2 @@
-ent-ActionManageWaypointers = Управляйте Waypointers
-    .desc = Управляйте видимостью ваших указателей пути.
+ent-ActionManageWaypointers = Настроить видимость меток
+    .desc = Управляет видимостью указателей путевых точек.
