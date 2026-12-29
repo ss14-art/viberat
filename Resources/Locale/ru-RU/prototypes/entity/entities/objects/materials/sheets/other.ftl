@@ -13,7 +13,7 @@ ent-SheetPlasma = плазма
     .desc = { ent-SheetOtherBase.desc }
     .suffix = Полный
 
-ent-SheetPlasma10 = плазма
+ent-SheetPlasma10 = плазма
     .desc = { ent-SheetOtherBase.desc }
     .suffix = 10
 
@@ -45,6 +45,6 @@ ent-MaterialSheetMeat = мясной лист
     .desc = { ent-SheetOtherBase.desc }
     .suffix = Полный
 
-ent-MaterialSheetMeat1 = мясо
+ent-MaterialSheetMeat1 = мясо
     .desc = { ent-SheetOtherBase.desc }
     .suffix = Одиночный

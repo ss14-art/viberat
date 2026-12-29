@@ -1,15 +1,15 @@
 ent-SheetGlassBase = стекло
     .desc = Лист стекла, часто используемый на станции в различных приложениях.
 
-ent-SheetGlass = стекло
+ent-SheetGlass = стекло
     .desc = { ent-SheetGlassBase.desc }
     .suffix = Полный
 
-ent-SheetGlass10 = стекло
+ent-SheetGlass10 = стекло
     .desc = { ent-SheetGlassBase.desc }
     .suffix = 10
 
-ent-SheetGlass1 = стекло
+ent-SheetGlass1 = стекло
     .desc = { ent-SheetGlassBase.desc }
     .suffix = Одиночный
 
