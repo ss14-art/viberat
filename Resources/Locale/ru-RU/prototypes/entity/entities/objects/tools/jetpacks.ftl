@@ -1,4 +1,4 @@
-ent-BaseJetpack = 
+ent-BaseJetpack =
     .desc = Это реактивный ранец — джетпак. Вмещает 5 Л газа.
 
 
