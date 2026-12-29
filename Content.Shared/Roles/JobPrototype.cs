@@ -42,7 +42,7 @@ public sealed partial class JobPrototype : IPrototype, IInheritingPrototype
     public string Name = string.Empty;
 
     [ViewVariables(VVAccess.ReadOnly)]
-    public string LocalizedName => Loc.GetString(Name);
+    public string LocalizedName => string.IsNullOrEmpty(Name) ? string.Empty : Loc.GetString(Name);
 
     /// <summary>
     /// The name of this job as displayed to players.
