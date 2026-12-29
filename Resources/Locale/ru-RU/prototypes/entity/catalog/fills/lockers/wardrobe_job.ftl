@@ -1,5 +1,5 @@
 ent-WardrobePrisonFilled = { ent-WardrobePrison }
-    .desc = Содержит подборку красивой оранжевой одежды для людей, наслаждающихся пребыванием на бриге.
+    .desc = Содержит коллекцию красивой оранжевой одежды для людей, наслаждающихся пребыванием в бриге.
     .suffix = Заполнено
 
 ent-ClosetWallWardrobePrisonFilled = { ent-ClosetWallOrange }
@@ -7,31 +7,31 @@ ent-ClosetWallWardrobePrisonFilled = { ent-ClosetWallOrange }
     .suffix = Заполнено
 
 ent-WardrobeRoboticsFilled = { ent-WardrobeRobotics }
-    .desc = Вы можете построить робота из этого шкафчика.
+    .desc = Из такого шкафчика можно собрать робота.
     .suffix = Заполнено
 
 ent-WardrobeChemistryFilled = { ent-WardrobeChemistry }
-    .desc = Гладкие оранжевые нити, содержащиеся внутри, делают вас гораздо менее склонными к тому, чтобы быть выброшенными из химической лаборатории.
+    .desc = Благодаря стильным оранжевым шмоткам, содержащимся внутри, у вас гораздо меньше шансов быть выгнанным из химической лаборатории.
     .suffix = Заполнено
 
 ent-WardrobeGeneticsFilled = { ent-WardrobeGenetics }
-    .desc = Гладкие синие нити, содержащиеся внутри, значительно снижают вероятность того, что вас вышвырнут из генетической лаборатории.
+    .desc = Благодаря стильным синим шмоткам, содержащимся внутри, у вас гораздо меньше шансов быть выгнанным из генетической лаборатории.
     .suffix = Заполнено
 
 ent-WardrobeVirologyFilled = { ent-WardrobeVirology }
-    .desc = Гладкие зеленые нити, содержащиеся внутри, значительно снижают вероятность того, что вас вышвырнут из лаборатории вирусологии.
+    .desc = Благодаря стильным зелёным шмоткам, содержащимся внутри, у вас гораздо меньше шансов быть выгнанным из вирусологической лаборатории.
     .suffix = Заполнено
 
 ent-WardrobeScienceFilled = { ent-WardrobeScience }
-    .desc = Вы прочитали пару статей о поп-науке, теперь пришло время для настоящей сделки.
+    .desc = Вы прочитали несколько научно-популярных статей, и теперь пришло время для настоящего эксперимента.
     .suffix = Заполнено
 
 ent-WardrobeBotanistFilled = { ent-WardrobeBotanist }
-    .desc = Посадите себя среди мужчин с этими 100% натуральной растительной одеждой.
+    .desc = Скройтесь среди людей-растений с помощью этой на 100% экологичной одежды растительного происхождения.
     .suffix = Заполнено
 
 ent-WardrobeMedicalDoctorFilled = { ent-WardrobeMedicalDoctor }
-    .desc = Мы все раньше играли в доктора, теперь практикуем медицину.
+    .desc = Все мы раньше играли в доктора, а теперь пора вести врачебную практику.
     .suffix = Заполнено
 
 ent-WardrobeChapelFilled = { ent-WardrobeChapel }
@@ -39,11 +39,11 @@ ent-WardrobeChapelFilled = { ent-WardrobeChapel }
     .suffix = Заполнено
 
 ent-WardrobeSecurityFilled = { ent-WardrobeSecurity }
-    .desc = Пересечь тонкую красную линию.
+    .desc = Пересеките тонкую красную линию.
     .suffix = Заполнено
 
 ent-WardrobeCargoFilled = { ent-WardrobeCargo }
-    .desc = Этот шкафчик? Может, 500 спецов. Братство? Бесценно.
+    .desc = Шкафчик? Примерно 500 кредитов. Братство? Бесценно.
     .suffix = Заполнено
 
 ent-WardrobeSalvageFilled = { ent-WardrobeSalvage }
@@ -51,13 +51,13 @@ ent-WardrobeSalvageFilled = { ent-WardrobeSalvage }
     .suffix = Заполнено
 
 ent-WardrobeAtmosphericsFilled = { ent-WardrobeAtmospherics }
-    .desc = Этот шкафчик содержит униформу для атмосферных техников.
+    .desc = В этом шкафчике хранится форма атмосферных техников.
     .suffix = Заполнено
 
 ent-ClosetWallWardrobeAtmosphericsFilled = { ent-ClosetWallAtmospherics }
-    .desc = Этот шкафчик содержит униформу для атмосферных техников.
+    .desc = В этом шкафчике хранится форма атмосферных техников.
     .suffix = Заполнено
 
 ent-WardrobeEngineeringFilled = { ent-WardrobeEngineering }
-    .desc = Этот шкафчик содержит униформу для инженерной или социальной инженерии.
+    .desc = В этом шкафчике хранится форма для инженеров и социальной инженерии.
     .suffix = Заполнено

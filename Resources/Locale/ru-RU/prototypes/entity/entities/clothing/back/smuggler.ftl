@@ -21,4 +21,4 @@ ent-ClothingBackpackSatchelSmugglerFilled = сумка контрабандис�
 
 ent-RandomSatchelSpawner = спавнер случайная сумка контрабандиста
     .suffix = Не картографируйте
-    .desc = Служебная сущность «RandomSatchelSpawner».
+    .desc = { "" }
