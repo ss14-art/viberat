@@ -1,10 +1,10 @@
 ent-CryogenicSleepUnit = капсула криогенного сна
     .desc = Сверхохлаждаемый контейнер, обеспечивающий сохранность членов экипажа во время космических путешествий.
 
-ent-CryogenicSleepUnitSpawner = капсула криогенного сна
+ent-CryogenicSleepUnitSpawner = капсула криогенного сна
     .desc = { ent-CryogenicSleepUnit.desc }
     .suffix = спавнер, Начало раунда, Все должности
 
-ent-CryogenicSleepUnitSpawnerLateJoin = капсула криогенного сна
+ent-CryogenicSleepUnitSpawnerLateJoin = капсула криогенного сна
     .desc = { ent-CryogenicSleepUnit.desc }
     .suffix = спавнер, Позднее присоединение

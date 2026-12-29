@@ -6,11 +6,11 @@ ent-StatusEffectPressureImmunity = невосприимчивость к пер�
 
 ent-MutedStatusEffectBase = приглушенный
 
-ent-StatusEffectMuted = немота
+ent-StatusEffectMuted = немота
 
-ent-StatusEffectMimeMuted = немота
+ent-StatusEffectMimeMuted = немота
 
-ent-StatusEffectVentriloquistPuppetMuted = немота
+ent-StatusEffectVentriloquistPuppetMuted = немота
 
 ent-StatusEffectChangelingMuted = незаметно приглушенный
 

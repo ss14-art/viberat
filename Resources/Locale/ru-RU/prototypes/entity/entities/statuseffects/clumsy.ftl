@@ -1,13 +1,13 @@
 ent-StatusEffectClumsyAll = неуклюжесть
 
-ent-StatusEffectClumsyClown = неуклюжесть
+ent-StatusEffectClumsyClown = неуклюжесть
 
-ent-StatusEffectClumsyMonkey = неуклюжесть
+ent-StatusEffectClumsyMonkey = неуклюжесть
 
-ent-StatusEffectClumsyKobold = неуклюжесть
+ent-StatusEffectClumsyKobold = неуклюжесть
 
-ent-StatusEffectClumsyCluwne = неуклюжесть
+ent-StatusEffectClumsyCluwne = неуклюжесть
 
-ent-StatusEffectClumsyGuaranteed = неуклюжесть
+ent-StatusEffectClumsyGuaranteed = неуклюжесть
 
-ent-StatusEffectClumsyMaid = неуклюжесть
+ent-StatusEffectClumsyMaid = неуклюжесть

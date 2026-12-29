@@ -1,3 +1,3 @@
-ent-WeaponCroissant = круассан
+ent-WeaponCroissant = круассан
     .desc = { ent-FoodBakedCroissant.desc }
     .suffix = Оружие
