@@ -39,7 +39,7 @@ ent-ExteriorLightTube = экстерьерная лампа-трубка
 ent-SodiumLightTube = натриевая лампа-трубка
     .desc = Мощная энергосберегающая лампа для космических глубин. Солёная.
 
-ent-BaseLightTubeCrystal = 
+ent-BaseLightTubeCrystal =
     .desc = Мощная лампа, внутри которой находится маленький цветной кристалл.
 
 
@@ -67,7 +67,7 @@ ent-LightTubeCrystalRed = красная кристальная лампа-тр�
 ent-LightTubeCrystalGreen = зелёная кристальная лампа-трубка
     .desc = { ent-BaseLightTubeCrystal.desc }
 
-ent-BaseLightbulbCrystal = 
+ent-BaseLightbulbCrystal =
     .desc = Мощная лампа, внутри которой находится маленький цветной кристалл.
 
 
