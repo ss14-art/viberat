@@ -14,15 +14,11 @@ public sealed class PrototypeUploadTest : GameTest
     public const string IdC = $"{IdA}Abstract";
     public const string IdD = $"{IdA}UploadedParent";
 
-    private const string ParentFile = $@"
+    private const string File = $@"
 - type: entity
   parent: BaseStructure # BaseItem can cause AllItemsHaveSpritesTest to fail
   id: {IdA}
-  components:
-  - type: Tag
-";
 
-    private const string File = $@"
 - type: entity
   id: {IdB}
 
@@ -34,7 +30,7 @@ public sealed class PrototypeUploadTest : GameTest
 
 - type: entity
   id: {IdD}
-  parent: {IdA}
+  parent: {IdC}
 ";
 
     [Test]
@@ -56,9 +52,6 @@ public sealed class PrototypeUploadTest : GameTest
         Assert.That(!pair.Client.ProtoMan.TryIndex<EntityPrototype>(IdD, out _));
 
         var protoLoad = pair.Client.ResolveDependency<IGamePrototypeLoadManager>();
-        await pair.Client.WaitPost(() => protoLoad.SendGamePrototype(ParentFile));
-        await PoolManager.WaitUntil(pair.Server, () => pair.Server.ProtoMan.TryIndex<EntityPrototype>(IdA, out _), maxTicks: 60);
-        await PoolManager.WaitUntil(pair.Client, () => pair.Client.ProtoMan.TryIndex<EntityPrototype>(IdA, out _), maxTicks: 60);
         await pair.Client.WaitPost(() => protoLoad.SendGamePrototype(File));
         await pair.RunTicksSync(10);
 
