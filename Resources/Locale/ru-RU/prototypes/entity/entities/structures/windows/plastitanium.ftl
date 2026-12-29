@@ -1,4 +1,4 @@
-ent-PlastitaniumWindowBase = 
+ent-PlastitaniumWindowBase =
     .desc = Смотри, не заляпай.
 
 

@@ -49,7 +49,7 @@ ent-WallPlastitaniumDiagonal = пластитановая стена
 ent-WallReinforced = укреплённая стена
     .desc = { ent-BaseStructureWall.desc }
 
-ent-WallReinforcedRust = укреплённая стена
+ent-WallReinforcedRust = укреплённая стена
     .desc = { ent-BaseStructureWall.desc }
     .suffix = Ржавый
 
@@ -81,7 +81,7 @@ ent-WallSolidDiagonal = обычная стена
     .desc = { ent-BaseStructureWall.desc }
     .suffix = { ent-WallDiagonalBase.suffix }
 
-ent-WallSolidRust = обычная стена
+ent-WallSolidRust = обычная стена
     .desc = { ent-BaseStructureWall.desc }
     .suffix = Ржавый
 
