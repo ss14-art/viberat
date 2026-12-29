@@ -76,6 +76,6 @@ ent-FoodDonutJellySweetpea = желейный пончик из душистог
 ent-FoodDonutJellyScurret = желейный пончик скюррета
     .desc = В этом пончике нет отверстий на случай, если появится подозрительный столб.
 
-ent-FoodDonutPoison = розовый пончик
+ent-FoodDonutPoison = розовый пончик
     .desc = { ent-FoodDonutPink.desc }
     .suffix = Яд

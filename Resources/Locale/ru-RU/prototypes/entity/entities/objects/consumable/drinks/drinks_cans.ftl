@@ -1,16 +1,16 @@
 ent-DrinkCanBaseFull =
     .suffix = Полный
 
-ent-SolutionCanComposite = раствор
+ent-SolutionCanComposite = раствор
 
 ent-DrinkColaCanBase = Космическая Кола может
     .desc = Сладкий газированный безалкогольный напиток.
 
-ent-DrinkColaCan = баночка Спейс Кола
+ent-DrinkColaCan = баночка Спейс Кола
     .desc = { ent-DrinkColaCanBase.desc }
     .suffix = Полный
 
-ent-DrinkColaCanEmpty = баночка Спейс Кола
+ent-DrinkColaCanEmpty = баночка Спейс Кола
     .desc = { ent-DrinkColaCanBase.desc }
     .suffix = Пустой
 

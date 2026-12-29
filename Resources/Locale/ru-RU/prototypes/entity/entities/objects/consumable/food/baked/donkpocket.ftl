@@ -1,7 +1,7 @@
 ent-FoodDonkpocket = донк-покет
     .desc = Еда опытного предателя.
 
-ent-SolutionFoodDonkpocketWarm = раствор
+ent-SolutionFoodDonkpocketWarm = раствор
 
 ent-FoodDonkpocketWarm = тёплый донк-покет
     .desc = Разогретая еда опытного предателя.
