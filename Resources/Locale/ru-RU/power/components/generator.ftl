@@ -30,7 +30,7 @@ power-switchable-voltage =
     { $voltage ->
         [HV] [color=orange]ВВ[/color]
         [MV] [color=yellow]СВ[/color]
-       *[LV] [color= Зеленый НВЗТОКЕН0ЗЗ
+       *[LV] [color=green]НВ[/color]
     }
 power-switchable-switch-voltage = Переключить на { $voltage }
 fuel-generator-verb-disable-on = Сначала выключите генератор!

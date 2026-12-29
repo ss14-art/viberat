@@ -40,7 +40,7 @@ ent-ClothingEyesHudSyndicate = синди-визор
 ent-ClothingEyesHudSyndicateAgent = синди-визор агента
     .desc = Профессиональный визор агента Синдиката, предназначенный для быстрой диагностики состояния команды.
 
-ent-ClothingEyesGlassesHiddenSecurity = солнцезащитные очки
+ent-ClothingEyesGlassesHiddenSecurity = солнцезащитные очки
     .desc = { ent-ClothingEyesGlassesSunglasses.desc }
     .suffix = Синдикат
 

@@ -49,10 +49,10 @@ ent-ClothingBackpackDuffelSalvage = вещмешок утилизатора
 ent-ClothingBackpackDuffelSyndicate = чёрно-красный вещмешок
     .desc = Большой вещмешок для хранения дополнительных предательских предметов.
 
-ent-ClothingBackpackDuffelSyndicateAmmo = чёрно-красный вещмешок
+ent-ClothingBackpackDuffelSyndicateAmmo = чёрно-красный вещмешок
     .desc = { ent-ClothingBackpackDuffelSyndicate.desc }
 
-ent-ClothingBackpackDuffelSyndicateMedical = чёрно-красный вещмешок
+ent-ClothingBackpackDuffelSyndicateMedical = чёрно-красный вещмешок
     .desc = { ent-ClothingBackpackDuffelSyndicate.desc }
 
 ent-ClothingBackpackDuffelHolding = блюспейс вещмешок
