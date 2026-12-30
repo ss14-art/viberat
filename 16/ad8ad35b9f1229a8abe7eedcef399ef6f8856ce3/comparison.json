@@ -1,0 +1,63 @@
+{
+  "verdict": "HOLD_NON_EQUIVALENT",
+  "scope": "Same fixed seed, fixture/client/engine hashes and workload counters, not global state determinism; no causal TPS inference from one pair",
+  "a_tps": 2.2922318973418885,
+  "b_tps": 3.2567348763717185,
+  "observed_tps_delta_pct": 42.07702458674816,
+  "cargo_rms_initial": 0.0,
+  "cargo_rms_prelaunch": 0.0,
+  "cargo_rms_final": 0.0,
+  "cargo_entities_initial": [
+    25500.0,
+    25500.0
+  ],
+  "logical_diff": {
+    "npc": [
+      195.0,
+      191.0
+    ],
+    "htn_npc": [
+      195.0,
+      191.0
+    ]
+  },
+  "manifest_diff": {},
+  "other_workload_counters": {
+    "entities": [
+      120183.0,
+      120247.0
+    ],
+    "vend_items": [
+      2643.0,
+      2643.0
+    ],
+    "moved_peels": [
+      399.0,
+      395.0
+    ],
+    "replaced_destroyed_targets": [
+      120.0,
+      120.0
+    ],
+    "cargo_entities": [
+      25500.0,
+      25500.0
+    ],
+    "cargo_speed_max_mps": [
+      0.0,
+      0.0
+    ],
+    "ame_fuel": [
+      482.0,
+      482.0
+    ],
+    "teg_w": [
+      0.0,
+      0.0
+    ]
+  },
+  "server_hashes": [
+    "0a71a0da7c6b5d141a7e85d2425b73893e4dd2db103c8d734707a7eaeaf8638c",
+    "e3d0b4d80a45a6668f523e8b433a492c1e8a3dea0a80ae638f078944ccdef342"
+  ]
+}

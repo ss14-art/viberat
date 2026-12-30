@@ -1,0 +1,1884 @@
+{
+  "comparison": {
+    "verdict": "HOLD_NON_EQUIVALENT",
+    "scope": "Same fixed seed, fixture/client/engine hashes and workload counters, not global state determinism; no causal TPS inference from one pair",
+    "a_tps": 2.2922318973418885,
+    "b_tps": 3.2567348763717185,
+    "observed_tps_delta_pct": 42.07702458674816,
+    "cargo_rms_initial": 0.0,
+    "cargo_rms_prelaunch": 0.0,
+    "cargo_rms_final": 0.0,
+    "cargo_entities_initial": [
+      25500.0,
+      25500.0
+    ],
+    "logical_diff": {
+      "npc": [
+        195.0,
+        191.0
+      ],
+      "htn_npc": [
+        195.0,
+        191.0
+      ]
+    },
+    "manifest_diff": {},
+    "other_workload_counters": {
+      "entities": [
+        120183.0,
+        120247.0
+      ],
+      "vend_items": [
+        2643.0,
+        2643.0
+      ],
+      "moved_peels": [
+        399.0,
+        395.0
+      ],
+      "replaced_destroyed_targets": [
+        120.0,
+        120.0
+      ],
+      "cargo_entities": [
+        25500.0,
+        25500.0
+      ],
+      "cargo_speed_max_mps": [
+        0.0,
+        0.0
+      ],
+      "ame_fuel": [
+        482.0,
+        482.0
+      ],
+      "teg_w": [
+        0.0,
+        0.0
+      ]
+    },
+    "server_hashes": [
+      "0a71a0da7c6b5d141a7e85d2425b73893e4dd2db103c8d734707a7eaeaf8638c",
+      "e3d0b4d80a45a6668f523e8b433a492c1e8a3dea0a80ae638f078944ccdef342"
+    ]
+  },
+  "arms": {
+    "A": {
+      "sim_seconds": 100.033,
+      "wall_seconds": 1309.2,
+      "sampled_os_window_sec": 1306.875,
+      "os_samples": 683,
+      "server_cpu_seconds_estimate": 1939.928494000001,
+      "server_cpu_ms_per_sim_tick_est": 646.4295095951671,
+      "server_ram_peak_MiB": 2501.19921875,
+      "server_disk_read_MiB": 3.625,
+      "server_disk_write_MiB": 0.0,
+      "host_load1_median": 16.07568359375,
+      "host_cpu_pct_median": 67.8,
+      "local_loopback_tx_MiB": 650.9987564086914,
+      "local_loopback_rx_MiB": 650.9987564086914,
+      "pg_sample_counters_delta": {
+        "xact_commit": 985,
+        "xact_rollback": 0,
+        "blks_read": 0,
+        "blks_hit": 231215,
+        "temp_files": 0,
+        "temp_bytes": 0,
+        "deadlocks": 0,
+        "active_time": 13835.436,
+        "session_time": 1574388.1799999997
+      },
+      "final_workload": {
+        "connected": 3.0,
+        "entities": 120183.0,
+        "npc": 195.0,
+        "htn_npc": 195.0,
+        "peels": 400.0,
+        "cargo_grids": 100.0,
+        "dexalin": 19999.2,
+        "chem_batches": 17.0,
+        "vend_attempts": 2672.0,
+        "vend_items": 2643.0,
+        "gas_steps": 100.0,
+        "ame_w": 0.0,
+        "ame_fuel": 482.0,
+        "teg_count": 1.0,
+        "teg_w": 0.0,
+        "gas_tiles": 32.0,
+        "gas_temp_max_k": 719.1,
+        "gas_pressure_max_kpa": 434.5,
+        "moved_peels": 399.0,
+        "cargo_entities": 25500.0,
+        "cargo_speed_max_mps": 0.0,
+        "sent_bytes": 35982677.0,
+        "recv_bytes": 823115.0,
+        "sent_pkts": 104187.0,
+        "recv_pkts": 56682.0,
+        "gc_heap": 1618394520.0,
+        "gc_alloc_bytes": 7683483064.0,
+        "gc_committed_bytes": 2073440256.0,
+        "gc_pause_pct": 1.16,
+        "gc0": 53.0,
+        "gc1": 31.0,
+        "gc2": 22.0,
+        "shots": 5700.0,
+        "active_projectiles": 10.0,
+        "explosion_bursts": 3.0,
+        "targets_alive": 30.0,
+        "replaced_destroyed_targets": 120.0,
+        "sample_ms": 454.918,
+        "cargo_positions": 92297.0
+      },
+      "systems_ms_per_tick": {
+        "PhysicsSystem": 239.17937672788037,
+        "PowerNetSystem": 39.915540233722936,
+        "LocalStressSystem": 11.933350884808037,
+        "NPCSteeringSystem": 11.557980267111875,
+        "NPCSystem": 9.020167846410667,
+        "AtmosphereSystem": 8.161717095158595,
+        "PathfindingSystem": 7.77522096828039,
+        "VendingMachineSystem": 7.454002437395677,
+        "MobCollisionSystem": 5.4197431385642805,
+        "ServerPowerChargeSystem": 5.414163238731216,
+        "BarotraumaSystem": 4.490488380634374,
+        "RespiratorSystem": 3.9848528213689565,
+        "BatterySystem": 3.657541168614347,
+        "MetabolizerSystem": 3.4447023038397306,
+        "ServerFlammableSystem": 2.905732186978293,
+        "ServerSatiationSystem": 2.2609580968280474,
+        "BatteryInterfaceSystem": 2.2213569282136936,
+        "ServerApcSystem": 2.050163338898159,
+        "XATGasSystem": 1.9380641068447375,
+        "SatiationSpeedModifierSystem": 1.5064069115191983,
+        "DrainSystem": 1.4926501836394,
+        "IgnitionSourceSystem": 1.3075390984974982,
+        "ThrusterSystem": 1.1997538898163633,
+        "BloodstreamSystem": 1.1871056093489152,
+        "ExplosionSystem": 1.143799966610981,
+        "GravityGeneratorSystem": 1.0212244073455756,
+        "GasTileOverlaySystem": 1.0068415358931195,
+        "GunSystem": 0.9645166944908171,
+        "SuitSensorSystem": 0.8290960934891499,
+        "TelephoneSystem": 0.825487479131888,
+        "AtmosAlertsComputerSystem": 0.8234916193655841,
+        "TemperatureSystem": 0.8036416694490799,
+        "CameraRecoilSystem": 0.795962604340569,
+        "SolutionRegenerationSystem": 0.7384694824707861,
+        "ThermalRegulatorSystem": 0.6880472787979964,
+        "VocalizationSystem": 0.6432840400667738,
+        "ToolSystem": 0.6350347579298842,
+        "XATMagnetSystem": 0.6124125208681138,
+        "LagCompensationSystem": 0.594430450751252,
+        "TimedDespawnSystem": 0.5546295826377317,
+        "DoAfterSystem": 0.5338380300500789,
+        "SpreaderSystem": 0.5059199666110145,
+        "ThrownItemSystem": 0.4635144240400678,
+        "DisposalUnitSystem": 0.4381955258764598,
+        "RottingSystem": 0.4081413689482481,
+        "XATCompNearbySystem": 0.400139532554257,
+        "OreSiloSystem": 0.3658012687813018,
+        "ExpendableLightSystem": 0.3471809348914859,
+        "NPCRetaliationSystem": 0.34506080133555944,
+        "PortableGeneratorSystem": 0.3188112520868101,
+        "CargoSystem": 0.30576984974958415,
+        "SensorMonitoringConsoleSystem": 0.27859963272120153,
+        "FaxSystem": 0.2430410684474119,
+        "DeployableTurretSystem": 0.23270207011686275,
+        "ServerAnomalySystem": 0.21583479131886327,
+        "PlantTraySystem": 0.20189505843071825,
+        "StepTriggerSystem": 0.19933669449081828,
+        "PassiveDamageSystem": 0.19247372287145378,
+        "StatusEffectsSystem": 0.18952898163606258,
+        "MorgueSystem": 0.18666981636060131,
+        "PvsSystem": 0.1709638397328684,
+        "DoorSystem": 0.1501581969949865,
+        "EmergencyLightSystem": 0.14331666110183575,
+        "AdminLogSystem": 0.14231232053421997,
+        "RadiationSystem": 0.14046507512519912,
+        "EmitSoundSystem": 0.13543692821369002,
+        "XATPressureSystem": 0.13511088480801256,
+        "GeneratorSystem": 0.13421168614357298,
+        "XATTemperatureSystem": 0.12821015025041774,
+        "AtmosDeviceSystem": 0.1250870450751234,
+        "RespawnRuleSystem": 0.12220086811352308,
+        "ServerHealthAnalyzerSystem": 0.12124871452420755,
+        "AmeControllerSystem": 0.11670373956594218,
+        "CryoPodSystem": 0.11594060100166749,
+        "BiomeSystem": 0.11257946577628385,
+        "LogicGateSystem": 0.1044799666110186,
+        "ExaminableSatiationSystem": 0.10308964941569324,
+        "MouseRotatorSystem": 0.09908524207011792,
+        "GravityWellSystem": 0.09907499165274798,
+        "TriggerSystem": 0.09677959933221604,
+        "ServerXenoborgsRuleSystem": 0.09546136894824535,
+        "EntityHeaterSystem": 0.09151636060100195,
+        "ResearchSystem": 0.08808080133555866,
+        "RingerSystem": 0.08770831385642745,
+        "LightningSparkingSystem": 0.08080741235392264,
+        "ServerGameTicker": 0.07741806343906585,
+        "FirelockSystem": 0.07718480801336297,
+        "SolutionPurgeSystem": 0.07690684474123365,
+        "ServerRuleGridsSystem": 0.07596804674457482,
+        "BlockGameArcadeSystem": 0.0740651085141902,
+        "SatiationProductionSystem": 0.07300113522537491,
+        "SSDIndicatorSystem": 0.07223495826377459,
+        "ReleaseGasOnTriggerSystem": 0.0709204006677801,
+        "AlertLevelSystem": 0.06913385642737843,
+        "RandomArtifactSpriteSystem": 0.0690769616026701,
+        "PowerSolarSystem": 0.06874727879799673,
+        "AnimalHusbandrySystem": 0.06850180300500949,
+        "UserInterfaceSystem": 0.0664628046744552,
+        "ServerAntagSelectionSystem": 0.06597933222036752,
+        "ElectrocutionSystem": 0.0632490818030036,
+        "ServerOccluderSystem": 0.06254544240400794,
+        "PowerConsumerBatteryChargerSystem": 0.06245585976627732,
+        "DeliveryModifierSystem": 0.05947071786310381,
+        "ImmovableRodSystem": 0.05935121869783079,
+        "SpawnerSystem": 0.05800774624373954,
+        "RoboticsConsoleSystem": 0.05595853088480785,
+        "ArtifactCrusherSystem": 0.05521232053422205,
+        "GasPressureRegulatorSystem": 0.055211318864773345,
+        "RampingStationEventSchedulerSystem": 0.05513716193655951,
+        "ContainmentFieldGeneratorSystem": 0.05499025041736224,
+        "ProximityDetectionSystem": 0.054580801335557406,
+        "SharedKitchenSpikeSystem": 0.053933589315524666,
+        "SalvageSystem": 0.053053789649413166,
+        "XATTimerSystem": 0.05266838063438933,
+        "BeeperSystem": 0.05141999999999924,
+        "DragonRuleSystem": 0.05122657762938012,
+        "RoundEndSystem": 0.05045492487478797,
+        "PinpointerSystem": 0.05026667779632756,
+        "AtmosDebugOverlaySystem": 0.050259265442401786,
+        "BasicStationEventSchedulerSystem": 0.048692587646077375,
+        "SpiderSystem": 0.04800510851418879,
+        "SatiationDamageSystem": 0.047403005008347834,
+        "SolutionContainerMixerSystem": 0.04607001669449068,
+        "DeliverySystem": 0.04469048414023248,
+        "GhostRoleSystem": 0.044406143572620224,
+        "CommunicationsConsoleSystem": 0.042392420701169505,
+        "BorgSystem": 0.0422296828046715,
+        "SpeedModifierContactsSystem": 0.04179639398998744,
+        "MatchstickSystem": 0.04008547579299013,
+        "NukeSystem": 0.04002674457428987,
+        "CrewMonitoringServerSystem": 0.0383855425709551,
+        "ScatteringGrenadeSystem": 0.03770901502503675,
+        "RechargeBasicEntityAmmoSystem": 0.037032621035056126,
+        "GravitySystem": 0.036174490818031625,
+        "SharedAnomalyCoreSystem": 0.03570697829716277,
+        "SolutionHeaterSystem": 0.035455292153588544,
+        "WallReplaceVariationPassSystem": 0.03322240400667665,
+        "ServerNukeopsRuleSystem": 0.032836894824705885,
+        "EntitySpawnVariationPassSystem": 0.032369949916527446,
+        "LoadMapRuleSystem": 0.032311352253757496,
+        "FrictionContactsSystem": 0.031825943238731176,
+        "TipsSystem": 0.03158614357262891,
+        "MiningScannerSystem": 0.030217328881468504,
+        "AlertLevelInterceptionRule": 0.03012898163605726,
+        "PuddleMessVariationPassSystem": 0.029730651085143844,
+        "RootableSystem": 0.029419699499164446,
+        "ServerBiomassReclaimerSystem": 0.029383739565943954,
+        "NewsSystem": 0.02937469115191958,
+        "GlueSystem": 0.028943238731215848,
+        "JukeboxSystem": 0.02869893155258735,
+        "InactivityTimeRestartRuleSystem": 0.02852176961602881,
+        "MagnetPickupSystem": 0.027830951585973762,
+        "HijackBeaconSystem": 0.02774777963271578,
+        "ReinforcedWallReplaceVariationPassSystem": 0.02686517529215782,
+        "ServerRevolutionaryRuleSystem": 0.02640707846410793,
+        "ZombieSystem": 0.026088380634389167,
+        "CutWireVariationPassSystem": 0.02562821368948679,
+        "PoweredLightVariationPassSystem": 0.02556761268781332,
+        "ServerAnomalyScannerSystem": 0.025477896494159356,
+        "BedSystem": 0.02538774624373834,
+        "PowerSinkSystem": 0.02490444073455671,
+        "IgniteOnTriggerSystem": 0.023329248747911063,
+        "AtmosMonitoringConsoleSystem": 0.02243061769616804,
+        "BluespaceArtifactRule": 0.02240510851419268,
+        "NPCCombatSystem": 0.022327378964941885,
+        "AutoOrientSystem": 0.022145642737894492,
+        "RoundstartStationVariationRuleSystem": 0.0218784307178638,
+        "EventHorizonSystem": 0.021297295492484047,
+        "AntagLoadProfileRuleSystem": 0.021027512520866064,
+        "IgniteOnBuckleSystem": 0.021011252086811538,
+        "ActionDrainsSatiationSystem": 0.020757929883134543,
+        "SubGamemodesSystem": 0.020674590984967857,
+        "BibleSystem": 0.020589248747910453,
+        "ServerChangelingHorrorSystem": 0.020298497495828273,
+        "StaminaSystem": 0.02028737896493903,
+        "ElectricityAnomalySystem": 0.02011161936560168,
+        "TetherGunSystem": 0.019677228714523473,
+        "ServerArrivalsSystem": 0.019645709515859665,
+        "ActiveGeneratorRevvingSystem": 0.01963205342236936,
+        "CryostorageSystem": 0.019410417362269013,
+        "PowerSolarControlConsoleSystem": 0.019210417362275772,
+        "SingularityAttractorSystem": 0.019003706176954235,
+        "StoreSystem": 0.01892096828045807,
+        "ParadoxCloneRuleSystem": 0.01869101836393242,
+        "HugBotSystem": 0.018477429048406813,
+        "AntagRandomSpawnSystem": 0.018422804674455374,
+        "VendorMalfunctionRule": 0.01836564273789454,
+        "SurvivorRuleSystem": 0.018077595993326125,
+        "PuddleSystem": 0.018067946577628433,
+        "DamageMarkerSystem": 0.01785502504173549,
+        "GreytideVirusRule": 0.017828280467440234,
+        "FalseAlarmRule": 0.01771071786309547,
+        "LightningArcShooterSystem": 0.017706911519194634,
+        "FlashSystem": 0.017672554257091605,
+        "KillCalloutRuleSystem": 0.017627278797989858,
+        "StationAiFixerConsoleSystem": 0.017607078464112212,
+        "NPCUseActionOnTargetSystem": 0.017526711185308144,
+        "DynamicRuleSystem": 0.01708457429048416,
+        "ReagentGrinderSystem": 0.017075191986641505,
+        "ChameleonClothingSystem": 0.017050150250413926,
+        "PlantSystem": 0.016995559265445832,
+        "DamageOnHoldingSystem": 0.016933889816349187,
+        "ServerTraitorRuleSystem": 0.01692661101836631,
+        "TempAffectingAnomalySystem": 0.016826310517512984,
+        "InstrumentSystem": 0.016809682804667943,
+        "NodeScannerSystem": 0.016647378964942915,
+        "SwapTeleporterSystem": 0.016608881469109982,
+        "PointingSystem": 0.01653001669448364,
+        "ConfirmableActionSystem": 0.016440534223706654,
+        "ServerZombieRuleSystem": 0.016420767946581802,
+        "DeathMatchRuleSystem": 0.01640611018363859,
+        "NodeGroupSystem": 0.016215726210457474,
+        "RoguePointingSystem": 0.016150517529209703,
+        "DamageForceSaySystem": 0.016129015025024583,
+        "FlatpackSystem": 0.01592440734556901,
+        "NarcolepsySystem": 0.015886911519196658,
+        "KudzuGrowthRule": 0.01581272120199479,
+        "SolutionInjectWhileEmbeddedSystem": 0.015729816360597632,
+        "BreakerFlipRule": 0.015642604340568425,
+        "SolarPanelReplaceVariationPassSystem": 0.015609482470788078,
+        "PolymorphSystem": 0.015594590984969386,
+        "MemoryCellSystem": 0.015292587646077365,
+        "DragonRiftSystem": 0.015265442404004632,
+        "BureaucraticErrorRule": 0.015218998330538679,
+        "MaterialReclaimerSystem": 0.015165909849748586,
+        "FatExtractorSystem": 0.01512524207011677,
+        "SpeakOnExceptionSystem": 0.015001402337234728,
+        "MobReplacementRuleSystem": 0.014971752921528183,
+        "GasLeakRule": 0.01492727879799998,
+        "AnomalySpawnRule": 0.01486961602671733,
+        "RandomSpawnRule": 0.01473889816360747,
+        "SpaceNinjaSystem": 0.014675859766276498,
+        "ClericalErrorRule": 0.014617462437392053,
+        "GasAnalyzerSystem": 0.01460858096828096,
+        "PuddleDebugDebugOverlaySystem": 0.014606377295489833,
+        "RevenantOverloadedLightsSystem": 0.01452377295491722,
+        "ThiefRuleSystem": 0.014466143572612241,
+        "ServerAlertsSystem": 0.01425649415692215,
+        "BufferingSystem": 0.014228113522530766,
+        "ChasmSystem": 0.014014156928206912,
+        "RandomSentienceRule": 0.013985342237064229,
+        "ShuttleSystem": 0.013985008347243744,
+        "EmergencyShuttleSystem": 0.013877829716194664,
+        "ServerMicrowaveSystem": 0.01385181969949592,
+        "JetpackSystem": 0.013804040066776433,
+        "VentHordeSystem": 0.01372794657761862,
+        "WaypointerSystem": 0.01363983305508541,
+        "DamageContactsSystem": 0.013534424040052378,
+        "SpaceSpawnRule": 0.013334490818021967,
+        "DrowsinessSystem": 0.013159833055087186,
+        "StunSystem": 0.013092186978295289,
+        "EmpSystem": 0.013067145242068562,
+        "SolarFlareRule": 0.013043706176959317,
+        "DisposalHolderSystem": 0.013029782971612537,
+        "SmokeSystem": 0.013004540901498668,
+        "RandomEntityStorageSpawnRule": 0.012948380634377045,
+        "HolopadSystem": 0.012932854757922763,
+        "MaterialStorageSystem": 0.012919098497496928,
+        "SuperBonkSystem": 0.012847913188645579,
+        "AnomalySynchronizerSystem": 0.012762003338895045,
+        "XenoArtifactSystem": 0.012655258764606143,
+        "ReagentProducerAnomalySystem": 0.01265011686143117,
+        "MimePowersSystem": 0.012578564273783144,
+        "GasProducerAnomalySystem": 0.012440367278788667,
+        "PoweredLightSystem": 0.01242424040066023,
+        "CloningPodSystem": 0.012257128547570039,
+        "SecretRuleSystem": 0.012195859766273744,
+        "SmokingSystem": 0.012192420701168485,
+        "NPCPerceptionSystem": 0.01206540901501985,
+        "SurveillanceCameraMonitorSystem": 0.012013823038390053,
+        "TechAnomalySystem": 0.011988280467437558,
+        "PowerGridCheckRule": 0.01182343906510654,
+        "CargoGiftsRule": 0.011736494156917254,
+        "HandheldLightSystem": 0.011687579298830481,
+        "BwoinkSystem": 0.011577328881465461,
+        "JointSystem": 0.011533956594322676,
+        "IdCardSystem": 0.0115054090150208,
+        "LatheSystem": 0.011494156928213036,
+        "SandboxRuleSystem": 0.011353355592646828,
+        "FultonSystem": 0.011326878130211118,
+        "ShuttleConsoleSystem": 0.011322437395650855,
+        "ImmovableRodRule": 0.011160834724537539,
+        "PowerMonitoringConsoleSystem": 0.011143205342237474,
+        "IonStormRule": 0.01112831385642106,
+        "RevenantSystem": 0.011045308848078961,
+        "CrematoriumSystem": 0.010952253756259953,
+        "BluespaceLockerRule": 0.010761636060100293,
+        "VaporSystem": 0.010600467445738053,
+        "ServerTileReclaimerSystem": 0.01055589315526047,
+        "MedicalScannerSystem": 0.010548547579300056,
+        "VentCrittersRule": 0.010487345575961392,
+        "MaxTimeRestartRuleSystem": 0.010319699499157871,
+        "SignalTimerSystem": 0.010211686143575791,
+        "TabletopSystem": 0.010083706176954494,
+        "MassHallucinationsRule": 0.009700133555922362,
+        "DiskConsoleSystem": 0.009668146911507981,
+        "ParticleAcceleratorSystem": 0.009152454090146091,
+        "VentClogRule": 0.008788948247080396,
+        "SurveillanceCameraMapSystem": 0.008680400667775385,
+        "SingularitySystem": 0.008569449081809292,
+        "LightTreeSystem": 0.008377161936553591,
+        "KudzuSystem": 0.008345041736227434,
+        "VentHordeRule": 0.008329048414009603,
+        "AutoEmoteSystem": 0.007980500834711982,
+        "PolymorphOnTriggerSystem": 0.007718196994990211,
+        "DragonSystem": 0.007498764607680875,
+        "PowerSensorSystem": 0.007412020033390807,
+        "TwoStageTriggerSystem": 0.007379632721206881,
+        "MeteorSwarmSystem": 0.0068464440734522,
+        "AfkSystem": 0.006632754590982101,
+        "DungeonSystem": 0.0061136894824661715,
+        "AirAlarmSystem": 0.005445409015022421,
+        "AfkConfirmSystem": 0.0050534223706234175,
+        "WiresSystem": 0.00489949916527327,
+        "MappingSystem": 0.0039112854757901005,
+        "ConstructionSystem": 0.0036803672787910544,
+        "ServerStationJobsSystem": 0.003510818030052333,
+        "GhostSystem": 0.0032844741235365208,
+        "RadioDeviceSystem": 0.002617696160272019,
+        "IdentitySystem": 0.0024909849749705643
+      },
+      "sample_trace": [
+        {
+          "utc": "2026-12-30T18:29:47.5742119+00:00",
+          "sim": 0.0,
+          "wall": 1.647
+        },
+        {
+          "utc": "2026-12-30T18:29:59.1499652+00:00",
+          "sim": 1.033,
+          "wall": 13.223
+        },
+        {
+          "utc": "2026-12-30T18:30:22.4272388+00:00",
+          "sim": 2.033,
+          "wall": 36.5
+        },
+        {
+          "utc": "2026-12-30T18:30:31.1250209+00:00",
+          "sim": 3.033,
+          "wall": 45.198
+        },
+        {
+          "utc": "2026-12-30T18:30:48.8471316+00:00",
+          "sim": 4.033,
+          "wall": 62.92
+        },
+        {
+          "utc": "2026-12-30T18:31:02.8045003+00:00",
+          "sim": 5.033,
+          "wall": 76.877
+        },
+        {
+          "utc": "2026-12-30T18:31:16.5166591+00:00",
+          "sim": 6.033,
+          "wall": 90.589
+        },
+        {
+          "utc": "2026-12-30T18:31:33.2718563+00:00",
+          "sim": 7.033,
+          "wall": 107.345
+        },
+        {
+          "utc": "2026-12-30T18:31:40.1416930+00:00",
+          "sim": 8.033,
+          "wall": 114.214
+        },
+        {
+          "utc": "2026-12-30T18:31:52.9363604+00:00",
+          "sim": 9.033,
+          "wall": 127.009
+        },
+        {
+          "utc": "2026-12-30T18:32:08.7740371+00:00",
+          "sim": 10.033,
+          "wall": 142.847
+        },
+        {
+          "utc": "2026-12-30T18:32:23.1505524+00:00",
+          "sim": 11.033,
+          "wall": 157.223
+        },
+        {
+          "utc": "2026-12-30T18:32:37.7342189+00:00",
+          "sim": 12.033,
+          "wall": 171.807
+        },
+        {
+          "utc": "2026-12-30T18:32:57.8283243+00:00",
+          "sim": 13.033,
+          "wall": 191.901
+        },
+        {
+          "utc": "2026-12-30T18:33:13.1843645+00:00",
+          "sim": 14.033,
+          "wall": 207.257
+        },
+        {
+          "utc": "2026-12-30T18:33:29.0905217+00:00",
+          "sim": 15.033,
+          "wall": 223.163
+        },
+        {
+          "utc": "2026-12-30T18:33:46.4770496+00:00",
+          "sim": 16.033,
+          "wall": 240.55
+        },
+        {
+          "utc": "2026-12-30T18:33:59.3173895+00:00",
+          "sim": 17.033,
+          "wall": 253.39
+        },
+        {
+          "utc": "2026-12-30T18:34:15.7011688+00:00",
+          "sim": 18.033,
+          "wall": 269.774
+        },
+        {
+          "utc": "2026-12-30T18:34:35.3651791+00:00",
+          "sim": 19.033,
+          "wall": 289.438
+        },
+        {
+          "utc": "2026-12-30T18:34:47.5486247+00:00",
+          "sim": 20.033,
+          "wall": 301.621
+        },
+        {
+          "utc": "2026-12-30T18:35:00.7621435+00:00",
+          "sim": 21.033,
+          "wall": 314.835
+        },
+        {
+          "utc": "2026-12-30T18:35:18.9337926+00:00",
+          "sim": 22.033,
+          "wall": 333.007
+        },
+        {
+          "utc": "2026-12-30T18:35:37.2913423+00:00",
+          "sim": 23.033,
+          "wall": 351.364
+        },
+        {
+          "utc": "2026-12-30T18:35:52.5366810+00:00",
+          "sim": 24.033,
+          "wall": 366.609
+        },
+        {
+          "utc": "2026-12-30T18:36:07.1563874+00:00",
+          "sim": 25.033,
+          "wall": 381.229
+        },
+        {
+          "utc": "2026-12-30T18:36:30.4349066+00:00",
+          "sim": 26.033,
+          "wall": 404.508
+        },
+        {
+          "utc": "2026-12-30T18:36:45.2387197+00:00",
+          "sim": 27.033,
+          "wall": 419.311
+        },
+        {
+          "utc": "2026-12-30T18:36:58.4452255+00:00",
+          "sim": 28.033,
+          "wall": 432.518
+        },
+        {
+          "utc": "2026-12-30T18:37:13.4432285+00:00",
+          "sim": 29.033,
+          "wall": 447.516
+        },
+        {
+          "utc": "2026-12-30T18:37:35.3437458+00:00",
+          "sim": 30.033,
+          "wall": 469.416
+        },
+        {
+          "utc": "2026-12-30T18:37:54.0528345+00:00",
+          "sim": 31.033,
+          "wall": 488.126
+        },
+        {
+          "utc": "2026-12-30T18:38:13.5854509+00:00",
+          "sim": 32.033,
+          "wall": 507.658
+        },
+        {
+          "utc": "2026-12-30T18:38:35.1700576+00:00",
+          "sim": 33.033,
+          "wall": 529.243
+        },
+        {
+          "utc": "2026-12-30T18:38:53.5263104+00:00",
+          "sim": 34.033,
+          "wall": 547.599
+        },
+        {
+          "utc": "2026-12-30T18:39:18.5026870+00:00",
+          "sim": 35.033,
+          "wall": 572.575
+        },
+        {
+          "utc": "2026-12-30T18:39:40.0768428+00:00",
+          "sim": 36.033,
+          "wall": 594.15
+        },
+        {
+          "utc": "2026-12-30T18:39:55.2796120+00:00",
+          "sim": 37.033,
+          "wall": 609.352
+        },
+        {
+          "utc": "2026-12-30T18:40:06.3485076+00:00",
+          "sim": 38.033,
+          "wall": 620.421
+        },
+        {
+          "utc": "2026-12-30T18:40:17.3063607+00:00",
+          "sim": 39.033,
+          "wall": 631.379
+        },
+        {
+          "utc": "2026-12-30T18:40:32.6508664+00:00",
+          "sim": 40.033,
+          "wall": 646.724
+        },
+        {
+          "utc": "2026-12-30T18:40:47.6404724+00:00",
+          "sim": 41.033,
+          "wall": 661.713
+        },
+        {
+          "utc": "2026-12-30T18:41:00.8512572+00:00",
+          "sim": 42.033,
+          "wall": 674.924
+        },
+        {
+          "utc": "2026-12-30T18:41:10.6261228+00:00",
+          "sim": 43.033,
+          "wall": 684.699
+        },
+        {
+          "utc": "2026-12-30T18:41:19.6904834+00:00",
+          "sim": 44.033,
+          "wall": 693.763
+        },
+        {
+          "utc": "2026-12-30T18:41:31.3191358+00:00",
+          "sim": 45.033,
+          "wall": 705.392
+        },
+        {
+          "utc": "2026-12-30T18:41:44.1597344+00:00",
+          "sim": 46.033,
+          "wall": 718.232
+        },
+        {
+          "utc": "2026-12-30T18:41:57.1921248+00:00",
+          "sim": 47.033,
+          "wall": 731.265
+        },
+        {
+          "utc": "2026-12-30T18:42:16.1651512+00:00",
+          "sim": 48.033,
+          "wall": 750.238
+        },
+        {
+          "utc": "2026-12-30T18:42:33.2525872+00:00",
+          "sim": 49.033,
+          "wall": 767.325
+        },
+        {
+          "utc": "2026-12-30T18:42:49.1645404+00:00",
+          "sim": 50.033,
+          "wall": 783.237
+        },
+        {
+          "utc": "2026-12-30T18:43:10.1606602+00:00",
+          "sim": 51.033,
+          "wall": 804.233
+        },
+        {
+          "utc": "2026-12-30T18:43:21.3354829+00:00",
+          "sim": 52.033,
+          "wall": 815.408
+        },
+        {
+          "utc": "2026-12-30T18:43:36.7850179+00:00",
+          "sim": 53.033,
+          "wall": 830.858
+        },
+        {
+          "utc": "2026-12-30T18:43:51.0475951+00:00",
+          "sim": 54.033,
+          "wall": 845.12
+        },
+        {
+          "utc": "2026-12-30T18:44:07.7639956+00:00",
+          "sim": 55.033,
+          "wall": 861.837
+        },
+        {
+          "utc": "2026-12-30T18:44:17.4779607+00:00",
+          "sim": 56.033,
+          "wall": 871.551
+        },
+        {
+          "utc": "2026-12-30T18:44:37.7064217+00:00",
+          "sim": 57.033,
+          "wall": 891.779
+        },
+        {
+          "utc": "2026-12-30T18:44:54.1127659+00:00",
+          "sim": 58.033,
+          "wall": 908.187
+        },
+        {
+          "utc": "2026-12-30T18:45:20.9186934+00:00",
+          "sim": 59.033,
+          "wall": 934.991
+        },
+        {
+          "utc": "2026-12-30T18:45:34.0265736+00:00",
+          "sim": 60.033,
+          "wall": 948.099
+        },
+        {
+          "utc": "2026-12-30T18:45:40.6296035+00:00",
+          "sim": 61.033,
+          "wall": 954.702
+        },
+        {
+          "utc": "2026-12-30T18:45:48.2864606+00:00",
+          "sim": 62.033,
+          "wall": 962.359
+        },
+        {
+          "utc": "2026-12-30T18:45:53.4273476+00:00",
+          "sim": 63.033,
+          "wall": 967.5
+        },
+        {
+          "utc": "2026-12-30T18:46:02.5908203+00:00",
+          "sim": 64.033,
+          "wall": 976.664
+        },
+        {
+          "utc": "2026-12-30T18:46:15.2791758+00:00",
+          "sim": 65.033,
+          "wall": 989.352
+        },
+        {
+          "utc": "2026-12-30T18:46:28.0351838+00:00",
+          "sim": 66.033,
+          "wall": 1002.108
+        },
+        {
+          "utc": "2026-12-30T18:46:38.4786759+00:00",
+          "sim": 67.033,
+          "wall": 1012.551
+        },
+        {
+          "utc": "2026-12-30T18:46:48.9283145+00:00",
+          "sim": 68.033,
+          "wall": 1023.001
+        },
+        {
+          "utc": "2026-12-30T18:46:56.9397234+00:00",
+          "sim": 69.033,
+          "wall": 1031.012
+        },
+        {
+          "utc": "2026-12-30T18:47:03.5191067+00:00",
+          "sim": 70.033,
+          "wall": 1037.592
+        },
+        {
+          "utc": "2026-12-30T18:47:11.0979721+00:00",
+          "sim": 71.033,
+          "wall": 1045.171
+        },
+        {
+          "utc": "2026-12-30T18:47:22.7550276+00:00",
+          "sim": 72.033,
+          "wall": 1056.828
+        },
+        {
+          "utc": "2026-12-30T18:47:36.3509108+00:00",
+          "sim": 73.033,
+          "wall": 1070.424
+        },
+        {
+          "utc": "2026-12-30T18:47:50.2011299+00:00",
+          "sim": 74.033,
+          "wall": 1084.274
+        },
+        {
+          "utc": "2026-12-30T18:48:02.9491866+00:00",
+          "sim": 75.033,
+          "wall": 1097.022
+        },
+        {
+          "utc": "2026-12-30T18:48:12.0746795+00:00",
+          "sim": 76.033,
+          "wall": 1106.147
+        },
+        {
+          "utc": "2026-12-30T18:48:21.3419310+00:00",
+          "sim": 77.033,
+          "wall": 1115.415
+        },
+        {
+          "utc": "2026-12-30T18:48:31.1748719+00:00",
+          "sim": 78.033,
+          "wall": 1125.248
+        },
+        {
+          "utc": "2026-12-30T18:48:38.0053289+00:00",
+          "sim": 79.033,
+          "wall": 1132.078
+        },
+        {
+          "utc": "2026-12-30T18:48:48.6313583+00:00",
+          "sim": 80.033,
+          "wall": 1142.704
+        },
+        {
+          "utc": "2026-12-30T18:49:01.8145936+00:00",
+          "sim": 81.033,
+          "wall": 1155.887
+        },
+        {
+          "utc": "2026-12-30T18:49:11.8861910+00:00",
+          "sim": 82.033,
+          "wall": 1165.959
+        },
+        {
+          "utc": "2026-12-30T18:49:19.3865331+00:00",
+          "sim": 83.033,
+          "wall": 1173.459
+        },
+        {
+          "utc": "2026-12-30T18:49:31.5126550+00:00",
+          "sim": 84.033,
+          "wall": 1185.585
+        },
+        {
+          "utc": "2026-12-30T18:49:44.1669158+00:00",
+          "sim": 85.033,
+          "wall": 1198.24
+        },
+        {
+          "utc": "2026-12-30T18:49:53.6800398+00:00",
+          "sim": 86.033,
+          "wall": 1207.753
+        },
+        {
+          "utc": "2026-12-30T18:50:01.5185367+00:00",
+          "sim": 87.033,
+          "wall": 1215.591
+        },
+        {
+          "utc": "2026-12-30T18:50:12.2970106+00:00",
+          "sim": 88.033,
+          "wall": 1226.37
+        },
+        {
+          "utc": "2026-12-30T18:50:19.4899176+00:00",
+          "sim": 89.033,
+          "wall": 1233.563
+        },
+        {
+          "utc": "2026-12-30T18:50:26.4167857+00:00",
+          "sim": 90.033,
+          "wall": 1240.49
+        },
+        {
+          "utc": "2026-12-30T18:50:33.4800786+00:00",
+          "sim": 91.033,
+          "wall": 1247.553
+        },
+        {
+          "utc": "2026-12-30T18:50:39.9390383+00:00",
+          "sim": 92.033,
+          "wall": 1254.012
+        },
+        {
+          "utc": "2026-12-30T18:50:47.1646873+00:00",
+          "sim": 93.033,
+          "wall": 1261.237
+        },
+        {
+          "utc": "2026-12-30T18:50:55.2819880+00:00",
+          "sim": 94.033,
+          "wall": 1269.355
+        },
+        {
+          "utc": "2026-12-30T18:51:01.7594064+00:00",
+          "sim": 95.033,
+          "wall": 1275.832
+        },
+        {
+          "utc": "2026-12-30T18:51:08.6974576+00:00",
+          "sim": 96.033,
+          "wall": 1282.77
+        },
+        {
+          "utc": "2026-12-30T18:51:15.9235025+00:00",
+          "sim": 97.033,
+          "wall": 1289.996
+        },
+        {
+          "utc": "2026-12-30T18:51:22.8962274+00:00",
+          "sim": 98.033,
+          "wall": 1296.969
+        },
+        {
+          "utc": "2026-12-30T18:51:28.0657220+00:00",
+          "sim": 99.033,
+          "wall": 1302.138
+        },
+        {
+          "utc": "2026-12-30T18:51:35.6103835+00:00",
+          "sim": 100.033,
+          "wall": 1309.683
+        }
+      ],
+      "bounds": {
+        "start": {
+          "utc": "2026-12-30T18:29:46.4126097+00:00",
+          "sim": 0.0,
+          "wall": 0.485
+        },
+        "stop": {
+          "utc": "2026-12-30T18:51:35.6117553+00:00",
+          "sim": 100.033,
+          "wall": 1309.685
+        }
+      }
+    },
+    "B": {
+      "sim_seconds": 100.033,
+      "wall_seconds": 921.472,
+      "sampled_os_window_sec": 919.7610000000002,
+      "os_samples": 565,
+      "server_cpu_seconds_estimate": 1324.9303940000004,
+      "server_cpu_ms_per_sim_tick_est": 441.49777040243396,
+      "server_ram_peak_MiB": 2800.203125,
+      "server_disk_read_MiB": 2.12890625,
+      "server_disk_write_MiB": 0.0,
+      "host_load1_median": 14.24853515625,
+      "host_cpu_pct_median": 65.0,
+      "local_loopback_tx_MiB": 559.6959609985352,
+      "local_loopback_rx_MiB": 559.6959609985352,
+      "pg_sample_counters_delta": {
+        "xact_commit": 714,
+        "xact_rollback": 0,
+        "blks_read": 0,
+        "blks_hit": 239633,
+        "temp_files": 0,
+        "temp_bytes": 0,
+        "deadlocks": 0,
+        "active_time": 6595.346999999998,
+        "session_time": 1186167.585
+      },
+      "final_workload": {
+        "connected": 3.0,
+        "entities": 120247.0,
+        "npc": 191.0,
+        "htn_npc": 191.0,
+        "peels": 395.0,
+        "cargo_grids": 100.0,
+        "dexalin": 19999.2,
+        "chem_batches": 17.0,
+        "vend_attempts": 2672.0,
+        "vend_items": 2643.0,
+        "gas_steps": 100.0,
+        "ame_w": 0.0,
+        "ame_fuel": 482.0,
+        "teg_count": 1.0,
+        "teg_w": 0.0,
+        "gas_tiles": 32.0,
+        "gas_temp_max_k": 780.1,
+        "gas_pressure_max_kpa": 619.1,
+        "moved_peels": 395.0,
+        "cargo_entities": 25500.0,
+        "cargo_speed_max_mps": 0.0,
+        "sent_bytes": 39016595.0,
+        "recv_bytes": 981429.0,
+        "sent_pkts": 117322.0,
+        "recv_pkts": 63846.0,
+        "gc_heap": 1725108720.0,
+        "gc_alloc_bytes": 7714455224.0,
+        "gc_committed_bytes": 2407133184.0,
+        "gc_pause_pct": 1.2,
+        "gc0": 59.0,
+        "gc1": 33.0,
+        "gc2": 22.0,
+        "shots": 5700.0,
+        "active_projectiles": 10.0,
+        "explosion_bursts": 3.0,
+        "targets_alive": 30.0,
+        "replaced_destroyed_targets": 120.0,
+        "sample_ms": 184.84,
+        "cargo_positions": 92293.0
+      },
+      "systems_ms_per_tick": {
+        "PhysicsSystem": 161.31844231796939,
+        "PowerNetSystem": 30.69766867067469,
+        "NPCSteeringSystem": 9.867660354041421,
+        "LocalStressSystem": 8.679769472277892,
+        "NPCSystem": 6.715409652638595,
+        "AtmosphereSystem": 6.255303340013377,
+        "PathfindingSystem": 5.682215297261218,
+        "VendingMachineSystem": 4.607367167668668,
+        "MobCollisionSystem": 3.901710487641958,
+        "BatterySystem": 2.8688927855711395,
+        "ServerPowerChargeSystem": 2.8316658650634667,
+        "MetabolizerSystem": 2.4651865063460296,
+        "ServerFlammableSystem": 2.315089512358047,
+        "RespiratorSystem": 2.2596101536406095,
+        "BarotraumaSystem": 2.0551861389445465,
+        "BatteryInterfaceSystem": 2.003130193720776,
+        "ServerApcSystem": 1.6121541750166992,
+        "ServerSatiationSystem": 1.5276013694054804,
+        "SatiationSpeedModifierSystem": 1.3205066800267171,
+        "ThrusterSystem": 1.1614108550434208,
+        "DrainSystem": 1.132019973279893,
+        "GravityGeneratorSystem": 0.9900281563126292,
+        "TelephoneSystem": 0.875831930527721,
+        "IgnitionSourceSystem": 0.83815871743487,
+        "GasTileOverlaySystem": 0.8222516700066426,
+        "BloodstreamSystem": 0.8025361723446904,
+        "GunSystem": 0.6855278223112893,
+        "TemperatureSystem": 0.6539791917167688,
+        "AtmosAlertsComputerSystem": 0.6157735804943127,
+        "SolutionRegenerationSystem": 0.5378155644622578,
+        "LagCompensationSystem": 0.5288313293253167,
+        "SpreaderSystem": 0.5248093854375409,
+        "ThermalRegulatorSystem": 0.5121035738142963,
+        "TimedDespawnSystem": 0.49699325317301085,
+        "SuitSensorSystem": 0.4772740814963273,
+        "CameraRecoilSystem": 0.45940394121576733,
+        "XATMagnetSystem": 0.44298643954575845,
+        "VocalizationSystem": 0.442095958583834,
+        "ThrownItemSystem": 0.43374692718770885,
+        "ExplosionSystem": 0.3805046760186816,
+        "DisposalUnitSystem": 0.36882321309285343,
+        "ToolSystem": 0.34810203740814916,
+        "XATGasSystem": 0.34106526386105646,
+        "PowerSolarSystem": 0.31458670674682626,
+        "NPCRetaliationSystem": 0.2876087842351369,
+        "OreSiloSystem": 0.26302969271877014,
+        "RottingSystem": 0.2580306613226456,
+        "StepTriggerSystem": 0.24977244488977945,
+        "StatusEffectsSystem": 0.24593941215765364,
+        "XATCompNearbySystem": 0.24506993987975934,
+        "ExpendableLightSystem": 0.23060327321309246,
+        "PortableGeneratorSystem": 0.18489505678022816,
+        "CargoSystem": 0.18317167668670972,
+        "PassiveDamageSystem": 0.16911215764863197,
+        "DeployableTurretSystem": 0.16050541082164294,
+        "PlantTraySystem": 0.15490167000667943,
+        "SensorMonitoringConsoleSystem": 0.15404418837675252,
+        "DoAfterSystem": 0.14530370741483006,
+        "TriggerSystem": 0.12834418837675585,
+        "FaxSystem": 0.12390394121576584,
+        "AmeControllerSystem": 0.10899712758850937,
+        "MorgueSystem": 0.10855621242484977,
+        "EmergencyLightSystem": 0.10474398797595158,
+        "XATTemperatureSystem": 0.10461847027388173,
+        "GhostRoleSystem": 0.10359572478289482,
+        "ServerAnomalySystem": 0.10154164996659612,
+        "BiomeSystem": 0.10061205744822617,
+        "RadiationSystem": 0.09443674014696422,
+        "SSDIndicatorSystem": 0.09362448229792962,
+        "LogicGateSystem": 0.09154291917167712,
+        "ExaminableSatiationSystem": 0.08783303273213247,
+        "PvsSystem": 0.0878316967267762,
+        "ServerHealthAnalyzerSystem": 0.08418470273881166,
+        "AtmosDeviceSystem": 0.08173617234468929,
+        "EmitSoundSystem": 0.07795313961255797,
+        "AdminLogSystem": 0.07707959251836927,
+        "FirelockSystem": 0.07455531062124614,
+        "RingerSystem": 0.07152962591850384,
+        "PowerConsumerBatteryChargerSystem": 0.07025210420841696,
+        "MouseRotatorSystem": 0.06969041416165751,
+        "EntityHeaterSystem": 0.06826850367401435,
+        "AnimalHusbandrySystem": 0.06818874415497714,
+        "ClericalErrorRule": 0.0677616566466373,
+        "ServerGameTicker": 0.06405367401469335,
+        "SatiationProductionSystem": 0.06388877755511026,
+        "XATTimerSystem": 0.06328186372745172,
+        "SolutionPurgeSystem": 0.06287281229124735,
+        "DoorSystem": 0.062361790247162825,
+        "GeneratorSystem": 0.06149154976619893,
+        "RechargeBasicEntityAmmoSystem": 0.05859779559118099,
+        "RespawnRuleSystem": 0.057499565798260585,
+        "ResearchSystem": 0.05336172344689302,
+        "XATPressureSystem": 0.050688877755510266,
+        "GravityWellSystem": 0.04959993319972358,
+        "RoboticsConsoleSystem": 0.04901823647294525,
+        "UserInterfaceSystem": 0.048821509686035096,
+        "CryoPodSystem": 0.047758316633266164,
+        "ArtifactCrusherSystem": 0.04369986639946474,
+        "SpawnerSystem": 0.0434425183700744,
+        "ServerAntagSelectionSystem": 0.04339305277221146,
+        "CommunicationsConsoleSystem": 0.043162692050764936,
+        "BeeperSystem": 0.042389512358047644,
+        "DeliveryModifierSystem": 0.042342752171009225,
+        "ReleaseGasOnTriggerSystem": 0.04228527054108263,
+        "ProximityDetectionSystem": 0.04135060120240116,
+        "SalvageSystem": 0.041347361389442575,
+        "RampingStationEventSchedulerSystem": 0.04079395457581737,
+        "ServerRuleGridsSystem": 0.03896743486973586,
+        "MatchstickSystem": 0.038840514362058993,
+        "ElectrocutionSystem": 0.03851753507013797,
+        "RandomArtifactSpriteSystem": 0.0378553106212427,
+        "SharedKitchenSpikeSystem": 0.03596873747495215,
+        "PinpointerSystem": 0.03571018704074574,
+        "AlertLevelSystem": 0.03559375417501694,
+        "TetherGunSystem": 0.03506723446893324,
+        "BlockGameArcadeSystem": 0.033742351369404386,
+        "BorgSystem": 0.033611523046089636,
+        "GasPressureRegulatorSystem": 0.03300875083500432,
+        "NukeSystem": 0.032926720106879415,
+        "AtmosDebugOverlaySystem": 0.03199492317968935,
+        "ServerRevolutionaryRuleSystem": 0.029962057448228153,
+        "ServerXenoborgsRuleSystem": 0.029905845023377075,
+        "BasicStationEventSchedulerSystem": 0.02980250501002017,
+        "AntagRandomSpawnSystem": 0.0297827989311944,
+        "SatiationDamageSystem": 0.029516700066797796,
+        "DeathMatchRuleSystem": 0.029483633934538397,
+        "LightningSparkingSystem": 0.029086606546427918,
+        "ContainmentFieldGeneratorSystem": 0.028217301269203857,
+        "ActionDrainsSatiationSystem": 0.026679091516360127,
+        "StationAiFixerConsoleSystem": 0.026633366733468878,
+        "MagnetPickupSystem": 0.026606045424179717,
+        "SharedAnomalyCoreSystem": 0.02646452905811653,
+        "IgniteOnTriggerSystem": 0.025930928523714824,
+        "RoundEndSystem": 0.024611456245818196,
+        "CrewMonitoringServerSystem": 0.02458740814963754,
+        "NodeScannerSystem": 0.024364529058122128,
+        "LoadMapRuleSystem": 0.024317635270540545,
+        "SolutionContainerMixerSystem": 0.02388623914495539,
+        "EntitySpawnVariationPassSystem": 0.02368967935871707,
+        "DragonRuleSystem": 0.022285537742148826,
+        "RootableSystem": 0.02188931195724866,
+        "ParadoxCloneRuleSystem": 0.021359585838332106,
+        "AlertLevelInterceptionRule": 0.02125581162323918,
+        "JukeboxSystem": 0.0205034068136258,
+        "ImmovableRodSystem": 0.020051302605206163,
+        "SpiderSystem": 0.019984936539744758,
+        "CutWireVariationPassSystem": 0.019672444889785114,
+        "FrictionContactsSystem": 0.018607414829659382,
+        "TechAnomalySystem": 0.018161055444218137,
+        "FlashSystem": 0.017950467601877323,
+        "HijackBeaconSystem": 0.017871609886441098,
+        "IdCardSystem": 0.017429258517038068,
+        "MiningScannerSystem": 0.01737297929191612,
+        "SpeedModifierContactsSystem": 0.017232798931190885,
+        "DeliverySystem": 0.01690764863058929,
+        "ServerChangelingHorrorSystem": 0.016859084836344768,
+        "NPCUseActionOnTargetSystem": 0.016648229792918565,
+        "CargoGiftsRule": 0.016555811623237354,
+        "NPCCombatSystem": 0.01627628590514365,
+        "ParticleAcceleratorSystem": 0.016265931863715968,
+        "ServerAnomalyScannerSystem": 0.015972979291920528,
+        "JetpackSystem": 0.015670407481628883,
+        "AutoOrientSystem": 0.015596459585838569,
+        "SurvivorRuleSystem": 0.015477154308615588,
+        "ScatteringGrenadeSystem": 0.01515167000667488,
+        "StoreSystem": 0.015137374749499074,
+        "BibleSystem": 0.014876018704071845,
+        "SolarPanelReplaceVariationPassSystem": 0.014855444221780981,
+        "LatheSystem": 0.01482221108884034,
+        "GravitySystem": 0.014744021376086285,
+        "MassHallucinationsRule": 0.014674148296602395,
+        "AntagLoadProfileRuleSystem": 0.014630961923845762,
+        "SpaceNinjaSystem": 0.014623547094186862,
+        "DynamicRuleSystem": 0.014597060788248661,
+        "PowerSolarControlConsoleSystem": 0.0145572812291392,
+        "NewsSystem": 0.01444575818303189,
+        "PoweredLightVariationPassSystem": 0.014435470941884038,
+        "PuddleSystem": 0.014366199064791125,
+        "ServerTileReclaimerSystem": 0.01405290581161398,
+        "TwoStageTriggerSystem": 0.01401609886438886,
+        "PowerMonitoringConsoleSystem": 0.013991649966601067,
+        "BreakerFlipRule": 0.013904008016041006,
+        "HolopadSystem": 0.013867100868407443,
+        "SurveillanceCameraMonitorSystem": 0.013472945891776682,
+        "LightningArcShooterSystem": 0.013441883767542776,
+        "RoguePointingSystem": 0.013410688042752916,
+        "ServerOccluderSystem": 0.013345357381434862,
+        "ServerNukeopsRuleSystem": 0.013337007348026182,
+        "ZombieSystem": 0.01333276553106011,
+        "FatExtractorSystem": 0.013202738810956814,
+        "KudzuGrowthRule": 0.013197628590504938,
+        "ServerArrivalsSystem": 0.012959886439545371,
+        "FlatpackSystem": 0.012942050768199759,
+        "PowerSensorSystem": 0.012836606546421842,
+        "ServerBiomassReclaimerSystem": 0.012821543086166532,
+        "DamageOnHoldingSystem": 0.012526018704080566,
+        "ElectricityAnomalySystem": 0.012520073480301243,
+        "ServerZombieRuleSystem": 0.01232909151636326,
+        "DamageMarkerSystem": 0.01230774883099426,
+        "ChasmSystem": 0.012058316633259798,
+        "RandomSpawnRule": 0.01205230460922,
+        "ReinforcedWallReplaceVariationPassSystem": 0.012047494989970707,
+        "RoundstartStationVariationRuleSystem": 0.011861957247824137,
+        "BedSystem": 0.011497494989979979,
+        "PointingSystem": 0.011410487641954702,
+        "ReagentProducerAnomalySystem": 0.01140464261855781,
+        "VentHordeSystem": 0.011341148964586356,
+        "InactivityTimeRestartRuleSystem": 0.011170708082823914,
+        "RevenantOverloadedLightsSystem": 0.010901402805623227,
+        "TabletopSystem": 0.010861523046095329,
+        "GlueSystem": 0.010820240480960397,
+        "GasProducerAnomalySystem": 0.010820006680016897,
+        "LightTreeSystem": 0.010760187040742553,
+        "SwapTeleporterSystem": 0.010737107548420695,
+        "MaterialStorageSystem": 0.010717368069471146,
+        "VentHordeRule": 0.01058433533734852,
+        "DiskConsoleSystem": 0.010554575818310014,
+        "ShuttleConsoleSystem": 0.010424849699404885,
+        "WallReplaceVariationPassSystem": 0.010320140280564624,
+        "AnomalySynchronizerSystem": 0.010314128256515892,
+        "AutoEmoteSystem": 0.01030691382766103,
+        "TempAffectingAnomalySystem": 0.010267702070794258,
+        "ActiveGeneratorRevvingSystem": 0.010256847027392666,
+        "SecretRuleSystem": 0.010177755511021267,
+        "IgniteOnBuckleSystem": 0.010132464929858457,
+        "SmokingSystem": 0.009976219104875186,
+        "MobReplacementRuleSystem": 0.009901970607874615,
+        "CryostorageSystem": 0.009828523714084353,
+        "NarcolepsySystem": 0.009805210420846157,
+        "PolymorphSystem": 0.009777922511695831,
+        "HugBotSystem": 0.00965788243153458,
+        "SignalTimerSystem": 0.009568871075491139,
+        "PuddleMessVariationPassSystem": 0.009466165664664985,
+        "CrematoriumSystem": 0.009374415497668908,
+        "DamageContactsSystem": 0.009256680026731148,
+        "IonStormRule": 0.0092473279892972,
+        "MimePowersSystem": 0.009242518370058603,
+        "EmergencyShuttleSystem": 0.009212291249155999,
+        "BluespaceArtifactRule": 0.009205076820297836,
+        "FultonSystem": 0.009200634602546172,
+        "XenoArtifactSystem": 0.009127087508341887,
+        "ShuttleSystem": 0.009096526386107067,
+        "ConfirmableActionSystem": 0.009086539746152712,
+        "DamageForceSaySystem": 0.008948730794910646,
+        "MemoryCellSystem": 0.00892688710755023,
+        "SuperBonkSystem": 0.008926319305280525,
+        "GreytideVirusRule": 0.008924215096847148,
+        "PlantSystem": 0.008889512358056942,
+        "SolutionHeaterSystem": 0.008801035404144786,
+        "MedicalScannerSystem": 0.00868019372077746,
+        "ServerTraitorRuleSystem": 0.008214161656642653,
+        "NPCPerceptionSystem": 0.008199265197067436,
+        "AnomalySpawnRule": 0.008156613226452931,
+        "ImmovableRodRule": 0.008140981963916067,
+        "CloningPodSystem": 0.00812150968603815,
+        "ReagentGrinderSystem": 0.008074816299265262,
+        "DragonRiftSystem": 0.008074281897136834,
+        "VentCrittersRule": 0.008043987975946004,
+        "SolarFlareRule": 0.008030761523037753,
+        "SolutionInjectWhileEmbeddedSystem": 0.008020941883754075,
+        "MaterialReclaimerSystem": 0.00795060120239882,
+        "EventHorizonSystem": 0.007942317969266224,
+        "ServerMicrowaveSystem": 0.007890180360724506,
+        "EmpSystem": 0.007872378089512333,
+        "SandboxRuleSystem": 0.00782772211089364,
+        "ThiefRuleSystem": 0.007722277889113369,
+        "KillCalloutRuleSystem": 0.007597828991304318,
+        "NodeGroupSystem": 0.007487909151630549,
+        "BluespaceLockerRule": 0.007373714094844183,
+        "PoweredLightSystem": 0.00723253173011187,
+        "PowerSinkSystem": 0.007150668002670329,
+        "StunSystem": 0.007082698730793066,
+        "DisposalHolderSystem": 0.006968971275882757,
+        "GasAnalyzerSystem": 0.006957849031387082,
+        "DrowsinessSystem": 0.006605344021383215,
+        "VendorMalfunctionRule": 0.006415430861713953,
+        "IdentitySystem": 0.006373146292580236,
+        "SurveillanceCameraMapSystem": 0.0062762859051398315,
+        "RevenantSystem": 0.006120507682035578,
+        "BwoinkSystem": 0.006058216432867937,
+        "KudzuSystem": 0.006054876419501186,
+        "HandheldLightSystem": 0.006033466933867579,
+        "SpaceSpawnRule": 0.005871008684023085,
+        "BufferingSystem": 0.005814261857035239,
+        "WaypointerSystem": 0.005784936539734795,
+        "SingularitySystem": 0.00577912491650013,
+        "PolymorphOnTriggerSystem": 0.00555437541749951,
+        "MaxTimeRestartRuleSystem": 0.005517768871061592,
+        "VaporSystem": 0.005479325317307371,
+        "PowerGridCheckRule": 0.005438610554431685,
+        "FalseAlarmRule": 0.005414094856364945,
+        "MeteorSwarmSystem": 0.00535955243821775,
+        "TipsSystem": 0.00530637942552736,
+        "DragonSystem": 0.005291282565119775,
+        "JointSystem": 0.00527525050099828,
+        "RadioDeviceSystem": 0.005105177020709915,
+        "ServerAlertsSystem": 0.00505778223111738,
+        "StaminaSystem": 0.005018236472944241,
+        "AtmosMonitoringConsoleSystem": 0.00480086840347782,
+        "SingularityAttractorSystem": 0.0047005678022576615,
+        "SubGamemodesSystem": 0.004693453573820827,
+        "SmokeSystem": 0.004333567134275029,
+        "GasLeakRule": 0.004208416833674992,
+        "ChameleonClothingSystem": 0.004154976619911136,
+        "GhostSystem": 0.004133433533733536,
+        "InstrumentSystem": 0.0040762859051507415,
+        "BureaucraticErrorRule": 0.003865330661306309,
+        "RandomSentienceRule": 0.0038321309285085183,
+        "RandomEntityStorageSpawnRule": 0.0033887775550980165,
+        "SpeakOnExceptionSystem": 0.00334702738810883,
+        "AirAlarmSystem": 0.0031928857715420337,
+        "MappingSystem": 0.002935671342687606,
+        "VentClogRule": 0.002700668002673171,
+        "WiresSystem": 0.0025984635938534405,
+        "DungeonSystem": 0.0020279559118263585,
+        "ConstructionSystem": 0.0019881429525631885,
+        "ServerStationJobsSystem": 0.0018253841015403473,
+        "AfkConfirmSystem": 0.0018230794923207035,
+        "PuddleDebugDebugOverlaySystem": 0.0017194388777546162,
+        "AfkSystem": 0.0011764529058118293
+      },
+      "sample_trace": [
+        {
+          "utc": "2026-12-30T19:14:05.9604366+00:00",
+          "sim": 0.0,
+          "wall": 0.594
+        },
+        {
+          "utc": "2026-12-30T19:14:13.8454416+00:00",
+          "sim": 1.033,
+          "wall": 8.479
+        },
+        {
+          "utc": "2026-12-30T19:14:30.5307016+00:00",
+          "sim": 2.033,
+          "wall": 25.164
+        },
+        {
+          "utc": "2026-12-30T19:14:37.6353905+00:00",
+          "sim": 3.033,
+          "wall": 32.269
+        },
+        {
+          "utc": "2026-12-30T19:14:42.4751185+00:00",
+          "sim": 4.033,
+          "wall": 37.109
+        },
+        {
+          "utc": "2026-12-30T19:14:52.1987428+00:00",
+          "sim": 5.033,
+          "wall": 46.832
+        },
+        {
+          "utc": "2026-12-30T19:14:59.7983455+00:00",
+          "sim": 6.033,
+          "wall": 54.432
+        },
+        {
+          "utc": "2026-12-30T19:15:05.5661246+00:00",
+          "sim": 7.033,
+          "wall": 60.2
+        },
+        {
+          "utc": "2026-12-30T19:15:10.2991196+00:00",
+          "sim": 8.033,
+          "wall": 64.933
+        },
+        {
+          "utc": "2026-12-30T19:15:17.6204241+00:00",
+          "sim": 9.033,
+          "wall": 72.254
+        },
+        {
+          "utc": "2026-12-30T19:15:21.0201194+00:00",
+          "sim": 10.033,
+          "wall": 75.654
+        },
+        {
+          "utc": "2026-12-30T19:15:27.5231682+00:00",
+          "sim": 11.033,
+          "wall": 82.157
+        },
+        {
+          "utc": "2026-12-30T19:15:35.0785992+00:00",
+          "sim": 12.033,
+          "wall": 89.712
+        },
+        {
+          "utc": "2026-12-30T19:15:40.5134499+00:00",
+          "sim": 13.033,
+          "wall": 95.147
+        },
+        {
+          "utc": "2026-12-30T19:15:47.6316672+00:00",
+          "sim": 14.033,
+          "wall": 102.265
+        },
+        {
+          "utc": "2026-12-30T19:15:52.9983888+00:00",
+          "sim": 15.033,
+          "wall": 107.632
+        },
+        {
+          "utc": "2026-12-30T19:16:04.9116653+00:00",
+          "sim": 16.033,
+          "wall": 119.545
+        },
+        {
+          "utc": "2026-12-30T19:16:11.7298986+00:00",
+          "sim": 17.033,
+          "wall": 126.364
+        },
+        {
+          "utc": "2026-12-30T19:16:18.4037082+00:00",
+          "sim": 18.033,
+          "wall": 133.037
+        },
+        {
+          "utc": "2026-12-30T19:16:26.7013436+00:00",
+          "sim": 19.033,
+          "wall": 141.335
+        },
+        {
+          "utc": "2026-12-30T19:16:38.3384027+00:00",
+          "sim": 20.033,
+          "wall": 152.972
+        },
+        {
+          "utc": "2026-12-30T19:16:55.4580238+00:00",
+          "sim": 21.033,
+          "wall": 170.092
+        },
+        {
+          "utc": "2026-12-30T19:17:06.4442919+00:00",
+          "sim": 22.033,
+          "wall": 181.078
+        },
+        {
+          "utc": "2026-12-30T19:17:12.1407447+00:00",
+          "sim": 23.033,
+          "wall": 186.774
+        },
+        {
+          "utc": "2026-12-30T19:17:20.5316954+00:00",
+          "sim": 24.033,
+          "wall": 195.165
+        },
+        {
+          "utc": "2026-12-30T19:17:29.3960760+00:00",
+          "sim": 25.033,
+          "wall": 204.03
+        },
+        {
+          "utc": "2026-12-30T19:17:43.0456044+00:00",
+          "sim": 26.033,
+          "wall": 217.679
+        },
+        {
+          "utc": "2026-12-30T19:17:49.6591776+00:00",
+          "sim": 27.033,
+          "wall": 224.293
+        },
+        {
+          "utc": "2026-12-30T19:17:57.3046329+00:00",
+          "sim": 28.033,
+          "wall": 231.938
+        },
+        {
+          "utc": "2026-12-30T19:18:07.0689658+00:00",
+          "sim": 29.033,
+          "wall": 241.703
+        },
+        {
+          "utc": "2026-12-30T19:18:20.7291373+00:00",
+          "sim": 30.033,
+          "wall": 255.363
+        },
+        {
+          "utc": "2026-12-30T19:18:32.5069216+00:00",
+          "sim": 31.033,
+          "wall": 267.141
+        },
+        {
+          "utc": "2026-12-30T19:18:45.7494014+00:00",
+          "sim": 32.033,
+          "wall": 280.383
+        },
+        {
+          "utc": "2026-12-30T19:19:00.8268477+00:00",
+          "sim": 33.033,
+          "wall": 295.46
+        },
+        {
+          "utc": "2026-12-30T19:19:17.3430566+00:00",
+          "sim": 34.033,
+          "wall": 311.977
+        },
+        {
+          "utc": "2026-12-30T19:19:25.5691455+00:00",
+          "sim": 35.033,
+          "wall": 320.203
+        },
+        {
+          "utc": "2026-12-30T19:19:31.9882289+00:00",
+          "sim": 36.033,
+          "wall": 326.622
+        },
+        {
+          "utc": "2026-12-30T19:19:37.7788226+00:00",
+          "sim": 37.033,
+          "wall": 332.412
+        },
+        {
+          "utc": "2026-12-30T19:19:53.6289173+00:00",
+          "sim": 38.033,
+          "wall": 348.263
+        },
+        {
+          "utc": "2026-12-30T19:20:11.7032070+00:00",
+          "sim": 39.033,
+          "wall": 366.337
+        },
+        {
+          "utc": "2026-12-30T19:20:18.3044304+00:00",
+          "sim": 40.033,
+          "wall": 372.938
+        },
+        {
+          "utc": "2026-12-30T19:20:26.9825282+00:00",
+          "sim": 41.033,
+          "wall": 381.616
+        },
+        {
+          "utc": "2026-12-30T19:20:36.7404885+00:00",
+          "sim": 42.033,
+          "wall": 391.374
+        },
+        {
+          "utc": "2026-12-30T19:20:51.5357003+00:00",
+          "sim": 43.033,
+          "wall": 406.169
+        },
+        {
+          "utc": "2026-12-30T19:21:01.2334442+00:00",
+          "sim": 44.033,
+          "wall": 415.867
+        },
+        {
+          "utc": "2026-12-30T19:21:10.3092274+00:00",
+          "sim": 45.033,
+          "wall": 424.943
+        },
+        {
+          "utc": "2026-12-30T19:21:24.3276060+00:00",
+          "sim": 46.033,
+          "wall": 438.961
+        },
+        {
+          "utc": "2026-12-30T19:21:33.8452825+00:00",
+          "sim": 47.033,
+          "wall": 448.479
+        },
+        {
+          "utc": "2026-12-30T19:21:43.4072906+00:00",
+          "sim": 48.033,
+          "wall": 458.041
+        },
+        {
+          "utc": "2026-12-30T19:21:51.1431553+00:00",
+          "sim": 49.033,
+          "wall": 465.777
+        },
+        {
+          "utc": "2026-12-30T19:22:04.3897160+00:00",
+          "sim": 50.033,
+          "wall": 479.023
+        },
+        {
+          "utc": "2026-12-30T19:22:15.0117545+00:00",
+          "sim": 51.033,
+          "wall": 489.645
+        },
+        {
+          "utc": "2026-12-30T19:22:19.9951081+00:00",
+          "sim": 52.033,
+          "wall": 494.629
+        },
+        {
+          "utc": "2026-12-30T19:22:24.7999677+00:00",
+          "sim": 53.033,
+          "wall": 499.434
+        },
+        {
+          "utc": "2026-12-30T19:22:43.7642687+00:00",
+          "sim": 54.033,
+          "wall": 518.398
+        },
+        {
+          "utc": "2026-12-30T19:22:58.8830906+00:00",
+          "sim": 55.033,
+          "wall": 533.517
+        },
+        {
+          "utc": "2026-12-30T19:23:25.1739886+00:00",
+          "sim": 56.033,
+          "wall": 559.808
+        },
+        {
+          "utc": "2026-12-30T19:23:46.0551017+00:00",
+          "sim": 57.033,
+          "wall": 580.689
+        },
+        {
+          "utc": "2026-12-30T19:23:57.1850436+00:00",
+          "sim": 58.033,
+          "wall": 591.819
+        },
+        {
+          "utc": "2026-12-30T19:24:11.4990099+00:00",
+          "sim": 59.033,
+          "wall": 606.133
+        },
+        {
+          "utc": "2026-12-30T19:24:25.4544712+00:00",
+          "sim": 60.033,
+          "wall": 620.088
+        },
+        {
+          "utc": "2026-12-30T19:24:31.1516413+00:00",
+          "sim": 61.033,
+          "wall": 625.785
+        },
+        {
+          "utc": "2026-12-30T19:24:39.3121412+00:00",
+          "sim": 62.033,
+          "wall": 633.946
+        },
+        {
+          "utc": "2026-12-30T19:24:51.7897455+00:00",
+          "sim": 63.033,
+          "wall": 646.423
+        },
+        {
+          "utc": "2026-12-30T19:25:04.9355063+00:00",
+          "sim": 64.033,
+          "wall": 659.569
+        },
+        {
+          "utc": "2026-12-30T19:25:16.4048646+00:00",
+          "sim": 65.033,
+          "wall": 671.038
+        },
+        {
+          "utc": "2026-12-30T19:25:23.3447633+00:00",
+          "sim": 66.033,
+          "wall": 677.978
+        },
+        {
+          "utc": "2026-12-30T19:25:27.5485168+00:00",
+          "sim": 67.033,
+          "wall": 682.182
+        },
+        {
+          "utc": "2026-12-30T19:25:48.3881407+00:00",
+          "sim": 68.033,
+          "wall": 703.022
+        },
+        {
+          "utc": "2026-12-30T19:25:57.1870913+00:00",
+          "sim": 69.033,
+          "wall": 711.821
+        },
+        {
+          "utc": "2026-12-30T19:26:09.8357291+00:00",
+          "sim": 70.033,
+          "wall": 724.469
+        },
+        {
+          "utc": "2026-12-30T19:26:13.8206451+00:00",
+          "sim": 71.033,
+          "wall": 728.454
+        },
+        {
+          "utc": "2026-12-30T19:26:17.4321704+00:00",
+          "sim": 72.033,
+          "wall": 732.066
+        },
+        {
+          "utc": "2026-12-30T19:26:37.5533667+00:00",
+          "sim": 73.033,
+          "wall": 752.187
+        },
+        {
+          "utc": "2026-12-30T19:26:43.9099482+00:00",
+          "sim": 74.033,
+          "wall": 758.544
+        },
+        {
+          "utc": "2026-12-30T19:26:48.6031367+00:00",
+          "sim": 75.033,
+          "wall": 763.237
+        },
+        {
+          "utc": "2026-12-30T19:26:56.2377458+00:00",
+          "sim": 76.033,
+          "wall": 770.871
+        },
+        {
+          "utc": "2026-12-30T19:27:05.6212910+00:00",
+          "sim": 77.033,
+          "wall": 780.255
+        },
+        {
+          "utc": "2026-12-30T19:27:14.9744207+00:00",
+          "sim": 78.033,
+          "wall": 789.608
+        },
+        {
+          "utc": "2026-12-30T19:27:21.2426020+00:00",
+          "sim": 79.033,
+          "wall": 795.876
+        },
+        {
+          "utc": "2026-12-30T19:27:29.5530089+00:00",
+          "sim": 80.033,
+          "wall": 804.187
+        },
+        {
+          "utc": "2026-12-30T19:27:38.1876142+00:00",
+          "sim": 81.033,
+          "wall": 812.821
+        },
+        {
+          "utc": "2026-12-30T19:27:44.3322974+00:00",
+          "sim": 82.033,
+          "wall": 818.966
+        },
+        {
+          "utc": "2026-12-30T19:27:48.5287151+00:00",
+          "sim": 83.033,
+          "wall": 823.162
+        },
+        {
+          "utc": "2026-12-30T19:27:55.5364691+00:00",
+          "sim": 84.033,
+          "wall": 830.17
+        },
+        {
+          "utc": "2026-12-30T19:28:00.6674421+00:00",
+          "sim": 85.033,
+          "wall": 835.301
+        },
+        {
+          "utc": "2026-12-30T19:28:07.4967842+00:00",
+          "sim": 86.033,
+          "wall": 842.13
+        },
+        {
+          "utc": "2026-12-30T19:28:27.3819980+00:00",
+          "sim": 87.033,
+          "wall": 862.016
+        },
+        {
+          "utc": "2026-12-30T19:28:34.2541099+00:00",
+          "sim": 88.033,
+          "wall": 868.888
+        },
+        {
+          "utc": "2026-12-30T19:28:37.5235045+00:00",
+          "sim": 89.033,
+          "wall": 872.157
+        },
+        {
+          "utc": "2026-12-30T19:28:42.0302905+00:00",
+          "sim": 90.033,
+          "wall": 876.664
+        },
+        {
+          "utc": "2026-12-30T19:28:44.7580942+00:00",
+          "sim": 91.033,
+          "wall": 879.392
+        },
+        {
+          "utc": "2026-12-30T19:28:46.8256215+00:00",
+          "sim": 92.033,
+          "wall": 881.459
+        },
+        {
+          "utc": "2026-12-30T19:28:48.8773393+00:00",
+          "sim": 93.033,
+          "wall": 883.511
+        },
+        {
+          "utc": "2026-12-30T19:28:51.3132832+00:00",
+          "sim": 94.033,
+          "wall": 885.947
+        },
+        {
+          "utc": "2026-12-30T19:28:55.8083265+00:00",
+          "sim": 95.033,
+          "wall": 890.442
+        },
+        {
+          "utc": "2026-12-30T19:29:06.2340288+00:00",
+          "sim": 96.033,
+          "wall": 900.868
+        },
+        {
+          "utc": "2026-12-30T19:29:13.2772040+00:00",
+          "sim": 97.033,
+          "wall": 907.911
+        },
+        {
+          "utc": "2026-12-30T19:29:17.6115803+00:00",
+          "sim": 98.033,
+          "wall": 912.245
+        },
+        {
+          "utc": "2026-12-30T19:29:22.0275177+00:00",
+          "sim": 99.033,
+          "wall": 916.661
+        },
+        {
+          "utc": "2026-12-30T19:29:27.0310144+00:00",
+          "sim": 100.033,
+          "wall": 921.665
+        }
+      ],
+      "bounds": {
+        "start": {
+          "utc": "2026-12-30T19:14:05.5633342+00:00",
+          "sim": 0.0,
+          "wall": 0.197
+        },
+        "stop": {
+          "utc": "2026-12-30T19:29:27.0349571+00:00",
+          "sim": 100.033,
+          "wall": 921.669
+        }
+      }
+    }
+  },
+  "note": "OS CPU seconds are a sampling-based estimate (integrated process CPU% over in-window intervals), not exact process total; loopback is host-wide, DB deltas sampled. Wall system timings include scheduling/host variation. Structural gate failed; no causal gain."
+}
