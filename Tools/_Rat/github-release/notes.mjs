@@ -1,7 +1,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { execFileSync } from "node:child_process";
 import yaml from "../changelog/node_modules/js-yaml/index.js";
-import { githubRequest } from "../changelog/github-api.mjs";
+import { ghReadRequest } from "./gh-api-read.mjs";
 import { changelogPath, historicalRatlogUrls } from "../changelog/ratlog-history.mjs";
 
 const repository = process.env.GITHUB_REPOSITORY;
@@ -12,7 +12,7 @@ const previous = releases.find((release) => !release.draft && !release.prereleas
     release.tag_name.startsWith("build-") && release.tag_name !== `build-${version}`);
 const current = yaml.load(await readFile(changelogPath, "utf8"));
 const oldUrls = previous
-    ? await historicalRatlogUrls(githubRequest(process.env), previous.tag_name)
+    ? await historicalRatlogUrls(ghReadRequest(repository), previous.tag_name)
     : new Set();
 const entries = current.Entries.filter((entry) => !oldUrls.has(entry.url));
 const headings = { Add: "Added", Fix: "Fixed", Tweak: "Changed", Remove: "Removed" };
