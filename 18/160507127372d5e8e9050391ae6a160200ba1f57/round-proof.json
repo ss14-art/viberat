@@ -1,0 +1,554 @@
+{
+  "testedSourceCommit": "160507127372d5e8e9050391ae6a160200ba1f57",
+  "scenario": "RatAdventureThreePreset",
+  "normalCommands": [
+    "setgamepreset RatAdventureThreePreset",
+    "forcemap Saltern",
+    "startround"
+  ],
+  "initialAudit": {
+    "map": 1,
+    "defaultMap": 1,
+    "runLevel": "InRound",
+    "initialized": true,
+    "tick": 5162,
+    "stations": [
+      {
+        "uid": 11486,
+        "name": "NT14 Saltern QT-300",
+        "tags": [
+          "Saltern"
+        ],
+        "primary": 2,
+        "actual": [
+          0,
+          0
+        ],
+        "members": [
+          2
+        ]
+      },
+      {
+        "uid": 23099,
+        "name": "NTOG Relic Station SS13",
+        "tags": [
+          "Relic"
+        ],
+        "primary": 11488,
+        "actual": [
+          81.31474,
+          -15.066741
+        ],
+        "members": [
+          11488,
+          11489
+        ]
+      },
+      {
+        "uid": 39616,
+        "name": "NTVG Packed EV-568",
+        "tags": [
+          "Packed"
+        ],
+        "primary": 23100,
+        "actual": [
+          0,
+          -124.676476
+        ],
+        "members": [
+          23100
+        ]
+      }
+    ],
+    "bounds": [
+      {
+        "uid": 2,
+        "name": "NT14 Saltern QT-300",
+        "actual": [
+          0,
+          0
+        ],
+        "rotation": 2.562175750732422,
+        "aabb": [
+          -90.806816,
+          -62.748985,
+          72.30474,
+          85.61104
+        ],
+        "parent": 3
+      },
+      {
+        "uid": 11488,
+        "name": "NTOG Relic Station SS13",
+        "actual": [
+          81.31474,
+          -15.066741
+        ],
+        "rotation": 0,
+        "aabb": [
+          72.31474,
+          -44.066742,
+          150.31474,
+          55.933258
+        ],
+        "parent": 3
+      },
+      {
+        "uid": 11489,
+        "name": "NTOG Relic Station SS13",
+        "actual": [
+          184.31474,
+          52.933258
+        ],
+        "rotation": 0,
+        "aabb": [
+          184.31474,
+          -40.066742,
+          223.31474,
+          53.933258
+        ],
+        "parent": 3
+      },
+      {
+        "uid": 23100,
+        "name": "NTVG Packed EV-568",
+        "actual": [
+          0,
+          -124.676476
+        ],
+        "rotation": 4.065248966217041,
+        "aabb": [
+          -123.816795,
+          -255.16937,
+          61.966843,
+          -62.75898
+        ],
+        "parent": 3
+      }
+    ],
+    "connections": []
+  },
+  "finalAudit": {
+    "map": 1,
+    "defaultMap": 1,
+    "runLevel": "InRound",
+    "initialized": true,
+    "tick": 5597,
+    "stations": [
+      {
+        "uid": 11486,
+        "name": "NT14 Saltern QT-300",
+        "tags": [
+          "Saltern"
+        ],
+        "primary": 2,
+        "actual": [
+          0,
+          0
+        ],
+        "members": [
+          2
+        ]
+      },
+      {
+        "uid": 23099,
+        "name": "NTOG Relic Station SS13",
+        "tags": [
+          "Relic"
+        ],
+        "primary": 11488,
+        "actual": [
+          81.31474,
+          -15.066741
+        ],
+        "members": [
+          11488,
+          11489
+        ]
+      },
+      {
+        "uid": 39616,
+        "name": "NTVG Packed EV-568",
+        "tags": [
+          "Packed"
+        ],
+        "primary": 23100,
+        "actual": [
+          0,
+          -124.676476
+        ],
+        "members": [
+          23100
+        ]
+      }
+    ],
+    "bounds": [
+      {
+        "uid": 2,
+        "name": "NT14 Saltern QT-300",
+        "actual": [
+          0,
+          0
+        ],
+        "rotation": 2.562175750732422,
+        "aabb": [
+          -90.806816,
+          -62.748985,
+          72.30474,
+          85.61104
+        ],
+        "parent": 3
+      },
+      {
+        "uid": 11488,
+        "name": "NTOG Relic Station SS13",
+        "actual": [
+          81.31474,
+          -15.066741
+        ],
+        "rotation": 0,
+        "aabb": [
+          72.31474,
+          -44.066742,
+          150.31474,
+          55.933258
+        ],
+        "parent": 3
+      },
+      {
+        "uid": 11489,
+        "name": "NTOG Relic Station SS13",
+        "actual": [
+          184.31474,
+          52.933258
+        ],
+        "rotation": 0,
+        "aabb": [
+          184.31474,
+          -40.066742,
+          223.31474,
+          53.933258
+        ],
+        "parent": 3
+      },
+      {
+        "uid": 23100,
+        "name": "NTVG Packed EV-568",
+        "actual": [
+          0,
+          -124.676476
+        ],
+        "rotation": 4.065248966217041,
+        "aabb": [
+          -123.816795,
+          -255.16937,
+          61.966843,
+          -62.75898
+        ],
+        "parent": 3
+      }
+    ],
+    "connections": []
+  },
+  "initialGeometry": {
+    "stations": [
+      {
+        "uid": 11486,
+        "name": "NT14 Saltern QT-300",
+        "tags": [
+          "Saltern"
+        ],
+        "primary": 2,
+        "actual": [
+          0,
+          0
+        ],
+        "members": [
+          2
+        ]
+      },
+      {
+        "uid": 23099,
+        "name": "NTOG Relic Station SS13",
+        "tags": [
+          "Relic"
+        ],
+        "primary": 11488,
+        "actual": [
+          81.31474,
+          -15.066741
+        ],
+        "members": [
+          11488,
+          11489
+        ]
+      },
+      {
+        "uid": 39616,
+        "name": "NTVG Packed EV-568",
+        "tags": [
+          "Packed"
+        ],
+        "primary": 23100,
+        "actual": [
+          0,
+          -124.676476
+        ],
+        "members": [
+          23100
+        ]
+      }
+    ],
+    "boxes": [
+      [
+        -90.806816,
+        -62.748985,
+        72.30474,
+        85.61104
+      ],
+      [
+        72.31474,
+        -44.066742,
+        223.31474,
+        55.933258
+      ],
+      [
+        -123.816795,
+        -255.16937,
+        61.966843,
+        -62.75898
+      ]
+    ],
+    "groups": {
+      "0": [
+        {
+          "uid": 2,
+          "name": "NT14 Saltern QT-300",
+          "actual": [
+            0,
+            0
+          ],
+          "rotation": 2.562175750732422,
+          "aabb": [
+            -90.806816,
+            -62.748985,
+            72.30474,
+            85.61104
+          ],
+          "parent": 3
+        }
+      ],
+      "1": [
+        {
+          "uid": 11488,
+          "name": "NTOG Relic Station SS13",
+          "actual": [
+            81.31474,
+            -15.066741
+          ],
+          "rotation": 0,
+          "aabb": [
+            72.31474,
+            -44.066742,
+            150.31474,
+            55.933258
+          ],
+          "parent": 3
+        },
+        {
+          "uid": 11489,
+          "name": "NTOG Relic Station SS13",
+          "actual": [
+            184.31474,
+            52.933258
+          ],
+          "rotation": 0,
+          "aabb": [
+            184.31474,
+            -40.066742,
+            223.31474,
+            53.933258
+          ],
+          "parent": 3
+        }
+      ],
+      "2": [
+        {
+          "uid": 23100,
+          "name": "NTVG Packed EV-568",
+          "actual": [
+            0,
+            -124.676476
+          ],
+          "rotation": 4.065248966217041,
+          "aabb": [
+            -123.816795,
+            -255.16937,
+            61.966843,
+            -62.75898
+          ],
+          "parent": 3
+        }
+      ]
+    },
+    "unassigned_grids": [],
+    "pair_count": 5,
+    "min_aabb_gap": 0.009995000000003529,
+    "overlaps": [],
+    "assignment": "actual station membership and dock/joint graph only",
+    "map": 1,
+    "tick": 5162
+  },
+  "finalGeometry": {
+    "stations": [
+      {
+        "uid": 11486,
+        "name": "NT14 Saltern QT-300",
+        "tags": [
+          "Saltern"
+        ],
+        "primary": 2,
+        "actual": [
+          0,
+          0
+        ],
+        "members": [
+          2
+        ]
+      },
+      {
+        "uid": 23099,
+        "name": "NTOG Relic Station SS13",
+        "tags": [
+          "Relic"
+        ],
+        "primary": 11488,
+        "actual": [
+          81.31474,
+          -15.066741
+        ],
+        "members": [
+          11488,
+          11489
+        ]
+      },
+      {
+        "uid": 39616,
+        "name": "NTVG Packed EV-568",
+        "tags": [
+          "Packed"
+        ],
+        "primary": 23100,
+        "actual": [
+          0,
+          -124.676476
+        ],
+        "members": [
+          23100
+        ]
+      }
+    ],
+    "boxes": [
+      [
+        -90.806816,
+        -62.748985,
+        72.30474,
+        85.61104
+      ],
+      [
+        72.31474,
+        -44.066742,
+        223.31474,
+        55.933258
+      ],
+      [
+        -123.816795,
+        -255.16937,
+        61.966843,
+        -62.75898
+      ]
+    ],
+    "groups": {
+      "0": [
+        {
+          "uid": 2,
+          "name": "NT14 Saltern QT-300",
+          "actual": [
+            0,
+            0
+          ],
+          "rotation": 2.562175750732422,
+          "aabb": [
+            -90.806816,
+            -62.748985,
+            72.30474,
+            85.61104
+          ],
+          "parent": 3
+        }
+      ],
+      "1": [
+        {
+          "uid": 11488,
+          "name": "NTOG Relic Station SS13",
+          "actual": [
+            81.31474,
+            -15.066741
+          ],
+          "rotation": 0,
+          "aabb": [
+            72.31474,
+            -44.066742,
+            150.31474,
+            55.933258
+          ],
+          "parent": 3
+        },
+        {
+          "uid": 11489,
+          "name": "NTOG Relic Station SS13",
+          "actual": [
+            184.31474,
+            52.933258
+          ],
+          "rotation": 0,
+          "aabb": [
+            184.31474,
+            -40.066742,
+            223.31474,
+            53.933258
+          ],
+          "parent": 3
+        }
+      ],
+      "2": [
+        {
+          "uid": 23100,
+          "name": "NTVG Packed EV-568",
+          "actual": [
+            0,
+            -124.676476
+          ],
+          "rotation": 4.065248966217041,
+          "aabb": [
+            -123.816795,
+            -255.16937,
+            61.966843,
+            -62.75898
+          ],
+          "parent": 3
+        }
+      ]
+    },
+    "unassigned_grids": [],
+    "pair_count": 5,
+    "min_aabb_gap": 0.009995000000003529,
+    "overlaps": [],
+    "assignment": "actual station membership and dock/joint graph only",
+    "map": 1,
+    "tick": 5597
+  },
+  "screenshot": "unmodified graphical client captured 2026-12-30 14:55:55 UTC, before final audit 14:56:04 UTC",
+  "sixStationYaml": "example only, not run in this exact new-rule proof",
+  "sourceSha256": "2fb01af3a9d36550546a7a7a241084bd49454986001aedcee9c88cfbdf480c26"
+}
