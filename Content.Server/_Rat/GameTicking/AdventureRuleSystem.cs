@@ -7,7 +7,6 @@ using Content.Server.Station.Systems;
 using Content.Server._Rat.Station;
 using Content.Shared.GameTicking;
 using Content.Shared.GameTicking.Components;
-using Content.Shared.GameTicking.Rules;
 using Content.Shared.Maps;
 using Content.Shared.Station.Components;
 using Robust.Shared.Map;
@@ -19,7 +18,7 @@ namespace Content.Server._Rat.GameTicking;
 /// Composes one shared sector after the ordinary loading-maps event and before any game rules
 /// start. The normal preset lifecycle and map selection remain authoritative.
 /// </summary>
-public sealed partial class AdventureRuleSystem : GameRuleSystem<AdventureRuleComponent>
+public sealed partial class AdventureRuleSystem : EntitySystem
 {
     [Dependency] private ServerGameTicker _ticker = default!;
     [Dependency] private SharedMapSystem _map = default!;
@@ -31,12 +30,10 @@ public sealed partial class AdventureRuleSystem : GameRuleSystem<AdventureRuleCo
     public override void Initialize()
     {
         base.Initialize();
+        // This rule has no active-tick or round-end work. Listen to the same rule-start
+        // lifecycle event directly, without the generic GameRuleSystem's per-tick query.
+        SubscribeLocalEvent<AdventureRuleComponent, GameRuleStartedEvent>(OnGameRuleStarted);
         SubscribeLocalEvent<RoundRestartCleanupEvent>(OnRoundRestart);
-    }
-
-    // Adventure has no active tick behavior; skip the base class's per-tick rule query entirely.
-    public override void Update(float frameTime)
-    {
     }
 
     /// <summary>
@@ -113,7 +110,7 @@ public sealed partial class AdventureRuleSystem : GameRuleSystem<AdventureRuleCo
         var initialized = new HashSet<string>(StringComparer.Ordinal);
         foreach (var grid in grids)
         {
-            if (!TryComp<TransformComponent>(grid, out var xform) || xform.MapID != mapId)
+            if (!TryComp(grid, out TransformComponent? xform) || xform.MapID != mapId)
                 throw new InvalidOperationException($"AdventureRule map {prototype.ID} returned a grid outside its sector.");
 
             if (!TryComp<BecomesStationComponent>(grid, out var tag))
@@ -189,18 +186,17 @@ public sealed partial class AdventureRuleSystem : GameRuleSystem<AdventureRuleCo
         return [selected.Value, .. additional];
     }
 
-    protected override void Started(Entity<AdventureRuleComponent, GameRuleComponent> rule, ref GameRuleStartedEvent args)
+    private void OnGameRuleStarted(Entity<AdventureRuleComponent> rule, ref GameRuleStartedEvent args)
     {
-        base.Started(rule, ref args);
         // All stations must exist before ANY rule starts, including rules with earlier start
         // handlers. Do not rely on an ECS query or YAML rule ordering to create the sector.
-        if (rule.Comp1.Loaded || _ticker.AdventureSectorLoadFailed)
+        if (rule.Comp.Loaded || _ticker.AdventureSectorLoadFailed)
             return;
 
         if (_ticker.RunLevel != GameRunLevel.PreRoundLobby)
         {
             Log.Warning("AdventureRule must be selected through a game preset before map preload.");
-            GameTicker.EndGameRule((rule.Owner, rule.Comp2));
+            _ticker.EndGameRule((rule.Owner, args.Rule.Comp));
             return;
         }
 
