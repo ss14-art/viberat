@@ -17,6 +17,7 @@ using Robust.Shared.Map;
 using Robust.Shared.Map.Components;
 using Robust.Shared.Maths;
 using Robust.Shared.Physics.Systems;
+using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization.Manager;
 using Robust.Shared.Serialization.Markdown.Mapping;
 using Robust.Shared.Serialization.Markdown.Value;
@@ -27,6 +28,9 @@ namespace Content.IntegrationTests.Tests._Rat.Station;
 [TestFixture]
 public sealed class StationSpawnPlacementTest : GameTest
 {
+    private static readonly ProtoId<GameMapPrototype> PlacementMap = "RatPlacementTestMap";
+    private static readonly ProtoId<GameMapPrototype> PlacementBoxMap = "RatPlacementBoxTestMap";
+
     [TestPrototypes]
     private const string Prototypes =
         """
@@ -151,7 +155,7 @@ public sealed class StationSpawnPlacementTest : GameTest
             var child = SEntMan.SpawnAttachedTo(null, new EntityCoordinates(primary, 2.5f, .5f));
             var oldChildPosition = _transform.GetWorldPosition(child);
 
-            var map = SProtoMan.Index<GameMapPrototype>("RatPlacementTestMap");
+            var map = SProtoMan.Index(PlacementMap);
             SEntMan.EventBus.RaiseEvent(EventSource.Local, new PostGameMapLoad(map, mapId,
                 [annex, primary, scattered, legacy, unowned, companion], null, previous));
 
@@ -213,7 +217,7 @@ public sealed class StationSpawnPlacementTest : GameTest
 
             var legacy = CreateGrid(mapId, "Charlie", new Vector2(111, -120));
             var external = CreateGrid(mapId, "", new Vector2(89, -120));
-            var proto = SProtoMan.Index<GameMapPrototype>("RatPlacementTestMap");
+            var proto = SProtoMan.Index(PlacementMap);
             SEntMan.EventBus.RaiseEvent(EventSource.Local,
                 new PostGameMapLoad(proto, mapId, [.. grids, legacy], null, new HashSet<EntityUid> { external }));
 
@@ -243,7 +247,7 @@ public sealed class StationSpawnPlacementTest : GameTest
         var grids = new List<EntityUid>();
         try
         {
-            var proto = SProtoMan.Index<GameMapPrototype>("RatPlacementTestMap");
+            var proto = SProtoMan.Index(PlacementMap);
             var center = new Vector2(100, -120);
             for (var i = 0; i < 6; i++)
             {
@@ -298,7 +302,7 @@ public sealed class StationSpawnPlacementTest : GameTest
         try
         {
             var external = CreateGrid(mapId, "", new Vector2(999, -999));
-            var proto = SProtoMan.Index<GameMapPrototype>("RatPlacementTestMap");
+            var proto = SProtoMan.Index(PlacementMap);
             var grid = SEntMan.System<ServerGameTicker>().MergeGameMap(proto, mapId,
                 offset: new Vector2(700, 800), rot: Angle.FromDegrees(90)).Single();
             station = _stations.GetOwningStation(grid);
@@ -332,7 +336,7 @@ public sealed class StationSpawnPlacementTest : GameTest
             var joint = dockA.DockJoint;
             Assert.That(joint, Is.Not.Null);
 
-            var proto = SProtoMan.Index<GameMapPrototype>("RatPlacementTestMap");
+            var proto = SProtoMan.Index(PlacementMap);
             EntityUid[] grids = external ? [independent, blocked] : [independent, blocked, companion];
             var previous = external ? new HashSet<EntityUid> { companion } : new HashSet<EntityUid>();
             var loadEvent = snapshot
@@ -369,7 +373,7 @@ public sealed class StationSpawnPlacementTest : GameTest
             var primary = CreateGrid(mapId, stationId, Vector2.Zero, 20);
             var position = new Vector2(.25f, 10);
             var secondary = CreateGrid(mapId, stationId, position);
-            var proto = SProtoMan.Index<GameMapPrototype>("RatPlacementTestMap");
+            var proto = SProtoMan.Index(PlacementMap);
             Assert.That(() => SEntMan.EventBus.RaiseEvent(EventSource.Local,
                     new PostGameMapLoad(proto, mapId, [primary, secondary], null)),
                 Throws.TypeOf<InvalidOperationException>());
@@ -393,7 +397,7 @@ public sealed class StationSpawnPlacementTest : GameTest
             var grid = CreateGrid(mapId, "Empty", new Vector2(10, 20));
             var body = SEntMan.SpawnAttachedTo("CrateGenericSteel", new EntityCoordinates(mapUid, 99, 99));
             var joint = SEntMan.System<SharedJointSystem>().CreateWeldJoint(grid, body);
-            var proto = SProtoMan.Index<GameMapPrototype>("RatPlacementTestMap");
+            var proto = SProtoMan.Index(PlacementMap);
             Assert.That(() => SEntMan.EventBus.RaiseEvent(EventSource.Local,
                     new PostGameMapLoad(proto, mapId, [grid], null, new HashSet<EntityUid>())),
                 Throws.TypeOf<InvalidOperationException>());
@@ -438,7 +442,7 @@ public sealed class StationSpawnPlacementTest : GameTest
             var joint = dock.Comp.DockJoint;
             Assert.That(joint, Is.Not.Null);
 
-            var proto = SProtoMan.Index<GameMapPrototype>("RatPlacementBoxTestMap");
+            var proto = SProtoMan.Index(PlacementBoxMap);
             SEntMan.EventBus.RaiseEvent(EventSource.Local, new PostGameMapLoad(proto, mapId, grids, null));
             station = _stations.GetOwningStation(primary);
             Assert.That(station, Is.Not.Null);
