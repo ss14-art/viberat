@@ -127,6 +127,8 @@ public sealed partial class ServerStationSystem : Shared.Station.Systems.Station
             Sawmill.Error($"There were no station grids for {ev.GameMap.ID}!");
         }
 
+        PlaceStationGrids(ev, dict); // rat-edit
+
         foreach (var (id, gridIds) in dict)
         {
             StationConfig stationConfig;

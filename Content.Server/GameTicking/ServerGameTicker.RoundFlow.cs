@@ -150,6 +150,7 @@ public sealed partial class ServerGameTicker
         Angle? rot = null)
     {
         var ev = RaisePreLoad(proto, options, offset, rot);
+        var existingGrids = CaptureStationPlacementExistingGrids(proto); // rat-edit
 
         if (ev.GameMap.IsGrid)
         {
@@ -166,7 +167,7 @@ public sealed partial class ServerGameTicker
 
             Meta.SetEntityName(mapUid, proto.MapName);
             var g = new List<EntityUid> { grid.Value.Owner };
-            RaiseLocalEvent(new PostGameMapLoad(proto, mapId, g, stationName));
+            RaiseLocalEvent(new PostGameMapLoad(proto, mapId, g, stationName, existingGrids)); // rat-edit
             return g;
         }
 
@@ -183,7 +184,7 @@ public sealed partial class ServerGameTicker
         mapId = map.Value.Comp.MapId;
         Meta.SetEntityName(map.Value.Owner, proto.MapName);
         var gridUids = grids.Select(x => x.Owner).ToList();
-        RaiseLocalEvent(new PostGameMapLoad(proto, mapId, gridUids, stationName));
+        RaiseLocalEvent(new PostGameMapLoad(proto, mapId, gridUids, stationName, existingGrids)); // rat-edit
         return gridUids;
     }
 
@@ -200,6 +201,7 @@ public sealed partial class ServerGameTicker
         Angle? rot = null)
     {
         var ev = RaisePreLoad(proto, opts, offset, rot);
+        var existingGrids = CaptureStationPlacementExistingGrids(proto); // rat-edit
 
         if (ev.GameMap.IsGrid)
         {
@@ -216,7 +218,7 @@ public sealed partial class ServerGameTicker
 
             Meta.SetEntityName(mapUid, proto.MapName);
             var g = new List<EntityUid> { grid.Value.Owner };
-            RaiseLocalEvent(new PostGameMapLoad(proto, mapId, g, stationName));
+            RaiseLocalEvent(new PostGameMapLoad(proto, mapId, g, stationName, existingGrids)); // rat-edit
             return g;
         }
 
@@ -234,7 +236,7 @@ public sealed partial class ServerGameTicker
 
         Meta.SetEntityName(map.Value.Owner, proto.MapName);
         var gridUids = grids.Select(x => x.Owner).ToList();
-        RaiseLocalEvent(new PostGameMapLoad(proto, mapId, gridUids, stationName));
+        RaiseLocalEvent(new PostGameMapLoad(proto, mapId, gridUids, stationName, existingGrids)); // rat-edit
         return gridUids;
     }
 
@@ -252,6 +254,7 @@ public sealed partial class ServerGameTicker
         // TODO MAP LOADING use a new event?
         // This is quite different from the other methods, which will actually create a **new** map.
         var ev = RaisePreLoad(proto, opts, offset, rot);
+        var existingGrids = CaptureStationPlacementExistingGrids(proto); // rat-edit
 
         if (ev.GameMap.IsGrid)
         {
@@ -267,7 +270,7 @@ public sealed partial class ServerGameTicker
 
             var g = new List<EntityUid> { grid.Value.Owner };
             // TODO MAP LOADING use a new event?
-            RaiseLocalEvent(new PostGameMapLoad(proto, targetMap, g, stationName));
+            RaiseLocalEvent(new PostGameMapLoad(proto, targetMap, g, stationName, existingGrids)); // rat-edit
             return g;
         }
 
@@ -284,7 +287,7 @@ public sealed partial class ServerGameTicker
         var gridUids = grids.Select(x => x.Owner).ToList();
 
         // TODO MAP LOADING use a new event?
-        RaiseLocalEvent(new PostGameMapLoad(proto, targetMap, gridUids, stationName));
+        RaiseLocalEvent(new PostGameMapLoad(proto, targetMap, gridUids, stationName, existingGrids)); // rat-edit
         return gridUids;
     }
 
@@ -871,13 +874,22 @@ public sealed class PostGameMapLoad : EntityEventArgs
     public readonly MapId Map;
     public readonly IReadOnlyList<EntityUid> Grids;
     public readonly string? StationName;
+    public readonly IReadOnlySet<EntityUid>? ExistingGrids; // rat-edit: snapshot before loading an opt-in station map.
 
+    // rat-edit start
     public PostGameMapLoad(GameMapPrototype gameMap, MapId map, IReadOnlyList<EntityUid> grids, string? stationName)
+        : this(gameMap, map, grids, stationName, null)
+    {
+    }
+
+    public PostGameMapLoad(GameMapPrototype gameMap, MapId map, IReadOnlyList<EntityUid> grids, string? stationName, IReadOnlySet<EntityUid>? existingGrids)
+    // rat-edit end
     {
         GameMap = gameMap;
         Map = map;
         Grids = grids;
         StationName = stationName;
+        ExistingGrids = existingGrids; // rat-edit
     }
 }
 
