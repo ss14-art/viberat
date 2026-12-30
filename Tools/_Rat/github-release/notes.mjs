@@ -1,6 +1,8 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { execFileSync } from "node:child_process";
 import yaml from "../changelog/node_modules/js-yaml/index.js";
+import { githubRequest } from "../changelog/github-api.mjs";
+import { changelogPath, historicalRatlogUrls } from "../changelog/ratlog-history.mjs";
 
 const repository = process.env.GITHUB_REPOSITORY;
 const version = process.env.GITHUB_SHA;
@@ -8,13 +10,10 @@ const api = (path) => JSON.parse(execFileSync("gh", ["api", path], { encoding: "
 const releases = api(`repos/${repository}/releases?per_page=100`);
 const previous = releases.find((release) => !release.draft && !release.prerelease &&
     release.tag_name.startsWith("build-") && release.tag_name !== `build-${version}`);
-const current = yaml.load(await readFile("Resources/Changelog/Ratlog.yml", "utf8"));
-let oldUrls = new Set();
-if (previous) {
-    const file = api(`repos/${repository}/contents/Resources/Changelog/Ratlog.yml?ref=${previous.tag_name}`);
-    const old = yaml.load(Buffer.from(file.content, "base64").toString("utf8"));
-    oldUrls = new Set(old.Entries.map((entry) => entry.url));
-}
+const current = yaml.load(await readFile(changelogPath, "utf8"));
+const oldUrls = previous
+    ? await historicalRatlogUrls(githubRequest(process.env), previous.tag_name)
+    : new Set();
 const entries = current.Entries.filter((entry) => !oldUrls.has(entry.url));
 const headings = { Add: "Added", Fix: "Fixed", Tweak: "Changed", Remove: "Removed" };
 const lines = [`Build **${version.slice(0, 12)}** · ${new Date().toISOString().slice(0, 10)}`, ""];

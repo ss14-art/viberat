@@ -4,8 +4,8 @@ import yaml from "js-yaml";
 import { findBotComment, githubRequest, requireSuccess } from "./github-api.mjs";
 import { claCheckbox, readDescription } from "./pr-description.mjs";
 import { bilingual } from "./messages.mjs";
+import { changelogPath } from "./ratlog-history.mjs";
 
-const changelogPath = "Resources/Changelog/Ratlog.yml";
 const deliveryMarker = "<!-- rat-changelog:discord:";
 const mediaLink = /<img\b[^>]*?\s+src\s*=\s*["'](?<html>https?:\/\/[^"'<>\s]+)["'][^>]*>|!\[[^\]\n]*\]\(<?(?<markdown>https?:\/\/[^)<>\s]+)>?[^\n)]*\)|(?<link>https?:\/\/[^<>"'\s)\]]+)/gi;
 const imageExtension = /\.(avif|gif|jpe?g|png|webp)$/i;

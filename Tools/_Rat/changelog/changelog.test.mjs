@@ -7,7 +7,7 @@ import { check, feedback } from "./check-pr.mjs";
 import { readDescription } from "./pr-description.mjs";
 
 const template = await readFile(new URL("../../../.github/PULL_REQUEST_TEMPLATE.md", import.meta.url), "utf8");
-const gameFile = await readFile(new URL("../../../Resources/Changelog/Ratlog.yml", import.meta.url), "utf8");
+const gameFile = await readFile(new URL("../../../Resources/Changelog/_Rat/Ratlog.yml", import.meta.url), "utf8");
 const seed = yaml.dump({ ...yaml.load(gameFile, { schema: yaml.CORE_SCHEMA }), Entries: [] });
 const pr = {
     number: 42,
@@ -193,6 +193,17 @@ test("Discord shortens long entries after the full game write and stops on uncer
     assert.deepEqual([gameWrites, discordPosts], [1, 2]);
 });
 
+test("the current bot refuses to create or update a legacy path when the owner Ratlog is missing", async (t) => {
+    const paths = [];
+    t.mock.method(globalThis, "fetch", async (url, { method }) => {
+        paths.push([method, url.pathname, url.searchParams.get("ref")]);
+        return Response.json({}, { status: 404 });
+    });
+    const parsed = description(":cl:\n- fix: Интерфейс");
+    await assert.rejects(updateGameChangelog({ ...pr, base: { ref: "main" } }, parsed, env), /HTTP 404/);
+    assert.deepEqual(paths, [["GET", "/repos/owner/repo/contents/Resources/Changelog/_Rat/Ratlog.yml", "main"]]);
+});
+
 test("the game CI preserves a concurrent PR entry when the first update conflicts", async (t) => {
     const parsed = description(":cl:\n- fix: Интерфейс");
     const firstPr = { ...pr, number: 41, html_url: "https://github.com/owner/repo/pull/41" };
@@ -200,7 +211,7 @@ test("the game CI preserves a concurrent PR entry when the first update conflict
     let reads = 0;
     let writes = 0;
     t.mock.method(globalThis, "fetch", async (url, options) => {
-        assert.equal(url.pathname, "/repos/owner/repo/contents/Resources/Changelog/Ratlog.yml");
+        assert.equal(url.pathname, "/repos/owner/repo/contents/Resources/Changelog/_Rat/Ratlog.yml");
         if (options.method !== "PUT") {
             assert.equal(url.searchParams.get("ref"), "main");
             const content = Buffer.from(reads++ ? concurrent : seed).toString("base64");
@@ -232,7 +243,7 @@ test("a protected branch accumulates distinct entries in one open PR and starts 
     t.mock.method(globalThis, "fetch", async (url, { method, body: requestBody }) => {
         const path = url.pathname.replace("/repos/owner/repo", "");
         const body = requestBody ? JSON.parse(requestBody) : undefined;
-        if (path === "/contents/Resources/Changelog/Ratlog.yml") {
+        if (path === "/contents/Resources/Changelog/_Rat/Ratlog.yml") {
             if (method === "GET") {
                 const ref = url.searchParams.get("ref");
                 const source = ref === "main" ? baseYaml : branches.get(ref);
