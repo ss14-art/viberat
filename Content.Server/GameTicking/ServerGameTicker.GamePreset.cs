@@ -170,6 +170,11 @@ public sealed partial class ServerGameTicker
         if (Preset == null)
             return true;
 
+        // rat-edit start: Adventure's configured maps also define its primary-map candidates.
+        if (GetAdventurePrimaryCandidates() is { } candidates)
+            return candidates.Any(candidate => candidate.ID == map.ID);
+        // rat-edit end
+
         if (Preset.MapPool == null || !ProtoMan.TryIndex<GameMapPoolPrototype>(Preset.MapPool, out var pool))
             return true;
 
@@ -181,11 +186,7 @@ public sealed partial class ServerGameTicker
         if (Preset == null || _gameMapManager.GetSelectedMap() is not { } map)
             return;
 
-        if (Preset.MapPool == null ||
-            !ProtoMan.TryIndex<GameMapPoolPrototype>(Preset.MapPool, out var pool))
-            return;
-
-        if (pool.Maps.Contains(map.ID))
+        if (IsMapEligible(map)) // rat-edit: use the same preset/Adventure map membership check.
             return;
 
         _gameMapManager.SelectMapRandom();

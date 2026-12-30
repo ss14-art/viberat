@@ -97,6 +97,25 @@ public sealed partial class GameMapManager : IGameMapManager
     /// <inheritdoc/>
     public IEnumerable<GameMapPrototype> CurrentlyEligibleMaps()
     {
+        // rat-edit start: a sector always loads every configured station, regardless of which
+        // is the primary. Prefer normal player/condition eligibility, then fallback inside
+        // the sector, never to an unrelated global fallback map.
+        if (_entityManager.System<ServerGameTicker>().GetAdventurePrimaryCandidates() is { } sector)
+        {
+            var eligible = sector.Where(MeetsMapRequirements).ToArray();
+            if (eligible.Length == 0)
+            {
+                eligible = sector.Where(map => map.Fallback).ToArray();
+                if (eligible.Length == 0)
+                    eligible = sector.ToArray();
+            }
+
+            return _mapRotationEnabled
+                ? eligible.OrderByDescending(map => GetMapRotationQueuePriority(map.ID)).ToArray()
+                : eligible;
+        }
+        // rat-edit end
+
         var maps = _mapRotationEnabled
             ? AllVotableMaps()
                 .Where(IsMapEligible)
@@ -111,8 +130,19 @@ public sealed partial class GameMapManager : IGameMapManager
     /// <inheritdoc/>
     public IEnumerable<GameMapPrototype> AllVotableMaps()
     {
-        var poolPrototype = _entityManager.System<ServerGameTicker>().Preset?.MapPool ??
+        // rat-edit start
+        var ticker = _entityManager.System<ServerGameTicker>();
+        if (ticker.GetAdventurePrimaryCandidates() is { } sector)
+        {
+            foreach (var map in sector)
+                yield return map;
+
+            yield break;
+        }
+
+        var poolPrototype = ticker.Preset?.MapPool ??
                    _configurationManager.GetCVar(CCVars.GameMapPool);
+        // rat-edit end
 
         if (_prototypeManager.TryIndex(poolPrototype, out var pool))
         {
@@ -175,6 +205,13 @@ public sealed partial class GameMapManager : IGameMapManager
         if (!_prototypeManager.Resolve(gameMap, out var map))
             return false;
 
+        // rat-edit start: a vote from a previous preset may have ended after the sector changed.
+        // Preserve the usual no-player-count-recheck behavior for candidates in the sector.
+        if (_entityManager.System<ServerGameTicker>().GetAdventurePrimaryCandidates() is { } sector &&
+            sector.All(candidate => candidate.ID != map.ID))
+            return false;
+        // rat-edit end
+
         _selectedMap = map;
         return true;
     }
@@ -230,6 +267,14 @@ public sealed partial class GameMapManager : IGameMapManager
             return _configSelectedMap;
         }
 
+        // rat-edit start: an old vote/selection from another preset must not accidentally
+        // become Adventure's primary. The configured/forced selection path above is unchanged.
+        if (_selectedMap is { } selected &&
+            _entityManager.System<ServerGameTicker>().GetAdventurePrimaryCandidates() is { } sector &&
+            sector.All(map => map.ID != selected.ID))
+            _selectedMap = null;
+        // rat-edit end
+
         _selectedMap ??= _mapRotationEnabled
             ? GetFirstInRotationQueue()
             : _random.Pick(CurrentlyEligibleMaps().ToList());
@@ -245,13 +290,19 @@ public sealed partial class GameMapManager : IGameMapManager
         return _prototypeManager.HasIndex<GameMapPrototype>(gameMap);
     }
 
+    // rat-edit start: the sector candidate list is already filtered by preset membership.
     private bool IsMapEligible(GameMapPrototype map)
+    {
+        return MeetsMapRequirements(map) && _entityManager.System<ServerGameTicker>().IsMapEligible(map);
+    }
+
+    private bool MeetsMapRequirements(GameMapPrototype map)
     {
         return map.MaxPlayers >= _playerManager.PlayerCount &&
                map.MinPlayers <= _playerManager.PlayerCount &&
-               map.Conditions.All(x => x.Check(map)) &&
-               _entityManager.System<ServerGameTicker>().IsMapEligible(map);
+               map.Conditions.All(x => x.Check(map));
     }
+    // rat-edit end
 
     private bool TryLookupMap(string gameMap, [NotNullWhen(true)] out GameMapPrototype? map)
     {

@@ -15,6 +15,8 @@ public sealed partial class AdventureRuleComponent : Component
     /// <summary>
     /// Maps to load into the shared sector, keyed by unique entry names.
     /// Each gameMap ID must appear exactly once, including the normally selected primary map.
+    /// These maps also provide primary-map candidates; a preset's optional supportedMaps can
+    /// restrict that list further.
     /// </summary>
     [DataField("gameMapsByID", required: true)]
     public Dictionary<string, AdventureMap> GameMapsById = new();

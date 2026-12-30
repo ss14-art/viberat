@@ -60,6 +60,8 @@ public sealed partial class AdventureRuleSystem : EntitySystem
 
             // Validate the actual requested primary object (it may be a same-ID persistence map).
             var plan = Prepare(requested[0], rules[0].Comp);
+            if (_ticker.Preset?.MapPool != null && _ticker.GetAdventurePrimaryCandidates() == null)
+                throw new InvalidOperationException("AdventureRule has no primary map in the preset's supportedMaps.");
 
             // The first entry is the ordinary selected primary map, so load its actual map
             // entity (lighting/parallax/etc.) rather than create a generic empty space map.
