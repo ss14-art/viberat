@@ -64,6 +64,12 @@ public sealed partial class ShuttleSystem
 
     private readonly HashSet<Entity<TransformComponent>> _impactEnts = new();
     private readonly HashSet<Vector2i> _regionTiles = new();
+    // rat-edit start: reuse tiles & entities gathered in GetRegionMass inside ProcessImpactZone.
+    private readonly List<(Vector2i Indices, float Mass)> _ourRegionTileList = new();
+    private readonly List<Entity<TransformComponent>> _ourRegionEnts = new();
+    private readonly List<(Vector2i Indices, float Mass)> _otherRegionTileList = new();
+    private readonly List<Entity<TransformComponent>> _otherRegionEnts = new();
+    // rat-edit end
     private readonly List<ImpactTileData> _impactTiles = new();
     private readonly Dictionary<Vector2i, int> _impactTileIndex = new();
     private readonly List<(Vector2i, Tile)> _brokenTiles = new();
@@ -230,8 +236,10 @@ public sealed partial class ShuttleSystem
             var ourTile = new Vector2i((int)Math.Floor(ourPoint.X / ourGrid.TileSize), (int)Math.Floor(ourPoint.Y / ourGrid.TileSize));
             var otherTile = new Vector2i((int)Math.Floor(otherPoint.X / otherGrid.TileSize), (int)Math.Floor(otherPoint.Y / otherGrid.TileSize));
 
-            var ourMass = GetRegionMass(args.OurEntity, ourGrid, ourTile, _impactRadius, out var ourTiles);
-            var otherMass = GetRegionMass(args.OtherEntity, otherGrid, otherTile, _impactRadius, out var otherTiles);
+            // rat-edit start
+            var ourMass = GetRegionMass(args.OurEntity, ourGrid, ourTile, _impactRadius, _ourRegionTileList, _ourRegionEnts, out var ourTiles);
+            var otherMass = GetRegionMass(args.OtherEntity, otherGrid, otherTile, _impactRadius, _otherRegionTileList, _otherRegionEnts, out var otherTiles);
+            // rat-edit end
 
             // just in case
             if (ourTiles == 0 || otherTiles == 0)
@@ -264,8 +272,10 @@ public sealed partial class ShuttleSystem
             var totalInertia = ourVelocity * ourMass + otherVelocity * otherMass;
             var inelasticVel = totalInertia / (ourMass + otherMass);
 
-            DoGridImpact((args.OurEntity, ourGrid, ourXform, ourBody), args.OurFixture, inelasticVel, ourVelocity, ourTile, ourTiles, toUsEnergy, !selfImmune, component.CollisionShoveFactor);
-            DoGridImpact((args.OtherEntity, otherGrid, otherXform, otherBody), args.OtherFixture, inelasticVel, otherVelocity, otherTile, otherTiles, toOtherEnergy, !otherImmune, otherShove);
+            // rat-edit start
+            DoGridImpact((args.OurEntity, ourGrid, ourXform, ourBody), args.OurFixture, inelasticVel, ourVelocity, ourTile, ourTiles, toUsEnergy, !selfImmune, component.CollisionShoveFactor, _ourRegionTileList, _ourRegionEnts);
+            DoGridImpact((args.OtherEntity, otherGrid, otherXform, otherBody), args.OtherFixture, inelasticVel, otherVelocity, otherTile, otherTiles, toOtherEnergy, !otherImmune, otherShove, _otherRegionTileList, _otherRegionEnts);
+            // rat-edit end
         }
     }
 
@@ -277,7 +287,9 @@ public sealed partial class ShuttleSystem
                               int tiles,
                               float energy,
                               bool destructive,
-                              float shoveFactor)
+                              float shoveFactor,
+                              List<(Vector2i Indices, float Mass)> cachedTiles, // rat-edit
+                              List<Entity<TransformComponent>> cachedEnts) // rat-edit
     {
         // for readability to not have .Comp1 .Comp2 for everything
         var (_, grid, _, body) = ent;
@@ -293,7 +305,7 @@ public sealed partial class ShuttleSystem
 
         // process tile and entity damage
         if (destructive)
-            ProcessImpactZone(ent, grid, tile, energy, deltaV.Normalized(), radius);
+            ProcessImpactZone(ent, grid, tile, energy, deltaV.Normalized(), radius, cachedTiles, cachedEnts); // rat-edit
 
         // throw every entity on the grid later in the tick, once, with every impact's velocity change
         deltaV *= shoveFactor;
@@ -399,11 +411,20 @@ public sealed partial class ShuttleSystem
     /// <summary>
     /// Gets the total mass of all entities and tiles belonging to this grid in a circle
     /// </summary>
-    private float GetRegionMass(EntityUid uid, MapGridComponent grid, Vector2i centerTile, float radius, out int tileCount)
+    private float GetRegionMass(
+        EntityUid uid,
+        MapGridComponent grid,
+        Vector2i centerTile,
+        float radius,
+        List<(Vector2i Indices, float Mass)> outTiles, // rat-edit
+        List<Entity<TransformComponent>> outEnts, // rat-edit
+        out int tileCount)
     {
         tileCount = 0;
         var mass = 0f;
         _regionTiles.Clear();
+        outTiles.Clear(); // rat-edit
+        outEnts.Clear(); // rat-edit
         var min = new Vector2i(int.MaxValue, int.MaxValue);
         var max = new Vector2i(int.MinValue, int.MinValue);
 
@@ -415,6 +436,7 @@ public sealed partial class ShuttleSystem
 
             var indices = tileRef.GridIndices;
             _regionTiles.Add(indices);
+            outTiles.Add((indices, def.Mass)); // rat-edit
             min = Vector2i.ComponentMin(min, indices);
             max = Vector2i.ComponentMax(max, indices);
         }
@@ -431,6 +453,7 @@ public sealed partial class ShuttleSystem
             if (GetLocalTile(uid, grid, ent.Comp) is not { } tile || !_regionTiles.Contains(tile))
                 continue;
 
+            outEnts.Add(ent); // rat-edit
             if (_physicsQuery.TryComp(ent, out var physics))
                 mass += physics.FixturesMass;
         }
@@ -442,47 +465,65 @@ public sealed partial class ShuttleSystem
     /// <summary>
     /// Processes a zone of tiles around the impact point
     /// </summary>
-    private void ProcessImpactZone(EntityUid uid, MapGridComponent grid, Vector2i centerTile, float energy, Vector2 dir, float radius)
+    private void ProcessImpactZone(
+        EntityUid uid,
+        MapGridComponent grid,
+        Vector2i centerTile,
+        float energy,
+        Vector2 dir,
+        float radius,
+        List<(Vector2i Indices, float Mass)> cachedTiles, // rat-edit
+        List<Entity<TransformComponent>> cachedEnts) // rat-edit
     {
         _impactTiles.Clear();
         _impactTileIndex.Clear();
-        var min = new Vector2i(int.MaxValue, int.MaxValue);
-        var max = new Vector2i(int.MinValue, int.MinValue);
 
-        foreach (var tileRef in _mapSystem.GetLocalTilesIntersecting(uid, grid, new Circle(centerTile, radius)))
+        // rat-edit start: reuse tiles and entities already gathered by GetRegionMass (radius <= _impactRadius).
+        if (radius >= _impactRadius)
         {
-            var indices = tileRef.GridIndices;
-            var distance = centerTile - indices;
-            // Calculate distance-based energy falloff
-            var distanceFactor = 1.0f - distance.Length / (radius + 1);
-            var tileEnergy = energy * distanceFactor;
-            var def = _turf.GetContentTileDefinition(tileRef);
+            for (var i = 0; i < cachedTiles.Count; i++)
+            {
+                var (indices, tileMass) = cachedTiles[i];
+                var distance = centerTile - indices;
+                var distanceFactor = 1.0f - distance.Length / (radius + 1);
+                var tileEnergy = energy * distanceFactor;
 
-            _impactTileIndex[indices] = _impactTiles.Count;
-            _impactTiles.Add(new ImpactTileData(indices, tileEnergy, distanceFactor, def.Mass, true));
-            min = Vector2i.ComponentMin(min, indices);
-            max = Vector2i.ComponentMax(max, indices);
+                _impactTileIndex[indices] = _impactTiles.Count;
+                _impactTiles.Add(new ImpactTileData(indices, tileEnergy, distanceFactor, tileMass, true));
+            }
+        }
+        else
+        {
+            foreach (var tileRef in _mapSystem.GetLocalTilesIntersecting(uid, grid, new Circle(centerTile, radius)))
+            {
+                var indices = tileRef.GridIndices;
+                var distance = centerTile - indices;
+                var distanceFactor = 1.0f - distance.Length / (radius + 1);
+                var tileEnergy = energy * distanceFactor;
+                var def = _turf.GetContentTileDefinition(tileRef);
+
+                _impactTileIndex[indices] = _impactTiles.Count;
+                _impactTiles.Add(new ImpactTileData(indices, tileEnergy, distanceFactor, def.Mass, true));
+            }
         }
 
         if (_impactTiles.Count == 0)
             return;
 
-        // One query for the whole zone, then sort entities onto their tiles.
-        _impactEnts.Clear();
-        _lookup.GetLocalEntitiesIntersecting(uid, GetTileRangeBounds(grid, min, max), _impactEnts, ImpactLookupFlags);
-
-        foreach (var localEnt in _impactEnts)
+        for (var i = 0; i < cachedEnts.Count; i++)
         {
+            var localEnt = cachedEnts[i];
+            // might've been destroyed by damage to something processed earlier
+            if (TerminatingOrDeleted(localEnt) || EntityManager.IsQueuedForDeletion(localEnt))
+                continue;
+
             // only entities standing on a zone tile, not ones barely touching it
             if (GetLocalTile(uid, grid, localEnt.Comp) is not { } tile ||
                 !_impactTileIndex.TryGetValue(tile, out var index))
             {
                 continue;
             }
-
-            // might've been destroyed by damage to something processed earlier
-            if (TerminatingOrDeleted(localEnt) || EntityManager.IsQueuedForDeletion(localEnt))
-                continue;
+            // rat-edit end
 
             var tileData = _impactTiles[index];
 
