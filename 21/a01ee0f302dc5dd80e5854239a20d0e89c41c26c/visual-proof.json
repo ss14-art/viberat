@@ -1,0 +1,30 @@
+{
+  "PR21": "a01ee0f302dc5dd80e5854239a20d0e89c41c26c",
+  "PR22OverlayAlsoPresent": "8fc309afa99bdced456309ff1f7729c475aa00e0",
+  "testScope": "two exact non-conflicting client resource overlays, not a standalone release build",
+  "actualWindow": "1920x1080",
+  "tabsBoth": [
+    "Changelog",
+    "Rules",
+    "Maps",
+    "Admin",
+    "Ratlog"
+  ],
+  "ratlogIdsBoth": [
+    1,
+    2
+  ],
+  "rowPixelCrop": [
+    715,
+    396,
+    1204,
+    718
+  ],
+  "pixelsEqual": 157458,
+  "totalPixels": 157458,
+  "baselineSha256": "515ad75e940b719cfcb32b6ab27c43745a2e5f1abf14d23ecdae5bed93beff16",
+  "candidateSha256": "c6d3c40059b38a3c49d224eac1b4d420242e559a4902d293de918e52dbe063c0",
+  "NodeTests": "32 passed",
+  "CSharpUnitTests": "13 passed",
+  "ClientIntegration": "1 passed"
+}
