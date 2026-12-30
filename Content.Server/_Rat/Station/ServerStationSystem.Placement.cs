@@ -99,7 +99,7 @@ public sealed partial class ServerStationSystem
             while (pending.TryDequeue(out var grid))
             {
                 if (!TryComp<MapGridComponent>(grid, out _) ||
-                    !TryComp<TransformComponent>(grid, out var xform) ||
+                    !TryComp(grid, out TransformComponent? xform) ||
                     xform.MapID != ev.Map || xform.MapUid == null ||
                     xform.ParentUid != xform.MapUid || xform.Anchored ||
                     ev.ExistingGrids?.Contains(grid) == true ||
@@ -274,7 +274,7 @@ public sealed partial class ServerStationSystem
 
         EntityUid Root(EntityUid uid)
         {
-            return TryComp<TransformComponent>(uid, out var transform) ? transform.GridUid ?? uid : uid;
+            return TryComp(uid, out TransformComponent? transform) ? transform.GridUid ?? uid : uid;
         }
 
         void Link(EntityUid a, EntityUid b)
