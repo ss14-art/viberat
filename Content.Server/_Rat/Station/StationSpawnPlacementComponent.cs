@@ -28,15 +28,23 @@ public sealed partial class StationSpawnPlacementComponent : Component, ISeriali
 
     void ISerializationHooks.AfterDeserialization()
     {
-        if (!float.IsFinite(Position.X) || !float.IsFinite(Position.Y))
-            throw new ArgumentOutOfRangeException(nameof(Position), Position, "Station coordinates must be finite.");
+        ValidatePlacement(Position, Radius);
+    }
 
-        if (!float.IsFinite(Radius) || Radius < 0 ||
-            Math.Abs((double) Position.X) + Radius > float.MaxValue ||
-            Math.Abs((double) Position.Y) + Radius > float.MaxValue)
+    internal static void ValidatePlacement(Vector2 position, float radius)
+    {
+        if (!float.IsFinite(position.X) || !float.IsFinite(position.Y))
+            throw new ArgumentOutOfRangeException(nameof(position), position, "Station coordinates must be finite.");
+
+        if (!float.IsFinite(radius) || radius < 0 ||
+            Math.Abs((double) position.X) + radius > float.MaxValue ||
+            Math.Abs((double) position.Y) + radius > float.MaxValue)
         {
-            throw new ArgumentOutOfRangeException(nameof(Radius), Radius,
+            throw new ArgumentOutOfRangeException(nameof(radius), radius,
                 "Station radius must be finite and non-negative, and the disc must fit in map coordinates.");
         }
     }
 }
+
+/// <summary>One-load, server-only override. Never modifies the shared gameMap or its entity prototypes.</summary>
+internal readonly record struct StationPlacementOverride(Vector2? Position, float? Radius);

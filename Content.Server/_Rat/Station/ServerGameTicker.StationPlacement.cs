@@ -9,21 +9,28 @@ public sealed partial class ServerGameTicker
     // MapInit can create and dock extra grids during an initialized merge, before PostGameMapLoad.
     // The returned loader grid list does not include them. A snapshot distinguishes these new grids
     // from existing external grids, even if an initialization handler moves a pre-existing grid here.
-    private HashSet<EntityUid>? CaptureStationPlacementExistingGrids(GameMapPrototype prototype)
+    private HashSet<EntityUid>? CaptureStationPlacementExistingGrids(GameMapPrototype prototype, bool force = false)
     {
-        foreach (var config in prototype.Stations.Values)
+        if (!force)
         {
-            if (!ServerStationSystem.TryGetStationPlacement(config, ProtoMan, Factory, out _))
-                continue;
+            foreach (var config in prototype.Stations.Values)
+            {
+                if (ServerStationSystem.TryGetStationPlacement(config, ProtoMan, Factory, out _))
+                {
+                    force = true;
+                    break;
+                }
+            }
 
-            var existing = new HashSet<EntityUid>();
-            var query = AllEntityQuery<MapGridComponent>();
-            while (query.MoveNext(out var uid, out _))
-                existing.Add(uid);
-
-            return existing;
+            if (!force)
+                return null;
         }
 
-        return null;
+        var existing = new HashSet<EntityUid>();
+        var query = AllEntityQuery<MapGridComponent>();
+        while (query.MoveNext(out var uid, out _))
+            existing.Add(uid);
+
+        return existing;
     }
 }

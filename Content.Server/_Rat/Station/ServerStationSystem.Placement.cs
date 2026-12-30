@@ -30,15 +30,39 @@ public sealed partial class ServerStationSystem
             prototype.TryComp(out placement, factory);
     }
 
+    // Per-load rule parameters override the station prototype without changing reusable prototype data.
+    internal static bool TryResolveStationPlacement(
+        StationConfig config,
+        IPrototypeManager prototypes,
+        IComponentFactory factory,
+        StationPlacementOverride? request,
+        out (Vector2 Position, float Radius) placement)
+    {
+        TryGetStationPlacement(config, prototypes, factory, out var defaults);
+        var position = request?.Position ?? defaults?.Position;
+        if (position == null)
+        {
+            placement = default;
+            return false;
+        }
+
+        // An explicitly requested position without a radius is fixed. With no requested position,
+        // inherit the prototype's radius unless the rule specifies a replacement.
+        var radius = request?.Radius ?? (request?.Position != null ? 0f : defaults?.Radius ?? 0f);
+        StationSpawnPlacementComponent.ValidatePlacement(position.Value, radius);
+        placement = (position.Value, radius);
+        return true;
+    }
+
     // Build the whole map's placement plan before moving a single grid or starting any station.
     // This is also why we cannot put the placement in a separate StationPostInit handler.
     private void PlaceStationGrids(PostGameMapLoad ev, Dictionary<string, List<EntityUid>> groups)
     {
-        var configured = new List<(string Id, StationSpawnPlacementComponent Placement, List<EntityUid> Grids)>();
+        var configured = new List<(string Id, (Vector2 Position, float Radius) Placement, List<EntityUid> Grids)>();
         foreach (var (id, grids) in groups)
         {
             if (ev.GameMap.Stations.TryGetValue(id, out var config) &&
-                TryGetStationPlacement(config, ProtoMan, Factory, out var placement))
+                TryResolveStationPlacement(config, ProtoMan, Factory, ev.PlacementOverride, out var placement))
             {
                 configured.Add((id, placement, grids));
             }

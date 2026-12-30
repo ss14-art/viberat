@@ -2,6 +2,8 @@ using System.Linq;
 using System.Numerics;
 using System.Threading;
 using Content.Server.Announcements;
+using Content.Server._Rat.Station; // rat-edit
+using Content.Server._Rat.GameTicking; // rat-edit
 using Content.Server.Discord;
 using Content.Server.Roles;
 using Content.Server.Voting.Managers;
@@ -79,7 +81,7 @@ public sealed partial class ServerGameTicker
     /// </remarks>
     private void LoadMaps()
     {
-        if (Map.MapExists(DefaultMap))
+        if (Map.MapExists(DefaultMap) || AdventureSectorLoadFailed) // rat-edit
             return;
 
         AddGamePresetRules();
@@ -102,7 +104,19 @@ public sealed partial class ServerGameTicker
         }
 
         // Let game rules dictate what maps we should load.
-        RaiseLocalEvent(new LoadingMapsEvent(maps));
+        var loading = new LoadingMapsEvent(maps); // rat-edit
+        RaiseLocalEvent(loading); // rat-edit
+
+        // rat-edit start: Adventure opts into a single sector after every map request is known.
+        // Load it before other rules start, and never publish a partially loaded sector.
+        if (EntityManager.System<AdventureRuleSystem>().TryLoadSector(mainStationMap, loading.Maps, out var sectorMap))
+        {
+            if (!AdventureSectorLoadFailed)
+                DefaultMap = sectorMap;
+
+            return;
+        }
+        // rat-edit end
 
         if (maps.Count == 0)
         {
@@ -148,9 +162,21 @@ public sealed partial class ServerGameTicker
         string? stationName = null,
         Vector2? offset = null,
         Angle? rot = null)
+        => LoadGameMap(proto, out mapId, options, stationName, offset, rot, null); // rat-edit
+
+    // rat-edit start: Adventure uses the normal primary map loader with a one-load override.
+    internal IReadOnlyList<EntityUid> LoadGameMap(
+        GameMapPrototype proto,
+        out MapId mapId,
+        DeserializationOptions? options,
+        string? stationName,
+        Vector2? offset,
+        Angle? rot,
+        StationPlacementOverride? placement)
+    // rat-edit end
     {
         var ev = RaisePreLoad(proto, options, offset, rot);
-        var existingGrids = CaptureStationPlacementExistingGrids(proto); // rat-edit
+        var existingGrids = CaptureStationPlacementExistingGrids(proto, placement != null); // rat-edit
 
         if (ev.GameMap.IsGrid)
         {
@@ -167,7 +193,7 @@ public sealed partial class ServerGameTicker
 
             Meta.SetEntityName(mapUid, proto.MapName);
             var g = new List<EntityUid> { grid.Value.Owner };
-            RaiseLocalEvent(new PostGameMapLoad(proto, mapId, g, stationName, existingGrids)); // rat-edit
+            RaiseLocalEvent(new PostGameMapLoad(proto, mapId, g, stationName, existingGrids, placement)); // rat-edit
             return g;
         }
 
@@ -184,7 +210,7 @@ public sealed partial class ServerGameTicker
         mapId = map.Value.Comp.MapId;
         Meta.SetEntityName(map.Value.Owner, proto.MapName);
         var gridUids = grids.Select(x => x.Owner).ToList();
-        RaiseLocalEvent(new PostGameMapLoad(proto, mapId, gridUids, stationName, existingGrids)); // rat-edit
+        RaiseLocalEvent(new PostGameMapLoad(proto, mapId, gridUids, stationName, existingGrids, placement)); // rat-edit
         return gridUids;
     }
 
@@ -250,11 +276,23 @@ public sealed partial class ServerGameTicker
         string? stationName = null,
         Vector2? offset = null,
         Angle? rot = null)
+        => MergeGameMap(proto, targetMap, opts, stationName, offset, rot, null); // rat-edit
+
+    // rat-edit start: one-load server override for AdventureRule; preserve the public API.
+    internal IReadOnlyList<EntityUid> MergeGameMap(
+        GameMapPrototype proto,
+        MapId targetMap,
+        DeserializationOptions? opts,
+        string? stationName,
+        Vector2? offset,
+        Angle? rot,
+        StationPlacementOverride? placement)
+    // rat-edit end
     {
         // TODO MAP LOADING use a new event?
         // This is quite different from the other methods, which will actually create a **new** map.
         var ev = RaisePreLoad(proto, opts, offset, rot);
-        var existingGrids = CaptureStationPlacementExistingGrids(proto); // rat-edit
+        var existingGrids = CaptureStationPlacementExistingGrids(proto, placement != null); // rat-edit
 
         if (ev.GameMap.IsGrid)
         {
@@ -270,7 +308,7 @@ public sealed partial class ServerGameTicker
 
             var g = new List<EntityUid> { grid.Value.Owner };
             // TODO MAP LOADING use a new event?
-            RaiseLocalEvent(new PostGameMapLoad(proto, targetMap, g, stationName, existingGrids)); // rat-edit
+            RaiseLocalEvent(new PostGameMapLoad(proto, targetMap, g, stationName, existingGrids, placement)); // rat-edit
             return g;
         }
 
@@ -287,7 +325,7 @@ public sealed partial class ServerGameTicker
         var gridUids = grids.Select(x => x.Owner).ToList();
 
         // TODO MAP LOADING use a new event?
-        RaiseLocalEvent(new PostGameMapLoad(proto, targetMap, gridUids, stationName, existingGrids)); // rat-edit
+        RaiseLocalEvent(new PostGameMapLoad(proto, targetMap, gridUids, stationName, existingGrids, placement)); // rat-edit
         return gridUids;
     }
 
@@ -315,7 +353,7 @@ public sealed partial class ServerGameTicker
             {
 #endif
         // If this game ticker is a dummy or the round is already being started, do nothing!
-        if (DummyTicker || _startingRound)
+        if (DummyTicker || _startingRound || AdventureSectorLoadFailed) // rat-edit
             return;
 
         _startingRound = true;
@@ -376,11 +414,17 @@ public sealed partial class ServerGameTicker
         // Just in case it hasn't been loaded previously we'll try loading it.
         LoadMaps();
 
+        if (AbortFailedAdventureRound()) // rat-edit
+            return;
+
         // map has been selected so update the lobby info text
         // applies to players who didn't ready up
         UpdateInfoText();
 
         StartGamePresetRules();
+
+        if (AbortFailedAdventureRound()) // rat-edit
+            return;
 
         RoundLengthMetric.Set(0);
 
@@ -394,6 +438,9 @@ public sealed partial class ServerGameTicker
             _startingRound = false;
             return;
         }
+
+        if (AbortFailedAdventureRound()) // rat-edit: fallback presets can add/start new rules too.
+            return;
 
         // MapInitialize *before* spawning players, our codebase is too shit to do it afterwards...
         Map.InitializeMap(DefaultMap);
@@ -739,7 +786,7 @@ public sealed partial class ServerGameTicker
             RoundLengthMetric.Inc(frameTime);
         }
 
-        if (_roundStartTime == TimeSpan.Zero ||
+        if (AdventureSectorLoadFailed || _roundStartTime == TimeSpan.Zero || // rat-edit
             RunLevel != GameRunLevel.PreRoundLobby ||
             Paused ||
             _roundStartTime - RoundPreloadTime > Timing.CurTime ||
@@ -875,6 +922,7 @@ public sealed class PostGameMapLoad : EntityEventArgs
     public readonly IReadOnlyList<EntityUid> Grids;
     public readonly string? StationName;
     public readonly IReadOnlySet<EntityUid>? ExistingGrids; // rat-edit: snapshot before loading an opt-in station map.
+    internal readonly StationPlacementOverride? PlacementOverride; // rat-edit
 
     // rat-edit start
     public PostGameMapLoad(GameMapPrototype gameMap, MapId map, IReadOnlyList<EntityUid> grids, string? stationName)
@@ -883,6 +931,12 @@ public sealed class PostGameMapLoad : EntityEventArgs
     }
 
     public PostGameMapLoad(GameMapPrototype gameMap, MapId map, IReadOnlyList<EntityUid> grids, string? stationName, IReadOnlySet<EntityUid>? existingGrids)
+        : this(gameMap, map, grids, stationName, existingGrids, null)
+    {
+    }
+
+    internal PostGameMapLoad(GameMapPrototype gameMap, MapId map, IReadOnlyList<EntityUid> grids, string? stationName,
+        IReadOnlySet<EntityUid>? existingGrids, StationPlacementOverride? placement)
     // rat-edit end
     {
         GameMap = gameMap;
@@ -890,6 +944,7 @@ public sealed class PostGameMapLoad : EntityEventArgs
         Grids = grids;
         StationName = stationName;
         ExistingGrids = existingGrids; // rat-edit
+        PlacementOverride = placement; // rat-edit
     }
 }
 
