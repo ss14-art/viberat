@@ -17,7 +17,8 @@ Before switching branches or creating a worktree, follow [Git safety](../../rule
 
 ## Правила и границы
 
-- Stage only task-related paths and inspect the full staged diff before committing. Do not include generated files, logs, test results, IDE files, or unrelated cleanup unless requested.
+- Follow [PR branch and fork selection](../../rules/git-safety.md#pr-branch-and-fork-selection): prefer an existing user-owned fork unless the user chooses the organization/upstream repository itself.
+- Stage only task-related paths and inspect the full staged diff before committing. Do not include generated files, logs, test results, IDE files, or unrelated cleanup unless requested. Review-only screenshots and evidence belong outside the task branch; follow [PR media evidence](../../rules/review-and-handoff.md#pr-media-evidence).
 - Follow the [root SPDX boundary](../../../AGENTS.md#ownership-and-edit-markers): no unsolicited metadata changes or automatic REUSE repair. Only the exact SPDX change specified by the user's current request is an exception; preserve other notices.
 - Do not force-push, `reset --hard`, clean untracked files, rewrite published history, or choose merge/rebase without approval.
 - Resolve a conflict from base, incoming, and current versions, never mechanically with blanket `ours`/`theirs`. Follow `.agents/rules/merge-conflict-resolution.md`: choose the result that preserves confirmed behavior and intent; an incoming complete implementation may supersede an older Ratgore divergence, while partial or unclear equivalence requires escalation.

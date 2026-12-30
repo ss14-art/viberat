@@ -190,6 +190,8 @@ When a command fails, narrow the output to the first actionable errors before fu
 
 ## Delivery
 
+For a requested PR, follow [PR branch and fork selection](.agents/rules/git-safety.md#pr-branch-and-fork-selection) and [PR media evidence](.agents/rules/review-and-handoff.md#pr-media-evidence). Do not commit review-only screenshots or generated evidence to the task branch.
+
 Before reporting completion, verify only the surfaces touched by the task:
 
 * changed files belong to the requested scope

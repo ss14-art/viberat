@@ -17,6 +17,7 @@ Identify the canonical documentation owner, requested audience, scope, and decis
 
 - Document decisions and evidence, not a restatement of code. Use current paths, declarations, and exact commands; do not claim behavior from an old repository or source fork.
 - A verification report separates commands actually run/results, checks not run/reason, manual checks, unresolved risks, and paths requiring human SPDX action.
+- Link or embed review-only screenshots, test graphs and other media in the PR body according to [PR media evidence](../../rules/review-and-handoff.md#pr-media-evidence), not by adding them to the task branch.
 - Do not state “all tests passed” when only a build or diff check ran. Do not turn internal implementation notes into a player changelog.
 - Do not create a separate documentation file when an existing canonical owner already contains the information.
 - Copy commands from current workflow/instructions; do not invent or simplify flags from memory.
