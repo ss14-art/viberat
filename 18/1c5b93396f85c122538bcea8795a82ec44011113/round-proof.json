@@ -1,0 +1,318 @@
+{
+  "testedSource": "1c5b93396f85c122538bcea8795a82ec44011113",
+  "serverDllSha256": "4525b514ef6c0fdb8fa1ccf76d6cef79cf9fb619e3a8458f0b24d48ddaaa9f46",
+  "clientDllSha256": "7fb2a34d80a7fec4a8c5e231645f8a4e35d794e77f4d11d1d9babd6227a4f32a",
+  "localObserverOnly": true,
+  "preset": "RatAdventureThreePreset",
+  "commands": [
+    "forcemap \"\"",
+    "setgamepreset RatAdventureThreePreset",
+    "startround"
+  ],
+  "noSupportedMaps": true,
+  "noSpecificForcedMap": true,
+  "nativeSelectedPrimary": "Packed",
+  "initial": {
+    "stations": [
+      {
+        "uid": 16518,
+        "name": "NTVG Packed EV-041",
+        "tags": [
+          "Packed"
+        ],
+        "primary": 2,
+        "actual": [
+          0,
+          0
+        ],
+        "members": [
+          2
+        ]
+      },
+      {
+        "uid": 28003,
+        "name": "NT14 Saltern NX-244",
+        "tags": [
+          "Saltern"
+        ],
+        "primary": 16519,
+        "actual": [
+          0,
+          -95.88585
+        ],
+        "members": [
+          16519
+        ]
+      },
+      {
+        "uid": 39616,
+        "name": "NTOG Relic Station SS13",
+        "tags": [
+          "Relic"
+        ],
+        "primary": 28005,
+        "actual": [
+          74.789566,
+          -6.559967
+        ],
+        "members": [
+          28005,
+          28006
+        ]
+      }
+    ],
+    "boxes": [
+      [
+        -67.395676,
+        -35.559963,
+        65.779564,
+        127.89299
+      ],
+      [
+        -71.12952,
+        -177.33415,
+        91.584854,
+        -35.569965
+      ],
+      [
+        65.789566,
+        -35.559967,
+        216.78957,
+        64.44003
+      ]
+    ],
+    "groups": {
+      "0": [
+        {
+          "uid": 2,
+          "name": "NTVG Packed EV-041",
+          "actual": [
+            0,
+            0
+          ],
+          "rotation": 1.6750359535217285,
+          "aabb": [
+            -67.395676,
+            -35.559963,
+            65.779564,
+            127.89299
+          ],
+          "parent": 3
+        }
+      ],
+      "1": [
+        {
+          "uid": 16519,
+          "name": "NT14 Saltern NX-244",
+          "actual": [
+            0,
+            -95.88585
+          ],
+          "rotation": 5.792506217956543,
+          "aabb": [
+            -71.12952,
+            -177.33415,
+            91.584854,
+            -35.569965
+          ],
+          "parent": 3
+        }
+      ],
+      "2": [
+        {
+          "uid": 28005,
+          "name": "NTOG Relic Station SS13",
+          "actual": [
+            74.789566,
+            -6.559967
+          ],
+          "rotation": 0,
+          "aabb": [
+            65.789566,
+            -35.559967,
+            143.78957,
+            64.44003
+          ],
+          "parent": 3
+        },
+        {
+          "uid": 28006,
+          "name": "NTOG Relic Station SS13",
+          "actual": [
+            177.78957,
+            61.440033
+          ],
+          "rotation": 0,
+          "aabb": [
+            177.78957,
+            -31.559967,
+            216.78957,
+            62.440033
+          ],
+          "parent": 3
+        }
+      ]
+    },
+    "unassigned_grids": [],
+    "pair_count": 5,
+    "min_aabb_gap": 0.00999800000000306,
+    "overlaps": [],
+    "assignment": "actual station membership and dock/joint graph only",
+    "map": 1,
+    "tick": 4513
+  },
+  "final": {
+    "stations": [
+      {
+        "uid": 16518,
+        "name": "NTVG Packed EV-041",
+        "tags": [
+          "Packed"
+        ],
+        "primary": 2,
+        "actual": [
+          0,
+          0
+        ],
+        "members": [
+          2
+        ]
+      },
+      {
+        "uid": 28003,
+        "name": "NT14 Saltern NX-244",
+        "tags": [
+          "Saltern"
+        ],
+        "primary": 16519,
+        "actual": [
+          0,
+          -95.88585
+        ],
+        "members": [
+          16519
+        ]
+      },
+      {
+        "uid": 39616,
+        "name": "NTOG Relic Station SS13",
+        "tags": [
+          "Relic"
+        ],
+        "primary": 28005,
+        "actual": [
+          74.789566,
+          -6.559967
+        ],
+        "members": [
+          28005,
+          28006
+        ]
+      }
+    ],
+    "boxes": [
+      [
+        -67.395676,
+        -35.559963,
+        65.779564,
+        127.89299
+      ],
+      [
+        -71.12952,
+        -177.33415,
+        91.584854,
+        -35.569965
+      ],
+      [
+        65.789566,
+        -35.559967,
+        216.78957,
+        64.44003
+      ]
+    ],
+    "groups": {
+      "0": [
+        {
+          "uid": 2,
+          "name": "NTVG Packed EV-041",
+          "actual": [
+            0,
+            0
+          ],
+          "rotation": 1.6750359535217285,
+          "aabb": [
+            -67.395676,
+            -35.559963,
+            65.779564,
+            127.89299
+          ],
+          "parent": 3
+        }
+      ],
+      "1": [
+        {
+          "uid": 16519,
+          "name": "NT14 Saltern NX-244",
+          "actual": [
+            0,
+            -95.88585
+          ],
+          "rotation": 5.792506217956543,
+          "aabb": [
+            -71.12952,
+            -177.33415,
+            91.584854,
+            -35.569965
+          ],
+          "parent": 3
+        }
+      ],
+      "2": [
+        {
+          "uid": 28005,
+          "name": "NTOG Relic Station SS13",
+          "actual": [
+            74.789566,
+            -6.559967
+          ],
+          "rotation": 0,
+          "aabb": [
+            65.789566,
+            -35.559967,
+            143.78957,
+            64.44003
+          ],
+          "parent": 3
+        },
+        {
+          "uid": 28006,
+          "name": "NTOG Relic Station SS13",
+          "actual": [
+            177.78957,
+            61.440033
+          ],
+          "rotation": 0,
+          "aabb": [
+            177.78957,
+            -31.559967,
+            216.78957,
+            62.440033
+          ],
+          "parent": 3
+        }
+      ]
+    },
+    "unassigned_grids": [],
+    "pair_count": 5,
+    "min_aabb_gap": 0.00999800000000306,
+    "overlaps": [],
+    "assignment": "actual station membership and dock/joint graph only",
+    "map": 1,
+    "tick": 4773
+  },
+  "runLevel": "InRound",
+  "initialized": true,
+  "screenshotSha256": "d332dbada1386999a3e016407eb1e34446c51817aa9dd459c07a0fb13c2648c4",
+  "screenshotNote": "Actual graphical client screenshot. Packed may render dark due lighting/visibility; server geometry confirms all four grids. No synthetic image.",
+  "sourceYamlSha256": "6479acbe5b95f6044aa94a14d4a9f5dfbfa4f48d88ebda7a65bcdf7f35ed0127"
+}

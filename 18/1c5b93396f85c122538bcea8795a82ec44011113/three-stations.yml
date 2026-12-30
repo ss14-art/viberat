@@ -1,0 +1,28 @@
+- type: gamePreset
+  id: RatAdventureThreePreset
+  name: extended-title
+  description: extended-description
+  showInVote: false
+  rules:
+  - RatAdventureThreeRule
+
+- type: entity
+  id: RatAdventureThreeRule
+  parent: BaseGameRule
+  components:
+  - type: AdventureRule
+    gameMapsByID:
+      station1:
+        gameMapID: Saltern
+        posX: 0
+        posY: 0
+      station2:
+        gameMapID: Relic
+        posX: 0
+        posY: 0
+        radius: 32
+      station3:
+        gameMapID: Packed
+        posX: 0
+        posY: 0
+        radius: 0

@@ -1,0 +1,43 @@
+- type: gamePreset
+  id: RatAdventureSixPreset
+  name: extended-title
+  description: extended-description
+  showInVote: false
+  rules:
+  - RatAdventureSixRule
+
+- type: entity
+  id: RatAdventureSixRule
+  parent: BaseGameRule
+  components:
+  - type: AdventureRule
+    gameMapsByID:
+      station1:
+        gameMapID: Saltern
+        posX: 0
+        posY: 0
+      station2:
+        gameMapID: Relic
+        posX: 0
+        posY: 0
+        radius: 32
+      station3:
+        gameMapID: Packed
+        posX: 0
+        posY: 0
+        radius: 0
+      station4:
+        gameMapID: Snowball
+        posX: 0
+        posY: 0
+        radius: 80
+      station5:
+        gameMapID: Elkridge
+        posX: 0
+        posY: 0
+        radius: 60
+      station6:
+        gameMapID: Box
+        posX: 0
+        posY: 0
+        radius: 0
