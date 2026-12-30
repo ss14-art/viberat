@@ -28,8 +28,9 @@ namespace Content.IntegrationTests.Tests._Rat.Station;
 [TestFixture]
 public sealed class StationSpawnPlacementTest : GameTest
 {
-    private static readonly ProtoId<GameMapPrototype> PlacementMap = "RatPlacementTestMap";
-    private static readonly ProtoId<GameMapPrototype> PlacementBoxMap = "RatPlacementBoxTestMap";
+    // These IDs belong to the fixture-only prototype pool, not shipped resources.
+    private readonly ProtoId<GameMapPrototype> PlacementMap = "RatPlacementTestMap";
+    private readonly ProtoId<GameMapPrototype> PlacementBoxMap = "RatPlacementBoxTestMap";
 
     [TestPrototypes]
     private const string Prototypes =
