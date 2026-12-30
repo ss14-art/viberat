@@ -121,15 +121,6 @@ internal sealed partial class PowerMonitoringConsoleSystem : SharedPowerMonitori
     }
 
     // rat-edit start
-    /// <summary>
-    /// On the game thread, checks for a cached grid and optionally verifies the identity of an existing console view.
-    /// </summary>
-    internal bool HasGridCableCache(EntityUid gridUid, IReadOnlyDictionary<Vector2i, PowerCableChunk>? knownChunks = null)
-    {
-        return _gridPowerCableChunks.TryGetValue(gridUid, out var chunks) &&
-            (knownChunks == null || ReferenceEquals(chunks, knownChunks));
-    }
-
     private void OnGridRemoved(GridRemovalEvent args)
     {
         // Evict deleted grid IDs, without clearing chunks that may still be
