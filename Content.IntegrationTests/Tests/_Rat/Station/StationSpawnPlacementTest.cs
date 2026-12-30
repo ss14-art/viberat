@@ -330,8 +330,8 @@ public sealed class StationSpawnPlacementTest : GameTest
         _map.CreateMap(out var mapId, runMapInit: false);
         try
         {
-            var independent = CreateGrid(mapId, "Empty", new Vector2(1, 2));
-            var blocked = CreateGrid(mapId, "Bravo", new Vector2(10, 20));
+            var independent = CreateGrid(mapId, "Bravo", new Vector2(1, 2));
+            var blocked = CreateGrid(mapId, "Empty", new Vector2(10, 20));
             var companion = CreateGrid(mapId, external ? "" : "Charlie", new Vector2(11, 20));
             var (dockA, dockB) = DockAdjacent(blocked, companion);
             var joint = dockA.DockJoint;
