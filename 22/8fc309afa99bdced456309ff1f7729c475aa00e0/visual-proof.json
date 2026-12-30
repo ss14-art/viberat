@@ -1,0 +1,14 @@
+{
+  "testedPR22": "8fc309afa99bdced456309ff1f7729c475aa00e0",
+  "testedPR21overlay": "a01ee0f302dc5dd80e5854239a20d0e89c41c26c",
+  "actualBaseCheckout": "160507127372d5e8e9050391ae6a160200ba1f57 or later station server-only revision; screenshots from local combined client observer, not clean CI binaries",
+  "allImages": "actual graphical application, not mockups",
+  "menuPNGByteIdentical": true,
+  "replayObservedState": "Content.Replay.Menu.ReplayMainScreen",
+  "replayScreenshotLogMarker": "LOCAL_REPLAY_PROOF_SCREENSHOT",
+  "sha256": {
+    "main-before.png": "aff5c5dab9f754bd6eae76d5e5c6687e7e9124392ce472be3a26b9ff68e17db9",
+    "main-after.png": "aff5c5dab9f754bd6eae76d5e5c6687e7e9124392ce472be3a26b9ff68e17db9",
+    "replay-after.png": "1f45c44e289a3f12fd3ff654131b3354bc3ea2914520db9bc587d01bc249be39"
+  }
+}
