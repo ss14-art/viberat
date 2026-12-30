@@ -46,5 +46,7 @@ public sealed partial class StationSpawnPlacementComponent : Component, ISeriali
     }
 }
 
-/// <summary>One-load, server-only override. Never modifies the shared gameMap or its entity prototypes.</summary>
+/// <summary>
+/// One-load, server-only override. Never modifies the shared gameMap or its entity prototypes.
+/// </summary>
 internal readonly record struct StationPlacementOverride(Vector2? Position, float? Radius);

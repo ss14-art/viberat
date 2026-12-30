@@ -211,7 +211,7 @@ public sealed partial class AdventureRuleSystem : EntitySystem
         _ticker.AdventureSectorLoadFailed = true;
         _pausedLobby = _ticker.PauseStart();
         Log.Error($"AdventureRule could not load the sector: {exception}");
-        _chat.SendAdminAnnouncement("AdventureRule failed to load the sector. Check the server log, fix the configuration and restart the round.");
+        _chat.SendAdminAnnouncement(Loc.GetString("adventure-rule-sector-load-failed"));
     }
 
     private void OnRoundRestart(RoundRestartCleanupEvent ev)

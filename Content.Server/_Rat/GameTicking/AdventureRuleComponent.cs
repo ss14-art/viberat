@@ -12,25 +12,46 @@ namespace Content.Server._Rat.GameTicking;
 [RegisterComponent, Access(typeof(AdventureRuleSystem))]
 public sealed partial class AdventureRuleComponent : Component
 {
+    /// <summary>
+    /// Maps to load into the shared sector, keyed by unique entry names.
+    /// Each gameMap ID must appear exactly once, including the normally selected primary map.
+    /// </summary>
     [DataField("gameMapsByID", required: true)]
     public Dictionary<string, AdventureMap> GameMapsById = new();
 
     internal bool Loaded;
 }
 
-/// <summary>Rule-local parameters for one existing gameMap; no new gameMap prototypes needed.</summary>
+/// <summary>
+/// Rule-local parameters for one existing gameMap; no new gameMap prototypes are needed.
+/// </summary>
 [DataDefinition]
 public sealed partial class AdventureMap
 {
+    /// <summary>
+    /// ID of an existing gameMap prototype to load into the sector, not a map file path.
+    /// </summary>
     [DataField("gameMapID", required: true)]
     public ProtoId<GameMapPrototype> GameMapId;
 
+    /// <summary>
+    /// Requested station spawn center X coordinate in map units.
+    /// Must be specified together with PosY; when both are omitted, use the station's configured position.
+    /// </summary>
     [DataField]
     public float? PosX;
 
+    /// <summary>
+    /// Requested station spawn center Y coordinate in map units.
+    /// Must be specified together with PosX; when both are omitted, use the station's configured position.
+    /// </summary>
     [DataField]
     public float? PosY;
 
+    /// <summary>
+    /// Optional non-negative scatter radius in map units. Zero requests the center if it is free.
+    /// If omitted with explicit coordinates, defaults to zero; otherwise inherits the station's radius.
+    /// </summary>
     [DataField]
     public float? Radius;
 
