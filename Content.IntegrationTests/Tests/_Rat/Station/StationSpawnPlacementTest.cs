@@ -14,6 +14,7 @@ using Content.Shared.Station.Components;
 using Robust.Shared.EntitySerialization.Systems;
 using Robust.Shared.GameObjects;
 using Robust.Shared.Map;
+using Robust.Shared.Map.Components;
 using Robust.Shared.Maths;
 using Robust.Shared.Physics.Systems;
 using Robust.Shared.Serialization.Manager;
@@ -73,6 +74,24 @@ public sealed class StationSpawnPlacementTest : GameTest
               components:
               - type: StationSpawnPlacement
                 position: 1000000000,1000000000
+            Same1:
+              stationProto: RatPlacementFixedTestStation
+              components: []
+            Same2:
+              stationProto: RatPlacementFixedTestStation
+              components: []
+            Same3:
+              stationProto: RatPlacementFixedTestStation
+              components: []
+            Same4:
+              stationProto: RatPlacementFixedTestStation
+              components: []
+            Same5:
+              stationProto: RatPlacementFixedTestStation
+              components: []
+            Same6:
+              stationProto: RatPlacementFixedTestStation
+              components: []
         - type: gameMap
           id: RatPlacementBoxTestMap
           mapName: Test Box placement
@@ -93,10 +112,11 @@ public sealed class StationSpawnPlacementTest : GameTest
     /// A single map-load event positions station groups independently, preserving rotations,
     /// attached contents and the map-loader positions of unconfigured stations and loose grids.
     /// </summary>
-    [Test]
+    [TestCase(false)]
+    [TestCase(true)]
     [RunOnSide(Side.Server)]
     [EnsureCVar(Side.Server, typeof(CCVars), nameof(CCVars.PreloadGrids), false)]
-    public void PlacesOnlyConfiguredStationGroups()
+    public void PlacesOnlyConfiguredStationGroups(bool companionBlocked)
     {
         _map.CreateMap(out var mapId, runMapInit: false);
         var grids = new List<EntityUid>();
@@ -111,6 +131,15 @@ public sealed class StationSpawnPlacementTest : GameTest
             var secondCompanion = CreateGrid(mapId, "", new Vector2(51, 64));
             grids.AddRange([annex, primary, scattered, legacy, unowned, companion, secondCompanion]);
 
+            var previous = new HashSet<EntityUid>();
+            EntityUid? obstacle = null;
+            if (companionBlocked)
+            {
+                // At the requested position, only the untagged companion intersects this grid.
+                obstacle = CreateGrid(mapId, "", new Vector2(140, -76));
+                previous.Add(obstacle.Value);
+            }
+
             var (dockA, dockB) = DockAdjacent(annex, companion);
             var (dockC, dockD) = DockAdjacent(companion, secondCompanion);
             var joint1 = dockA.DockJoint;
@@ -124,20 +153,33 @@ public sealed class StationSpawnPlacementTest : GameTest
 
             var map = SProtoMan.Index<GameMapPrototype>("RatPlacementTestMap");
             SEntMan.EventBus.RaiseEvent(EventSource.Local, new PostGameMapLoad(map, mapId,
-                [annex, primary, scattered, legacy, unowned, companion], null, new HashSet<EntityUid>()));
+                [annex, primary, scattered, legacy, unowned, companion], null, previous));
 
-            Assert.That(_transform.GetWorldPosition(primary), Is.EqualTo(new Vector2(100, -120)));
-            Assert.That(_transform.GetWorldPosition(annex), Is.EqualTo(new Vector2(139, -76)));
+            var target = _transform.GetWorldPosition(primary);
+            if (companionBlocked)
+            {
+                Assert.That(target, Is.Not.EqualTo(new Vector2(100, -120)));
+                Assert.That(_transform.GetWorldPosition(obstacle!.Value), Is.EqualTo(new Vector2(140, -76)));
+                Assert.That(Bounds(companion).Intersects(Bounds(obstacle.Value)), Is.False);
+                Assert.That(Bounds(secondCompanion).Intersects(Bounds(obstacle.Value)), Is.False);
+                Assert.That(Bounds(primary).Intersects(Bounds(obstacle.Value)), Is.False);
+            }
+            else
+            {
+                Assert.That(target, Is.EqualTo(new Vector2(100, -120)));
+            }
+
+            Assert.That(Vector2.Distance(_transform.GetWorldPosition(annex), target + new Vector2(39, 44)), Is.LessThan(0.001f));
             Assert.That(_transform.GetWorldRotation(primary).Degrees, Is.EqualTo(31).Within(0.0001));
             Assert.That(SComp<TransformComponent>(child).ParentUid, Is.EqualTo(primary));
-            Assert.That(Vector2.Distance(_transform.GetWorldPosition(child), oldChildPosition + new Vector2(90, -140)),
+            Assert.That(Vector2.Distance(_transform.GetWorldPosition(child), oldChildPosition + target - new Vector2(10, 20)),
                 Is.LessThan(0.0001f));
             Assert.That(Vector2.Distance(_transform.GetWorldPosition(scattered), new Vector2(-200, 400)),
                 Is.LessThanOrEqualTo(32f));
             Assert.That(_transform.GetWorldPosition(legacy), Is.EqualTo(new Vector2(25, -40)));
             Assert.That(_transform.GetWorldPosition(unowned), Is.EqualTo(new Vector2(99, 50)));
-            Assert.That(_transform.GetWorldPosition(companion), Is.EqualTo(new Vector2(140, -76)));
-            Assert.That(_transform.GetWorldPosition(secondCompanion), Is.EqualTo(new Vector2(141, -76)));
+            Assert.That(Vector2.Distance(_transform.GetWorldPosition(companion), target + new Vector2(40, 44)), Is.LessThan(0.001f));
+            Assert.That(Vector2.Distance(_transform.GetWorldPosition(secondCompanion), target + new Vector2(41, 44)), Is.LessThan(0.001f));
             Assert.That(_stations.GetOwningStation(companion), Is.Null);
             Assert.That(_stations.GetOwningStation(secondCompanion), Is.Null);
             Assert.That(dockA.DockJoint, Is.SameAs(joint1));
@@ -154,6 +196,92 @@ public sealed class StationSpawnPlacementTest : GameTest
             foreach (var station in grids.Select(grid => _stations.GetOwningStation(grid)).OfType<EntityUid>().Distinct().ToArray())
                 SEntMan.DeleteEntity(station);
             _map.DeleteMap(mapId);
+        }
+    }
+
+    [Test]
+    [RunOnSide(Side.Server)]
+    [EnsureCVar(Side.Server, typeof(CCVars), nameof(CCVars.PreloadGrids), false)]
+    public void SixGroupsShareRequestedCenterWithoutOverlap()
+    {
+        _map.CreateMap(out var mapId, runMapInit: false);
+        var grids = new List<EntityUid>();
+        try
+        {
+            for (var i = 1; i <= 6; i++)
+                grids.Add(CreateGrid(mapId, $"Same{i}", new Vector2(i * 100, i * 100), 10));
+
+            var legacy = CreateGrid(mapId, "Charlie", new Vector2(111, -120));
+            var external = CreateGrid(mapId, "", new Vector2(89, -120));
+            var proto = SProtoMan.Index<GameMapPrototype>("RatPlacementTestMap");
+            SEntMan.EventBus.RaiseEvent(EventSource.Local,
+                new PostGameMapLoad(proto, mapId, [.. grids, legacy], null, new HashSet<EntityUid> { external }));
+
+            // The first station has a clear exact request; subsequent overlapping requests move.
+            grids.Add(legacy); // Also clean up the legacy station if an assertion fails.
+            Assert.That(_transform.GetWorldPosition(grids[0]), Is.EqualTo(new Vector2(100, -120)));
+            Assert.That(_transform.GetWorldPosition(legacy), Is.EqualTo(new Vector2(111, -120)));
+            Assert.That(_transform.GetWorldPosition(external), Is.EqualTo(new Vector2(89, -120)));
+            AssertSeparated([.. grids, external]);
+            Assert.That(grids.Take(6).Select(grid => _stations.GetOwningStation(grid)).Distinct().Count(), Is.EqualTo(6));
+        }
+        finally
+        {
+            foreach (var station in grids.Select(grid => _stations.GetOwningStation(grid)).OfType<EntityUid>().Distinct().ToArray())
+                SEntMan.DeleteEntity(station);
+            _map.DeleteMap(mapId);
+        }
+    }
+
+    /// <summary>Multiple genuine map-file merges at the same requested offset on an initialized map.</summary>
+    [Test]
+    [RunOnSide(Side.Server)]
+    [EnsureCVar(Side.Server, typeof(CCVars), nameof(CCVars.PreloadGrids), false)]
+    public void SixMapFileMergesShareCenterWithoutOverlap()
+    {
+        _map.CreateMap(out var mapId, runMapInit: true);
+        var grids = new List<EntityUid>();
+        try
+        {
+            var proto = SProtoMan.Index<GameMapPrototype>("RatPlacementTestMap");
+            var center = new Vector2(100, -120);
+            for (var i = 0; i < 6; i++)
+            {
+                var grid = SEntMan.System<ServerGameTicker>().MergeGameMap(proto, mapId,
+                    offset: center, rot: Angle.FromDegrees(i * 15)).Single();
+                grids.Add(grid);
+                Assert.That(SComp<TransformComponent>(grid).MapID, Is.EqualTo(mapId));
+            }
+
+            Assert.That(_transform.GetWorldPosition(grids[0]), Is.EqualTo(center));
+            AssertSeparated(grids);
+            Assert.That(grids.Select(grid => _stations.GetOwningStation(grid)).Distinct().Count(), Is.EqualTo(6));
+        }
+        finally
+        {
+            foreach (var station in grids.Select(grid => _stations.GetOwningStation(grid)).OfType<EntityUid>().Distinct().ToArray())
+                SEntMan.DeleteEntity(station);
+            _map.DeleteMap(mapId);
+        }
+    }
+
+    private Box2 Bounds(EntityUid grid)
+    {
+        var local = SComp<MapGridComponent>(grid).LocalAABB;
+        var (position, rotation) = _transform.GetWorldPositionRotation(grid);
+        var proxy = new Box2Rotated(local.Translated(position), rotation, position).CalcBoundingBox();
+        return proxy.Union(_transform.GetWorldMatrix(grid).TransformBox(local));
+    }
+
+    private void AssertSeparated(IReadOnlyList<EntityUid> grids)
+    {
+        for (var i = 0; i < grids.Count; i++)
+        {
+            for (var j = i + 1; j < grids.Count; j++)
+            {
+                Assert.That(Bounds(grids[i]).Intersects(Bounds(grids[j])), Is.False,
+                    $"Grid {grids[i]} overlaps {grids[j]}");
+            }
         }
     }
 

@@ -19,7 +19,8 @@ public sealed partial class StationSpawnPlacementComponent : Component, ISeriali
     public Vector2 Position;
 
     /// <summary>
-    /// Optional scatter radius in map units. Zero requests Position without random displacement (normal transform precision).
+    /// Optional scatter radius in map units. Zero requests Position without random displacement if free.
+    /// An occupied position is relocated to clear grid bounds, within the disc where possible.
     /// Other station grids keep their original offsets from that grid and their rotations.
     /// </summary>
     [DataField]

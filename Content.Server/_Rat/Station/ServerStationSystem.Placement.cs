@@ -54,11 +54,29 @@ public sealed partial class ServerStationSystem
                 owners.Add(grid, id);
         }
 
+        // The placement order is stable even if the loader returns its grid HashSet in a
+        // different order. Station registration itself retains its existing order.
+        configured.Sort((a, b) => StringComparer.Ordinal.Compare(a.Id, b.Id));
+
         var connections = GetStationPlacementConnections();
         // Legacy event callers do not have a pre-load identity snapshot. Only the loader-supplied
         // grid set is known to belong to this operation, so never follow an unknown outside grid.
         var loadedGrids = ev.ExistingGrids == null ? new HashSet<EntityUid>(ev.Grids) : null;
         var positions = new Dictionary<EntityUid, Vector2>();
+        var occupied = new Dictionary<EntityUid, Box2>();
+        foreach (var grid in Map.GetAllGrids(ev.Map))
+        {
+            // The map entity itself may be planetary terrain, not another station.
+            if (HasComp<MapComponent>(grid.Owner))
+                continue;
+
+            var (worldPos, worldRot) = _placementTransforms.GetWorldPositionRotation(grid.Owner);
+            var bounds = PlacementWorldBounds(grid.Comp.LocalAABB, worldPos, worldRot);
+            if (!FiniteBounds(bounds))
+                throw new InvalidOperationException($"Cannot position stations: invalid bounds of existing grid {grid.Owner}.");
+
+            occupied.Add(grid.Owner, bounds);
+        }
 
         foreach (var (id, placement, grids) in configured)
         {
@@ -108,37 +126,53 @@ public sealed partial class ServerStationSystem
                 }
             }
 
+            // Simulate the eventual move order: a group must not be placed onto another
+            // group's still-existing source footprint or previously selected destination.
+            foreach (var grid in group)
+                occupied.Remove(grid);
+
             var origin = Transform(primary).LocalPosition;
             var target = SampleStationPosition(placement.Position, placement.Radius, Random);
-            foreach (var grid in group)
+            var proposed = BuildPlacement(id, group, origin, target);
+            if (Overlaps(proposed, occupied.Values))
             {
-                var pos = Transform(grid).LocalPosition;
-                // Keep the relative offset separate: the primary must land at target, even on a large map.
-                var result = new Vector2((float) (target.X + ((double) pos.X - origin.X)),
-                    (float) (target.Y + ((double) pos.Y - origin.Y)));
-                if (!float.IsFinite(result.X) || !float.IsFinite(result.Y))
-                    throw new InvalidOperationException($"Positioning station {id} would overflow the map coordinates.");
+                var moving = new List<Box2>(proposed.Count);
+                foreach (var grid in proposed)
+                    moving.Add(grid.Bounds);
 
-                if (pos != result && pos.EqualsApprox(result))
+                bool CanPlace(Vector2 candidate)
                 {
-                    throw new InvalidOperationException(
-                        $"Cannot position station {id}: movement of grid {grid} is below transform precision.");
+                    try
+                    {
+                        return !Overlaps(BuildPlacement(id, group, origin, candidate), occupied.Values);
+                    }
+                    catch (InvalidOperationException)
+                    {
+                        // This candidate cannot preserve grid geometry at the float precision.
+                        return false;
+                    }
                 }
 
-                // Each member may round in the opposite direction. Keep individual offset errors
-                // below half the solver's linear slop so every pair retains its relative geometry
-                // to within the engine's collision tolerance, even at very large coordinates.
-                var errorX = ((double) result.X - target.X) - ((double) pos.X - origin.X);
-                var errorY = ((double) result.Y - target.Y) - ((double) pos.Y - origin.Y);
-                const double tolerance = PhysicsConstants.LinearSlop / 2.0;
-                if (errorX * errorX + errorY * errorY > tolerance * tolerance)
+                if (!StationPlacementSearch.TryFind(target, placement.Position, placement.Radius,
+                        moving, occupied.Values, CanPlace, out var alternative))
                 {
-                    throw new InvalidOperationException(
-                        $"Cannot position station {id}: map coordinate precision would distort grid {grid}.");
+                    throw new InvalidOperationException($"Cannot position station {id}: no safe grid placement found.");
                 }
 
-                if (!positions.TryAdd(grid, result))
-                    throw new InvalidOperationException($"Cannot position station {id}: conflicting placement for grid {grid}.");
+                proposed = BuildPlacement(id, group, origin, alternative);
+                var delta = new Vector2(alternative.X - placement.Position.X, alternative.Y - placement.Position.Y);
+                var within = (double) delta.X * delta.X + (double) delta.Y * delta.Y <=
+                    (double) placement.Radius * placement.Radius;
+                Log.Info($"Station {id}: requested placement {target} occupied, placing at {alternative}" +
+                    (within ? " inside scatter." : " outside the requested scatter after bounded search."));
+            }
+
+            foreach (var grid in proposed)
+            {
+                if (!positions.TryAdd(grid.Uid, grid.Position))
+                    throw new InvalidOperationException($"Cannot position station {id}: conflicting placement for grid {grid.Uid}.");
+
+                occupied.Add(grid.Uid, grid.Bounds);
             }
         }
 
@@ -146,6 +180,89 @@ public sealed partial class ServerStationSystem
         // No physics update takes place between these moves; existing welds retain their local anchors.
         foreach (var (grid, position) in positions)
             _placementTransforms.SetLocalPosition(grid, position);
+    }
+
+    private readonly record struct PlacedGrid(EntityUid Uid, Vector2 Position, Box2 Bounds);
+
+    private List<PlacedGrid> BuildPlacement(string id, HashSet<EntityUid> group, Vector2 origin, Vector2 target)
+    {
+        var result = new List<PlacedGrid>(group.Count);
+        foreach (var grid in group)
+        {
+            var xform = Transform(grid);
+            var pos = xform.LocalPosition;
+            // Keep the relative offset separate: the primary must land at target, even on a large map.
+            var destination = new Vector2((float) (target.X + ((double) pos.X - origin.X)),
+                (float) (target.Y + ((double) pos.Y - origin.Y)));
+            if (!float.IsFinite(destination.X) || !float.IsFinite(destination.Y))
+                throw new InvalidOperationException($"Positioning station {id} would overflow the map coordinates.");
+
+            if (pos != destination && pos.EqualsApprox(destination))
+            {
+                throw new InvalidOperationException(
+                    $"Cannot position station {id}: movement of grid {grid} is below transform precision.");
+            }
+
+            // Two grids may round in opposite directions, so reserve half the physics tolerance
+            // per grid. Never move a connected group into coordinates that distort the offsets.
+            var errorX = ((double) destination.X - target.X) - ((double) pos.X - origin.X);
+            var errorY = ((double) destination.Y - target.Y) - ((double) pos.Y - origin.Y);
+            const double tolerance = PhysicsConstants.LinearSlop / 2.0;
+            if (errorX * errorX + errorY * errorY > tolerance * tolerance)
+                throw new InvalidOperationException($"Cannot position station {id}: map coordinate precision would distort grid {grid}.");
+
+            var local = Comp<MapGridComponent>(grid).LocalAABB;
+            // Grid roots are map children. Match the private engine spatial proxy's
+            // Box2Rotated arithmetic AND world-matrix bounds to account for float differences.
+            var bounds = PlacementWorldBounds(local, destination, xform.LocalRotation);
+            if (!FiniteBounds(bounds) || bounds.Width < local.Width && bounds.Width == 0 ||
+                bounds.Height < local.Height && bounds.Height == 0)
+            {
+                throw new InvalidOperationException($"Cannot position station {id}: invalid or collapsed grid bounds for {grid}.");
+            }
+
+            result.Add(new PlacedGrid(grid, destination, bounds));
+        }
+
+        return result;
+    }
+
+    internal static bool FiniteBounds(Box2 box)
+    {
+        return float.IsFinite(box.Left) && float.IsFinite(box.Right) &&
+            float.IsFinite(box.Bottom) && float.IsFinite(box.Top) &&
+            float.IsFinite(box.Width) && float.IsFinite(box.Height) &&
+            box.Left <= box.Right && box.Bottom <= box.Top;
+    }
+
+    internal static Box2 PlacementWorldBounds(Box2 local, Vector2 position, Angle angle)
+    {
+        // SharedMapSystem.GetWorldAABB uses the first expression. Some gameplay systems use
+        // the second. Conservatively cover both without relying on equivalent float rounding.
+        var proxy = new Box2Rotated(local.Translated(position), angle, position).CalcBoundingBox();
+        var matrix = Matrix3Helpers.CreateTransform(position, angle).TransformBox(local);
+        return proxy.Union(matrix);
+    }
+
+    internal static bool PlacementIntersects(Box2 a, Box2 b)
+    {
+        const double clearance = PhysicsConstants.LinearSlop;
+        return a.Left <= (double) b.Right + clearance && a.Right >= (double) b.Left - clearance &&
+            a.Bottom <= (double) b.Top + clearance && a.Top >= (double) b.Bottom - clearance;
+    }
+
+    private static bool Overlaps(List<PlacedGrid> moving, IReadOnlyCollection<Box2> occupied)
+    {
+        foreach (var grid in moving)
+        {
+            foreach (var obstacle in occupied)
+            {
+                if (PlacementIntersects(grid.Bounds, obstacle))
+                    return true;
+            }
+        }
+
+        return false;
     }
 
     // Docking state is restored during ComponentStartup; initialized map merges may already have
