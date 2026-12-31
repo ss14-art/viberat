@@ -2,8 +2,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="./Resources/Textures/_Rat/Logo/logo.png">
-  <img alt="Ratgore" width="600" src="./Resources/Textures/_Rat/Logo/logo.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/7d7a022a-497e-4c76-82ef-a5dbd9610e07">
+  <img alt="Ratgore" width="250" src="https://github.com/user-attachments/assets/9aa757a9-a2fb-4228-b139-ba4ca4701205">
 </picture>
 
 **Русскоязычный форк Space Station 14**
