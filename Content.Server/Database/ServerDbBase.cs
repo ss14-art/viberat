@@ -84,6 +84,7 @@ namespace Content.Server.Database
             if (oldProfile == null)
                 return;
 
+            oldProfile.CustomSpecies = null; // rat-edit
             oldProfile.OrganMarkings = null;
             oldProfile.Markings = JsonSerializer.SerializeToDocument(new List<string>());
 
@@ -222,6 +223,12 @@ namespace Content.Server.Database
             profile.SkinColor = appearance.SkinColor.ToHex();
             profile.SpawnPriority = (int) humanoid.SpawnPriority;
             profile.OrganMarkings = JsonSerializer.SerializeToDocument(dataNode.ToJsonNode());
+            // rat-edit start
+            // The new column is independent of the legacy flat markings and the current organ mapping.
+            profile.CustomSpecies = humanoid.CustomSpecies is { } custom
+                ? JsonSerializer.SerializeToDocument(_serialization.WriteValue(custom, alwaysWrite: true, notNullableOverride: true).ToJsonNode())
+                : null;
+            // rat-edit end
 
             // support for downgrades - at some point this should be removed
             var legacyMarkings = appearance.Markings

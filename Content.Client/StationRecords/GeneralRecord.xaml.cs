@@ -19,6 +19,10 @@ public sealed partial class GeneralRecord : Control
         Title.Text = Loc.GetString("general-station-record-console-record-title",
             ("job", record.JobTitle));
         var species = Loc.GetString(prototypeManager.Index<SpeciesPrototype>(record.Species).Name);
+        // rat-edit start
+        if (record.CustomSpeciesName is { Length: > 0 } name)
+            species = Loc.GetString("custom-species-record", ("name", name), ("base", species));
+        // rat-edit end
         Species.Text = Loc.GetString("general-station-record-console-record-species", ("species", species));
         Gender.Text = Loc.GetString("general-station-record-console-record-gender",
             ("gender", record.Gender.ToString()));

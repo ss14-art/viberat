@@ -106,7 +106,7 @@ namespace Content.Client.Lobby.UI
             _maxNameLength = _cfgManager.GetCVar(CCVars.MaxNameLength);
             _allowFlavorText = _cfgManager.GetCVar(CCVars.FlavorText);
 
-            Markings.SetModel(_markingsModel);
+            InitializeConstructor(); // rat-edit Replaces Markings.SetModel with a flat catalog using the same view model.
 
             ImportButton.OnPressed += args =>
             {
@@ -242,13 +242,14 @@ namespace Content.Client.Lobby.UI
 
             #region Eyes
 
-            EyeColorPicker.OnEyeColorPicked += newColor =>
+            EyeColorPicker.Changed += newColor => // rat-edit Use the same HSV and HEX picker as skin and markings.
             {
                 if (Profile is null)
                     return;
                 Profile = Profile.WithCharacterAppearance(
                     Profile.Appearance.WithEyeColor(newColor));
                 _markingsModel.SetOrganEyeColor(Profile.Appearance.EyeColor);
+                SetDirty(); // rat-edit
                 ReloadProfilePreview();
             };
 
@@ -393,6 +394,7 @@ namespace Content.Client.Lobby.UI
             RefreshSpecies();
             RefreshTraits();
             RefreshFlavorText();
+            RefreshConstructor(); // rat-edit
             ReloadPreview();
 
             if (Profile != null)
@@ -428,12 +430,16 @@ namespace Content.Client.Lobby.UI
         protected override void EnteredTree()
         {
             base.EnteredTree();
+            // rat-edit start
+            IoCManager.Resolve<Content.Client.Localizations.DynamicLocalizationManager>().CultureChanged += OnEditorCulture;
+            RefreshConstructor();
+            // rat-edit end
             ReloadPreview();
         }
 
         private void UpdateSaveButton()
         {
-            SaveButton.Disabled = Profile is null || !IsDirty;
+            SaveButton.Disabled = !CanSaveConstructor() || Profile is null || !IsDirty; // rat-edit
             ResetButton.Disabled = Profile is null || !IsDirty;
         }
 

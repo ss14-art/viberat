@@ -79,6 +79,12 @@ namespace Content.Server.Database
                 .Property(log => log.Markings)
                 .HasConversion(jsonByteArrayConverter);
 
+            // rat-edit start
+            modelBuilder.Entity<Profile>()
+                .Property(log => log.CustomSpecies)
+                .HasConversion(jsonByteArrayConverter);
+            // rat-edit end
+
             modelBuilder.Entity<Profile>()
                 .Property(log => log.OrganMarkings)
                 .HasConversion(jsonByteArrayConverter);

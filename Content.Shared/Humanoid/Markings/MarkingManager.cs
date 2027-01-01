@@ -98,6 +98,7 @@ public sealed partial class MarkingManager
 
     private void OnPrototypeReload(PrototypesReloadedEventArgs args)
     {
+        _playableGroups = null; // rat-edit
         if (args.WasModified<MarkingPrototype>())
             CachePrototypes();
     }
@@ -119,6 +120,10 @@ public sealed partial class MarkingManager
 
     private bool CanBeApplied(MarkingsGroupPrototype group, Sex sex, MarkingPrototype prototype, bool whitelisted)
     {
+        // rat-edit A lobby-only group combines cosmetic choices from playable species.
+        if (group.ID == CustomGroup)
+            return CanCustomize(group, sex, prototype);
+
         if (prototype.GroupWhitelist == null)
         {
             if (whitelisted)

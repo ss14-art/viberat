@@ -127,7 +127,7 @@ public sealed partial class HumanoidCharacterAppearance : IEquatable<HumanoidCha
     /// <param name="baseAppearance">Appearance to base the new appearance on. Values that are not randomized will be taken from this appearance.</param>
     /// <param name="species">Species prototype ID.</param>
     /// <param name="sex">Sex.</param>
-    public static HumanoidCharacterAppearance Random(SpeciesPrototype species, Sex sex, RandomizeCfg? charEditorRandomizeConfig = null, HumanoidCharacterAppearance? baseAppearance = null)
+    public static HumanoidCharacterAppearance Random(SpeciesPrototype species, Sex sex, RandomizeCfg? charEditorRandomizeConfig = null, HumanoidCharacterAppearance? baseAppearance = null, bool custom = false) // rat-edit Preserve locked HSV colors and markings.
     {
         var random = IoCManager.Resolve<IRobustRandom>();
         var protoMan = IoCManager.Resolve<IPrototypeManager>();
@@ -156,7 +156,7 @@ public sealed partial class HumanoidCharacterAppearance : IEquatable<HumanoidCha
 
         // Safety step. Most systems which called Random() also called this, and not doing so caused issues with markings.
         // In the future it could *maybe* be removed, but it's probably worth the extra CPU cycles to validate this info.
-        return EnsureValid(appearance, species, sex);
+        return EnsureValid(appearance, species, sex, custom); // rat-edit
     }
 
     public static Color ClampColor(Color color)
@@ -164,7 +164,7 @@ public sealed partial class HumanoidCharacterAppearance : IEquatable<HumanoidCha
         return new(color.RByte, color.GByte, color.BByte);
     }
 
-    public static HumanoidCharacterAppearance EnsureValid(HumanoidCharacterAppearance appearance, ProtoId<SpeciesPrototype> species, Sex sex)
+    public static HumanoidCharacterAppearance EnsureValid(HumanoidCharacterAppearance appearance, ProtoId<SpeciesPrototype> species, Sex sex, bool custom = false) // rat-edit
     {
         var proto = IoCManager.Resolve<IPrototypeManager>();
         var markingManager = IoCManager.Resolve<MarkingManager>();
@@ -177,7 +177,8 @@ public sealed partial class HumanoidCharacterAppearance : IEquatable<HumanoidCha
         {
             var coloration = proto.Index(speciesProto.SkinColoration);
             var organs = markingManager.GetOrgans(species);
-            skinColor = coloration.Strategy.EnsureVerified(skinColor);
+            // rat-edit Keep Wizden skin strategies for standard species. Custom skin only strips alpha.
+            skinColor = custom ? ClampColor(skinColor) : coloration.Strategy.EnsureVerified(skinColor); // rat-edit
 
             foreach (var (organ, _) in appearance.Markings)
             {
@@ -194,6 +195,15 @@ public sealed partial class HumanoidCharacterAppearance : IEquatable<HumanoidCha
                 }
 
                 var actualMarkings = appearance.Markings.GetValueOrDefault(organ)?.ShallowClone() ?? new();
+
+                // rat-edit start
+                // Only the constructor substitutes its cosmetic group. Keep Wizden's validation order below.
+                if (custom)
+                {
+                    actualMarkings = markingManager.CleanCustomMarkings(actualMarkings, organData.Value.Layers, sex);
+                    organData = organData.Value with { Group = MarkingManager.CustomGroup };
+                }
+                // rat-edit end
 
                 markingManager.EnsureValidColors(actualMarkings);
                 markingManager.EnsureValidGroupAndSex(actualMarkings, organData.Value.Group, sex);

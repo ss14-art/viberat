@@ -224,6 +224,8 @@ public sealed partial class LobbyUIController : UIController, IOnStateEntered<Lo
             return;
 
         _savePanel = new CharacterSetupGuiSavePanel();
+        // rat-edit The exit dialog must respect the same name and budget checks as the editor.
+        _savePanel.SaveButton.Disabled = _profileEditor?.CanSaveDraft != true;
 
         _savePanel.SaveButton.OnPressed += _ =>
         {

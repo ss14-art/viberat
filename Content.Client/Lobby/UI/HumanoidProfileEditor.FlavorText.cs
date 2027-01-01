@@ -32,6 +32,7 @@ public sealed partial class HumanoidProfileEditor
             if (_flavorText == null)
                 return;
 
+            if (TabContainer.CurrentTab == 6) TabContainer.CurrentTab = 0; // rat-edit
             TabContainer.RemoveChild(_flavorText);
             _flavorText.OnFlavorTextChanged -= OnFlavorTextChange;
             _flavorText.Dispose();
@@ -39,6 +40,7 @@ public sealed partial class HumanoidProfileEditor
             _flavorTextEdit = null;
             _flavorText = null;
         }
+        RefreshConstructor(); // rat-edit
     }
 
     private void OnFlavorTextChange(string content)

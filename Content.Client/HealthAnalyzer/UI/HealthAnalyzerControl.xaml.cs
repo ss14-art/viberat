@@ -109,7 +109,11 @@ public sealed partial class HealthAnalyzerControl : BoxContainer
         SpeciesLabel.Text =
             _entityManager.TryGetComponent<HumanoidProfileComponent>(target.Value,
                 out var humanoidComponent)
-                ? Loc.GetString(_prototypes.Index(humanoidComponent.Species).Name)
+                // rat-edit start
+                ? humanoidComponent.CustomSpeciesName is { Length: > 0 } custom
+                    ? Loc.GetString("custom-species-record", ("name", custom), ("base", Loc.GetString(_prototypes.Index(humanoidComponent.Species).Name)))
+                    : Loc.GetString(_prototypes.Index(humanoidComponent.Species).Name)
+                // rat-edit end
                 : Loc.GetString("health-analyzer-window-entity-unknown-species-text");
 
         // Basic Diagnostic

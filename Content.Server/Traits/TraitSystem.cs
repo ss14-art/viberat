@@ -30,7 +30,7 @@ public sealed partial class TraitSystem : EntitySystem
             return;
         }
 
-        foreach (var traitId in args.Profile.TraitPreferences)
+        foreach (var traitId in GetSpawnTraits(args)) // rat-edit Validate the effective budget before granting trait effects or equipment.
         {
             if (!ProtoMan.TryIndex<TraitPrototype>(traitId, out var traitPrototype))
             {

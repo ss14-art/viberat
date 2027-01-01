@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Linq; // rat-edit Inspect the spawned organs after loading the saved profile.
 using System.Threading;
 using Content.IntegrationTests.Fixtures;
 using Content.Server.Database;
@@ -108,6 +109,54 @@ namespace Content.IntegrationTests.Tests.Preferences
 
             await pair.CleanReturnAsync();
         }
+
+        // rat-edit start
+        // Exercise the same SQLite converter as standard profiles, including clearing a previous override.
+        [Test]
+        public async Task CustomSpeciesRoundTrip()
+        {
+            var server = Pair.Server;
+            var db = GetDb(server);
+            var preferences = (ServerPreferencesManager)server.ResolveDependency<IServerPreferencesManager>();
+            var user = new NetUserId(Guid.NewGuid());
+            var profile = CharlieCharlieson();
+            profile.CustomSpecies = new CustomSpeciesProfile { Name = "Астралис", Width = 93, Height = 109, Parts = { ["Head"] = "Moth" } };
+            profile.Appearance = profile.Appearance.WithSkinColor(Color.Blue);
+            ProtoId<MarkingPrototype> wings = "MothWingsDefault";
+            profile.Appearance.Markings["Torso"] = new()
+            {
+                [HumanoidVisualLayers.Tail] = new() { SProtoMan.Index(wings).AsMarking() },
+            };
+            await db.InitPrefsAsync(user, profile);
+            var prefs = await db.GetPlayerPreferencesAsync(user);
+            var restored = preferences.ConvertProfiles(prefs!.Profiles.Find(p => p.Slot == 0));
+            Assert.That(profile.CustomSpecies.Matches(restored.CustomSpecies), Is.True);
+            // Spawn a real passenger from the database row. Only the wings may occupy the tail layer.
+            var map = await Pair.CreateTestMap();
+            await server.WaitAssertion(() =>
+            {
+                var mob = SEntMan.System<Content.Shared.Station.Systems.StationSpawningSystem>()
+                    .SpawnPlayerMob(map.GridCoords, "Passenger", restored, station: null);
+                var identity = SComp<HumanoidProfileComponent>(mob);
+                Assert.That(identity.CustomSpeciesName, Is.EqualTo("Астралис"));
+                Assert.That(identity.Species.Id, Is.EqualTo("Human"));
+                var scale = SEntMan.System<Content.Shared.Sprite.SharedScaleVisualsSystem>().GetSpriteScale(mob);
+                Assert.That(scale, Is.EqualTo(new System.Numerics.Vector2(0.93f, 1.09f)));
+                var body = SEntMan.System<BodySystem>();
+                body.TryGetOrgansWithComponent<VisualOrganComponent>(mob, out var organs);
+                var head = organs.Single(o => o.Comp.Layer is HumanoidVisualLayers.Head).Comp;
+                Assert.That(head.Data.RsiPath, Does.Contain("Moth"));
+                Assert.That(head.Profile.SkinColor, Is.EqualTo(Color.Blue));
+                body.TryGetOrgansWithComponent<VisualOrganMarkingsComponent>(mob, out var markings);
+                var torso = markings.Select(m => m.Comp.Markings).Single(layers => layers.ContainsKey(HumanoidVisualLayers.Tail));
+                Assert.That(torso[HumanoidVisualLayers.Tail].Single().MarkingId, Is.EqualTo(wings));
+            });
+            profile.CustomSpecies = null;
+            await db.SaveCharacterSlotAsync(user, profile, 0);
+            prefs = await db.GetPlayerPreferencesAsync(user);
+            Assert.That(preferences.ConvertProfiles(prefs!.Profiles.Find(p => p.Slot == 0)).CustomSpecies, Is.Null);
+        }
+        // rat-edit end
 
         [Test]
         public async Task TestInitPrefs()

@@ -43,6 +43,13 @@ public sealed partial record GeneralStationRecord : StationRecord
     [DataField]
     public string Species = string.Empty;
 
+    // rat-edit start
+    /// <summary>
+    /// Optional displayed name. The existing Species field stays searchable by prototype ID.
+    /// </summary>
+    [DataField] public string? CustomSpeciesName;
+    // rat-edit end
+
     /// <summary>
     ///     Gender identity tied to this station record.
     /// </summary>

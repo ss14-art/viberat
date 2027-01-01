@@ -35,6 +35,14 @@ public sealed partial class HumanoidProfileComponent : Component
     [DataField, AutoNetworkedField]
     public ProtoId<SpeciesPrototype> Species = HumanoidCharacterProfile.DefaultSpecies;
 
+    // rat-edit start
+    /// <summary>
+    /// Optional public label for examination and health scans. Species still identifies the base organism.
+    /// </summary>
+    [DataField, AutoNetworkedField]
+    public string? CustomSpeciesName;
+    // rat-edit end
+
     /// <summary>
     /// Whether the humanoid profile shows on examine. Such as "They are a young human".
     /// </summary>

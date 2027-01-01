@@ -175,6 +175,7 @@ public sealed partial class StationRecordsSystem : EntitySystem
             JobIcon = jobPrototype.Icon,
             JobPrototype = jobId,
             Species = species,
+            CustomSpeciesName = profile.CustomSpecies?.Name, // rat-edit
             Gender = gender,
             DisplayPriority = displayPriority,
             Fingerprint = mobFingerprint,

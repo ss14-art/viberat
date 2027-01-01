@@ -84,6 +84,14 @@ namespace Content.Shared.Preferences
         [DataField]
         public ProtoId<SpeciesPrototype> Species { get; set; } = DefaultSpecies;
 
+        // rat-edit start
+        /// <summary>
+        /// Null keeps the upstream rules for existing characters and older profile exports.
+        /// </summary>
+        [DataField]
+        public CustomSpeciesProfile? CustomSpecies { get; set; }
+        // rat-edit end
+
         [DataField]
         public int Age { get; set; } = 18;
 
@@ -193,6 +201,7 @@ namespace Content.Shared.Preferences
                 new HashSet<ProtoId<TraitPrototype>>(other.TraitPreferences),
                 new Dictionary<string, RoleLoadout>(other.Loadouts))
         {
+            CustomSpecies = other.CustomSpecies?.Clone(); // rat-edit
         }
 
         /// <summary>
@@ -369,7 +378,14 @@ namespace Content.Shared.Preferences
             profile.Name = (randomizeCfg & RandomizeCfg.Name) != 0 ? RandomName(speciesProto, profile.Gender) : baseProfile.Name;
             profile.Age = (randomizeCfg & RandomizeCfg.Age) != 0 ? RandomAge(speciesProto) : baseProfile.Age;
 
-            profile.Appearance = HumanoidCharacterAppearance.Random(speciesProto, profile.Sex, randomizeCfg, baseProfile.Appearance);
+            // rat-edit start
+            // Wizden builds a fresh random profile. Preserve the constructor and traits outside the randomizer.
+            profile.CustomSpecies = baseProfile.CustomSpecies?.Clone();
+            if (profile.CustomSpecies != null)
+                profile._traitPreferences.UnionWith(baseProfile.TraitPreferences);
+            profile.Appearance = HumanoidCharacterAppearance.Random(speciesProto, profile.Sex, randomizeCfg,
+                baseProfile.Appearance, profile.CustomSpecies != null);
+            // rat-edit end
 
             return profile;
         }
@@ -619,6 +635,7 @@ namespace Content.Shared.Preferences
             if (Voice != other.Voice) return false;
             if (Gender != other.Gender) return false;
             if (Species != other.Species) return false;
+            if (!(CustomSpecies?.Matches(other.CustomSpecies) ?? other.CustomSpecies == null)) return false; // rat-edit
             if (PreferenceUnavailable != other.PreferenceUnavailable) return false;
             if (SpawnPriority != other.SpawnPriority) return false;
             if (!_jobPriorities.SequenceEqual(other._jobPriorities)) return false;
@@ -711,7 +728,10 @@ namespace Content.Shared.Preferences
                 flavortext = FormattedMessage.RemoveMarkupOrThrow(FlavorText);
             }
 
-            var appearance = HumanoidCharacterAppearance.EnsureValid(Appearance, Species, Sex);
+            // rat-edit start
+            CustomSpecies?.Validate(Species, prototypeManager, collection.Resolve<Content.Shared.Humanoid.Markings.MarkingManager>());
+            var appearance = HumanoidCharacterAppearance.EnsureValid(Appearance, Species, sex, CustomSpecies != null);
+            // rat-edit end
 
             var prefsUnavailableMode = PreferenceUnavailable switch
             {
@@ -813,6 +833,10 @@ namespace Content.Shared.Preferences
             var groups = new Dictionary<string, int>();
             var result = new List<ProtoId<TraitPrototype>>();
 
+            // rat-edit start
+            if (CustomSpecies != null)
+                traits = traits.Distinct().OrderBy(id => id.Id, StringComparer.Ordinal);
+            // rat-edit end
             foreach (var trait in traits)
             {
                 if (!protoManager.TryIndex(trait, out var traitProto))
@@ -840,7 +864,11 @@ namespace Content.Shared.Preferences
                 result.Add(trait);
             }
 
-            return result;
+            // rat-edit start
+            return CustomSpecies == null
+                ? result
+                : protoManager.Index(CustomSpeciesBudgetPrototype.Default).Affordable(result, protoManager);
+            // rat-edit end
         }
 
         public HumanoidCharacterProfile Validated(ICommonSession session, IDependencyCollection collection)
@@ -880,6 +908,7 @@ namespace Content.Shared.Preferences
             hashCode.Add(Name);
             hashCode.Add(FlavorText);
             hashCode.Add(Species);
+            hashCode.Add(CustomSpecies?.Name); // rat-edit
             hashCode.Add(Age);
             hashCode.Add((int)Sex);
             hashCode.Add(Voice);

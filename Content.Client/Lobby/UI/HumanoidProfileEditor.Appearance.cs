@@ -97,7 +97,7 @@ public sealed partial class HumanoidProfileEditor
         }
 
         _markingsModel.SetOrganEyeColor(Profile.Appearance.EyeColor);
-        EyeColorPicker.SetData(Profile.Appearance.EyeColor);
+        EyeColorPicker.SetColor(Profile.Appearance.EyeColor); // rat-edit
     }
 
     private void UpdateVoiceControls()
@@ -132,6 +132,17 @@ public sealed partial class HumanoidProfileEditor
     {
         if (Profile == null)
             return;
+
+        // rat-edit start
+        // Standard species retain the original slider or constrained RGB picker below.
+        SkinPalette.Visible = Profile.CustomSpecies != null;
+        if (SkinPalette.Visible)
+        {
+            Skin.Visible = RgbSkinColorContainer.Visible = false;
+            SkinPalette.SetColor(Profile.Appearance.SkinColor);
+            return;
+        }
+        // rat-edit end
 
         var skin = _prototypeManager.Index<SpeciesPrototype>(Profile.Species).SkinColoration;
         var strategy = _prototypeManager.Index(skin).Strategy;
@@ -212,7 +223,7 @@ public sealed partial class HumanoidProfileEditor
     {
         Profile = Profile?.WithSpecies(newSpecies);
         OnSkinColorOnValueChanged(); // Species may have special color prefs, make sure to update it.
-        _markingsModel.OrganData = _markingManager.GetMarkingData(newSpecies);
+        UpdateMarkings(); // rat-edit
         _markingsModel.ValidateMarkings();
         // In case there's job restrictions for the species
         RefreshJobs();
@@ -221,6 +232,7 @@ public sealed partial class HumanoidProfileEditor
         UpdateSexControls(); // update sex for new species
         UpdateVoiceControls();
         UpdateSpeciesGuidebookIcon();
+        RefreshConstructor(); // rat-edit
         ReloadPreview();
     }
 
@@ -254,6 +266,7 @@ public sealed partial class HumanoidProfileEditor
         UpdateGenderControls();
         UpdateVoiceControls();
         _markingsModel.SetOrganSexes(newSex);
+        RefreshConstructor(); // rat-edit
         ReloadPreview();
     }
 
@@ -298,7 +311,7 @@ public sealed partial class HumanoidProfileEditor
 
     private void OnSkinColorOnValueChanged()
     {
-        if (Profile is null) return;
+        if (Profile is null || Profile.CustomSpecies != null) return; // rat-edit
 
         var skin = _prototypeManager.Index<SpeciesPrototype>(Profile.Species).SkinColoration;
         var strategy = _prototypeManager.Index(skin).Strategy;

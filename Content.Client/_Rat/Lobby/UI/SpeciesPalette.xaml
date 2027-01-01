@@ -1,0 +1,28 @@
+<BoxContainer xmlns="https://spacestation14.io"
+              xmlns:ui="clr-namespace:Content.Client._Rat.Lobby.UI"
+              Orientation="Vertical" SeparationOverride="4" HorizontalExpand="True">
+    <BoxContainer SeparationOverride="6">
+        <ContainerButton Name="Swatch" ToggleMode="True" StyleClasses="button" MinWidth="145">
+            <BoxContainer SeparationOverride="8" MouseFilter="Ignore" HorizontalAlignment="Center">
+                <PanelContainer Name="Sample" MinSize="28 18" MouseFilter="Ignore"/>
+                <Label Name="HexLabel" MouseFilter="Ignore"/>
+            </BoxContainer>
+        </ContainerButton>
+        <Button Name="Edit" Text="{Loc 'custom-species-edit'}" ToggleMode="True"/>
+        <Button Name="Restore" Text="{Loc 'custom-species-reset'}"/>
+    </BoxContainer>
+    <BoxContainer Name="Details" Orientation="Vertical" Visible="False" MaxWidth="520" HorizontalAlignment="Left" MinWidth="350">
+        <ui:SpeciesColorField Name="Field" MinHeight="148" HorizontalExpand="True"/>
+        <BoxContainer SeparationOverride="4">
+            <Label Text="HEX" VerticalAlignment="Center"/>
+            <LineEdit Name="Hex" HorizontalExpand="True"/>
+            <Button Name="CopyHex" Text="{Loc 'custom-species-copy'}"/>
+        </BoxContainer>
+        <GridContainer Columns="2" HorizontalExpand="True">
+            <Label Name="Rgb" HorizontalExpand="True"/>
+            <Label Name="Hsv" HorizontalExpand="True"/>
+            <Label Name="Cmyk" HorizontalExpand="True"/>
+            <Label Name="Hsl" HorizontalExpand="True"/>
+        </GridContainer>
+    </BoxContainer>
+</BoxContainer>

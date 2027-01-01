@@ -26,6 +26,7 @@ public sealed partial class HumanoidProfileSystem : EntitySystem
         ent.Comp.Gender = profile.Gender;
         ent.Comp.Age = profile.Age;
         ent.Comp.Species = profile.Species;
+        ent.Comp.CustomSpeciesName = profile.CustomSpecies?.Name; // rat-edit
         ent.Comp.Voice = profile.Voice;
         ent.Comp.Sex = profile.Sex;
         Dirty(ent);
@@ -45,7 +46,11 @@ public sealed partial class HumanoidProfileSystem : EntitySystem
             return;
 
         var identity = Identity.Entity(ent, EntityManager);
-        var species = GetSpeciesRepresentation(ent.Comp.Species).ToLower();
+        // rat-edit start
+        var species = ent.Comp.CustomSpeciesName is { Length: > 0 } name
+            ? name
+            : GetSpeciesRepresentation(ent.Comp.Species).ToLower();
+        // rat-edit end
         var age = GetAgeRepresentation(ent.Comp.Species, ent.Comp.Age);
 
         args.PushText(Loc.GetString("humanoid-appearance-component-examine", ("user", identity), ("age", age), ("species", species)));

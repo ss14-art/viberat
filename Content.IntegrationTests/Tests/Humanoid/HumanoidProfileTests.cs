@@ -32,6 +32,70 @@ public sealed class HumanoidProfileTests : GameTest
     [SidedDependency(Side.Server)] private MarkingManager _markingManager = default!;
     [SidedDependency(Side.Server)] private SharedVisualBodySystem _visualBody = default!;
 
+    // rat-edit start
+    // A donor must change only the visible organ. The base physiology and prototype remain intact.
+    [Test]
+    public async Task CustomSpeciesValidation()
+    {
+        await Server.WaitAssertion(() =>
+        {
+            var profile = HumanoidCharacterProfile.DefaultWithSpecies("Human");
+            var custom = new CustomSpeciesProfile
+            {
+                Name = "  Астра   Лис ",
+                Parts = { ["Head"] = "Moth", ["Heart"] = "Moth", ["Eyes"] = "Missing" },
+            };
+            profile.CustomSpecies = custom;
+            custom.Width = -100;
+            custom.Height = 5000;
+            custom.Validate(profile.Species, SProtoMan, _markingManager);
+            Assert.That(custom.Width, Is.EqualTo(CustomSpeciesProfile.MinSize));
+            Assert.That(custom.Height, Is.EqualTo(CustomSpeciesProfile.MaxSize));
+            Assert.That(custom.Name, Is.EqualTo("Астра Лис"));
+            Assert.That(custom.Parts.Count, Is.EqualTo(1));
+            Assert.That(CustomSpeciesProfile.NormalizeName("[red]test"), Is.Empty);
+            Assert.That(CustomSpeciesProfile.NormalizeName(new string('x', 33)), Is.Empty);
+            Assert.That(custom.Matches(profile.Clone().CustomSpecies), Is.True);
+            var color = Robust.Shared.Maths.Color.Blue;
+            var appearance = profile.Appearance.WithSkinColor(color);
+            profile.Appearance = HumanoidCharacterAppearance.EnsureValid(appearance, profile.Species, profile.Sex, true);
+            Assert.That(profile.Appearance.SkinColor, Is.EqualTo(color));
+            Assert.That(HumanoidCharacterAppearance.EnsureValid(appearance, profile.Species, profile.Sex).SkinColor, Is.Not.EqualTo(color));
+            ProtoId<MarkingPrototype> wings = "MothWingsDefault";
+            Assert.That(_markingManager.CanBeApplied(MarkingManager.CustomGroup, profile.Sex, SProtoMan.Index(wings)), Is.True);
+            profile.Appearance.Markings["Torso"][HumanoidVisualLayers.Tail] = [SProtoMan.Index(wings).AsMarking()];
+            using var stream = new System.IO.MemoryStream();
+            using (var writer = new System.IO.StreamWriter(stream, leaveOpen: true))
+                profile.ToDataNode().Write(writer);
+            stream.Position = 0;
+            var imported = HumanoidCharacterProfile.FromStream(stream, ServerSession!);
+            Assert.That(custom.Matches(imported.CustomSpecies), Is.True);
+            Assert.That(imported.Appearance.SkinColor, Is.EqualTo(color));
+            Assert.That(imported.Appearance.Markings["Torso"][HumanoidVisualLayers.Tail].Single().MarkingId, Is.EqualTo(wings));
+            // Moth requires wings on standard profiles. A custom body can explicitly omit them.
+            var bare = HumanoidCharacterAppearance.EnsureValid(new HumanoidCharacterAppearance(), "Moth", profile.Sex, true);
+            Assert.That(bare.Markings["Torso"].ContainsKey(HumanoidVisualLayers.Tail), Is.False);
+            var standard = HumanoidCharacterAppearance.EnsureValid(new HumanoidCharacterAppearance(), "Moth", profile.Sex);
+            Assert.That(standard.Markings["Torso"][HumanoidVisualLayers.Tail], Is.Not.Empty);
+            var budget = SProtoMan.Index(CustomSpeciesBudgetPrototype.Default);
+            Assert.That(budget.Balance(["Narcolepsy", "Pacifist", "Hemophilia", "Accentless"], SProtoMan),
+                Is.EqualTo(budget.Points + budget.MaxBonus - 2));
+            LoadDependencies(out var body, out _);
+            _visualBody.ApplyProfileTo(body, profile);
+            var scale = SEntMan.System<Content.Shared.Sprite.SharedScaleVisualsSystem>();
+            Assert.That(scale.GetSpriteScale(body), Is.EqualTo(new System.Numerics.Vector2(0.8f, 1.2f)));
+            _bodySystem.TryGetOrgansWithComponent<VisualOrganComponent>(body, out var organs);
+            var head = organs.Single(o => o.Comp.Layer is HumanoidVisualLayers.Head).Comp;
+            Assert.That(head.Data.RsiPath, Does.Contain("Moth"));
+            Assert.That(SComp<HumanoidProfileComponent>(body).Species.Id, Is.EqualTo("Human"));
+            profile.CustomSpecies = null;
+            _visualBody.ApplyProfileTo(body, profile);
+            Assert.That(head.Data.RsiPath, Does.Contain("Human"));
+            Assert.That(scale.GetSpriteScale(body), Is.EqualTo(System.Numerics.Vector2.One));
+        });
+    }
+    // rat-edit end
+
     [Test]
     public async Task EnsureValidLoading()
     {

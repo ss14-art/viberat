@@ -16,6 +16,7 @@ public sealed partial class HumanoidProfileEditor
     public void RefreshTraits()
     {
         TraitsList.RemoveAllChildren();
+        UpdateBudget(); // rat-edit
 
         var traits = _prototypeManager.EnumeratePrototypes<TraitPrototype>().OrderBy(t => Loc.GetString(t.Name)).ToList();
         TabContainer.SetTabTitle(3, Loc.GetString("humanoid-profile-editor-traits-tab"));
@@ -53,6 +54,10 @@ public sealed partial class HumanoidProfileEditor
         // Create UI view from model
         foreach (var (categoryId, categoryTraits) in traitGroups)
         {
+            // rat-edit start
+            if (!categoryTraits.Any(id => MatchTrait(_prototypeManager.Index<TraitPrototype>(id))))
+                continue;
+            // rat-edit end
             TraitCategoryPrototype? category = null;
 
             if (categoryId != TraitCategoryPrototype.Default)
@@ -94,6 +99,7 @@ public sealed partial class HumanoidProfileEditor
                     RefreshTraits(); // If too many traits are selected, they will be reset to the real value.
                 };
                 selectors.Add(selector);
+                _traitCards[selector] = trait; // rat-edit
             }
 
             // Selection counter
@@ -117,7 +123,7 @@ public sealed partial class HumanoidProfileEditor
                     selector.Checkbox.Label.FontColorOverride = Color.Red;
                 }
 
-                TraitsList.AddChild(selector);
+                AddTraitCard(selector); // rat-edit Wrap the upstream selector so category checks stay intact.
             }
         }
     }

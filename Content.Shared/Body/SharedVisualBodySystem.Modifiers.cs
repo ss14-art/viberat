@@ -66,6 +66,8 @@ public abstract partial class SharedVisualBodySystem
             var evt = new OrganCopyAppearanceEvent(sourceOrgan);
             RaiseLocalEvent(target, ref evt);
         }
+
+        CopyProportions(source.Owner, target.Owner); // rat-edit Preserve custom width/height scaling across clones.
     }
 
     /// <summary>
@@ -147,20 +149,23 @@ public abstract partial class SharedVisualBodySystem
         RaiseLocalEvent(ent, ref markingsEvt);
     }
 
-    private void ApplyAppearanceTo(Entity<VisualBodyComponent?> ent, HumanoidCharacterAppearance appearance, Sex sex)
+    private void ApplyAppearanceTo(Entity<VisualBodyComponent?> ent, HumanoidCharacterAppearance appearance, Sex sex, HumanoidCharacterProfile? character = null) // rat-edit
     {
         if (!Resolve(ent, ref ent.Comp))
             return;
 
-        ApplyProfile(ent,
-            new()
+        // rat-edit start
+        // Carry the donor selection only on full profile loads. In-game recoloring still uses ApplyProfile.
+        var profileEvent = new ApplyOrganProfileDataEvent(new OrganProfileData
         {
             Sex = sex,
             SkinColor = appearance.SkinColor,
             EyeColor = appearance.EyeColor,
-        });
+        }, null, character);
+        RaiseLocalEvent(ent, ref profileEvent);
+        // rat-edit end
 
-        var markingsEvt = new ApplyOrganMarkingsEvent(appearance.Markings);
+        var markingsEvt = new ApplyOrganMarkingsEvent(appearance.Markings, character?.CustomSpecies != null); // rat-edit
         RaiseLocalEvent(ent, ref markingsEvt);
     }
 
@@ -173,7 +178,8 @@ public abstract partial class SharedVisualBodySystem
     [PublicAPI]
     public void ApplyProfileTo(Entity<VisualBodyComponent?> ent, HumanoidCharacterProfile profile)
     {
-        ApplyAppearanceTo(ent, profile.Appearance, profile.Sex);
+        ApplyProportions(ent, profile.CustomSpecies); // rat-edit Resize the assembled sprite, including equipment.
+        ApplyAppearanceTo(ent, profile.Appearance, profile.Sex, profile); // rat-edit
     }
 
     /// <summary>

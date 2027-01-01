@@ -288,6 +288,15 @@ public sealed partial class MarkingsViewModel
             return true;
         }
 
+        // rat-edit start
+        // Replace only the matching accessory. Wings and tails share Wizden's Tail layer.
+        if (organData.Group == MarkingManager.CustomGroup && layer == HumanoidVisualLayers.Tail)
+        {
+            layerMarkings.RemoveAll(m => _marking.TryGetMarking(m, out var current) &&
+                MarkingManager.IsWing(current) == MarkingManager.IsWing(markingProto));
+        }
+        // rat-edit end
+
         if (limits.Limit == 1 && layerMarkings.Count == 1)
         {
             layerMarkings.Clear();

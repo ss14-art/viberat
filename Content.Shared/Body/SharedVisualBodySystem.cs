@@ -183,6 +183,7 @@ public abstract partial class SharedVisualBodySystem : EntitySystem
         if (!other.Layer.Equals(ent.Comp.Layer))
             return;
 
+        ent.Comp.HasCustomSprite = other.HasCustomSprite; // rat-edit Preserve donor override flag across clones.
         SetOrganAppearance(ent, other.Data, other.Displacement);
     }
 
@@ -209,6 +210,12 @@ public abstract partial class SharedVisualBodySystem : EntitySystem
         if (relevantData is not { } data)
             return;
 
+        // rat-edit start
+        // Apply donor graphics before the upstream color pass. Never replace the physical organ.
+        if (args.Args.Character is { } character)
+            ApplyCustomSprite(ent, character, category, data.Sex);
+        // rat-edit end
+
         ent.Comp.Profile = data;
 
         var profileSkinColor = ent.Comp.Layer.Equals(HumanoidVisualLayers.Eyes)
@@ -216,7 +223,7 @@ public abstract partial class SharedVisualBodySystem : EntitySystem
             : ent.Comp.Profile.SkinColor;
         SetOrganColor(ent, profileSkinColor);
 
-        if (ent.Comp.SexStateOverrides is { } overrides && overrides.TryGetValue(data.Sex, out var state))
+        if (!ent.Comp.HasCustomSprite && ent.Comp.SexStateOverrides is { } overrides && overrides.TryGetValue(data.Sex, out var state)) // rat-edit
         {
             ent.Comp.Data.State = state;
             SetOrganAppearance(ent, ent.Comp.Data, ent.Comp.Displacement);
@@ -232,7 +239,8 @@ public abstract partial class SharedVisualBodySystem : EntitySystem
             return;
 
         var groupProto = ProtoMan.Index(ent.Comp.MarkingData.Group);
-        var organMarkings = ent.Comp.Markings.ShallowClone();
+        // rat-edit A custom profile is a complete replacement. Drop default tails or wings absent from the draft.
+        var organMarkings = args.Args.Replace ? new() : ent.Comp.Markings.ShallowClone();
         List<Marking> censorMarkings = new();
 
         foreach (var layer in ent.Comp.MarkingData.Layers)
@@ -262,7 +270,7 @@ public abstract partial class SharedVisualBodySystem : EntitySystem
             if (layerLimits.NudityDefault.Count < 1)
                 continue;
 
-            var markings = ent.Comp.Markings.GetValueOrDefault(layer) ?? [];
+            var markings = organMarkings.GetValueOrDefault(layer) ?? []; // rat-edit Check incoming underwear, not the previous outfit.
             if (markings.Any(marking => _marking.TryGetMarking(marking, out var proto) && proto.BodyPart == layer))
                 continue;
 
@@ -370,10 +378,17 @@ public readonly record struct OrganCopyAppearanceEvent(EntityUid Organ);
 /// Raised on body entity when profiles are being applied to it
 /// </summary>
 [ByRefEvent]
-public readonly record struct ApplyOrganProfileDataEvent(OrganProfileData? Base, Dictionary<ProtoId<OrganCategoryPrototype>, OrganProfileData>? Profiles);
+// rat-edit start
+public readonly record struct ApplyOrganProfileDataEvent(OrganProfileData? Base, Dictionary<ProtoId<OrganCategoryPrototype>, OrganProfileData>? Profiles,
+    Content.Shared.Preferences.HumanoidCharacterProfile? Character = null);
+// rat-edit end
 
 /// <summary>
 /// Raised on body entity when a profile is being applied to it
 /// </summary>
 [ByRefEvent]
-public readonly record struct ApplyOrganMarkingsEvent(Dictionary<ProtoId<OrganCategoryPrototype>, Dictionary<HumanoidVisualLayers, List<Marking>>> Markings);
+// rat-edit start
+// Partial updates from mirrors retain unrelated layers.
+public readonly record struct ApplyOrganMarkingsEvent(Dictionary<ProtoId<OrganCategoryPrototype>, Dictionary<HumanoidVisualLayers, List<Marking>>> Markings,
+    bool Replace = false);
+// rat-edit end

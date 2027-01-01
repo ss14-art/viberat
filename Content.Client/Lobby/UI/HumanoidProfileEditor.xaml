@@ -3,28 +3,30 @@
          xmlns:humanoid="clr-namespace:Content.Client.Humanoid"
          xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
          xmlns:ui="clr-namespace:Content.Client.Lobby.UI"
+         xmlns:rat="clr-namespace:Content.Client._Rat.Lobby.UI"
          xmlns:profile="clr-namespace:Content.Client.Lobby.UI.ProfileEditorControls"
          HorizontalExpand="True">
         <!-- Left side -->
         <BoxContainer Orientation="Vertical" Margin="10 10 10 10" HorizontalExpand="True">
             <!-- Middle container -->
             <BoxContainer Orientation="Horizontal" SeparationOverride="10" HorizontalExpand="True">
-                <!-- Name box-->
-                <BoxContainer Orientation="Vertical">
+                <!-- // rat-edit start -->
+                <!-- Keep the name and warning together without consuming the upper third of the screen. -->
+                <BoxContainer Orientation="Vertical" HorizontalExpand="True">
                     <ui:HighlightedContainer>
-                        <BoxContainer Orientation="Vertical">
-                            <BoxContainer Orientation="Horizontal" VerticalExpand="True">
+                        <BoxContainer SeparationOverride="12">
+                            <BoxContainer HorizontalExpand="True">
                                 <Label Text="{Loc 'humanoid-profile-editor-name-label'}" />
-                                <LineEdit Name="NameEdit" MinSize="270 0" VerticalAlignment="Center" Margin="5 0 0 0" />
+                                <LineEdit Name="NameEdit" HorizontalExpand="True" MinWidth="145" VerticalAlignment="Center" Margin="5 0 0 0" />
                             </BoxContainer>
                             <RichTextLabel Name="WarningLabel" HorizontalExpand="False"
                                             VerticalExpand="True" MaxWidth="425"
-                                            HorizontalAlignment="Left" />
+                                            HorizontalAlignment="Left" /> <!-- // rat-edit end -->
                         </BoxContainer>
                     </ui:HighlightedContainer>
                 </BoxContainer>
-                <!-- Randomizer -->
-                <BoxContainer Orientation="Vertical">
+                <!-- // rat-edit CharacterSetupGui docks this original container below the character list. -->
+                <BoxContainer Name="RandomizerTools" Orientation="Vertical">
                     <ui:HighlightedContainer>
                         <BoxContainer Orientation="Vertical">
                             <Label Text="{Loc 'humanoid-profile-editor-randomize'}" HorizontalAlignment="Center"/>
@@ -46,7 +48,7 @@
                     </ui:HighlightedContainer>
                 </BoxContainer>
                 <!-- Import/Export -->
-                <BoxContainer Orientation="Vertical" MinSize="60 0" HorizontalExpand="True" HorizontalAlignment="Right">
+                <BoxContainer Name="ProfileTools" Orientation="Vertical"> <!-- // rat-edit Docked below the character list. -->
                     <ui:HighlightedContainer Name="ProfileHighlight">
                         <BoxContainer Orientation="Vertical">
                             <Button Name="SaveButton" Text="{Loc 'humanoid-profile-editor-save-button'}"/>
@@ -60,8 +62,19 @@
                 </BoxContainer>
             </BoxContainer>
             <Control MinHeight="10" />
-            <!-- tabContainer -->
-            <TabContainer Name="TabContainer" VerticalExpand="True">
+            <!-- // rat-edit start -->
+            <!-- Keep the upstream page indices and role controls. Side navigation replaces only the tab strip. -->
+            <BoxContainer SeparationOverride="6" Margin="0 0 0 6">
+                <CheckBox Name="UseCustom" Text="{Loc 'custom-species-mode'}"/>
+                <LineEdit Name="SpeciesName" PlaceHolder="{Loc 'custom-species-name'}" HorizontalExpand="True"/>
+            </BoxContainer>
+            <Label Name="SpeciesError" Visible="False" FontColorOverride="Salmon"/>
+            <BoxContainer VerticalExpand="True" SeparationOverride="6">
+                <BoxContainer Name="WideNavigation">
+                    <BoxContainer Name="EditorNavigation" Orientation="Vertical" SeparationOverride="4"/>
+                </BoxContainer>
+                <TabContainer Name="TabContainer" TabsVisible="False" HorizontalExpand="True" VerticalExpand="True">
+                <!-- // rat-edit end -->
                 <BoxContainer Orientation="Vertical">
                     <ScrollContainer VerticalExpand="True">
                         <!-- appearanceList -->
@@ -100,12 +113,7 @@
                                     <Control HorizontalExpand="True"/>
                                     <OptionButton Name="PronounsButton" HorizontalAlignment="Right" />
                                 </BoxContainer>
-                                <!-- Show clothing -->
-                                <BoxContainer HorizontalExpand="True">
-                                    <Label Text="{Loc 'humanoid-profile-editor-clothing'}" />
-                                    <Control HorizontalExpand="True"/>
-                                    <Button Name="ShowClothes" Pressed="True" ToggleMode="True" Text="{Loc 'humanoid-profile-editor-clothing-show'}" HorizontalAlignment="Right" />
-                                </BoxContainer>
+                                <!-- // rat-edit Clothing controls moved to preview -->
                                 <!-- Spawn Priority -->
                                 <BoxContainer HorizontalExpand="True">
                                     <Label Text="{Loc 'humanoid-profile-editor-spawn-priority-label'}" />
@@ -113,16 +121,33 @@
                                     <OptionButton Name="SpawnPriorityButton" HorizontalAlignment="Right" />
                                 </BoxContainer>
                             </BoxContainer>
+                            <!-- // rat-edit start -->
+                            <BoxContainer Name="Proportions" Orientation="Vertical" Margin="10 2" Visible="False">
+                                <BoxContainer SeparationOverride="8">
+                                    <Label Text="{Loc 'custom-species-width'}" MinWidth="90"/>
+                                    <Slider Name="BodyWidth" HorizontalExpand="True"/>
+                                    <Label Name="WidthPercent" MinWidth="52"/>
+                                    <Button Name="ResetWidth" Text="{Loc 'custom-species-reset'}"/>
+                                </BoxContainer>
+                                <BoxContainer SeparationOverride="8">
+                                    <Label Text="{Loc 'custom-species-height'}" MinWidth="90"/>
+                                    <Slider Name="BodyHeight" HorizontalExpand="True"/>
+                                    <Label Name="HeightPercent" MinWidth="52"/>
+                                    <Button Name="ResetHeight" Text="{Loc 'custom-species-reset'}"/>
+                                </BoxContainer>
+                            </BoxContainer>
+                            <!-- // rat-edit end -->
                             <!-- Skin -->
                             <BoxContainer Margin="10" HorizontalExpand="True" Orientation="Vertical">
                                 <Label Text="{Loc 'humanoid-profile-editor-skin-color-label'}" />
+                                <rat:SpeciesPalette Name="SkinPalette" Visible="False"/> <!-- // rat-edit -->
                                 <Slider HorizontalExpand="True" Name="Skin" MinValue="0" MaxValue="100" Value="20" />
                                 <BoxContainer Name="RgbSkinColorContainer" Visible="False" Orientation="Vertical" HorizontalExpand="True"></BoxContainer>
                             </BoxContainer>
                             <!-- Eyes -->
                             <BoxContainer Margin="10" Orientation="Vertical">
                                 <Label Text="{Loc 'humanoid-profile-editor-eyes-label'}" />
-                                <humanoid:EyeColorPicker Name="EyeColorPicker" />
+                                <rat:SpeciesPalette Name="EyeColorPicker"/> <!-- // rat-edit -->
                             </BoxContainer>
                         </BoxContainer>
                     </ScrollContainer>
@@ -141,24 +166,92 @@
                     </ScrollContainer>
                 </BoxContainer>
                 <BoxContainer Orientation="Vertical" Margin="10">
-                    <!-- Traits -->
+                    <!-- // rat-edit start -->
+                    <BoxContainer>
+                        <LineEdit Name="TraitSearch" HorizontalExpand="True" PlaceHolder="{Loc 'custom-species-trait-search'}"/>
+                        <OptionButton Name="TraitFilter"/>
+                    </BoxContainer>
+                    <Label Name="BudgetLabel" Margin="0 6"/>
+                    <!-- // rat-edit end -->
                     <ScrollContainer VerticalExpand="True">
                         <BoxContainer Name="TraitsList" Orientation="Vertical" />
                     </ScrollContainer>
                 </BoxContainer>
-                <BoxContainer Name="MarkingsTab" Orientation="Vertical" Margin="10">
-                    <!-- Markings -->
-                    <humanoid:MarkingPicker Name="Markings" HorizontalExpand="True" VerticalExpand="True" />
+                <!-- // rat-edit start -->
+                <!-- Like body parts, each category has its own arrows and a shared searchable tile grid. -->
+                <BoxContainer Name="MarkingsTab" SeparationOverride="12" Margin="8">
+                    <BoxContainer Orientation="Vertical" HorizontalExpand="True" MinWidth="336" SizeFlagsStretchRatio="4">
+                        <BoxContainer Margin="0 6" SeparationOverride="6">
+                            <Label Text="{Loc 'humanoid-profile-editor-markings-tab'}" StyleClasses="LabelHeading" HorizontalExpand="True"/>
+                            <Button Name="AllMarks" ToggleMode="True" Text="{Loc 'custom-species-all'}"/>
+                        </BoxContainer>
+                        <ScrollContainer VerticalExpand="True">
+                            <BoxContainer Name="Filters" Orientation="Vertical" SeparationOverride="4"/>
+                        </ScrollContainer>
+                        <BoxContainer SeparationOverride="6">
+                            <OptionButton Name="SourceFilter" HorizontalExpand="True"/>
+                            <CheckBox Name="OnlySelected"/>
+                        </BoxContainer>
+                    </BoxContainer>
+                    <BoxContainer Orientation="Vertical" HorizontalExpand="True" SizeFlagsStretchRatio="5">
+                        <BoxContainer SeparationOverride="5">
+                            <Label Name="MarkTitle" StyleClasses="LabelHeading"/>
+                            <LineEdit Name="CatalogSearch" HorizontalExpand="True" PlaceHolder="{Loc 'custom-species-mark-search'}"/>
+                        </BoxContainer>
+                        <ScrollContainer Name="CatalogScroll" VerticalExpand="True">
+                            <BoxContainer Orientation="Vertical" SeparationOverride="0">
+                                <Control Name="CatalogTop"/>
+                                <GridContainer Name="CatalogItems" Columns="3" HSeparationOverride="0" VSeparationOverride="0"/>
+                                <Control Name="CatalogBottom"/>
+                            </BoxContainer>
+                        </ScrollContainer>
+                        <BoxContainer SeparationOverride="5" Margin="0 4 0 0">
+                            <Label Name="ActiveMark" HorizontalExpand="True" ClipText="True"/>
+                            <Button Name="EditMark" ToggleMode="True" Text="{Loc 'custom-species-color'}"/>
+                            <Button Name="ClearMark" Text="×" ToolTip="{Loc 'custom-species-remove'}"/>
+                        </BoxContainer>
+                        <ScrollContainer Name="ColorScroll" ReturnMeasure="True" MaxHeight="296" Visible="False">
+                            <BoxContainer Name="MarkColors" Orientation="Vertical"/>
+                        </ScrollContainer>
+                    </BoxContainer>
                 </BoxContainer>
-            </TabContainer>
+                <BoxContainer SeparationOverride="12" Margin="8">
+                    <BoxContainer Orientation="Vertical" HorizontalExpand="True" MinWidth="336" SizeFlagsStretchRatio="4">
+                        <Label Text="{Loc 'custom-species-parts'}" StyleClasses="LabelHeading" Margin="0 6"/>
+                        <ScrollContainer VerticalExpand="True">
+                            <BoxContainer Name="PartRows" Orientation="Vertical" SeparationOverride="4"/>
+                        </ScrollContainer>
+                        <Button Name="ResetParts" Text="{Loc 'custom-species-reset-all'}"/>
+                    </BoxContainer>
+                    <BoxContainer Orientation="Vertical" HorizontalExpand="True" SizeFlagsStretchRatio="5">
+                        <BoxContainer SeparationOverride="5">
+                            <Label Name="PartTitle" StyleClasses="LabelHeading"/>
+                            <LineEdit Name="PartSearch" PlaceHolder="{Loc 'custom-species-part-search'}" HorizontalExpand="True"/>
+                        </BoxContainer>
+                        <ScrollContainer VerticalExpand="True">
+                            <GridContainer Name="PartItems" Columns="3" HSeparationOverride="0" VSeparationOverride="0"/>
+                        </ScrollContainer>
+                        <Button Name="ResetPart" Text="{Loc 'custom-species-reset-part'}"/>
+                    </BoxContainer>
+                </BoxContainer>
+                </TabContainer>
+            </BoxContainer>
+            <!-- // rat-edit end -->
         </BoxContainer>
         <!-- Right side -->
         <BoxContainer Orientation="Vertical" VerticalExpand="True" VerticalAlignment="Center">
-            <profile:ProfilePreviewSpriteView Name="SpriteView" Scale="8 8" Margin="4" SizeFlagsStretchRatio="1" />
+            <profile:ProfilePreviewSpriteView Name="SpriteView" Scale="6 6" Margin="4" SizeFlagsStretchRatio="1" /> <!-- // rat-edit Reserve space for clothing controls. -->
             <BoxContainer Orientation="Horizontal" HorizontalAlignment="Center" Margin="0 5">
                 <Button Name="SpriteRotateLeft" Text="◀" StyleClasses="OpenRight" />
                 <controls:Separator StyleClasses="LowDivider" Margin="2 0 3 0" Orientation="Vertical" MinHeight="5"/>
                 <Button Name="SpriteRotateRight" Text="▶" StyleClasses="OpenLeft" />
             </BoxContainer>
+            <!-- // rat-edit start -->
+            <BoxContainer HorizontalAlignment="Center" Margin="0 6">
+                <Button Name="ShowClothes" Pressed="True" ToggleMode="True" Text="{Loc 'humanoid-profile-editor-clothing'}" />
+            </BoxContainer>
+            <Label Name="GeometryHint" HorizontalAlignment="Center" Text="{Loc 'custom-species-clothing'}"/>
+            <BoxContainer Name="CompactNavigation" Margin="6 14 6 0" Visible="False"/>
+            <!-- // rat-edit end -->
         </BoxContainer>
 </BoxContainer>

@@ -9,33 +9,36 @@
         <PanelContainer Name="BackgroundPanel" />
         <BoxContainer Orientation="Vertical" SeparationOverride="0">
             <BoxContainer Orientation="Horizontal" MinSize="0 40">
-                <Label Text="{Loc 'character-setup-gui-character-setup-label'}"
+                <!-- // rat-edit Allow the title to yield space to round controls on small displays. -->
+                <Label ClipText="True" HorizontalExpand="True" Text="{Loc 'character-setup-gui-character-setup-label'}"
                        Margin="8 0 0 0" VAlign="Center"
-                       StyleClasses="LabelHeadingBigger" />
+                       StyleClasses="LabelHeading" /> <!-- // rat-edit Compact title leaves the close button visible. -->
 
                 <BoxContainer HorizontalAlignment="Right" HorizontalExpand="True">
                     <controls:StripeBack Margin="16 0 16 0" Name="JoinRoundStripeBack" />
                     <Button Name="StatsButton"
-                            Text="{Loc 'character-setup-gui-character-setup-stats-button'}"
-                            StyleClasses="ButtonBig" />
+                            Text="{Loc 'character-setup-gui-character-setup-stats-button'}" /> <!-- // rat-edit Removed wide min-width for 1366px. -->
                     <cc:CommandButton Name="AdminRemarksButton"
                                       Command="adminremarks"
-                                      Text="{Loc 'character-setup-gui-character-setup-adminremarks-button'}"
-                                      StyleClasses="ButtonBig" />
+                                      Text="{Loc 'character-setup-gui-character-setup-adminremarks-button'}" /> <!-- // rat-edit Removed wide min-width for 1366px. -->
                     <Button Name="RulesButton"
-                            Text="{Loc 'character-setup-gui-character-setup-rules-button'}"
-                            StyleClasses="ButtonBig" />
+                            Text="{Loc 'character-setup-gui-character-setup-rules-button'}" /> <!-- // rat-edit Removed wide min-width for 1366px. -->
                     <Button Name="CloseButton"
                             Access="Public"
-                            Text="{Loc 'character-setup-gui-character-setup-close-button'}"
-                            StyleClasses="ButtonBig" />
+                            Text="{Loc 'character-setup-gui-character-setup-close-button'}" /> <!-- // rat-edit Removed wide min-width for 1366px. -->
                 </BoxContainer>
             </BoxContainer>
             <PanelContainer StyleClasses="highlight" MinHeight="2" />
             <BoxContainer Orientation="Horizontal" VerticalExpand="True" SeparationOverride="0">
-                <ScrollContainer MinSize="325 0" Margin="5 5 0 0">
-                    <BoxContainer Name="Characters" Orientation="Vertical" />
-                </ScrollContainer>
+                <!-- // rat-edit start -->
+                <!-- The same picker scrolls independently above the editor's persistent actions. -->
+                <BoxContainer Orientation="Vertical" SetWidth="282" Margin="5 5 5 8" SeparationOverride="8">
+                    <ScrollContainer VerticalExpand="True">
+                        <BoxContainer Name="Characters" Orientation="Vertical" />
+                    </ScrollContainer>
+                    <BoxContainer Name="EditorTools" Orientation="Vertical" SeparationOverride="6"/>
+                </BoxContainer>
+                <!-- // rat-edit end -->
                 <PanelContainer MinSize="2 0" StyleClasses="highlight">
                 </PanelContainer>
                 <BoxContainer Name="CharEditor" HorizontalExpand="True" />
