@@ -411,7 +411,7 @@ public sealed partial class NPCSteeringSystem
         if (found)
         {
             nodes.RemoveRange(0, index);
-            _pathfindingSystem.Simplify(nodes);
+            // rat-edit: Keep the remaining polygon sequence; Simplify produces a discarded result.
             return;
         }
 
@@ -446,7 +446,7 @@ public sealed partial class NPCSteeringSystem
             break;
         }
 
-        _pathfindingSystem.Simplify(nodes);
+        // rat-edit: No discarded simplification pass.
     }
 
     /// <summary>

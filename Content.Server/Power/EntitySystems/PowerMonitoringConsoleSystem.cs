@@ -49,6 +49,7 @@ internal sealed partial class PowerMonitoringConsoleSystem : SharedPowerMonitori
 
         // Grid events
         SubscribeLocalEvent<GridSplitEvent>(OnGridSplit);
+        SubscribeLocalEvent<GridRemovalEvent>(OnGridRemoved); // rat-edit
         SubscribeLocalEvent<CableComponent, CableAnchorStateChangedEvent>(OnCableAnchorStateChanged);
         SubscribeLocalEvent<PowerMonitoringDeviceComponent, AnchorStateChangedEvent>(OnDeviceAnchoringChanged);
         SubscribeLocalEvent<PowerMonitoringDeviceComponent, NodeGroupsRebuilt>(OnNodeGroupRebuilt);
@@ -118,6 +119,16 @@ internal sealed partial class PowerMonitoringConsoleSystem : SharedPowerMonitori
             Dirty(uid, cableNetworks);
         }
     }
+
+    // rat-edit start
+    private void OnGridRemoved(GridRemovalEvent args)
+    {
+        // Evict deleted grid IDs, without clearing chunks that may still be
+        // referenced by a console. Keep legacy behavior for component-only removal.
+        if (TerminatingOrDeleted(args.EntityUid))
+            _gridPowerCableChunks.Remove(args.EntityUid);
+    }
+    // rat-edit end
 
     private void OnGridSplit(ref GridSplitEvent args)
     {

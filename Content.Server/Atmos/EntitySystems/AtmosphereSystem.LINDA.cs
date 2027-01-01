@@ -116,11 +116,9 @@ namespace Content.Server.Atmos.EntitySystems
 
         private void Archive(TileAtmosphere tile, int fireCount)
         {
-            if (tile.Air != null)
+            if (tile.Air is { } air && !TryReuseArchive(tile, air)) // rat-edit: Reuse the tile's archive when safe.
             {
-                // TODO ATMOS: This is an extremely large hotspot in LINDA, accounting for 1/5th of its time.
-                // Please make GasMixture a struct or use a FauxGasMixture with an InlineArray to handle copying this sanely.
-                tile.AirArchived = new GasMixture(tile.Air);
+                tile.AirArchived = new GasMixture(air); // rat-edit
             }
             tile.ArchivedCycle = fireCount;
         }

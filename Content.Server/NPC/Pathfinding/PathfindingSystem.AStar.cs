@@ -1,5 +1,4 @@
 using Content.Shared.NPC;
-using Robust.Shared.Map;
 using Robust.Shared.Utility;
 
 namespace Content.Server.NPC.Pathfinding;
@@ -130,7 +129,7 @@ public sealed partial class PathfindingSystem
         }
 
         var route = ReconstructPath(request.CameFrom, currentNode);
-        var path = new Queue<EntityCoordinates>(route.Count);
+        // rat-edit: Validate the returned route without building an unused coordinate queue.
 
         foreach (var node in route)
         {
@@ -139,8 +138,6 @@ public sealed partial class PathfindingSystem
             {
                 return PathResult.NoPath;
             }
-
-            path.Enqueue(node.Coordinates);
         }
 
         DebugTools.Assert(route.Count > 0);

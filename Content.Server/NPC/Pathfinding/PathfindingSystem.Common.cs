@@ -26,11 +26,9 @@ public sealed partial class PathfindingSystem
     private List<PathPoly> ReconstructPath(Dictionary<PathPoly, PathPoly> path, PathPoly currentNodeRef)
     {
         var running = new List<PathPoly> { currentNodeRef };
-        while (path.ContainsKey(currentNodeRef))
+        while (path.Remove(currentNodeRef, out var parent)) // rat-edit
         {
-            var previousCurrent = currentNodeRef;
-            currentNodeRef = path[currentNodeRef];
-            path.Remove(previousCurrent);
+            currentNodeRef = parent; // rat-edit
             running.Add(currentNodeRef);
         }
 

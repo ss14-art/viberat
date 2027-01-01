@@ -374,15 +374,23 @@ public sealed partial class PathfindingSystem
         var chunks = comp.DirtyChunks;
 
         // This assumes you never have bounds equal to or larger than 2 * ChunkSize.
-        var corners = new Vector2[] { aabb.BottomLeft, aabb.TopRight, aabb.BottomRight, aabb.TopLeft };
-        foreach (var corner in corners)
-        {
-            var sampledPoint = new Vector2i(
-                (int) Math.Floor((corner.X) / ChunkSize),
-                (int) Math.Floor((corner.Y) / ChunkSize));
+        // rat-edit start
+        var left = (int) Math.Floor(aabb.Left / ChunkSize);
+        var bottom = (int) Math.Floor(aabb.Bottom / ChunkSize);
+        chunks.Add(new Vector2i(left, bottom));
 
-            chunks.Add(sampledPoint);
+        var right = (int) Math.Floor(aabb.Right / ChunkSize);
+        var top = (int) Math.Floor(aabb.Top / ChunkSize);
+        if (left == right && bottom == top)
+            return;
+
+        chunks.Add(new Vector2i(right, top));
+        if (left != right && bottom != top)
+        {
+            chunks.Add(new Vector2i(right, bottom));
+            chunks.Add(new Vector2i(left, top));
         }
+        // rat-edit end
     }
 
     private GridPathfindingChunk GetChunk(Vector2i origin, EntityUid uid, GridPathfindingComponent? component = null)
@@ -431,6 +439,7 @@ public sealed partial class PathfindingSystem
         //sw.Start();
         var points = chunk.Points;
         var gridOrigin = chunk.Origin * ChunkSize;
+        var available = new HashSet<EntityUid>(); // rat-edit
         var tileEntities = new ValueList<Entity<FixturesComponent>>();
         var fixtureList = new ValueList<(EntityUid, TransformComponent, ValueList<Fixture>)>();
 
@@ -459,7 +468,10 @@ public sealed partial class PathfindingSystem
                 // var isBorder = x < 0 || y < 0 || x == ChunkSize - 1 || y == ChunkSize - 1;
 
                 tileEntities.Clear();
-                var available = _lookup.GetLocalEntitiesIntersecting(tile, flags: LookupFlags.Dynamic | LookupFlags.Static);
+                // rat-edit start
+                available.Clear();
+                _lookup.GetLocalEntitiesIntersecting(tile.GridUid, tile.GridIndices, available, flags: LookupFlags.Dynamic | LookupFlags.Static);
+                // rat-edit end
 
                 foreach (var ent in available)
                 {
