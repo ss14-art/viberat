@@ -164,7 +164,7 @@ public sealed partial class SpeedModifierContactsSystem : EntitySystem
     /// <param name="uid">The entity to be added.</param>
     public void AddModifiedEntity(EntityUid uid)
     {
-        if (!HasComp<MovementSpeedModifierComponent>(uid))
+        if (!HasComp<MovementSpeedModifierComponent>(uid) || TerminatingOrDeleted(uid)) // rat-edit
             return;
 
         EnsureComp<SpeedModifiedByContactComponent>(uid);
